@@ -540,6 +540,8 @@
           <button type="button" class="buy" id="aiSave">Enregistrer et tester</button>${AI.key ? `<button type="button" class="try" id="aiDel">Effacer</button>` : ""}</div>
         <div class="keyrow"><label for="aiModel" style="flex:none;font-size:.85rem">Modèle (correction)</label><input id="aiModel" list="aiModels" spellcheck="false" value="${esc(AI.model)}">
           <button type="button" class="try" id="aiModelSave">Appliquer</button></div>
+        <div class="keyrow"><label for="aiGenModel" style="flex:none;font-size:.85rem">Modèle (génération des cours)</label><input id="aiGenModel" list="aiModels" spellcheck="false" value="${esc(AI.genModel)}">
+          <button type="button" class="try" id="aiGenModelSave">Appliquer</button></div>
         <datalist id="aiModels">${AI.SUGGEST.map((m) => `<option value="${esc(m)}">`).join("")}</datalist>`}
       </div></div>
       <div class="sec"><h3>Sauvegarde</h3><div class="items">
@@ -588,6 +590,10 @@
       const v = $("#aiModel").value.trim();
       if (!AI.okModel(v)) { note("Nom de modèle invalide."); return; }
       AI.model = v; note(`Modèle de correction : ${AI.model}.`); drawShop();
+    } else if (t.id === "aiGenModelSave") {
+      const v = $("#aiGenModel").value.trim();
+      if (!AI.okModel(v)) { note("Nom de modèle invalide."); return; }
+      AI.genModel = v; note(`Modèle de génération : ${AI.genModel}.`); drawShop();
     } else if (t.id === "progExp") {
       download("progression-revimed-" + new Date().toISOString().slice(0, 10) + ".json", PROG.exportJSON());
       note("Progression exportée.");

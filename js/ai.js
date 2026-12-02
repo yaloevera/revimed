@@ -10,7 +10,7 @@ const AI = (() => {
   "use strict";
   /* Modèles par défaut (mode clé API). Réglables dans Boutique > Correction par IA, gardés dans ce navigateur. */
   const MODELS = { grade: "claude-haiku-5-5", gen: "claude-sonnet-5-5" };
-  const SUGGEST = ["claude-haiku-5-5", "claude-sonnet-5-5", "claude-opus-5-5"];
+  const SUGGEST = ["claude-haiku-5-5", "claude-sonnet-5-5", "claude-opus-5-5", "claude-fable-5-2"];
   const KEY = "apflash.ai";
   let C = { on: true, key: "", model: MODELS.grade, genModel: MODELS.gen };
   try {
