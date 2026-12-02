@@ -1,0 +1,5633 @@
+{
+ "schema": 1,
+ "id": "bact",
+ "v": 2,
+ "title": "Bactériologie, immunité, cocci",
+ "h1": "Microbiologie",
+ "lead": "Bactériologie générale, infection et immunité, cocci Gram+ et Gram−, uniquement à partir de ta fiche.",
+ "source": "Fiche « Microbiologie — Cours 1 à 3 »",
+ "sections": [
+  "1.1 Morphologie",
+  "1.2 Structure",
+  "1.3 Physiologie",
+  "2.1 Infections",
+  "2.2 Organes lymphoïdes",
+  "2.2 Anticorps",
+  "3.1 Staphylocoques",
+  "3.1 Strepto · Pneumo",
+  "3.2 Neisseria"
+ ],
+ "axes": [
+  "Définition",
+  "Mécanisme",
+  "Exemples",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "bact-c1",
+   "name": "Microbiologie — 1.1 Morphologie",
+   "file": "",
+   "kind": "legacy",
+   "sec": 1,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 1.1 Morphologie\nHistoire : Leeuwenhoek 1674-87 (drapier hollandais) : sphères, bâtonnets, spirilles · Pasteur = fondateur · Haeckel 1866 « protistes » · Chatton 1937 procaryotes/eucaryotes · Lwoff 1953 bactéries≠virus.\n |  | Repère | Découverte\n | 1798 Jenner | 1er vaccin\n | 1857 Pasteur | Fermentation\n | 1877/1882 Koch | B. anthracis / M. tuberculosis\n | 1879 Neisser | N. gonorrhoeae\n | 1884 Gram | Coloration de Gram\n | 1910 Ehrlich | Syphilis\n | 1928 Fleming | Pénicilline\n | 1953 Watson & Crick | Structure ADN\n | 1959 Edelman & Porter | Anticorps\n | 1973 | Génie génétique\nEntrées 1953-1973 signalées « prix Nobel ».\n### Bactérie vs virus (Lwoff)\n |  |  | Bactéries | Virus\n | Unité | Cellule | Virion\n | Ac. nucléiques | ADN et ARN | ADN ou ARN\n | Enz. biosynthèse | Présentes | Absentes → parasite obligatoire\n | Reproduction | Division | Réplication\n | Croissance | Oui | Non\n### Procaryote vs eucaryote\n |  |  | Procaryote | Eucaryote\n | Taille | 0,3-2,5 µm | 2-20 µm\n | Memb. nucléaire, mitose | Non | Oui\n | Chromosomes | 1 | >1\n | ADN | Nucléoïde, plasmides | Noyau, organites\n | Recombinaison | Processus variables | Méiose, fusion gamètes\n | Organites | Aucun | Présents\n | Ribosomes | 70 S | 80 S (70 S mito.)\n | Enveloppe | Peptidoglycane | Cellulose (plantes)\n | Flagelles | Hélices protéiques, pas de cils | Flagelles et cils complexes\nNomenclature : espèce = base (ancêtre commun) → genre → famille → ordre → classe. Binominale : Genre (maj.) + espèce (min.). Règles du Comité International de Nomenclature, relié à l'O.N.U.\nClassifications méd. : clinique (syndromes) · pathogénique (même germe/mécanisme) · surtout Gram + mobilité.\nGram : cristal violet (1 min) → iode → alcool-acétone → fuchsine. G+ = violet · G− = rouge.\n |  | Groupe | Mobiles | Immobiles\n | Coques G+ | — | Staphylococcus, Streptococcus, Enterococcus\n | Coques G− | — | Neisseria\n | Bacilles G+ | Bacillus, Listeria | Corynebacterium, Actinomyces\n | Bacilles G− | Pseudomonas, Campylobacter, Vibrio, Pasteurella, Bordetella ; entérobactéries (+/−) | Acinetobacter, Haemophilus\nFormes : coques · bacilles (bouts arrondis, fusiformes, carrés : Bacillus, E. coli, Corynebacterium diphteriae ; sporulés : B. anthracis, C. perfringens, C. botulinum, C. tetani) · incurvés (Vibrio, Campylobacter) · spirochètes (Treponema, Leptospira, Borrelia) · coccobacilles (Klebsiella, Y. pestis, B. pertussis, H. influenzae) · fuso-spirillaire (Fusobacterium + T. vincenti) · Bacillus 1,5-10 µm.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c2",
+   "name": "Microbiologie — 1.2 Structure",
+   "file": "",
+   "kind": "legacy",
+   "sec": 2,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 1.2 Structure\nObligatoires : appareil nucléaire, cytoplasme, mésosomes, membrane plasmique, paroi (sauf Mollicutes). Facultatifs : capsule, flagelles, fimbriae, spores.\n |  | Élément | À retenir\n | Chromosome | ADN 80 % + ARN ; bicaténaire circulaire (parfois linéaire/multiple), sans membrane ; surenroulé par topo-isomérases dont ADN gyrase ; ADN pol. + ARN pol.\n | Plasmides | ADN circulaire surenroulé, non indispensable, réplication autonome ; gènes fimbriae, métabolisme, toxines, résistance ATB\n | Ribosomes | 70 S = 30 S + 50 S ; ARN + protéines ; sites aminoacyl et peptidyl ; près de la membrane\n | Membrane | 3 feuillets, phospholipides + protéines ; perméases, enzymes respiratoires, ATPase\n | Capsule | Inconstante, polysaccharides acides ; encre de Chine = halo clair ; typage ; vaccins (S. pneumoniae, H. influenzae, P. aeruginosa)\n | Glycocalyx | Fibres polysaccharidiques ; adhésion ; résistance antiseptiques/désinfectants/ATB\n | Fimbriae/pili | Protéiques, rigides ; adhésion spécifique (E. coli urinaire)\n | Flagelles | Mobilité = virulence ; atriche 0, monotriche 1, lophotriche touffe 1 pôle, amphitriche 2 pôles, péritriche partout ; crochet\n### Paroi\nRigide : forme, intégrité, protection osmotique. Peptidoglycane (muréine) = chaînes NAG + NAM reliées par peptides d'au moins 4 AA fixés sur l'acide muramique. Lysozyme coupe les chaînes glucidiques accessibles (surtout G+).\n |  |  | Gram+ | Gram−\n | Peptidoglycane | Épais, réticulé, 50-90 % poids sec | Mince, <15 %, espace périplasmique\n | Memb. externe | Non | Oui : LPS, phospholipides, protéines\n | Autres | Ac. téichoïques et lipotéichoïques, polysacch. neutres, protéines | Porines, lipoprotéine de Braun\n | Gram | Violet | Rouge\n- Ac. téichoïques (glycérol/ribitol + phosphate) : transfert d'ions, fixation de protéines via Ca²⁺. Lipotéichoïques : idem + adhésion, faible toxicité. Polysacch. neutres : identification infra-spécifique.\n- LPS = lipide A (toxique) + polysaccharide : noyau (core) = Ag R et chaîne O = Ag O. Memb. externe : hydrophile → hydrophobe → hydrophile.\n- Porines : canaux aqueux, transport bidirectionnel sélectif, entrée de certains ATB. Autres protéines : cohésion, capture fer/vitamines, enzymes.\n- Mycobactéries : G+ à lipides externes (acides mycoliques, jusqu'à 70 %) → résistance environnement + profil ATB à part ; Ziehl-Neelsen (rouge à la fuchsine). Bacille de Koch.\n- Antigénicité : la paroi induit des Ac ; protéine M des strepto, Ag O = ac. téichoïques des staphylo.\n- Sans paroi : létal (sauf Mollicutes). Formes L = mutants post-ATB, sans intérêt médical. Protoplastes = expérimentaux (β-lactamines + hyperosmolaire).\n### Spore\nBacillus et Clostridium uniquement. Végétative (active, pathogène) ↔ spore (inactive, non pathogène).\n- Sporulation : 6-8 h à 37 °C (B. subtilis) — déshydratation, dipicolinate de calcium, ADN condensé, paroi sporale épaisse imperméable ; puis libération.\n- Structure (ext.→int.) : exosporium → tunique protéique → cortex sporal → cortex interne → membrane cytoplasmique → protoplaste sporal.\n- Résistance : heures à 100 °C, rayonnements, agents chimiques, siècles, antibiotiques (inactive).\n |  | Position | Espèce\n | Centrale | B. anthracis\n | Terminale | C. tetani\n | Subterminale | C. perfringens\nMédecine : botulisme (conserves familiales) · tétanos (plaies souillées de terre) · charbon (animaux au pâturage).\nCibles des antimicrobiens\n |  | Cible | Molécules\n | Peptidoglycane | β-lactamines, glycopeptides, fosfomycine\n | Membrane | Polypeptides, antiseptiques\n | Ribosomes | Phénicols, tétracyclines, synergistines, macrolides, lincosamides, ac. fusidique\n | App. nucléaire | Sulfamides, triméthoprime, quinolones, novobiocine\n | Paroi mycobactéries | Isoniazide, éthionamide, pyrazinamide, éthambutol",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c3",
+   "name": "Microbiologie — 1.3 Physiologie",
+   "file": "",
+   "kind": "legacy",
+   "sec": 3,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 1.3 Physiologie\nFission binaire : croissance, duplication ADN, septum, 2 cellules filles. Croissance = augmentation ordonnée de tous les composants → du nombre. Appauvrit le milieu, l'enrichit en sous-produits toxiques.\n### Courbe de croissance — 6 phases\n |  | Phase | Vitesse | À retenir\n | 1. Latence | Nulle | Synthèse des enzymes adaptées ; dépend de l'âge et du milieu\n | 2. Accélération | ↑ | \n | 3. Exponentielle | Max, constante | Temps de doublement minimal ; cellules viables\n | 4. Ralentissement | ↓ | Épuisement, déchets, début d'autolyse\n | 5. Stationnaire | Nulle | Divisions = morts\n | 6. Déclin | Négative | Toxiques, lyse (enz. protéolytiques endogènes) ; croissance cryptique\nTG = temps de doublement ; taux = 1/TG. In vivo : plus lente, latence longue, nutriments limités, phagocytose, lysozyme, complément. ATB → bactériostase partielle (TG↑) ou totale.\n |  | Bactérie | TG in vitro (min) | TG in vivo (h)\n | V. cholerae | 20 | 2-5\n | E. coli | 20-40 | 5\n | S. Typhimurium | 20-40 | 3-5\n | S. aureus | 40 | 3-5\n | P. aeruginosa | 40 | 4\n | M. tuberculosis | 120-240 | 24-48\n- Culture continue : milieu renouvelé, déchets éliminés → exponentielle maintenue (µ max constant).\n- Synchrone : divisions simultanées, paliers ; étude de la division seule.\n- Biofilm : bactéries fixées dans un polymère organique (matériel implanté, muqueuses lésées) ; hétérogénéité spatiale.\n- Carence/stress → sporulation (Bacillus) ou économie (E. coli) : dégradation ARN + protéines, transporteurs de substitution (N, P, C, fer), protéines de stress.\n### Besoins\n- Énergie : phototrophes · chimiotrophes = chimiolitho- ou chimioorganotrophes (grande majorité des bactéries médicales).\n- Carbone : autotrophes (CO₂ seul) · hétérotrophes (alcools, ac. acétique/lactique, polysaccharides, sucres).\n- Azote : N₂ ou composés azotés (désamination, transamination). Soufre : sulfates/organiques. Phosphore : ac. nucléiques, énergie. Autres : Na, K, Mg, Cl, Ca, Fe, Mn, Ni, Se, Cu, Co, vitamines.\n### Conditions physico-chimiques\n |  | Oxygène | Définition | Exemples\n | Aérobie stricte | Air obligatoire ; respiration ; O₂ réduit en eau | Pseudomonas, Acinetobacter, Neisseria\n | Microaérophile | pO₂ < air | Campylobacter, mycobactéries\n | Aéro-anaérobie fac. | Avec ou sans air ; majorité des pathogènes | Entérobactéries, staphylo., strepto.\n | Anaérobie stricte | O₂ toxique ; 100 % fermentation ; jarre/sachet | Bacteroides, Fusobacterium, Clostridium\nToxicité O₂ : radicaux superoxydes non détruits (pas de superoxyde dismutase) et/ou pas de catalase ni peroxydase.\n |  | Température | Valeurs\n | Psychrophiles | ~0 °C, optimum 10-15 °C\n | Psychrotrophes | Vers 0 °C, optimum proche mésophiles (Pseudomonas)\n | Mésophiles | ~37 °C (E. coli)\n | Thermophiles | 45-70 °C (Thermus aquaticus)\n | Hyperthermophiles | > 80 °C (Archaea)\n- pH : neutrophiles 5,5-8,5 (opt. 7) = la plupart · alcalophiles (Vibrio, Pseudomonas) · acidophiles (Lactobacillus).\n- Sel : halophiles (1-6 % → 15-30 % extrêmes, Halobacterium) · halotolérantes (S. aureus) · osmotolérants (staphylo., V. cholerae).\n- Sucres/eau : osmophiles, osmotolérantes, xérophiles. Activité de l'eau inverse de la pression osmotique.\n- Métabolisme : fermentation (glucose incomplet → acides organiques) vs respiration (Krebs, O₂ accepteur final, transport d'é⁻ dans la membrane cytoplasmique).\n### Culture et identification\n- Milieu : nutriments (AA, peptides, bases, sucres), tampon, sels, vitamines ± facteurs de croissance (sang, hémoglobine, protéines). Autoclave 120 °C / 20 min.\n- Liquide : culture pure, infection monomicrobienne (hémoculture). Solide (gélose/agar) : isolement ; 18-24 h à 37 °C.\n- Isolement : gélose sang frais, sang cuit (chocolat), substrats chromogéniques. Sélectifs : Chapman (hypersalé + mannitol + indic. pH) · Drigalski (sels biliaires + cristal violet + lactose + indic. pH).\n- Colonies (0,1-8 mm) : taille, forme/contour, relief, surface — S = lisse, R = rugueuse. 1er critère d'orientation. Intrinsèques (mobilité, morphologie, capsule, matériel extracell., pigment, fimbriae) / extrinsèques (colorants, gradients).\n- Biochimie : ONPG (β-galactosidase), LDC, ODC, uréase ; fermentation → ↓ pH → virage de l'indicateur. Galeries API, automates + antibiogramme.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c4",
+   "name": "Microbiologie — 2.1 Infections",
+   "file": "",
+   "kind": "legacy",
+   "sec": 4,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 2.1 Infections\nInfection = germes dans un site (stérile ou non) + toujours réponse inflammatoire. Suppose la rupture de l'équilibre ; sinon colonisation. Agents : bactéries, virus, champignons, parasites.\n |  | Terme | Définition\n | Path. obligatoire | Hors flore, ou de la flore mais pathogène dans certains sites — méningocoque : gorge = portage, LCR = méningite\n | Path. occasionnel | De la flore, pathogène selon circonstances (S. epidermidis sur plaie)\n | Opportuniste | Peu agressif, grave si immunité altérée (P. jirovecii, VIH)\n | Réservoir | Où le germe se multiplie et se maintient (homme, animal, environnement) ; endogène/exogène\n | Source | Lieu de contact ; ≠ réservoir (salmonellose : réservoir = cuisinier ou aliment, source = aliment)\n | Incubation | Entrée du germe → premiers signes\n | Latence | Infection → devient contagieux\n | Contagiosité | Période de transmissibilité (inconstante, parfois brève)\nVoies : cutanéo-muqueuse · fécale-orale · respiratoire · sexuelle · parentérale · vecteurs · verticale · supports (eau, aliments).\n |  | Mode | Particularité | Exemples\n | Contact | Proximité peau/muqueuses | Salmonelles, S. aureus, syphilis, VIH, hép. B, germes nosocomiaux\n | Gouttelettes | > 5 µm, retombent à 1-2 m | Rhume, grippe, oreillons, VRS, méningocoque\n | Aérosols | < 5 µm, suspension des heures, à distance | Varicelle, rougeole, tuberculose\n- Risque de colonisation : état du patient (ATB antérieurs, cathéters, sondes, infection grave) + pression du réservoir exogène.\n- Défenses : peau/muqueuses · immunité naturelle · flore normale (compétition, substances bactéricides, pH). Altérées par : infections sous-jacentes, perte des cils vibratoires, troubles du péristaltisme, plaies opératoires, néoplasies, maladies congénitales, corticoïdes/immunosuppresseurs, ATB, antiacides.\n- Risque d'infection : type et nombre de germes, virulence, défenses, corps étranger.\nSignes : locaux (rougeur, chaleur, douleur, ganglions) ; généraux (fièvre, frissons, hypotension). Plusieurs signes généraux (+ tachycardie, polypnée, NFS) → sepsis → choc septique.\n |  | Biologie | À retenir\n | Leucocytes | Hyperleucocytose ou leucopénie ; déviation gauche = PNN en bâtonnets\n | VS | ↑ non spécifique (tumeur, rhumatisme)\n | CRP | Foie ; évolue plus vite que la VS\n | Bactériémie | Bactéries dans le sang, prouvée par culture\n### Immunité\n |  |  | Naturelle | Acquise\n | Apparition | Avant exposition | Après exposition\n | Mémoire | Non | Oui — base vaccinale\n | Acteurs | Complément, protéines, macrophages, PNN | LB et LT\n | Particularité | Varie : génétique, nutrition, âge (faible aux 2 extrêmes) | Spécificité, diversité, soi/non-soi\nHumorale : LB → plasmocytes → Ac. Le complément (naturel) agit mieux sur les germes marqués par des Ac. Cellulaire : LT coordonnent ou détruisent les cellules infectées/cancéreuses.\n### Nosocomiales\n- Déf. : acquise en établissement de soins, ni présente ni en incubation à l'admission. Doute : 48-72 h. Plaie opératoire : 30 j, ou 1 an si prothèse/implant.\n- Facteurs : patients fragiles, actes invasifs, technologies complexes, prothèses, chimiothérapie, greffes, résistances. Conséquences : morbi-mortalité, surcoût, BMR.\n- Endémiques > 95 %, sporadiques, réservoir endogène. Fréquence 4-10 / 100 admissions.\n |  | Localisation | % | Agent | %\n | Urinaires | 20-40 | Bacilles G− | ~50 (urines, poumons, plaies ; Pseudomonas, Enterobacter en milieu humide)\n | Respiratoires | 10-30 | G+ | ~25\n | Plaies opér. | 0-40 | — staphylocoques | 15 (plaies, cathéters IV, prothèses)\n | Bactériémies | 0-40 | — entérocoques | 10 (urines, plaies)\n | Autres | ~20 |  | ",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c5",
+   "name": "Microbiologie — 2.2 Organes lymphoïdes",
+   "file": "",
+   "kind": "legacy",
+   "sec": 5,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 2.2 Organes lymphoïdes et réponse immunitaire\n- Primaires (centraux) : moelle osseuse rouge, thymus. Différenciation sans antigène ; acquisition du répertoire et du soi/non-soi. Thymus : 10 % immunocompétents, 90 % détruits. La moelle est aussi secondaire (certains LB y restent).\n- Secondaires : ganglions, rate, amygdales, tissu adoïde, MALT (plaques de Peyer, appendice). Réponse en présence de l'Ag ; lymphocytes Ag-réactifs.\n |  | Organe | Organisation | Rôle\n | Ganglion | Sinus sous-capsulaire (macrophages) · cortex : LB en follicules à centres germinatifs · paracortex : LT + CPA · médullaire : LT, LB, plasmocytes en cordons + macrophages | Filtre de la lymphe. Entrée par veinules paracorticales, sortie par VL efférent → canal thoracique → veine sous-clavière\n | Rate | Pulpe blanche : manchon périartériolaire LT autour de l'artériole centrale, puis follicules LB ; zone marginale : macrophages, c. dendritiques · pulpe rouge : destruction des hématies vieillies | Filtre du sang. Pas de drainage lymphatique : entrée/sortie par les capillaires de l'artériole centrale ; artères pénicillées\n | MALT | GALT (plaques de Peyer, lymphocytes intra-épithéliaux, cellules M/Owen en fer à cheval vers la lumière) · BALT (follicules bronchiques, surtout aux bifurcations) · urogénital | Principale barrière des muqueuses. IgA sécrétoires totales > IgG sériques ; cible vaccinale ; bloque la sensibilisation allergique ; plus de cellules que moelle+thymus+rate+ganglions réunis\nVoie d'entrée → siège : sang → rate · peau (traumatisme, iatrogène, insecte) → ganglions régionaux · muqueuses digestive/respiratoire → MALT. Migration puis retour au MALT = homing.\n |  | Cellule | Rôle\n | Macrophage | Phagocytose, présentation de l'Ag\n | Neutrophile | Phagocytose, immunité antibactérienne\n | Éosinophile | Antiparasitaire\n | Basophile, mastocyte | Protection des surfaces muqueuses\nCPA : Langerhans (peau), dendritiques (ganglions, rate), monocytes, macrophages alvéolaires, Kupffer, microglie, ostéoclastes, c. mésangiales rénales. Elles apprêtent l'Ag et le présentent avec le CMH II aux Th.\n |  | Lympho. | % | Marqueur | Fonction\n | LB | 2-12 | CD19, CMH II | BCR = Ig de surface → reconnaît l'Ag natif, directement. LB → lymphoblaste → plasmoblaste → plasmocyte (1 clone = 1 Ac). Aide des Th, frein des Ts ; Ag thymo-indépendants activent directement. LB mémoire : réponse secondaire rapide\n | LT | 69-80 | TCR | Ne reconnaît l'Ag qu'apprêté et présenté\n | Th |  | CD4+ (CMH II) | Activent LB et macrophages ; HS retardée via lymphokines\n | Tc |  | CD8+ (CMH I) | Lysent cellules infectées (virus, germes intracell.) et tumorales\n | Ts |  | CD8+ | Limitent l'expansion clonale → ajustent l'intensité",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c6",
+   "name": "Microbiologie — 2.2 Anticorps",
+   "file": "",
+   "kind": "legacy",
+   "sec": 6,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "### Anticorps\n- Structure : 2 chaînes H (50-70 kDa) + 2 chaînes L (25 kDa, κ ou λ), ponts disulfures ; Ig ≈ 150 kDa. La chaîne H définit la classe : γ IgG, µ IgM, α IgA, δ IgD, ε IgE. Marqueurs isotypiques et allotypiques sur les chaînes H.\n- Fab : fixe l'Ag. Paratope (régions variables/hypervariables de H et L) ↔ épitope ; 2 paratopes identiques → bivalent. VH + CH1, CH2, CH3 ; VL + CL.\n- Fc : fixation aux cellules (PNN, macrophages, basophiles) et au complément (C1q). La charnière (CH1-CH2) fait passer de la forme en T à la forme en Y → démasque C1q → voie classique.\n- Enzymes : papaïne → 2 Fab + Fc (AA 224) · pepsine → F(ab')₂ + Fc fragmenté (AA 234).\n |  | Ig | % | Points clés\n | IgG | 70-80 | 8-16 mg/ml, taux adulte à 5-8 ans. Seule à traverser le placenta ; opsonine spécifique (récepteurs complément et PNN) → potentialise la phagocytose ; complément voie classique ; antitoxines, précipitines, agglutinines\n | IgA | 17 | Monomère sérique, ne fixe pas le complément ; capte les Ag intestinaux passés dans le sang → élimination hépatique. S-IgA = dimère + chaîne J + pièce sécrétoire (ajoutée dans la cellule épithéliale, protège des enzymes digestives) ; larmes, salive, lait, muqueuses ; neutralisation = empêche l'adhésion (fonction majeure) ; taux adulte à 10-11 ans → infections respiratoires de l'enfant\n | IgM | 6-7 | Pentamère + chaîne J, 900 kDa, 10 sites ; ne passe pas le placenta ; réponse primaire = infection récente/aiguë ; agglutination des Ag corpusculaires ; complément → bactériolyse + opsonisation ; isohémagglutinines anti-A/anti-B ; demi-vie 6 j ; taux adulte à 1 an\n | IgE | Traces | Ne fixe pas le complément ; ↑ chez l'allergique ; cytophile : Fc sur basophiles et mastocytes → dégranulation (histamine, sérotonine, leucotriènes, prostaglandines) → HS type I anaphylactique\n | IgD | Traces | Surface de 90 % des LB ; rôle mal connu, récepteur supposé",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c7",
+   "name": "Microbiologie — 3.1 Staphylocoques",
+   "file": "",
+   "kind": "legacy",
+   "sec": 7,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 3.1 Cocci Gram positif\n### Staphylocoques\nMicrococcaceae. Division en 3 plans perpendiculaires sans séparation → amas en grappe (net sur milieu solide ; isolés/paires/chaînes courtes dans les produits pathologiques). 27 espèces, 7 sous-espèces. Cocci G+ 0,5-1,5 µm, immobiles, non sporulés, non encapsulés en général, aéro-anaérobies fac., catalase +, 10-42 °C (opt. 37), poussent à 10 % NaCl.\n |  | | S. aureus | SCN (epidermidis, saprophyticus, haemolyticus, lugdunensis, schleiferi)\n | Colonies | Jaune doré, hémolyse complète | Non pigmentées, hémolyse incomplète\n | Coagulase | + (seule espèce coagulase + de l'homme) | −\n | DNase | + | −\n | Protéine A | Oui — fixe le Fc → anti-opsonisation | Non\nStructure : muréine + ac. téichoïques ; clumping factor (coagulase liée) ; adhésines (fibrinogène, fibronectine, collagène) → colonisation/invasion ; capsule parfois → antiphagocytaire.\n |  | Facteur | Effet\n | Coagulase (96 %) | Liée = clumping factor : fibrinogène → fibrine, agglutination. Libre : + CRF → staphylothrombine → fibrine insoluble. Marqueur de virulence\n | Hémolysines α β γ δ | α : lyse hématies, lèse plaquettes · β : dégrade la sphingomyéline\n | Leucocidine | Lyse PNN et macrophages → résistance à la phagocytose (furoncles)\n | Entérotoxines A-E (50 %) | Solubles, thermostables : 30 min à 100 °C, résistantes aux enzymes digestives. A et B = maladie · C et D = produits laitiers · B = entérocolite pseudomembraneuse post-ATB\n | Exfoliatine (5 %) | Décollement intra-épidermique ; sans Ac → diffusion, lésions bulleuses généralisées ; avec Ac → localisée = impétigo bulleux\n | TSST-1 (1 %) | Macrophages → IL-1, prostaglandines, TNF-α → choc toxique\n | Hyaluronidase | Dépolymérise la substance fondamentale → diffusion\n | Lipases (100 % aureus, >30 % SCN) | Survie dans les glandes sébacées → furoncles, anthrax\n | Catalase (toutes) | H₂O₂ → H₂O + O₂\n | β-lactamases | Inactivent les β-lactamines\nMaladies — pathogène conditionnel, la plus pyogène :\n- Suppurées : impétigo · folliculite (paupière = orgelet) · furoncle (glandes sébacées) · anthrax (plusieurs glandes pilosébacées + tissus profonds) · hidradénite · mastite · plaies · bactériémie et endocardite aiguë (>50 % nosocomiales, cathéters IV ; mortalité ~50 %) · pneumonie, empyème · ostéomyélite, arthrite septique (enfant : métaphyses des os longs)\n- Toxiniques : intoxication alimentaire — incubation ~4 h, brutale, < 24 h (diarrhée aqueuse, vomissements, douleurs, céphalées) ; charcuterie en saumure, jambon, salade de pommes de terre, glaces ; juillet-août ; porteur sain ; aliment d'aspect et de goût normaux\n- Mixtes : épidermolyse / maladie de Ritter (1878, nouveau-né <1 mois) — érythème périoral → tout le corps en 2 j → vésicules stériles (toxine) → desquamation → guérison en 7-10 j avec apparition des Ac. Impétigo bulleux = localisé, culture +, érythème limité aux bords\n- Choc toxique (1978, TSST-1) : fièvre + hypotension + érythème scarlatiniforme ; jeune femme, tampons (affinité pour Mg²⁺)\nÉpidémiologie : ubiquitaires ; SCN chez presque tous ; nouveau-né (ombilic, périnée) puis nasopharynx ; adhésion via récepteurs des ac. téichoïques. ~15 % porteurs nasaux sains, 40-70 voire 90 % chez hospitalisés longue durée, personnel, eczémateux, hémodialysés. Sensibles chaleur/désinfectants mais survivent sur surfaces humides → lavage des mains.\n |  | Résistance | Souches | Conséquence\n | Pénicillinase (plasmide) | Péni-R, Méti-S | Hydrolyse le cycle β-lactame ; sensibles aux pénicillines M (oxacilline, méticilline, nafcilline) ; inhibiteurs (clavulanique, sulbactam, tazobactam). ~10 % des souches encore sensibles à la péni G\n | PLP supplémentaire | SARM (Méti-R) | Toutes les β-lactamines ; co-résistance (érythro., clinda., tétra., chloramphénicol, gentamicine). 10-25 % des S. aureus, 40 % des SCN\nRésistance naturelle : polymyxines, quinolones 1re génération. SARM → vancomycine. Agent nosocomial majeur (portage nasal asymptomatique).\nSCN : endocardite sur prothèse valvulaire (lente, ~1 an post-chirurgie, début à la suture, abcès cardiaques, pronostic réservé) · cathéters et implants 20-65 % de ces infections (capsule polysaccharidique = biofilm) · prothèses articulaires (hanche) · urinaires · abcès cérébraux, méningites post-ponction.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c8",
+   "name": "Microbiologie — 3.1 Strepto · Pneumo",
+   "file": "",
+   "kind": "legacy",
+   "sec": 8,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "### Streptocoques\nCocci G+ en chaînes, immobiles, non sporulés, parfois encapsulés ; la plupart aéro-anaérobies fac., certaines strictement anaérobies ou aérotolérantes. Flore normale des VRS.\n- Hémolyse : β (complète, claire → pathogènes) · α' (incomplète) · α (verdâtre = viridans) · non hémolytiques.\n- Lancefield (Rebecca Lancefield) : polysaccharide C = Ag de groupe → A-H et K-V. Groupe A : protéines M, T, R = Ag de type → >60 types (valeur épidémiologique). Pneumocoques et viridans non groupables. Pathogénicité : A > C, G, B, D, F.\n |  | S. pyogenes (groupe A, β-hémolytique)\n | Aspect | Colonies poudreuses, zone claire de β-lyse\n | Adhésion | Acide lipotéichoïque → épithélium pharyngé\n | Antiphagocytaire | Protéine M — immunité spécifique du type (protège contre le seul sérotype homologue) ; MAP associée, non spécifique de type, titre élevé dans le RAA\n | Toxines | Érythrogènes A, B, C = superantigènes → TNF, IL-1β, IL-6 → fièvre, choc, lésions. Type A = scarlatine\n | Enzymes | Streptolysine O : lyse hématies, cytotoxique (PNN, plaquettes, tissu cardiaque), inactivée par l'oxygène, antigénique → ASLO · Streptolysine S : β-hémolyse sur gélose · Streptokinase : lyse les caillots → diffusion ; usage thérapeutique : thrombose coronarienne · ADNase A-D, NADase : néphrite · Hyaluronidase : diffusion\n | Infections | Pharyngite (30-40 %), amygdalite, otite · impétigo, érysipèle (œdème + érythème à bord marqué), cellulite, pyodermite · fasciite nécrosante (M1, M3, choc rapide ; chirurgie indispensable, clindamycine préférée car inhibe les exotoxines) · scarlatine (<10 ans : angine → langue framboise → éruption) · septicémie, fièvre puerpérale, choc toxique strepto.\n | Traitement | Aucune résistance à la pénicilline signalée → péni G ou V, érythromycine\n | Diagnostic | Bactériologique + sérologique : anti-SLO, anti-MAP, anti-C, anti-ADNase, anti-streptokinase\n |  | | RAA | GNA\n | Porte d'entrée | Pharynx uniquement | Peau surtout (impétigo), aussi pharynx\n | Mécanisme | HS II (cytotoxique) : communauté antigénique strepto/myocarde → auto-anticorps | HS III (complexes immuns)\n | Sérotype | Non incriminé | Nombre limité\n | Délai / âge | 1-5 semaines après la pharyngite ; 7-9 ans | —\n | Germes dans les lésions | Absents | —\n | Groupe | A | A, parfois C\nASLO : détectable dès la 2e semaine, max à 6 semaines, puis décroît → diagnostic sur 2 sérums. Prophylaxie par pénicilline après la 1re crise.\nÉpidémiologie : commensal chez 3-5 % des adultes, 10 % des enfants ; porte d'entrée = VRS, mais tégument en climat tropical. Respiratoire → RAA, jamais GNA ; cutané → GNA, jamais RAA. Depuis 1980, hausse des formes invasives (M 1, 3, 12).\n |  | Groupe | Points clés\n | B — S. agalactiae | Flore vaginale, rectale, urétrale, pharyngée (30-40 % de la flore périnéale) ; colonies β-hémolytiques ; virulence = capsule, polysaccharide C, protéine M. Nouveau-né : précoce (septicémie immédiate) / tardive (méningite, otite, pneumonie). Femme : avortements, septicémie post-partum. Âgé/immunodéprimé : urinaires, pneumonies, méningites. Cultures vaginales au dernier trimestre ; diagnostic néonatal = urgence. Péni G ou amoxicilline (+ aminoside) ; souvent résistant macrolides et tétracyclines\n | D et entérocoques | Groupe D propre : Str. bovis, Str. equinus → bactériémies, endocardites, carcinome du gros intestin ; sensibles aux pénicillines. Entérocoques : E. faecalis 80-90 %, E. faecium 5-10 %, E. durans, E. avium. Habitat intestin et vagin ; dans l'eau = marqueur de pollution fécale. Nosocomiales postopératoires, endocardite sur prothèse (risque supérieur), urinaires, abdominales. Résistance naturelle aux aminosides, relative aux β-lactamines ; résistance croissante vancomycine et C3G\n | Viridans / oraux | Pas d'Ag de groupe ; mitis, oralis, sanguis, salivarius, mutans, milleri. Principaux agents des endocardites subaiguës sur valvulopathie, après extraction dentaire ou geste ORL. S. mutans = carie ; S. milleri = suppurations, infections néonatales. Sensibles péni G et macrolides\n### S. pneumoniae (pneumocoque)\nIsolé en 1881 par Pasteur (France) et Sternberg (USA), à partir d'expectorations. Flore oropharyngée normale de la majorité de la population.\n- Structure : cocci G+ encapsulés, 0,5-1,2 µm, ovales/lancéolés, paires (diplocoques) ou chaînes courtes. Cultures âgées → aspect Gram négatif. Encapsulés → grandes colonies rondes 1-3 mm ; non encapsulés → petites, aplaties. α-hémolyse en aérobiose, β en anaérobiose. 80 sérotypes capsulaires.\n- Paroi : peptidoglycane identique aux autres G+ ; ac. téichoïque riche en choline — la choline est indispensable à l'autolysine ; 2 types (surface, lié aux lipides membranaires) ; celui de surface = substance C, spécifique d'espèce, précipité par la CRP en présence de calcium.\n |  | Virulence | Action\n | Capsule | Inhibe la phagocytose en l'absence d'Ac\n | Pneumolysine | Hémolytique, dermotoxique\n | Facteur purpurique | Hémorragies dermiques\n | Neuraminidase | Facteur de diffusion\n | Amidase | Autolysine, importante dans la division\nMaladies : >80 % des pneumonies bactériennes — lobaire, lobe inférieur ; bronchopneumonie chez enfant et sujet âgé ; guérison en 2-3 semaines ; invasion pleurale 25 %, empyème rare · otite (enfant), sinusite (tout âge), après infection virale · méningite : 15 % chez l'enfant, 30-50 % chez l'adulte · septicémie : 25-30 % des pneumonies, >80 % des méningites, jamais après otite ni sinusite. Mortalité : sérotype 3, âgés, splénectomisés, immunodéprimés.\nÉpidémiologie : portage nasopharyngé ; transmission respiratoire interpersonnelle ; collectivités fermées. Traitement : péni/érythro., mais résistances (modification des PLP) → antibiogramme obligatoire ; méningite → C3G à doses augmentées (céfotaxime, ceftriaxone). Vaccin polysaccharidique 23-valent, protection jusqu'à 5 ans ; péni orale chez l'enfant hypogammaglobulinémique ou splénectomisé.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-c9",
+   "name": "Microbiologie — 3.2 Neisseria",
+   "file": "",
+   "kind": "legacy",
+   "sec": 9,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## 3.2 Cocci Gram négatif — Neisseria\nCommuns : cocci G− en diplocoques accolés par une face plane (« grain de café »), immobiles, aérobies stricts, oxydase +, milieux enrichis (commensales : milieux ordinaires). Fimbriae, parfois capsule.\n |  |  | Méningocoque | Gonocoque\n | Habitat | Rhinopharynx = porte d'entrée et habitat ; porteurs sains + malades = réservoirs ; >10 % de la population en hiver ; homme seul hôte connu | Muqueuses génitales ; parasite humain strict ; formes asymptomatiques surtout chez la femme ; aussi pharynx, œil, rectum\n | Transmission | Directe, aérienne, <1 m ; germe très fragile | Directe, vénérienne ; germe fragile\n | Antigènes | 12 sérogroupes : A, B, C, X, Y, Z, 29E, W135, H, I, K, L ; 5 protéines majeures de membrane externe → sérotypes/sous-types ; immunotypes (LOS). Intérêt épidémiologique | Fimbriae, protéine II\n | Virulence | Fimbriae (adhésion oropharyngée) · capsule : résiste au complément et à la phagocytose mais masque les adhésines · IgA protéase · endotoxine plus lésionnelle que les autres G− (réponse cytokinique exagérée) | Fimbriae : adhésion (récepteurs oligosaccharidiques), attachement au sperme, anti-phagocytose · protéine II : adhérence muqueuses et PNN · IgA protéase · endotoxine + peptidoglycane toxiques pour la trompe\n | Culture | Exigeante | Difficile : exigences multiples, autolyse ; fimbriae in vivo, disparaissent aux repiquages\nInvasion du gonocoque : attachement → endocytose (invasion active) → infection sous-endothéliale → si Ac : opsonisation, phagocytose, pus avec gonocoques intraleucocytaires non viables ; fimbriae et protéine II peuvent s'opposer à l'ingestion.\n### Méningocoque\n- Réceptivité : non réceptifs / partiellement / réceptifs. Risque ↑ si déficit en complément ou absence d'Ac bactéricides. Infections des VAS (Mycoplasma pneumoniae, Réovirus) favorisent l'invasion.\n- Clinique : invasion = rhinopharyngite banale, puis début d'une extrême brutalité.\n- Septicémie : pas toujours accompagnée de méningite ; méningococcémie fulminante = Waterhouse-Friderichsen dans 10-20 % : choc + purpura fulminans (coagulopathie de consommation)\n- Méningite cérébrospinale : purpura pétéchial, herpès labial orientent ; moins évocatrice chez le nourrisson\n- Autres : bronchopulmonaire, endocardite, péricardite, ostéomyélite, arthrites (primitives ou par complexes immuns), conjonctivite, angine érythémateuse ; formes vénériennes rares\n- Épidémiologie : agent majeur de la méningite de l'enfant d'âge scolaire ; ~1 cas/100 000/an (pays industrialisés) ; épidémies A et C dans certains pays en développement ; déclaration obligatoire.\n- Conduite : isoler · déclarer · prévenir les cas secondaires chez les contacts (entourage proche ; étendu en milieu fermé) · prélèvement et désinfection rhinopharyngés des contacts INUTILES. Chimioprophylaxie = rifampicine 2 jours ; vaccins polysaccharidiques ; d'autant plus efficace que précoce.\n- Traitement : molécules passant la barrière méningée. Péni G active mais plus le traitement de choix → aminopénicillines les plus utilisées, C3G (céfotaxime, ceftriaxone) en probabiliste. Cotrimoxazole, chloramphénicol dans les pays en développement. Souches européennes encore sensibles aux β-lactamines.\n### Gonocoque\n |  |  | Formes cliniques\n | Homme | Urétrite antérieure aiguë = atteinte primaire la plus fréquente, incubation 3-5 j (classiquement 1-3 j) ; parfois subaiguë/asymptomatique ; complications ascendantes : épididymite, orchite, prostatite\n | Femme | Cervicite ± urétrite, souvent muette ; au-delà de l'endocol : endométrite, salpingite, péritonite ; bartholinite. Salpingite → stérilité, GEU\n | Extra-génital | Ophtalmie purulente du nouveau-né (filière génitale) · pharyngite, anal · arthrites monoarticulaires · septicémie, endocardite rares 1-3 %\n- Réceptivité : déficit en complément → formes disséminées. Rapport avec un partenaire infecté : contaminant pour la femme 60-90 %, pour l'homme 20-35 %. Barrières : mucus, sécrétions, IgA sécrétoires — neutralisées par l'IgA protéase ; la flore naturelle peut inhiber ou stimuler.\n- Prévention : dépistage et traitement des malades et porteurs + préservatifs · collyre nitrate d'argent ou ATB à la naissance · pas de vaccin efficace.\n- Résistance : depuis 1979, souches productrices de pénicillinase (plasmide) en hausse, avec sensibilité diminuée aux tétracyclines ; rares résistances non enzymatiques (mutation chromosomique → PLP) ; aminosides (spectinomycine, streptomycine) très rarement. Restent actifs : phénicols, fluoroquinolones, céphalosporines. Antibiogramme indispensable en cas d'échec.\nAutres Neisseria : commensales naso-/oropharyngées, exceptionnellement pathogènes (méningite, septicémie, péricardite, pneumonie chez l'immunodéprimé) ; compliquent le diagnostic. N. lactamica confère une immunité protectrice contre N. meningitidis.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "bact-pieges",
+   "name": "Microbiologie — Pièges d'examen",
+   "file": "",
+   "kind": "legacy",
+   "sec": null,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "## Pièges d'examen\n- Gram : G+ violet, G− rouge. Cristal violet → iode → alcool-acétone → fuchsine.\n- G+ = peptidoglycane épais, PAS de membrane externe ni LPS. LPS et porines = exclusivement G−.\n- Lysozyme agit sur le peptidoglycane accessible → surtout G+.\n- Paroi absente seulement chez les Mollicutes ; formes L (post-ATB) ≠ protoplastes (expérimentaux).\n- Spores : Bacillus et Clostridium seulement ; inactives → résistantes aux ATB.\n- Ribosome 70 S (30+50) vs eucaryote 80 S → sélectivité des ATB.\n- Gouttelettes >5 µm (1-2 m) vs aérosols <5 µm (varicelle, rougeole, TBC).\n- CRP varie plus vite que la VS ; VS non spécifique.\n- Thymus : 10 % survivent, 90 % détruits. Moelle = primaire et secondaire.\n- Ganglion = filtre de la lymphe ; rate = filtre du sang (et pas de drainage lymphatique).\n- IgG seule à traverser le placenta · IgM pentamère = réponse primaire · S-IgA = dimère + chaîne J + pièce sécrétoire · IgE = HS I · IgD = 90 % des LB.\n- Papaïne → 2 Fab + Fc ; pepsine → F(ab')₂ + Fc.\n- Taux adultes : IgM 1 an · IgG 5-8 ans · IgA 10-11 ans.\n- CD4 = Th (CMH II) ; CD8 = Tc et Ts (CMH I).\n- LB reconnaît l'Ag natif directement ; LT seulement après apprêtement.\n- S. aureus = seul coagulase +. Protéine A fixe le Fc (pas le Fab).\n- Entérotoxines thermostables → chauffer ne protège pas ; aliment normal ; incubation ~4 h.\n- Épidermolyse généralisée = vésicules stériles ; impétigo bulleux = culture +.\n- SARM = PLP supplémentaire → toutes les β-lactamines ; vancomycine.\n- RAA = pharynx, HS II ; GNA = peau, HS III. Ne jamais inverser.\n- S. pyogenes : aucune résistance à la pénicilline.\n- Fasciite : clindamycine (inhibe les exotoxines) + chirurgie.\n- Streptolysine O inactivée par l'O₂ ; streptolysine S = β-hémolyse sur gélose.\n- ASLO : 2e semaine → max à 6 semaines → décroît.\n- Pneumocoque : α en aérobiose, β en anaérobiose ; Gram négatif sur cultures âgées ; septicémie jamais après otite ni sinusite.\n- Entérocoques : résistance NATURELLE aux aminosides.\n- Méningocoque : déclaration obligatoire ; prélèvement rhinopharyngé des contacts inutile ; rifampicine 2 j.\n- Péni G plus le traitement de choix de la méningite à méningocoque (bien qu'active).\n- Capsule du méningocoque : protège du complément MAIS masque les adhésines.\n- Déficit en complément → risque élevé pour les deux Neisseria.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "bact-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle est la différence entre bactéries et virus concernant les acides nucléiques ?",
+   "o": [
+    "Bactéries : ADN et ARN ; virus : ADN ou ARN",
+    "Bactéries : ADN seul ; virus : ARN seul",
+    "Bactéries : ADN ou ARN ; virus : ADN et ARN",
+    "Les deux possèdent ADN et ARN"
+   ],
+   "h": "« Et » d'un côté, « ou » de l'autre.",
+   "e": "Selon Lwoff : la bactérie contient ADN et ARN, le virus ADN ou ARN.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Pourquoi le virus est-il un parasite obligatoire ?",
+   "o": [
+    "Il n'a pas d'enzymes de biosynthèse",
+    "Il n'a pas d'acide nucléique propre",
+    "Il se divise trop lentement seul",
+    "Il ne possède pas de capsule protectrice"
+   ],
+   "h": "Il lui manque la machinerie.",
+   "e": "Les virus n'ont pas d'enzymes de biosynthèse → parasites obligatoires. Unité = virion, reproduction par réplication, pas de croissance.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Comment se reproduit une bactérie, comparée à un virus ?",
+   "o": [
+    "Par division ; le virus par réplication",
+    "Par réplication ; le virus par division",
+    "Par méiose ; le virus par réplication",
+    "Par bourgeonnement ; le virus par division"
+   ],
+   "h": "Fission binaire.",
+   "e": "Bactérie : division (et croissance). Virus : réplication, sans croissance.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle est la taille d'une cellule procaryote ?",
+   "o": [
+    "0,3 à 2,5 µm",
+    "2 à 20 µm",
+    "20 à 50 µm",
+    "0,01 à 0,03 µm"
+   ],
+   "h": "Plus petite qu'une cellule eucaryote (2-20 µm).",
+   "e": "Procaryote : 0,3-2,5 µm ; eucaryote : 2-20 µm.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels ribosomes possède une bactérie ?",
+   "o": [
+    "70 S",
+    "80 S",
+    "60 S",
+    "90 S"
+   ],
+   "h": "Les mitochondries ont les mêmes.",
+   "e": "Procaryote : ribosomes 70 S ; eucaryote : 80 S (70 S dans les mitochondries).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Laquelle de ces caractéristiques appartient au procaryote ?",
+   "o": [
+    "1 chromosome, ADN en nucléoïde, pas de membrane nucléaire",
+    "Plusieurs chromosomes enfermés dans un vrai noyau membranaire",
+    "Mitose et méiose, avec une membrane nucléaire continue",
+    "Organites membranaires présents, dont des mitochondries"
+   ],
+   "h": "Pas de vrai noyau.",
+   "e": "Procaryote : pas de membrane nucléaire ni mitose, 1 chromosome, ADN en nucléoïde + plasmides, aucun organite.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q007",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Comment s'écrit le nom binominal d'une bactérie ?",
+   "o": [
+    "Genre avec majuscule + espèce en minuscule",
+    "Espèce avec majuscule + genre en minuscule",
+    "Famille + genre, tous deux en majuscules",
+    "Genre + ordre, en minuscules"
+   ],
+   "h": "Ex. : Staphylococcus aureus.",
+   "e": "Nomenclature binominale : Genre (majuscule) + espèce (minuscule). L'espèce est l'unité de base.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q008",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle classification est surtout utilisée en médecine ?",
+   "o": [
+    "Celle fondée sur le Gram et la mobilité",
+    "Celle fondée sur la couleur des colonies",
+    "Celle fondée sur le temps de génération",
+    "Celle fondée sur la taille des ribosomes"
+   ],
+   "h": "Une coloration + un mouvement.",
+   "e": "Classifications médicales : clinique, pathogénique, et surtout selon le Gram et la mobilité.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q009",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel est l'ordre des réactifs de la coloration de Gram ?",
+   "o": [
+    "Cristal violet → iode → alcool-acétone → fuchsine",
+    "Fuchsine → iode → alcool-acétone → cristal violet",
+    "Iode → cristal violet → fuchsine → alcool-acétone",
+    "Cristal violet → alcool-acétone → iode → fuchsine"
+   ],
+   "h": "Violet en premier, rouge en dernier.",
+   "e": "Gram : cristal violet (1 min) → iode → alcool-acétone → fuchsine. Gram+ = violet, Gram− = rouge.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q010",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle couleur prend une bactérie Gram négatif ?",
+   "o": [
+    "Rouge",
+    "Violette",
+    "Verte",
+    "Incolore"
+   ],
+   "h": "La couleur du dernier colorant.",
+   "e": "G+ = violet (cristal violet retenu) ; G− = rouge (fuchsine).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q011",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Lequel de ces genres est un coque Gram négatif ?",
+   "o": [
+    "Neisseria",
+    "Staphylococcus",
+    "Enterococcus",
+    "Listeria"
+   ],
+   "h": "Méningocoque, gonocoque.",
+   "e": "Coques G− : Neisseria. Coques G+ : Staphylococcus, Streptococcus, Enterococcus.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q012",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Lequel de ces bacilles Gram positif est mobile ?",
+   "o": [
+    "Listeria",
+    "Corynebacterium",
+    "Actinomyces",
+    "Haemophilus"
+   ],
+   "h": "Bacillus et un autre.",
+   "e": "Bacilles G+ mobiles : Bacillus, Listeria. Immobiles : Corynebacterium, Actinomyces.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q013",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Lequel de ces bacilles Gram négatif est immobile ?",
+   "o": [
+    "Acinetobacter",
+    "Pseudomonas",
+    "Vibrio",
+    "Campylobacter"
+   ],
+   "h": "Avec Haemophilus.",
+   "e": "Bacilles G− immobiles : Acinetobacter, Haemophilus. Mobiles : Pseudomonas, Campylobacter, Vibrio, Pasteurella, Bordetella.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q014",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelles bactéries ont une forme spirochète ?",
+   "o": [
+    "Treponema, Leptospira, Borrelia",
+    "Vibrio, Campylobacter",
+    "Klebsiella, Yersinia pestis",
+    "Bacillus, Clostridium"
+   ],
+   "h": "La syphilis en fait partie.",
+   "e": "Spirochètes : Treponema, Leptospira, Borrelia. Incurvés : Vibrio, Campylobacter. Coccobacilles : Klebsiella, Y. pestis, B. pertussis, H. influenzae.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q015",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Lequel de ces germes est un coccobacille ?",
+   "o": [
+    "Haemophilus influenzae",
+    "Treponema pallidum",
+    "Vibrio cholerae",
+    "Staphylococcus aureus"
+   ],
+   "h": "Avec Klebsiella, Y. pestis, B. pertussis.",
+   "e": "Coccobacilles : Klebsiella, Yersinia pestis, Bordetella pertussis, Haemophilus influenzae.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q016",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Qui a découvert la pénicilline, et en quelle année ?",
+   "o": [
+    "Fleming, 1928",
+    "Pasteur, 1857",
+    "Koch, 1882",
+    "Ehrlich, 1910"
+   ],
+   "h": "Fin des années 1920.",
+   "e": "1928 : Fleming, pénicilline. 1857 Pasteur fermentation, 1882 Koch M. tuberculosis, 1910 Ehrlich syphilis.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q017",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Qui a mis au point la coloration de Gram, et quand ?",
+   "o": [
+    "Gram, 1884",
+    "Neisser, 1879",
+    "Koch, 1877",
+    "Jenner, 1798"
+   ],
+   "h": "Il a donné son nom à la coloration.",
+   "e": "1884 : Gram. 1879 : Neisser (N. gonorrhoeae). 1798 : Jenner, 1er vaccin.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q018",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qui a distingué procaryotes et eucaryotes en 1937 ?",
+   "o": [
+    "Chatton",
+    "Lwoff",
+    "Haeckel",
+    "Leeuwenhoek"
+   ],
+   "h": "Lwoff = bactéries ≠ virus (1953).",
+   "e": "Haeckel 1866 « protistes » ; Chatton 1937 procaryotes/eucaryotes ; Lwoff 1953 bactéries ≠ virus.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q019",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Lequel de ces éléments est FACULTATIF chez la bactérie ?",
+   "o": [
+    "La capsule",
+    "La membrane plasmique",
+    "Le cytoplasme",
+    "L'appareil nucléaire"
+   ],
+   "h": "Avec flagelles, fimbriae, spores.",
+   "e": "Obligatoires : appareil nucléaire, cytoplasme, mésosomes, membrane, paroi (sauf Mollicutes). Facultatifs : capsule, flagelles, fimbriae, spores.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q020",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle enzyme surenroule le chromosome bactérien ?",
+   "o": [
+    "L'ADN gyrase (topo-isomérase)",
+    "L'ARN polymérase bactérienne",
+    "Le lysozyme de la paroi",
+    "La β-lactamase plasmidique"
+   ],
+   "h": "Une topo-isomérase.",
+   "e": "Chromosome : ADN bicaténaire circulaire sans membrane, surenroulé par des topo-isomérases dont l'ADN gyrase.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q021",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce qu'un plasmide ?",
+   "o": [
+    "ADN circulaire non indispensable, à réplication autonome",
+    "ARN ribosomal circulaire, indispensable à la bactérie",
+    "Chromosome principal de la bactérie, dans le nucléoïde",
+    "Protéine de la membrane externe des bactéries G−"
+   ],
+   "h": "Porte souvent la résistance aux ATB.",
+   "e": "Plasmide : ADN circulaire surenroulé, non indispensable, réplication autonome ; gènes des fimbriae, du métabolisme, des toxines, de la résistance aux ATB.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q022",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "De quelles sous-unités est formé le ribosome bactérien 70 S ?",
+   "o": [
+    "30 S + 50 S",
+    "40 S + 60 S",
+    "20 S + 50 S",
+    "30 S + 40 S"
+   ],
+   "h": "Une petite et une grande sous-unité.",
+   "e": "Ribosome 70 S = 30 S + 50 S, avec sites aminoacyl et peptidyl.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q023",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Comment met-on en évidence une capsule ?",
+   "o": [
+    "À l'encre de Chine : halo clair",
+    "À la coloration de Ziehl-Neelsen",
+    "Par la réaction à la catalase",
+    "Par la coloration de Gram seule"
+   ],
+   "h": "Une encre noire.",
+   "e": "Capsule : inconstante, polysaccharides acides ; encre de Chine = halo clair ; sert au typage et aux vaccins.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q024",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel est le rôle des fimbriae (pili) ?",
+   "o": [
+    "L'adhésion spécifique (ex. E. coli urinaire)",
+    "La mobilité (ex. flagelles péritriches)",
+    "La sporulation en milieu défavorable",
+    "La production d'ATP par la membrane"
+   ],
+   "h": "S'accrocher.",
+   "e": "Fimbriae/pili : protéiques, rigides, adhésion spécifique (E. coli urinaire). La mobilité est due aux flagelles.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q025",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Comment appelle-t-on une bactérie avec une touffe de flagelles à un seul pôle ?",
+   "o": [
+    "Lophotriche",
+    "Amphitriche",
+    "Péritriche",
+    "Monotriche"
+   ],
+   "h": "« Lopho » = touffe.",
+   "e": "Atriche 0, monotriche 1, lophotriche touffe à 1 pôle, amphitriche aux 2 pôles, péritriche partout.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q026",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "De quoi est fait le peptidoglycane ?",
+   "o": [
+    "Chaînes NAG + NAM reliées par des peptides (≥ 4 AA)",
+    "Lipide A + noyau + polysaccharide O (antigène O)",
+    "Acides mycoliques et cires, liés à l'arabinogalactane",
+    "Cellulose et chitine, reliées par des ponts peptidiques"
+   ],
+   "h": "Deux sucres + des peptides.",
+   "e": "Peptidoglycane (muréine) : chaînes NAG + NAM reliées par des peptides d'au moins 4 AA fixés sur l'acide muramique.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q027",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Sur quelles bactéries le lysozyme agit-il surtout ?",
+   "o": [
+    "Les Gram positif",
+    "Les Gram négatif",
+    "Les mycobactéries",
+    "Les Mollicutes"
+   ],
+   "h": "Peptidoglycane accessible.",
+   "e": "Le lysozyme coupe les chaînes glucidiques accessibles du peptidoglycane → surtout chez les G+.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q028",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle part du poids sec représente le peptidoglycane d'un Gram positif ?",
+   "o": [
+    "50 à 90 %",
+    "Moins de 15 %",
+    "20 à 30 %",
+    "Moins de 5 %"
+   ],
+   "h": "Paroi épaisse.",
+   "e": "G+ : peptidoglycane épais, 50-90 % du poids sec. G− : mince, < 15 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q029",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Lequel de ces éléments n'existe QUE chez les Gram négatif ?",
+   "o": [
+    "Le LPS de la membrane externe",
+    "Les acides téichoïques",
+    "Le peptidoglycane",
+    "La membrane cytoplasmique"
+   ],
+   "h": "Une membrane en plus.",
+   "e": "Membrane externe (LPS, phospholipides, protéines, porines, lipoprotéine de Braun) = exclusivement G−. Acides téichoïques = G+.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q030",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle partie du LPS est toxique ?",
+   "o": [
+    "Le lipide A",
+    "La chaîne O",
+    "Le noyau (core)",
+    "Les porines"
+   ],
+   "h": "Lipide…",
+   "e": "LPS = lipide A (toxique) + polysaccharide : noyau (core) = Ag R et chaîne O = Ag O.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q031",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel est le rôle des porines ?",
+   "o": [
+    "Canaux aqueux à transport sélectif, entrée de certains ATB",
+    "Fixation des ions grâce au Ca²⁺ de la membrane externe",
+    "Adhésion spécifique aux cellules épithéliales de l'hôte",
+    "Mobilité de la bactérie grâce à une rotation de la paroi"
+   ],
+   "h": "Des pores.",
+   "e": "Porines : canaux aqueux, transport bidirectionnel sélectif, entrée de certains antibiotiques.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q032",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle coloration utilise-t-on pour les mycobactéries ?",
+   "o": [
+    "Ziehl-Neelsen (rouge à la fuchsine)",
+    "Encre de Chine (capsule en négatif)",
+    "Gram seul, sans contre-coloration",
+    "Bleu de méthylène seul, à froid"
+   ],
+   "h": "Bacille de Koch, acido-résistant.",
+   "e": "Mycobactéries : G+ à lipides externes (acides mycoliques jusqu'à 70 %) → Ziehl-Neelsen, rouges à la fuchsine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q033",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelles bactéries n'ont naturellement pas de paroi ?",
+   "o": [
+    "Les Mollicutes",
+    "Les mycobactéries",
+    "Les Neisseria",
+    "Les formes sporulées"
+   ],
+   "h": "Seule exception.",
+   "e": "Sans paroi = létal, sauf Mollicutes. Formes L = mutants post-ATB ; protoplastes = expérimentaux.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q034",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quels genres peuvent former des spores ?",
+   "o": [
+    "Bacillus et Clostridium",
+    "Staphylococcus et Streptococcus",
+    "Neisseria et Haemophilus",
+    "Escherichia et Salmonella"
+   ],
+   "h": "Charbon, tétanos, botulisme.",
+   "e": "La sporulation concerne uniquement Bacillus et Clostridium.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q035",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Où se situe la spore de Clostridium tetani ?",
+   "o": [
+    "Terminale",
+    "Centrale",
+    "Subterminale",
+    "Latérale"
+   ],
+   "h": "Aspect en « baguette de tambour ».",
+   "e": "Centrale : B. anthracis ; terminale : C. tetani ; subterminale : C. perfringens.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q036",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Pourquoi la spore résiste-t-elle aux antibiotiques ?",
+   "o": [
+    "Elle est inactive (pas de métabolisme)",
+    "Elle produit des β-lactamases",
+    "Elle est entourée d'une capsule épaisse",
+    "Elle possède des porines sélectives"
+   ],
+   "h": "Forme dormante.",
+   "e": "La spore est inactive et non pathogène : elle résiste à des heures à 100 °C, aux rayonnements, aux agents chimiques, aux siècles et aux ATB.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q037",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle cible est visée par les β-lactamines ?",
+   "o": [
+    "Le peptidoglycane",
+    "Les ribosomes",
+    "L'appareil nucléaire",
+    "La paroi des mycobactéries"
+   ],
+   "h": "La paroi.",
+   "e": "Peptidoglycane : β-lactamines, glycopeptides, fosfomycine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q038",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quels antibiotiques ciblent les ribosomes ?",
+   "o": [
+    "Macrolides, tétracyclines, phénicols",
+    "Quinolones, sulfamides, triméthoprime",
+    "β-lactamines, glycopeptides",
+    "Isoniazide, éthambutol"
+   ],
+   "h": "Synthèse protéique.",
+   "e": "Ribosomes : phénicols, tétracyclines, synergistines, macrolides, lincosamides, acide fusidique.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q039",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Les quinolones agissent sur…",
+   "o": [
+    "L'appareil nucléaire",
+    "Le peptidoglycane",
+    "La membrane",
+    "Les ribosomes"
+   ],
+   "h": "Avec sulfamides et triméthoprime.",
+   "e": "Appareil nucléaire : sulfamides, triméthoprime, quinolones, novobiocine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q040",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Combien de phases comporte la courbe de croissance bactérienne ?",
+   "o": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "h": "Latence … déclin.",
+   "e": "Latence, accélération, exponentielle, ralentissement, stationnaire, déclin.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q041",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que se passe-t-il pendant la phase de latence ?",
+   "o": [
+    "Vitesse nulle : synthèse des enzymes adaptées au milieu",
+    "Vitesse maximale et temps de doublement minimal",
+    "Vitesse nulle : les divisions compensent les morts",
+    "Vitesse négative : lyse par les enzymes protéolytiques"
+   ],
+   "h": "La bactérie s'adapte.",
+   "e": "Latence : vitesse nulle, synthèse des enzymes adaptées ; dépend de l'âge des bactéries et du milieu.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q042",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "À quelle phase le temps de doublement est-il minimal ?",
+   "o": [
+    "Exponentielle",
+    "Latence",
+    "Stationnaire",
+    "Ralentissement"
+   ],
+   "h": "Vitesse maximale et constante.",
+   "e": "Phase exponentielle : vitesse max constante, temps de doublement minimal, cellules viables.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q043",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Qu'est-ce qui caractérise la phase stationnaire ?",
+   "o": [
+    "Les divisions égalent les morts : vitesse nulle",
+    "La vitesse de croissance est maximale",
+    "La vitesse est négative : les morts l'emportent",
+    "Synthèse des enzymes adaptées au milieu"
+   ],
+   "h": "Plateau.",
+   "e": "Stationnaire : vitesse nulle, divisions = morts. Déclin : vitesse négative, toxiques, lyse.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q044",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quel est le temps de génération in vitro de M. tuberculosis ?",
+   "o": [
+    "120 à 240 min",
+    "20 min",
+    "40 min",
+    "20 à 40 min"
+   ],
+   "h": "Très lent.",
+   "e": "TG in vitro : V. cholerae 20 min, E. coli 20-40, S. aureus 40, M. tuberculosis 120-240 min (24-48 h in vivo).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q045",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quel est le temps de génération in vitro de Vibrio cholerae ?",
+   "o": [
+    "20 min",
+    "40 min",
+    "120 min",
+    "5 h"
+   ],
+   "h": "Le plus rapide du tableau.",
+   "e": "V. cholerae : 20 min in vitro, 2-5 h in vivo.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q046",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Par rapport à in vitro, la croissance in vivo est…",
+   "o": [
+    "Plus lente, avec une latence plus longue",
+    "Plus rapide, sans latence",
+    "Identique",
+    "Plus rapide mais avec une latence plus longue"
+   ],
+   "h": "Phagocytose, lysozyme, complément…",
+   "e": "In vivo : croissance plus lente, latence longue, nutriments limités, phagocytose, lysozyme, complément.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q047",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'un biofilm ?",
+   "o": [
+    "Des bactéries fixées dans un polymère organique",
+    "Une culture où toutes les divisions sont simultanées",
+    "Un milieu renouvelé en continu",
+    "Une colonie rugueuse sur gélose"
+   ],
+   "h": "Matériel implanté.",
+   "e": "Biofilm : bactéries fixées dans un polymère organique (matériel implanté, muqueuses lésées), hétérogénéité spatiale.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q048",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "À quelle catégorie énergétique appartient la grande majorité des bactéries médicales ?",
+   "o": [
+    "Chimioorganotrophes",
+    "Phototrophes",
+    "Chimiolithotrophes",
+    "Autotrophes stricts"
+   ],
+   "h": "Énergie chimique, substrats organiques.",
+   "e": "Énergie : phototrophes ou chimiotrophes ; la grande majorité des bactéries médicales sont chimioorganotrophes.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q049",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Lequel de ces germes est aérobie strict ?",
+   "o": [
+    "Pseudomonas",
+    "Clostridium",
+    "Bacteroides",
+    "Staphylococcus"
+   ],
+   "h": "Avec Acinetobacter, Neisseria.",
+   "e": "Aérobies stricts : Pseudomonas, Acinetobacter, Neisseria.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q050",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Lequel de ces germes est anaérobie strict ?",
+   "o": [
+    "Clostridium",
+    "Neisseria",
+    "Campylobacter",
+    "Entérobactéries"
+   ],
+   "h": "Avec Bacteroides, Fusobacterium.",
+   "e": "Anaérobies stricts : Bacteroides, Fusobacterium, Clostridium ; O₂ toxique, 100 % fermentation.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q051",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quels germes sont microaérophiles ?",
+   "o": [
+    "Campylobacter et mycobactéries",
+    "Pseudomonas et Neisseria",
+    "Bacteroides et Clostridium",
+    "Staphylocoques et streptocoques"
+   ],
+   "h": "pO₂ inférieure à l'air.",
+   "e": "Microaérophiles : Campylobacter, mycobactéries.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q052",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Pourquoi l'oxygène est-il toxique pour un anaérobie strict ?",
+   "o": [
+    "Absence de superoxyde dismutase et/ou de catalase et peroxydase",
+    "Absence de peptidoglycane, donc paroi sensible à l'oxygène",
+    "Présence de porines qui laissent entrer l'oxygène en excès",
+    "Absence de ribosomes 70 S, donc pas de synthèse protéique"
+   ],
+   "h": "Radicaux non détruits.",
+   "e": "Les radicaux superoxydes ne sont pas détruits (pas de SOD) et/ou pas de catalase ni peroxydase.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q053",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la température de croissance d'une bactérie mésophile ?",
+   "o": [
+    "Environ 37 °C (ex. E. coli)",
+    "Optimum 10-15 °C (psychrophile)",
+    "45-70 °C (thermophile)",
+    "Plus de 80 °C (hyperthermophile)"
+   ],
+   "h": "Corps humain.",
+   "e": "Mésophiles ~37 °C (E. coli) ; psychrophiles opt. 10-15 °C ; thermophiles 45-70 °C ; hyperthermophiles > 80 °C (Archaea).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q054",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Laquelle de ces bactéries est halotolérante ?",
+   "o": [
+    "Staphylococcus aureus",
+    "Halobacterium",
+    "Lactobacillus",
+    "Clostridium tetani"
+   ],
+   "h": "Pousse sur Chapman.",
+   "e": "Halotolérantes : S. aureus. Halophiles : Halobacterium (extrêmes). Acidophiles : Lactobacillus.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q055",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qui distingue la respiration de la fermentation ?",
+   "o": [
+    "L'O₂ sert d'accepteur final après le cycle de Krebs",
+    "Le glucose est dégradé incomplètement en acides organiques",
+    "Elle ne produit pas d'énergie",
+    "Elle n'existe que chez les anaérobies stricts"
+   ],
+   "h": "Accepteur final d'électrons.",
+   "e": "Fermentation : glucose incomplet → acides organiques. Respiration : Krebs, O₂ accepteur final, transport d'électrons dans la membrane cytoplasmique.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q056",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Comment stérilise-t-on un milieu de culture ?",
+   "o": [
+    "Autoclave 120 °C pendant 20 min",
+    "Four à 37 °C pendant 24 h",
+    "Ébullition à 100 °C pendant 5 min",
+    "Congélation à −20 °C pendant 24 h"
+   ],
+   "h": "Vapeur sous pression.",
+   "e": "Milieu stérilisé à l'autoclave, 120 °C / 20 min. Culture sur gélose : 18-24 h à 37 °C.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q057",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Que contient la gélose de Chapman ?",
+   "o": [
+    "Milieu hypersalé + mannitol + indicateur de pH",
+    "Sels biliaires + cristal violet + lactose",
+    "Sang cuit",
+    "Encre de Chine"
+   ],
+   "h": "Sélectif des staphylocoques.",
+   "e": "Chapman : hypersalé + mannitol + indicateur pH. Drigalski : sels biliaires + cristal violet + lactose + indicateur pH.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q058",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que signifie une colonie de type « S » ?",
+   "o": [
+    "Lisse (smooth)",
+    "Rugueuse (rough)",
+    "Sporulée (spore)",
+    "Sèche (dry)"
+   ],
+   "h": "Opposé de R.",
+   "e": "Colonies : S = lisse, R = rugueuse. L'aspect des colonies est le 1er critère d'orientation.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q059",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Que recherche le test ONPG ?",
+   "o": [
+    "La β-galactosidase",
+    "L'uréase bactérienne",
+    "La coagulase libre",
+    "La catalase (H₂O₂)"
+   ],
+   "h": "Lié au lactose.",
+   "e": "Biochimie : ONPG (β-galactosidase), LDC, ODC, uréase ; la fermentation baisse le pH et fait virer l'indicateur.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q060",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce qui distingue une infection d'une colonisation ?",
+   "o": [
+    "L'infection s'accompagne toujours d'une réponse inflammatoire",
+    "La colonisation se fait toujours dans un site normalement stérile",
+    "L'infection ne concerne que les bactéries, pas les autres agents",
+    "La colonisation provoque toujours de la fièvre et des signes locaux"
+   ],
+   "h": "Rupture de l'équilibre.",
+   "e": "Infection = germes dans un site + toujours une réponse inflammatoire ; sans rupture de l'équilibre, c'est une colonisation.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q061",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Le méningocoque dans la gorge sans signe clinique correspond à…",
+   "o": [
+    "Un portage",
+    "Une méningite",
+    "Une infection opportuniste",
+    "Une infection nosocomiale"
+   ],
+   "h": "Dans le LCR, ce serait autre chose.",
+   "e": "Pathogène obligatoire selon le site : méningocoque dans la gorge = portage, dans le LCR = méningite.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q062",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce qu'un germe opportuniste ?",
+   "o": [
+    "Germe peu agressif, grave si l'immunité est altérée",
+    "Germe toujours pathogène, quel que soit l'hôte",
+    "Germe de l'environnement uniquement, jamais commensal",
+    "Germe transmis seulement par aérosols, très agressif"
+   ],
+   "h": "Ex. P. jirovecii chez le VIH.",
+   "e": "Opportuniste : peu agressif, grave si immunité altérée (P. jirovecii, VIH).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q063",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Dans une salmonellose, quelle est la différence entre réservoir et source ?",
+   "o": [
+    "Réservoir = cuisinier ou aliment ; source = aliment",
+    "Réservoir = aliment seul ; source = cuisinier",
+    "Réservoir et source sont deux synonymes ici",
+    "Réservoir = eau de boisson ; source = sol"
+   ],
+   "h": "Où il se maintient / où se fait le contact.",
+   "e": "Réservoir = où le germe se multiplie et se maintient ; source = lieu de contact. Salmonellose : réservoir = cuisinier ou aliment, source = aliment.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q064",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Comment définit-on la période d'incubation ?",
+   "o": [
+    "De l'entrée du germe aux premiers signes",
+    "De l'infection au moment où le sujet devient contagieux",
+    "La durée de la transmissibilité",
+    "De la guérison à la disparition des anticorps"
+   ],
+   "h": "Jusqu'aux premiers symptômes.",
+   "e": "Incubation : entrée → premiers signes. Latence : infection → contagieux. Contagiosité : période de transmissibilité.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q065",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle taille ont les gouttelettes, et à quelle distance retombent-elles ?",
+   "o": [
+    "> 5 µm, retombent à 1-2 m",
+    "< 5 µm, restent en suspension des heures",
+    "> 50 µm, retombent à 10 cm",
+    "< 1 µm, voyagent sur 10 m"
+   ],
+   "h": "Grosses particules, courte distance.",
+   "e": "Gouttelettes > 5 µm, retombent à 1-2 m. Aérosols < 5 µm, suspension pendant des heures, à distance.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q066",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Lequel de ces agents se transmet par aérosols ?",
+   "o": [
+    "La tuberculose",
+    "La grippe",
+    "Les oreillons",
+    "Le méningocoque"
+   ],
+   "h": "Avec varicelle et rougeole.",
+   "e": "Aérosols : varicelle, rougeole, tuberculose. Gouttelettes : rhume, grippe, oreillons, VRS, méningocoque.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q067",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Lequel de ces agents se transmet par gouttelettes ?",
+   "o": [
+    "Le méningocoque",
+    "La rougeole",
+    "La varicelle",
+    "La tuberculose"
+   ],
+   "h": "Les trois autres sont des aérosols.",
+   "e": "Gouttelettes : rhume, grippe, oreillons, VRS, méningocoque.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q068",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel marqueur biologique de l'inflammation évolue le plus vite ?",
+   "o": [
+    "La CRP",
+    "La VS",
+    "Le taux d'IgG",
+    "L'hémoculture"
+   ],
+   "h": "Produite par le foie.",
+   "e": "CRP : produite par le foie, évolue plus vite que la VS. La VS augmente de façon non spécifique (tumeur, rhumatisme).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q069",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Que signifie une « déviation à gauche » ?",
+   "o": [
+    "Présence de PNN en bâtonnets",
+    "Diminution de la CRP",
+    "Augmentation de la VS",
+    "Présence de bactéries dans le sang"
+   ],
+   "h": "Des neutrophiles jeunes.",
+   "e": "Leucocytes : hyperleucocytose ou leucopénie ; déviation à gauche = PNN en bâtonnets.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q070",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce qu'une bactériémie ?",
+   "o": [
+    "Présence de bactéries dans le sang, prouvée par culture",
+    "Élévation de la CRP sans bactérie retrouvée dans le sang",
+    "Choc septique avec défaillance d'organe et hypotension",
+    "Infection sans fièvre, limitée à un site non stérile"
+   ],
+   "h": "Hémoculture.",
+   "e": "Bactériémie : bactéries dans le sang, prouvée par culture.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q071",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel type d'immunité possède une mémoire ?",
+   "o": [
+    "L'immunité acquise (LB et LT)",
+    "L'immunité naturelle (innée)",
+    "Le système du complément",
+    "La barrière cutanéo-muqueuse"
+   ],
+   "h": "Base de la vaccination.",
+   "e": "Acquise : après exposition, mémoire (base vaccinale), LB et LT. Naturelle : avant exposition, pas de mémoire (complément, macrophages, PNN).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q072",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Comment définit-on une infection nosocomiale ?",
+   "o": [
+    "Acquise en établissement de soins, absente et non en incubation à l'admission",
+    "Toute infection d'un patient hospitalisé, présente ou non à l'admission",
+    "Une infection due à un germe multirésistant, en ville comme à l'hôpital",
+    "Une infection apparue au domicile, plusieurs mois après une consultation"
+   ],
+   "h": "Pas présente à l'entrée.",
+   "e": "Nosocomiale : acquise en établissement de soins, ni présente ni en incubation à l'admission.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q073",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel délai retient-on en cas de doute pour parler d'infection nosocomiale ?",
+   "o": [
+    "48 à 72 h",
+    "24 h",
+    "7 jours",
+    "30 jours"
+   ],
+   "h": "2 à 3 jours.",
+   "e": "En cas de doute : 48-72 h après l'admission. Plaie opératoire : 30 j, ou 1 an si prothèse/implant.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q074",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Jusqu'à quand une infection de plaie avec prothèse est-elle considérée nosocomiale ?",
+   "o": [
+    "1 an",
+    "30 jours",
+    "72 h",
+    "6 mois"
+   ],
+   "h": "Sans implant : 30 j.",
+   "e": "Plaie opératoire : 30 jours, ou 1 an si prothèse ou implant.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q075",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle est la fréquence des infections nosocomiales ?",
+   "o": [
+    "4 à 10 pour 100 admissions",
+    "1 pour 1 000 admissions",
+    "20 à 40 pour 100 admissions",
+    "Moins de 1 pour 100 admissions"
+   ],
+   "h": "Quelques pourcents.",
+   "e": "Fréquence : 4-10 / 100 admissions ; endémiques > 95 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q076",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quelle est la localisation la plus fréquente des infections nosocomiales ?",
+   "o": [
+    "Urinaire (20-40 %)",
+    "Respiratoire (10-30 %)",
+    "Bactériémie",
+    "Cutanée"
+   ],
+   "h": "Sondes.",
+   "e": "Urinaires 20-40 %, respiratoires 10-30 %, plaies opératoires et bactériémies 0-40 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q077",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle part des infections nosocomiales est due aux bacilles Gram négatif ?",
+   "o": [
+    "Environ 50 %",
+    "Environ 25 %",
+    "Environ 10 %",
+    "Environ 90 %"
+   ],
+   "h": "La moitié.",
+   "e": "Bacilles G− ~50 % ; G+ ~25 % (staphylocoques 15 %, entérocoques 10 %).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q078",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quels sont les organes lymphoïdes primaires ?",
+   "o": [
+    "La moelle osseuse rouge et le thymus",
+    "La rate et les ganglions lymphatiques",
+    "Les amygdales et l'appendice iléo-cæcal",
+    "Les plaques de Peyer et le BALT"
+   ],
+   "h": "Centraux, sans antigène.",
+   "e": "Primaires (centraux) : moelle osseuse rouge et thymus ; différenciation sans antigène, répertoire et soi/non-soi.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q079",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle proportion des cellules du thymus devient immunocompétente ?",
+   "o": [
+    "10 %",
+    "90 %",
+    "50 %",
+    "1 %"
+   ],
+   "h": "La grande majorité est détruite.",
+   "e": "Thymus : 10 % immunocompétents, 90 % détruits.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q080",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Pourquoi la moelle osseuse est-elle aussi un organe secondaire ?",
+   "o": [
+    "Parce que certains LB y restent",
+    "Parce qu'elle filtre la lymphe",
+    "Parce qu'elle détruit les hématies vieillies",
+    "Parce qu'elle produit les IgA sécrétoires"
+   ],
+   "h": "Des lymphocytes B.",
+   "e": "La moelle est primaire, mais aussi secondaire car certains LB y restent.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q081",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quel organe est le filtre de la lymphe ?",
+   "o": [
+    "Le ganglion",
+    "La rate",
+    "Le thymus",
+    "La moelle osseuse"
+   ],
+   "h": "La rate filtre le sang.",
+   "e": "Ganglion = filtre de la lymphe ; rate = filtre du sang.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q082",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Dans le ganglion, où se trouvent les LB en follicules à centres germinatifs ?",
+   "o": [
+    "Dans le cortex",
+    "Dans le paracortex",
+    "Dans le sinus sous-capsulaire",
+    "Dans la pulpe rouge"
+   ],
+   "h": "Le paracortex contient les LT.",
+   "e": "Ganglion : sinus sous-capsulaire (macrophages), cortex (LB en follicules), paracortex (LT + CPA), médullaire (cordons).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q083",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle particularité a la rate par rapport au ganglion ?",
+   "o": [
+    "Elle n'a pas de drainage lymphatique",
+    "Elle filtre la lymphe comme le ganglion",
+    "Elle n'a pas de lymphocytes B",
+    "Elle n'a pas de macrophages"
+   ],
+   "h": "Entrée et sortie par les capillaires.",
+   "e": "Rate : filtre du sang, pas de drainage lymphatique ; entrée/sortie par les capillaires de l'artériole centrale.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q084",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quel est le rôle de la pulpe rouge de la rate ?",
+   "o": [
+    "La destruction des hématies vieillies",
+    "La formation des manchons péri-artériels de LT",
+    "La production d'IgA sécrétoires intestinales",
+    "La sélection des thymocytes autoréactifs"
+   ],
+   "h": "Rouge comme les globules.",
+   "e": "Pulpe blanche : manchon périartériolaire de LT puis follicules de LB. Pulpe rouge : destruction des hématies vieillies.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q085",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Un antigène entré par voie sanguine est pris en charge par…",
+   "o": [
+    "La rate",
+    "Les ganglions régionaux",
+    "Le MALT",
+    "Le thymus"
+   ],
+   "h": "Filtre du sang.",
+   "e": "Sang → rate ; peau → ganglions régionaux ; muqueuses digestive/respiratoire → MALT.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q086",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Que désigne le « homing » ?",
+   "o": [
+    "La migration des lymphocytes puis leur retour au MALT",
+    "La destruction des thymocytes autoréactifs dans le thymus",
+    "La filtration du sang par la pulpe rouge de la rate",
+    "La présentation de l'antigène apprêté par le CMH II"
+   ],
+   "h": "Retour « à la maison ».",
+   "e": "Homing : migration puis retour des lymphocytes au MALT.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q087",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Que comprend le GALT ?",
+   "o": [
+    "Plaques de Peyer, lymphocytes intra-épithéliaux, cellules M",
+    "Follicules bronchiques aux bifurcations, lymphocytes alvéolaires",
+    "Thymus, moelle osseuse rouge et ganglions mésentériques",
+    "Pulpe blanche, pulpe rouge et zone marginale de la rate"
+   ],
+   "h": "Gut = intestin.",
+   "e": "GALT : plaques de Peyer, lymphocytes intra-épithéliaux, cellules M (Owen) en fer à cheval. BALT : follicules bronchiques.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q088",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle cellule est surtout antiparasitaire ?",
+   "o": [
+    "L'éosinophile",
+    "Le neutrophile",
+    "Le basophile",
+    "Le macrophage"
+   ],
+   "h": "Granules acidophiles.",
+   "e": "Macrophage : phagocytose + présentation ; neutrophile : antibactérien ; éosinophile : antiparasitaire ; basophile/mastocyte : surfaces muqueuses.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q089",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quelle est la CPA de la peau ?",
+   "o": [
+    "La cellule de Langerhans",
+    "La cellule de Kupffer",
+    "La microglie",
+    "La cellule mésangiale"
+   ],
+   "h": "Kupffer = foie.",
+   "e": "CPA : Langerhans (peau), dendritiques, monocytes, macrophages alvéolaires, Kupffer (foie), microglie, ostéoclastes, cellules mésangiales rénales.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q090",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Avec quelle molécule les CPA présentent-elles l'antigène aux Th ?",
+   "o": [
+    "Le CMH II",
+    "Le CMH I",
+    "Le BCR",
+    "Le CD19"
+   ],
+   "h": "Th = CD4.",
+   "e": "Les CPA apprêtent l'Ag et le présentent avec le CMH II aux lymphocytes Th (CD4+).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q091",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle proportion des lymphocytes sont des LT ?",
+   "o": [
+    "69 à 80 %",
+    "2 à 12 %",
+    "30 à 40 %",
+    "90 à 95 %"
+   ],
+   "h": "La majorité.",
+   "e": "LT : 69-80 % ; LB : 2-12 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q092",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle est la différence de reconnaissance entre LB et LT ?",
+   "o": [
+    "LB : Ag natif directement ; LT : Ag seulement apprêté et présenté",
+    "LT : Ag natif directement ; LB : Ag seulement apprêté et présenté",
+    "LB et LT : tous deux reconnaissent l'Ag natif, sans présentation",
+    "LB et LT : aucun ne reconnaît l'Ag sans anticorps déjà présents"
+   ],
+   "h": "BCR vs TCR.",
+   "e": "LB : BCR = Ig de surface, reconnaît l'Ag natif directement. LT : TCR, ne reconnaît l'Ag qu'apprêté et présenté.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q093",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quel marqueur porte le lymphocyte T cytotoxique ?",
+   "o": [
+    "CD8+ (CMH I)",
+    "CD4+ (CMH II)",
+    "CD19",
+    "IgD de surface"
+   ],
+   "h": "Le même que les Ts.",
+   "e": "Th : CD4+ (CMH II). Tc et Ts : CD8+ (CMH I). LB : CD19, CMH II.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q094",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quel est le rôle des lymphocytes T suppresseurs (Ts) ?",
+   "o": [
+    "Limiter l'expansion clonale pour ajuster l'intensité de la réponse",
+    "Lyser directement les cellules infectées par un virus ou tumorales",
+    "Activer les LB et les macrophages par la sécrétion de cytokines",
+    "Produire des anticorps après différenciation en plasmocytes"
+   ],
+   "h": "Un frein.",
+   "e": "Ts (CD8+) : limitent l'expansion clonale → ajustent l'intensité. Tc : lysent ; Th : activent.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q095",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle est la séquence de différenciation du LB ?",
+   "o": [
+    "LB → lymphoblaste → plasmoblaste → plasmocyte",
+    "LB → plasmocyte → plasmoblaste → lymphoblaste",
+    "LB → thymocyte → plasmocyte",
+    "LB → macrophage → plasmocyte"
+   ],
+   "h": "Le plasmocyte est la dernière étape.",
+   "e": "LB → lymphoblaste → plasmoblaste → plasmocyte (1 clone = 1 Ac).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q096",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelle chaîne définit la classe d'une immunoglobuline ?",
+   "o": [
+    "La chaîne lourde (H)",
+    "La chaîne légère (L)",
+    "La chaîne J",
+    "La pièce sécrétoire"
+   ],
+   "h": "γ, µ, α, δ, ε.",
+   "e": "La chaîne H définit la classe : γ IgG, µ IgM, α IgA, δ IgD, ε IgE.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q097",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quel est le poids moléculaire d'une Ig monomérique ?",
+   "o": [
+    "Environ 150 kDa",
+    "Environ 900 kDa",
+    "Environ 25 kDa",
+    "Environ 50 kDa"
+   ],
+   "h": "2 H + 2 L.",
+   "e": "2 chaînes H (50-70 kDa) + 2 L (25 kDa) → Ig ≈ 150 kDa. IgM pentamère : 900 kDa.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q098",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelle partie de l'anticorps fixe l'antigène ?",
+   "o": [
+    "Le Fab",
+    "Le Fc",
+    "La charnière",
+    "La chaîne J"
+   ],
+   "h": "Fragment antigen binding.",
+   "e": "Fab : fixe l'Ag (paratope ↔ épitope). Fc : fixation aux cellules et au complément (C1q).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q099",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Que produit la digestion d'une Ig par la papaïne ?",
+   "o": [
+    "2 Fab + 1 Fc",
+    "1 F(ab')₂ + Fc fragmenté",
+    "2 chaînes H + 2 chaînes L",
+    "1 Fab + 2 Fc"
+   ],
+   "h": "La pepsine donne F(ab')₂.",
+   "e": "Papaïne → 2 Fab + Fc (AA 224) ; pepsine → F(ab')₂ + Fc fragmenté (AA 234).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q100",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quel est le rôle de la région charnière ?",
+   "o": [
+    "Passer de la forme en T à la forme en Y, ce qui démasque C1q",
+    "Fixer l'antigène grâce aux régions hypervariables des Fab",
+    "Lier entre elles les deux chaînes légères par un pont disulfure",
+    "Permettre le passage placentaire de l'Ig vers le fœtus"
+   ],
+   "h": "Voie classique du complément.",
+   "e": "La charnière (CH1-CH2) fait passer de la forme en T à la forme en Y → démasque C1q → voie classique.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q101",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle est la seule immunoglobuline qui traverse le placenta ?",
+   "o": [
+    "IgG",
+    "IgM",
+    "IgA",
+    "IgE"
+   ],
+   "h": "La plus abondante.",
+   "e": "IgG : seule à traverser le placenta ; l'IgM ne le passe pas.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q102",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quelle proportion des Ig sériques représentent les IgG ?",
+   "o": [
+    "70 à 80 %",
+    "17 %",
+    "6 à 7 %",
+    "Traces"
+   ],
+   "h": "La grande majorité.",
+   "e": "IgG 70-80 %, IgA 17 %, IgM 6-7 %, IgE et IgD traces.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q103",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle immunoglobuline signe une infection récente ?",
+   "o": [
+    "IgM",
+    "IgG",
+    "IgA",
+    "IgD"
+   ],
+   "h": "Réponse primaire.",
+   "e": "IgM : pentamère, réponse primaire = infection récente/aiguë.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q104",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "De quoi est formée l'IgA sécrétoire ?",
+   "o": [
+    "Dimère + chaîne J + pièce sécrétoire",
+    "Pentamère + chaîne J, sans pièce sécrétoire",
+    "Monomère, sans chaîne J ni pièce sécrétoire",
+    "Trimère + pièce sécrétoire, sans chaîne J"
+   ],
+   "h": "Deux unités.",
+   "e": "S-IgA = dimère + chaîne J + pièce sécrétoire (ajoutée dans la cellule épithéliale, protège des enzymes digestives).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q105",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelle est la fonction majeure des IgA sécrétoires ?",
+   "o": [
+    "La neutralisation : empêcher l'adhésion des germes",
+    "L'activation du complément par la voie classique",
+    "Le passage transplacentaire",
+    "La dégranulation des mastocytes"
+   ],
+   "h": "Elle ne fixe pas le complément.",
+   "e": "S-IgA (larmes, salive, lait, muqueuses) : neutralisation = empêche l'adhésion (fonction majeure).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q106",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "À quel âge l'IgA atteint-elle le taux adulte ?",
+   "o": [
+    "10-11 ans",
+    "1 an",
+    "5-8 ans",
+    "18 ans"
+   ],
+   "h": "La plus tardive.",
+   "e": "Taux adultes : IgM à 1 an, IgG à 5-8 ans, IgA à 10-11 ans (→ infections respiratoires de l'enfant).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q107",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "À quel âge l'IgM atteint-elle le taux adulte ?",
+   "o": [
+    "1 an",
+    "5-8 ans",
+    "10-11 ans",
+    "3 mois"
+   ],
+   "h": "La plus précoce.",
+   "e": "IgM : taux adulte à 1 an ; demi-vie 6 jours.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q108",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Combien de sites de fixation de l'antigène possède l'IgM ?",
+   "o": [
+    "10",
+    "2",
+    "4",
+    "5"
+   ],
+   "h": "Pentamère × 2.",
+   "e": "IgM : pentamère + chaîne J, 900 kDa, 10 sites.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q109",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle immunoglobuline intervient dans l'hypersensibilité de type I ?",
+   "o": [
+    "IgE",
+    "IgG",
+    "IgM",
+    "IgD"
+   ],
+   "h": "Allergie, mastocytes.",
+   "e": "IgE : cytophile, Fc sur basophiles et mastocytes → dégranulation (histamine…) → HS type I anaphylactique.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q110",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle immunoglobuline se trouve à la surface de 90 % des LB ?",
+   "o": [
+    "IgD",
+    "IgE",
+    "IgA",
+    "IgG"
+   ],
+   "h": "Rôle mal connu.",
+   "e": "IgD : surface de 90 % des LB, rôle mal connu (récepteur supposé).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q111",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Les isohémagglutinines anti-A et anti-B sont des…",
+   "o": [
+    "IgM",
+    "IgG",
+    "IgA",
+    "IgE"
+   ],
+   "h": "Agglutination, pentamère.",
+   "e": "IgM : agglutination des Ag corpusculaires, isohémagglutinines anti-A/anti-B.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q112",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Laquelle de ces Ig ne fixe PAS le complément ?",
+   "o": [
+    "IgA sérique",
+    "IgG",
+    "IgM",
+    "Aucune, toutes le fixent"
+   ],
+   "h": "Monomère sérique.",
+   "e": "IgA sérique et IgE ne fixent pas le complément ; IgG et IgM l'activent.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q113",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Pourquoi les staphylocoques forment-ils des amas en grappe ?",
+   "o": [
+    "Division en 3 plans perpendiculaires sans séparation",
+    "Division dans un seul plan, avec séparation incomplète",
+    "Présence d'une capsule épaisse qui colle les cellules",
+    "Mobilité par flagelles, qui regroupe les cellules"
+   ],
+   "h": "Les streptocoques font des chaînes.",
+   "e": "Staphylocoques : division en 3 plans perpendiculaires sans séparation → amas en grappe.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q114",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Laquelle de ces caractéristiques s'applique aux staphylocoques ?",
+   "o": [
+    "Catalase +, immobiles, poussent à 10 % NaCl",
+    "Catalase −, mobiles, inhibés par le NaCl",
+    "Aérobies stricts, oxydase +, diplocoques",
+    "Sporulés, anaérobies stricts, catalase −"
+   ],
+   "h": "Halotolérants.",
+   "e": "Cocci G+ 0,5-1,5 µm, immobiles, non sporulés, aéro-anaérobies fac., catalase +, 10-42 °C, poussent à 10 % NaCl.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q115",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Quelle est la seule espèce de staphylocoque coagulase + chez l'homme ?",
+   "o": [
+    "S. aureus",
+    "S. epidermidis",
+    "S. saprophyticus",
+    "S. lugdunensis"
+   ],
+   "h": "Colonies jaune doré.",
+   "e": "S. aureus : seule espèce coagulase + de l'homme ; les SCN sont coagulase −.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q116",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quel est l'effet de la protéine A de S. aureus ?",
+   "o": [
+    "Elle fixe le Fc des Ig → anti-opsonisation",
+    "Elle fixe le Fab des Ig",
+    "Elle lyse les hématies",
+    "Elle transforme le fibrinogène en fibrine"
+   ],
+   "h": "Fc, pas Fab.",
+   "e": "La protéine A fixe le Fc des immunoglobulines → anti-opsonisation.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q117",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quel aspect ont les colonies de S. aureus ?",
+   "o": [
+    "Jaune doré, hémolyse complète",
+    "Non pigmentées, hémolyse incomplète",
+    "Poudreuses, β-lyse",
+    "Rugueuses, verdâtres"
+   ],
+   "h": "« Aureus » = doré.",
+   "e": "S. aureus : jaune doré, hémolyse complète. SCN : non pigmentées, hémolyse incomplète.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q118",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quel facteur de S. aureus lyse les PNN et les macrophages ?",
+   "o": [
+    "La leucocidine",
+    "L'exfoliatine",
+    "La hyaluronidase",
+    "La TSST-1"
+   ],
+   "h": "« Leuco- ».",
+   "e": "Leucocidine : lyse PNN et macrophages → résistance à la phagocytose (furoncles).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q119",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Pourquoi faire chauffer un aliment contaminé ne protège pas de l'intoxication staphylococcique ?",
+   "o": [
+    "Les entérotoxines sont thermostables",
+    "Les staphylocoques sont sporulés",
+    "La coagulase protège les bactéries",
+    "Les toxines sont détruites mais pas les bactéries"
+   ],
+   "h": "30 min à 100 °C.",
+   "e": "Entérotoxines A-E : thermostables (30 min à 100 °C) et résistantes aux enzymes digestives.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q120",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "Quelle est l'incubation d'une intoxication alimentaire à staphylocoque ?",
+   "o": [
+    "Environ 4 h",
+    "3 à 5 jours",
+    "1 à 2 semaines",
+    "Environ 30 min"
+   ],
+   "h": "Quelques heures.",
+   "e": "Intoxication : incubation ~4 h, début brutal, < 24 h (diarrhée aqueuse, vomissements, douleurs, céphalées).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q121",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Quelle toxine est responsable du choc toxique staphylococcique ?",
+   "o": [
+    "TSST-1",
+    "L'exfoliatine",
+    "La leucocidine",
+    "L'entérotoxine C"
+   ],
+   "h": "Tampons.",
+   "e": "TSST-1 (1 %) : macrophages → IL-1, prostaglandines, TNF-α → choc toxique (jeune femme, tampons).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q122",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Qu'est-ce qui différencie l'épidermolyse généralisée de l'impétigo bulleux ?",
+   "o": [
+    "Épidermolyse : vésicules stériles ; impétigo bulleux : localisé, culture +",
+    "Épidermolyse : culture + ; impétigo bulleux : vésicules stériles, généralisé",
+    "Les deux sont dus à la TSST-1 et donnent des vésicules stériles",
+    "L'impétigo bulleux est généralisé ; l'épidermolyse reste localisée"
+   ],
+   "h": "Sans/avec anticorps.",
+   "e": "Exfoliatine : sans Ac → diffusion, lésions généralisées à vésicules stériles (maladie de Ritter) ; avec Ac → impétigo bulleux localisé, culture +.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q123",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Qu'est-ce qu'un orgelet ?",
+   "o": [
+    "Une folliculite de la paupière",
+    "Une infection de plusieurs glandes pilosébacées",
+    "Une infection des glandes sudoripares",
+    "Une ostéomyélite"
+   ],
+   "h": "Paupière.",
+   "e": "Folliculite de la paupière = orgelet ; furoncle = glandes sébacées ; anthrax = plusieurs glandes pilosébacées + tissus profonds.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q124",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "Quel pourcentage de la population est porteur nasal sain de S. aureus ?",
+   "o": [
+    "Environ 15 %",
+    "Environ 50 %",
+    "Environ 1 %",
+    "Environ 90 %"
+   ],
+   "h": "Jusqu'à 90 % chez certains hospitalisés.",
+   "e": "~15 % de porteurs nasaux sains, 40-70 voire 90 % chez les hospitalisés longue durée, personnel, eczémateux, hémodialysés.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q125",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quel mécanisme rend un staphylocoque résistant à la méticilline (SARM) ?",
+   "o": [
+    "Une PLP supplémentaire",
+    "Une pénicillinase plasmidique",
+    "Une perte de porines",
+    "Une capsule épaisse"
+   ],
+   "h": "Protéine liant la pénicilline.",
+   "e": "SARM : PLP supplémentaire → résistance à toutes les β-lactamines (+ co-résistances).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q126",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Quel antibiotique utilise-t-on pour un SARM ?",
+   "o": [
+    "La vancomycine",
+    "La pénicilline G",
+    "L'oxacilline",
+    "L'amoxicilline-acide clavulanique"
+   ],
+   "h": "Un glycopeptide.",
+   "e": "SARM → vancomycine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q127",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "Quelle proportion des S. aureus est encore sensible à la pénicilline G ?",
+   "o": [
+    "Environ 10 %",
+    "Environ 50 %",
+    "Environ 90 %",
+    "0 %"
+   ],
+   "h": "Une petite minorité.",
+   "e": "La pénicillinase est fréquente : ~10 % des souches seulement restent sensibles à la péni G.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q128",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Une souche Péni-R / Méti-S (pénicillinase) reste sensible…",
+   "o": [
+    "Pénicillines M (oxacilline, méticilline)",
+    "Polymyxines (colistine, polymyxine B)",
+    "Quinolones de 1re génération (acide nalidixique)",
+    "Aucune β-lactamine, toutes sont inactives"
+   ],
+   "h": "La pénicillinase ne les détruit pas.",
+   "e": "Pénicillinase : Péni-R, Méti-S → sensibles aux pénicillines M (oxacilline, méticilline, nafcilline) et aux inhibiteurs.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q129",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Quelle infection caractérise les SCN ?",
+   "o": [
+    "Infections de cathéters, implants, prothèses (biofilm)",
+    "Choc toxique lié aux tampons périodiques (TSST-1)",
+    "Intoxication alimentaire par entérotoxines thermostables",
+    "Maladie de Ritter du nouveau-né (toxine exfoliatine)"
+   ],
+   "h": "Capsule polysaccharidique.",
+   "e": "SCN : endocardite sur prothèse valvulaire, cathéters/implants (20-65 %), prothèses articulaires, urinaires, abcès cérébraux.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q130",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Comment s'organisent les streptocoques ?",
+   "o": [
+    "En chaînes",
+    "En grappes",
+    "En diplocoques en grain de café",
+    "Isolés uniquement"
+   ],
+   "h": "« Strepto » = chaîne.",
+   "e": "Streptocoques : cocci G+ en chaînes, immobiles, non sporulés, parfois encapsulés.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q131",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Comment appelle-t-on l'hémolyse verdâtre ?",
+   "o": [
+    "α (streptocoques viridans)",
+    "β (complète, zone claire)",
+    "α' (incomplète, mixte)",
+    "Non hémolytique (γ)"
+   ],
+   "h": "Viridans = vert.",
+   "e": "β : complète, claire (pathogènes) ; α' : incomplète ; α : verdâtre = viridans.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q132",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Sur quoi repose la classification de Lancefield ?",
+   "o": [
+    "Le polysaccharide C (Ag de groupe)",
+    "La protéine M (Ag de type)",
+    "Le type d'hémolyse sur gélose au sang",
+    "La capsule polysaccharidique"
+   ],
+   "h": "Groupes A à V.",
+   "e": "Lancefield : polysaccharide C = Ag de groupe → A-H et K-V. Pneumocoques et viridans sont non groupables.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q133",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quel facteur de S. pyogenes est antiphagocytaire ?",
+   "o": [
+    "La protéine M",
+    "La streptokinase",
+    "La streptolysine S",
+    "L'acide lipotéichoïque"
+   ],
+   "h": "Immunité spécifique du type.",
+   "e": "Protéine M : antiphagocytaire ; immunité spécifique du type (protège contre le seul sérotype homologue).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q134",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quelle streptolysine est inactivée par l'oxygène ?",
+   "o": [
+    "La streptolysine O",
+    "La streptolysine S",
+    "Les deux",
+    "Aucune"
+   ],
+   "h": "O comme oxygène.",
+   "e": "Streptolysine O : inactivée par l'O₂, antigénique → ASLO. Streptolysine S : β-hémolyse sur gélose.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q135",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quelle enzyme streptococcique a un usage thérapeutique dans la thrombose coronarienne ?",
+   "o": [
+    "La streptokinase",
+    "La hyaluronidase",
+    "La NADase",
+    "La streptolysine O"
+   ],
+   "h": "Elle lyse les caillots.",
+   "e": "Streptokinase : lyse les caillots → diffusion ; usage thérapeutique : thrombose coronarienne.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q136",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quelle toxine de S. pyogenes provoque la scarlatine ?",
+   "o": [
+    "La toxine érythrogène de type A",
+    "La streptolysine O (oxygène-labile)",
+    "La TSST-1 du staphylocoque doré",
+    "L'exfoliatine (toxine épidermolytique)"
+   ],
+   "h": "Érythrogène = qui rend rouge.",
+   "e": "Toxines érythrogènes A, B, C = superantigènes ; type A = scarlatine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q137",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Pourquoi préfère-t-on la clindamycine dans la fasciite nécrosante ?",
+   "o": [
+    "Elle inhibe les exotoxines",
+    "Elle est la seule active sur S. pyogenes",
+    "Elle lyse les caillots",
+    "Elle évite la chirurgie"
+   ],
+   "h": "La chirurgie reste indispensable.",
+   "e": "Fasciite nécrosante (M1, M3) : chirurgie indispensable + clindamycine, car elle inhibe les exotoxines.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q138",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quel est le traitement de S. pyogenes ?",
+   "o": [
+    "Pénicilline G ou V (aucune résistance signalée), érythromycine",
+    "Vancomycine obligatoire, résistance fréquente à la pénicilline",
+    "Aminosides seuls, en traitement court de 2 jours",
+    "Pas de traitement : guérison spontanée sans complication"
+   ],
+   "h": "Aucune résistance à la pénicilline.",
+   "e": "S. pyogenes : aucune résistance à la pénicilline signalée → péni G ou V, érythromycine.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q139",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quelle est la porte d'entrée du RAA ?",
+   "o": [
+    "Le pharynx uniquement",
+    "La peau surtout",
+    "Le tube digestif",
+    "Les voies urinaires"
+   ],
+   "h": "GNA = peau surtout.",
+   "e": "RAA : pharynx uniquement. GNA : peau surtout (impétigo), aussi pharynx.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q140",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Par quel mécanisme survient la glomérulonéphrite aiguë (GNA) post-streptococcique ?",
+   "o": [
+    "Hypersensibilité de type III (complexes immuns)",
+    "Hypersensibilité de type II (cytotoxique)",
+    "Hypersensibilité de type I",
+    "Invasion directe du rein par le germe"
+   ],
+   "h": "Le RAA est de type II.",
+   "e": "RAA : HS II (communauté antigénique strepto/myocarde). GNA : HS III (complexes immuns).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q141",
+   "type": "qcm",
+   "c": 8,
+   "t": 4,
+   "q": "Quand le RAA survient-il, et à quel âge ?",
+   "o": [
+    "1 à 5 semaines après la pharyngite, vers 7-9 ans",
+    "Le jour même de l'angine, chez le nourrisson",
+    "6 mois après une infection cutanée, chez l'adulte",
+    "Après 65 ans"
+   ],
+   "h": "Quelques semaines, enfant d'âge scolaire.",
+   "e": "RAA : 1-5 semaines après la pharyngite ; 7-9 ans ; germes absents des lésions.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q142",
+   "type": "qcm",
+   "c": 8,
+   "t": 4,
+   "q": "Quand le taux d'ASLO est-il maximal ?",
+   "o": [
+    "À 6 semaines",
+    "À 2 jours",
+    "À 2 semaines",
+    "À 6 mois"
+   ],
+   "h": "Détectable dès la 2e semaine.",
+   "e": "ASLO : détectable dès la 2e semaine, max à 6 semaines, puis décroît → diagnostic sur 2 sérums.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q143",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quel streptocoque fait partie de la flore vaginale et menace le nouveau-né ?",
+   "o": [
+    "S. agalactiae (groupe B)",
+    "S. pyogenes (groupe A)",
+    "S. mutans",
+    "S. bovis (groupe D)"
+   ],
+   "h": "Cultures vaginales au 3e trimestre.",
+   "e": "Groupe B (S. agalactiae) : flore vaginale/périnéale ; nouveau-né : septicémie précoce, méningite tardive.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q144",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quelle résistance naturelle caractérise les entérocoques ?",
+   "o": [
+    "Aux aminosides",
+    "À la vancomycine",
+    "Aux macrolides",
+    "À la pénicilline G uniquement"
+   ],
+   "h": "Résistance relative aux β-lactamines aussi.",
+   "e": "Entérocoques : résistance naturelle aux aminosides, relative aux β-lactamines ; résistance croissante à la vancomycine et aux C3G.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q145",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quels streptocoques sont les principaux agents des endocardites subaiguës après extraction dentaire ?",
+   "o": [
+    "Les streptocoques viridans (oraux)",
+    "S. pyogenes (streptocoque du groupe A)",
+    "S. agalactiae (streptocoque du groupe B)",
+    "Les entérocoques (E. faecalis)"
+   ],
+   "h": "Pas d'Ag de groupe.",
+   "e": "Viridans/oraux : principaux agents des endocardites subaiguës sur valvulopathie, après extraction dentaire ou geste ORL. S. mutans = carie.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q146",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quel type d'hémolyse donne le pneumocoque ?",
+   "o": [
+    "α en aérobiose, β en anaérobiose",
+    "β en aérobiose, α en anaérobiose",
+    "β en aérobiose comme en anaérobiose",
+    "Aucune hémolyse, quelles que soient les conditions"
+   ],
+   "h": "Ça dépend de l'oxygène.",
+   "e": "Pneumocoque : α-hémolyse en aérobiose, β en anaérobiose ; 80 sérotypes capsulaires.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q147",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quel est le principal facteur de virulence du pneumocoque ?",
+   "o": [
+    "La capsule, qui inhibe la phagocytose sans Ac",
+    "La coagulase, qui forme un caillot protecteur",
+    "La protéine M, qui résiste à la phagocytose",
+    "La TSST-1, superantigène du choc toxique"
+   ],
+   "h": "Aussi base du vaccin.",
+   "e": "Capsule : inhibe la phagocytose en l'absence d'Ac. Autres : pneumolysine, facteur purpurique, neuraminidase, amidase.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q148",
+   "type": "qcm",
+   "c": 8,
+   "t": 4,
+   "q": "Quelle part des pneumonies bactériennes est due au pneumocoque ?",
+   "o": [
+    "Plus de 80 %",
+    "Environ 25 %",
+    "Environ 50 %",
+    "Moins de 10 %"
+   ],
+   "h": "La grande majorité.",
+   "e": "Pneumocoque : > 80 % des pneumonies bactériennes, lobaire, lobe inférieur.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q149",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Après quelle infection la septicémie à pneumocoque ne survient-elle JAMAIS ?",
+   "o": [
+    "Après une otite ou une sinusite",
+    "Après une pneumonie",
+    "Après une méningite",
+    "Elle peut survenir après toutes"
+   ],
+   "h": "Piège d'examen.",
+   "e": "Septicémie : 25-30 % des pneumonies, > 80 % des méningites, jamais après otite ni sinusite.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q150",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quel traitement pour une méningite à pneumocoque ?",
+   "o": [
+    "C3G à doses augmentées (céfotaxime, ceftriaxone)",
+    "Pénicilline V orale, aux doses habituelles de l'angine",
+    "Vancomycine seule, à faible dose, en traitement court",
+    "Rifampicine seule pendant 2 jours, comme en prophylaxie"
+   ],
+   "h": "Résistances par modification des PLP.",
+   "e": "Résistances (PLP modifiées) → antibiogramme ; méningite → C3G à doses augmentées (céfotaxime, ceftriaxone).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q151",
+   "type": "qcm",
+   "c": 8,
+   "t": 4,
+   "q": "Quelle est la valence du vaccin antipneumococcique polysaccharidique du cours ?",
+   "o": [
+    "23-valent, protection jusqu'à 5 ans",
+    "7-valent, protection à vie après 1 dose",
+    "13-valent, protection pendant 1 an",
+    "80-valent, protection pendant 10 ans"
+   ],
+   "h": "Un peu plus de 20.",
+   "e": "Vaccin polysaccharidique 23-valent, protection jusqu'à 5 ans.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q152",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Quel aspect ont les Neisseria au Gram ?",
+   "o": [
+    "Diplocoques G− accolés par une face plane (grain de café)",
+    "Cocci G+ en amas irréguliers, disposés en grappes de raisin",
+    "Cocci G+ disposés en chaînettes plus ou moins longues, immobiles",
+    "Bacilles G− incurvés, isolés ou groupés en forme de virgule"
+   ],
+   "h": "Grain de café.",
+   "e": "Neisseria : cocci G− en diplocoques accolés par une face plane (« grain de café »), immobiles, aérobies stricts, oxydase +.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q153",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Quel est l'habitat du méningocoque ?",
+   "o": [
+    "Le rhinopharynx",
+    "Les muqueuses génitales",
+    "L'intestin",
+    "La peau"
+   ],
+   "h": "Porte d'entrée et habitat.",
+   "e": "Méningocoque : rhinopharynx = porte d'entrée et habitat ; homme seul hôte connu.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q154",
+   "type": "qcm",
+   "c": 9,
+   "t": 4,
+   "q": "Quelle part de la population est porteuse du méningocoque en hiver ?",
+   "o": [
+    "Plus de 10 %",
+    "Moins de 1 %",
+    "Environ 50 %",
+    "Environ 90 %"
+   ],
+   "h": "Porteurs sains = réservoir.",
+   "e": "Porteurs sains + malades = réservoirs ; > 10 % de la population en hiver.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q155",
+   "type": "qcm",
+   "c": 9,
+   "t": 4,
+   "q": "Combien de sérogroupes de méningocoque décrit le cours ?",
+   "o": [
+    "12",
+    "5",
+    "23",
+    "80"
+   ],
+   "h": "A, B, C, X, Y, Z, W135…",
+   "e": "12 sérogroupes : A, B, C, X, Y, Z, 29E, W135, H, I, K, L.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q156",
+   "type": "qcm",
+   "c": 9,
+   "t": 2,
+   "q": "Quel est l'inconvénient de la capsule du méningocoque ?",
+   "o": [
+    "Elle masque les adhésines",
+    "Elle active le complément",
+    "Elle favorise la phagocytose",
+    "Elle le rend Gram positif"
+   ],
+   "h": "Protège… mais gêne l'adhésion.",
+   "e": "Capsule : résiste au complément et à la phagocytose MAIS masque les adhésines.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q157",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Qu'est-ce que le syndrome de Waterhouse-Friderichsen ?",
+   "o": [
+    "Méningococcémie fulminante : choc + purpura fulminans",
+    "Urétrite gonococcique compliquée d'épididymite et d'orchite",
+    "Méningite à pneumocoque compliquant une otite moyenne aiguë",
+    "Endocardite à staphylocoque à coagulase négative sur prothèse"
+   ],
+   "h": "10-20 % des septicémies.",
+   "e": "Méningococcémie fulminante = Waterhouse-Friderichsen dans 10-20 % : choc + purpura fulminans (coagulopathie de consommation).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q158",
+   "type": "qcm",
+   "c": 9,
+   "t": 2,
+   "q": "Quel déficit augmente le risque d'infection grave par les Neisseria ?",
+   "o": [
+    "Le déficit en complément",
+    "Le déficit en IgE",
+    "Le déficit en lysozyme",
+    "Le déficit en catalase"
+   ],
+   "h": "Formes disséminées.",
+   "e": "Déficit en complément → risque élevé pour les deux Neisseria (formes disséminées pour le gonocoque).",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q159",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Quelle chimioprophylaxie pour les contacts d'un cas de méningocoque ?",
+   "o": [
+    "Rifampicine 2 jours",
+    "Pénicilline G 10 jours",
+    "Vancomycine 1 dose",
+    "Aucune"
+   ],
+   "h": "2 jours.",
+   "e": "Chimioprophylaxie = rifampicine 2 jours ; d'autant plus efficace que précoce.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q160",
+   "type": "qcm",
+   "c": 9,
+   "t": 2,
+   "q": "Laquelle de ces mesures est INUTILE autour d'un cas de méningocoque ?",
+   "o": [
+    "Prélèvement et désinfection rhinopharyngés des contacts",
+    "Déclaration obligatoire du cas aux autorités sanitaires",
+    "Isolement du malade pendant la phase de contagiosité",
+    "Chimioprophylaxie des contacts proches du malade"
+   ],
+   "h": "Piège d'examen.",
+   "e": "Isoler, déclarer, prévenir les cas secondaires ; le prélèvement et la désinfection rhinopharyngés des contacts sont inutiles.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q161",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Quels antibiotiques sont les plus utilisés dans la méningite à méningocoque ?",
+   "o": [
+    "Aminopénicillines et C3G (céfotaxime, ceftriaxone)",
+    "Pénicilline G, traitement de choix pour tous",
+    "Vancomycine seule, en première intention",
+    "Aminosides seuls, en traitement court"
+   ],
+   "h": "La péni G est active mais n'est plus le choix.",
+   "e": "Péni G active mais plus le traitement de choix → aminopénicillines les plus utilisées, C3G en probabiliste.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q162",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Quelle est l'atteinte primaire la plus fréquente du gonocoque chez l'homme ?",
+   "o": [
+    "L'urétrite antérieure aiguë",
+    "L'épididymite",
+    "La pharyngite",
+    "L'arthrite monoarticulaire"
+   ],
+   "h": "Incubation 3-5 j.",
+   "e": "Homme : urétrite antérieure aiguë, incubation 3-5 j (classiquement 1-3 j) ; complications : épididymite, orchite, prostatite.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q163",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Quelle complication de la gonococcie féminine entraîne stérilité et GEU ?",
+   "o": [
+    "La salpingite",
+    "La bartholinite",
+    "La cervicite isolée",
+    "L'urétrite"
+   ],
+   "h": "Trompes.",
+   "e": "Femme : cervicite souvent muette ; au-delà de l'endocol : endométrite, salpingite → stérilité, GEU.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q164",
+   "type": "qcm",
+   "c": 9,
+   "t": 4,
+   "q": "Quel est le risque de contamination de la femme lors d'un rapport avec un partenaire infecté par le gonocoque ?",
+   "o": [
+    "60 à 90 %",
+    "20 à 35 %",
+    "5 à 10 %",
+    "100 %"
+   ],
+   "h": "Plus élevé que pour l'homme.",
+   "e": "Contamination : femme 60-90 %, homme 20-35 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q165",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Comment prévient-on l'ophtalmie purulente du nouveau-né ?",
+   "o": [
+    "Collyre au nitrate d'argent ou ATB à la naissance",
+    "Vaccination de la mère pendant la grossesse",
+    "Rifampicine au nouveau-né pendant 2 jours",
+    "Césarienne systématique chez toute femme"
+   ],
+   "h": "Un collyre.",
+   "e": "Prévention : dépistage/traitement, préservatifs, collyre au nitrate d'argent ou ATB à la naissance ; pas de vaccin efficace.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q166",
+   "type": "qcm",
+   "c": 9,
+   "t": 2,
+   "q": "Existe-t-il un vaccin efficace contre le gonocoque ?",
+   "o": [
+    "Non",
+    "Oui, polysaccharidique 23-valent",
+    "Oui, conjugué A et C",
+    "Oui, obligatoire à la naissance"
+   ],
+   "h": "Piège.",
+   "e": "Gonocoque : pas de vaccin efficace.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q167",
+   "type": "qcm",
+   "c": 9,
+   "t": 4,
+   "q": "Depuis quand des gonocoques producteurs de pénicillinase sont-ils en hausse ?",
+   "o": [
+    "1979",
+    "1928",
+    "1999",
+    "1878"
+   ],
+   "h": "Fin des années 1970.",
+   "e": "Depuis 1979 : souches productrices de pénicillinase (plasmide) en hausse ; restent actifs phénicols, fluoroquinolones, céphalosporines.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-q168",
+   "type": "qcm",
+   "c": 9,
+   "t": 3,
+   "q": "Quelle Neisseria commensale confère une immunité protectrice contre le méningocoque ?",
+   "o": [
+    "N. lactamica",
+    "N. gonorrhoeae",
+    "N. meningitidis sérogroupe B",
+    "N. flava"
+   ],
+   "h": "Lactose.",
+   "e": "N. lactamica confère une immunité protectrice contre N. meningitidis.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Compare bactéries et virus selon Lwoff.",
+   "a": [
+    "Unité : cellule (bactérie) vs virion (virus)",
+    "Acides nucléiques : ADN et ARN (bactérie) vs ADN ou ARN (virus)",
+    "Enzymes de biosynthèse présentes chez la bactérie, absentes chez le virus → parasite obligatoire",
+    "Reproduction : division vs réplication",
+    "Croissance : oui chez la bactérie, non chez le virus"
+   ],
+   "h": "Unité, acides nucléiques, enzymes, reproduction, croissance.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o002",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Décris la coloration de Gram et son résultat.",
+   "a": [
+    "Cristal violet (1 min)",
+    "Iode",
+    "Alcool-acétone (décoloration)",
+    "Fuchsine",
+    "Gram+ = violet, Gram− = rouge"
+   ],
+   "h": "4 réactifs, 2 couleurs.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o003",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Compare cellule procaryote et eucaryote.",
+   "a": [
+    "Taille : 0,3-2,5 µm vs 2-20 µm",
+    "Procaryote : pas de membrane nucléaire ni mitose ; ADN en nucléoïde + plasmides",
+    "1 chromosome vs plusieurs",
+    "Ribosomes 70 S vs 80 S (70 S dans les mitochondries)",
+    "Pas d'organites chez le procaryote ; enveloppe à peptidoglycane"
+   ],
+   "h": "Taille, noyau, chromosomes, ribosomes, organites.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o004",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Compare la paroi des bactéries Gram positif et Gram négatif.",
+   "a": [
+    "G+ : peptidoglycane épais, réticulé, 50-90 % du poids sec",
+    "G− : peptidoglycane mince (< 15 %), espace périplasmique",
+    "G− : membrane externe avec LPS, phospholipides, protéines, porines, lipoprotéine de Braun",
+    "G+ : acides téichoïques et lipotéichoïques, polysaccharides neutres",
+    "Le lysozyme agit surtout sur les G+"
+   ],
+   "h": "Peptidoglycane, membrane externe, constituants propres.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o005",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Décris la spore bactérienne : genres concernés, formation, structure et résistance.",
+   "a": [
+    "Uniquement Bacillus et Clostridium",
+    "Forme inactive et non pathogène (≠ forme végétative)",
+    "Sporulation 6-8 h à 37 °C : déshydratation, dipicolinate de calcium, ADN condensé, paroi sporale épaisse",
+    "Structure : exosporium → tunique → cortex sporal → cortex interne → membrane → protoplaste",
+    "Résiste à des heures à 100 °C, rayonnements, agents chimiques, siècles, ATB",
+    "Position : centrale B. anthracis, terminale C. tetani, subterminale C. perfringens"
+   ],
+   "h": "Deux genres ; déshydratation ; 6 couches.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o006",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Cite les cibles des antimicrobiens et un exemple de molécules pour chacune.",
+   "a": [
+    "Peptidoglycane : β-lactamines, glycopeptides, fosfomycine",
+    "Membrane : polypeptides, antiseptiques",
+    "Ribosomes : phénicols, tétracyclines, macrolides, lincosamides, synergistines, ac. fusidique",
+    "Appareil nucléaire : sulfamides, triméthoprime, quinolones, novobiocine",
+    "Paroi des mycobactéries : isoniazide, éthionamide, pyrazinamide, éthambutol"
+   ],
+   "h": "5 cibles.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o007",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Décris les 6 phases de la courbe de croissance bactérienne.",
+   "a": [
+    "Latence : vitesse nulle, synthèse des enzymes adaptées",
+    "Accélération : vitesse croissante",
+    "Exponentielle : vitesse max constante, temps de doublement minimal",
+    "Ralentissement : épuisement, déchets, début d'autolyse",
+    "Stationnaire : vitesse nulle, divisions = morts",
+    "Déclin : vitesse négative, toxiques, lyse"
+   ],
+   "h": "Latence → déclin.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o008",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Classe les bactéries selon leur rapport à l'oxygène, avec des exemples.",
+   "a": [
+    "Aérobies stricts : Pseudomonas, Acinetobacter, Neisseria",
+    "Microaérophiles : Campylobacter, mycobactéries",
+    "Aéro-anaérobies facultatifs (majorité des pathogènes) : entérobactéries, staphylocoques, streptocoques",
+    "Anaérobies stricts : Bacteroides, Fusobacterium, Clostridium",
+    "Toxicité de l'O₂ : absence de superoxyde dismutase et/ou de catalase et peroxydase"
+   ],
+   "h": "4 catégories.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o009",
+   "type": "open",
+   "c": 4,
+   "t": 1,
+   "q": "Définis infection nosocomiale et donne ses délais, sa fréquence et ses localisations.",
+   "a": [
+    "Acquise en établissement de soins, ni présente ni en incubation à l'admission",
+    "En cas de doute : 48-72 h",
+    "Plaie opératoire : 30 jours, 1 an si prothèse ou implant",
+    "Fréquence 4-10 / 100 admissions, endémiques > 95 %",
+    "Localisations : urinaires 20-40 %, respiratoires 10-30 %, plaies et bactériémies",
+    "Agents : bacilles G− ~50 %, G+ ~25 %"
+   ],
+   "h": "48-72 h ; 30 j / 1 an ; urinaires.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o010",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Compare la transmission par contact, gouttelettes et aérosols.",
+   "a": [
+    "Contact : proximité peau/muqueuses (salmonelles, S. aureus, syphilis, VIH, hépatite B, nosocomiaux)",
+    "Gouttelettes : > 5 µm, retombent à 1-2 m",
+    "Gouttelettes : rhume, grippe, oreillons, VRS, méningocoque",
+    "Aérosols : < 5 µm, en suspension des heures, à distance",
+    "Aérosols : varicelle, rougeole, tuberculose"
+   ],
+   "h": "Taille, distance, exemples.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o011",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Compare le ganglion et la rate.",
+   "a": [
+    "Ganglion = filtre de la lymphe ; rate = filtre du sang",
+    "Ganglion : sinus sous-capsulaire (macrophages), cortex (LB en follicules), paracortex (LT + CPA), médullaire",
+    "Ganglion : sortie par le vaisseau lymphatique efférent → canal thoracique",
+    "Rate : pulpe blanche (manchon de LT autour de l'artériole centrale, follicules de LB) et zone marginale",
+    "Rate : pulpe rouge = destruction des hématies vieillies",
+    "Rate : pas de drainage lymphatique"
+   ],
+   "h": "Lymphe vs sang ; organisation.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o012",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Présente les populations de lymphocytes : proportions, marqueurs et fonctions.",
+   "a": [
+    "LB : 2-12 %, CD19, CMH II ; BCR reconnaît l'Ag natif",
+    "LB → lymphoblaste → plasmoblaste → plasmocyte (1 clone = 1 Ac)",
+    "LT : 69-80 %, TCR, reconnaît l'Ag apprêté et présenté",
+    "Th : CD4+ (CMH II), activent LB et macrophages",
+    "Tc : CD8+ (CMH I), lysent les cellules infectées et tumorales",
+    "Ts : CD8+, limitent l'expansion clonale"
+   ],
+   "h": "LB, LT, Th, Tc, Ts.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o013",
+   "type": "open",
+   "c": 6,
+   "t": 2,
+   "q": "Décris la structure d'une immunoglobuline et l'action de la papaïne et de la pepsine.",
+   "a": [
+    "2 chaînes H (50-70 kDa) + 2 chaînes L (25 kDa, κ ou λ), ponts disulfures, ≈ 150 kDa",
+    "La chaîne H définit la classe (γ, µ, α, δ, ε)",
+    "Fab : fixe l'Ag (paratope ↔ épitope), bivalent",
+    "Fc : fixation aux cellules et au complément (C1q) ; charnière T → Y démasque C1q",
+    "Papaïne → 2 Fab + Fc",
+    "Pepsine → F(ab')₂ + Fc fragmenté"
+   ],
+   "h": "2 H + 2 L ; Fab, Fc, charnière.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o014",
+   "type": "open",
+   "c": 6,
+   "t": 3,
+   "q": "Présente les 5 classes d'immunoglobulines avec leurs points clés.",
+   "a": [
+    "IgG : 70-80 %, seule à traverser le placenta, opsonine, complément ; taux adulte 5-8 ans",
+    "IgA : 17 % ; S-IgA = dimère + chaîne J + pièce sécrétoire ; neutralisation ; taux adulte 10-11 ans",
+    "IgM : pentamère 900 kDa, 10 sites, réponse primaire, ne passe pas le placenta ; taux adulte 1 an",
+    "IgE : traces, Fc sur mastocytes/basophiles → HS type I",
+    "IgD : surface de 90 % des LB"
+   ],
+   "h": "IgG, IgA, IgM, IgE, IgD.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c6",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o015",
+   "type": "open",
+   "c": 7,
+   "t": 2,
+   "q": "Compare S. aureus et les staphylocoques à coagulase négative.",
+   "a": [
+    "S. aureus : colonies jaune doré, hémolyse complète ; SCN : non pigmentées, hémolyse incomplète",
+    "S. aureus : coagulase + (seule espèce de l'homme), DNase + ; SCN : −",
+    "Protéine A chez S. aureus : fixe le Fc → anti-opsonisation",
+    "S. aureus : le plus pyogène, infections suppurées, toxiniques et mixtes",
+    "SCN : infections sur cathéters, implants, prothèses (biofilm), endocardite sur prothèse valvulaire"
+   ],
+   "h": "Colonies, coagulase, DNase, protéine A, infections.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o016",
+   "type": "open",
+   "c": 7,
+   "t": 3,
+   "q": "Décris l'intoxication alimentaire staphylococcique.",
+   "a": [
+    "Due aux entérotoxines A-E, thermostables (30 min à 100 °C) et résistantes aux enzymes digestives",
+    "Incubation ~4 h, début brutal, durée < 24 h",
+    "Diarrhée aqueuse, vomissements, douleurs, céphalées",
+    "Aliments : charcuterie en saumure, jambon, salade de pommes de terre, glaces ; juillet-août",
+    "Porteur sain ; aliment d'aspect et de goût normaux"
+   ],
+   "h": "Toxine, incubation, aliments.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o017",
+   "type": "open",
+   "c": 7,
+   "t": 2,
+   "q": "Explique les deux mécanismes de résistance de S. aureus aux β-lactamines et leur traitement.",
+   "a": [
+    "Pénicillinase plasmidique : Péni-R, Méti-S ; hydrolyse le cycle β-lactame",
+    "Sensibles aux pénicillines M (oxacilline, méticilline) et aux inhibiteurs (clavulanique…)",
+    "Seulement ~10 % des souches encore sensibles à la péni G",
+    "SARM : PLP supplémentaire → résistance à toutes les β-lactamines + co-résistances",
+    "SARM (10-25 % des S. aureus, 40 % des SCN) → vancomycine"
+   ],
+   "h": "Pénicillinase ; PLP supplémentaire.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o018",
+   "type": "open",
+   "c": 8,
+   "t": 2,
+   "q": "Compare le RAA et la GNA post-streptococciques.",
+   "a": [
+    "RAA : porte d'entrée pharyngée uniquement ; GNA : peau surtout, aussi pharynx",
+    "RAA : HS type II (communauté antigénique strepto/myocarde)",
+    "GNA : HS type III (complexes immuns)",
+    "RAA : 1-5 semaines après la pharyngite, 7-9 ans, germes absents des lésions",
+    "Respiratoire → RAA jamais GNA ; cutané → GNA jamais RAA",
+    "RAA : groupe A ; GNA : A, parfois C"
+   ],
+   "h": "Porte d'entrée, mécanisme, groupe.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o019",
+   "type": "open",
+   "c": 8,
+   "t": 2,
+   "q": "Cite les facteurs de virulence de S. pyogenes et leur rôle.",
+   "a": [
+    "Acide lipotéichoïque : adhésion à l'épithélium pharyngé",
+    "Protéine M : antiphagocytaire, immunité spécifique du type",
+    "Toxines érythrogènes A, B, C (superantigènes) ; type A = scarlatine",
+    "Streptolysine O : inactivée par l'O₂, antigénique → ASLO ; streptolysine S : β-hémolyse",
+    "Streptokinase : lyse les caillots ; ADNase, NADase, hyaluronidase : diffusion"
+   ],
+   "h": "Protéine M, toxines, enzymes.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o020",
+   "type": "open",
+   "c": 8,
+   "t": 3,
+   "q": "Présente le pneumocoque : structure, virulence, maladies et traitement.",
+   "a": [
+    "Cocci G+ encapsulés, lancéolés, en diplocoques ; α en aérobiose, β en anaérobiose ; 80 sérotypes",
+    "Capsule : inhibe la phagocytose en l'absence d'Ac ; pneumolysine, neuraminidase",
+    "> 80 % des pneumonies bactériennes ; otite, sinusite, méningite",
+    "Septicémie jamais après otite ni sinusite",
+    "Résistance par PLP modifiées → antibiogramme ; méningite → C3G à doses augmentées",
+    "Vaccin polysaccharidique 23-valent, protection jusqu'à 5 ans"
+   ],
+   "h": "Diplocoque encapsulé, α/β, > 80 %.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c8",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o021",
+   "type": "open",
+   "c": 9,
+   "t": 2,
+   "q": "Compare méningocoque et gonocoque.",
+   "a": [
+    "Communs : diplocoques G− en grain de café, immobiles, aérobies stricts, oxydase +",
+    "Méningocoque : rhinopharynx, transmission aérienne < 1 m, > 10 % de porteurs en hiver",
+    "Gonocoque : muqueuses génitales, transmission vénérienne, formes asymptomatiques surtout chez la femme",
+    "Méningocoque : 12 sérogroupes ; capsule (résiste au complément, masque les adhésines), endotoxine très lésionnelle",
+    "Gonocoque : fimbriae, protéine II, IgA protéase"
+   ],
+   "h": "Habitat, transmission, antigènes, virulence.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o022",
+   "type": "open",
+   "c": 9,
+   "t": 3,
+   "q": "Quelle est la conduite à tenir devant un cas d'infection à méningocoque ?",
+   "a": [
+    "Isoler le malade",
+    "Déclaration obligatoire",
+    "Prévenir les cas secondaires chez les contacts (entourage proche, étendu en milieu fermé)",
+    "Prélèvement et désinfection rhinopharyngés des contacts inutiles",
+    "Chimioprophylaxie : rifampicine 2 jours, d'autant plus efficace que précoce ; vaccins polysaccharidiques",
+    "Traitement : aminopénicillines, C3G (céfotaxime, ceftriaxone)"
+   ],
+   "h": "Isoler, déclarer, protéger les contacts.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "bact-o023",
+   "type": "open",
+   "c": 9,
+   "t": 3,
+   "q": "Décris les formes cliniques et la prévention de la gonococcie.",
+   "a": [
+    "Homme : urétrite antérieure aiguë, incubation 3-5 j ; complications épididymite, orchite, prostatite",
+    "Femme : cervicite souvent muette ; endométrite, salpingite → stérilité, GEU ; bartholinite",
+    "Extra-génital : ophtalmie purulente du nouveau-né, pharyngite, anal, arthrites, septicémie rare",
+    "Prévention : dépistage et traitement, préservatifs, collyre nitrate d'argent à la naissance",
+    "Pas de vaccin efficace ; pénicillinases depuis 1979 → antibiogramme en cas d'échec"
+   ],
+   "h": "Homme, femme, extra-génital.",
+   "tags": [],
+   "source": {
+    "doc": "bact-c9",
+    "slide": null,
+    "quote": ""
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Toutes les infos des cours, condensées",
+   "date": "2026-11-29",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "1.1 Morphologie et classification",
+     "sec": 1
+    },
+    {
+     "k": "list",
+     "items": [
+      "Leeuwenhoek 1674-87 : sphères, bâtonnets, spirilles",
+      "Pasteur = fondateur ; Haeckel 1866 « protistes » ; Chatton 1937 procaryotes/eucaryotes ; Lwoff 1953 bactéries ≠ virus",
+      "Jenner 1798 vaccin · Pasteur 1857 fermentation · Koch 1877/1882 B. anthracis / M. tuberculosis · Neisser 1879 · Gram 1884 · Ehrlich 1910 syphilis · Fleming 1928 pénicilline · Watson & Crick 1953 ADN · Edelman & Porter 1959 Ac · 1973 génie génétique"
+     ],
+     "t": "Repères"
+    },
+    {
+     "k": "table",
+     "cap": "Bactérie vs virus (Lwoff)",
+     "head": [
+      "",
+      "Bactérie",
+      "Virus"
+     ],
+     "rows": [
+      [
+       "Unité",
+       "Cellule",
+       "Virion"
+      ],
+      [
+       "Ac. nucléiques",
+       "ADN **et** ARN",
+       "ADN **ou** ARN"
+      ],
+      [
+       "Enzymes de biosynthèse",
+       "Présentes",
+       "Absentes → **parasite obligatoire**"
+      ],
+      [
+       "Reproduction",
+       "Division",
+       "Réplication"
+      ],
+      [
+       "Croissance",
+       "Oui",
+       "Non"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "table",
+     "cap": "Procaryote vs eucaryote",
+     "head": [
+      "",
+      "Procaryote",
+      "Eucaryote"
+     ],
+     "rows": [
+      [
+       "Taille",
+       "0,3–2,5 µm",
+       "2–20 µm"
+      ],
+      [
+       "Membrane nucléaire, mitose",
+       "Non",
+       "Oui"
+      ],
+      [
+       "Chromosomes",
+       "1",
+       "> 1"
+      ],
+      [
+       "ADN",
+       "Nucléoïde, plasmides",
+       "Noyau, organites"
+      ],
+      [
+       "Organites",
+       "Aucun",
+       "Présents"
+      ],
+      [
+       "Ribosomes",
+       "**70 S**",
+       "**80 S** (70 S mitochondries)"
+      ],
+      [
+       "Enveloppe",
+       "Peptidoglycane",
+       "Cellulose (plantes)"
+      ],
+      [
+       "Flagelles",
+       "Hélices protéiques, pas de cils",
+       "Flagelles et cils complexes"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "def",
+     "t": "Nomenclature **binominale** : Genre (majuscule) + espèce (minuscule) ; espèce = base → genre → famille → ordre → classe."
+    },
+    {
+     "k": "meca",
+     "t": "**Gram** : cristal violet (1 min) → iode → alcool-acétone → fuchsine. **G+ violet**, **G− rouge**."
+    },
+    {
+     "k": "table",
+     "cap": "Gram × mobilité",
+     "head": [
+      "Groupe",
+      "Mobiles",
+      "Immobiles"
+     ],
+     "rows": [
+      [
+       "Coques G+",
+       "—",
+       "Staphylococcus, Streptococcus, Enterococcus"
+      ],
+      [
+       "Coques G−",
+       "—",
+       "Neisseria"
+      ],
+      [
+       "Bacilles G+",
+       "Bacillus, Listeria",
+       "Corynebacterium, Actinomyces"
+      ],
+      [
+       "Bacilles G−",
+       "Pseudomonas, Campylobacter, Vibrio, Pasteurella, Bordetella ; entérobactéries (±)",
+       "Acinetobacter, Haemophilus"
+      ]
+     ]
+    },
+    {
+     "k": "list",
+     "items": [
+      "Bacilles sporulés : B. anthracis, C. perfringens, C. botulinum, C. tetani",
+      "Incurvés : Vibrio, Campylobacter",
+      "Spirochètes : Treponema, Leptospira, Borrelia",
+      "Coccobacilles : Klebsiella, Y. pestis, B. pertussis, H. influenzae",
+      "Fuso-spirillaire : Fusobacterium + T. vincenti · Bacillus 1,5–10 µm"
+     ],
+     "t": "Formes"
+    },
+    {
+     "k": "h2",
+     "t": "1.2 Structure",
+     "sec": 2
+    },
+    {
+     "k": "note",
+     "t": "Obligatoires : appareil nucléaire, cytoplasme, mésosomes, membrane, paroi (sauf **Mollicutes**). Facultatifs : capsule, flagelles, fimbriae, spores."
+    },
+    {
+     "k": "table",
+     "cap": "Éléments",
+     "head": [
+      "Élément",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "Chromosome",
+       "ADN 80 % + ARN ; bicaténaire circulaire, sans membrane ; surenroulé par topo-isomérases dont **ADN gyrase**"
+      ],
+      [
+       "Plasmide",
+       "ADN circulaire **non indispensable**, réplication autonome ; gènes fimbriae, toxines, **résistance ATB**"
+      ],
+      [
+       "Ribosome",
+       "**70 S = 30 S + 50 S** ; sites aminoacyl et peptidyl"
+      ],
+      [
+       "Membrane",
+       "3 feuillets ; perméases, enzymes respiratoires, ATPase"
+      ],
+      [
+       "Capsule",
+       "Inconstante ; **encre de Chine** = halo clair ; typage ; vaccins (pneumocoque, H. influenzae, P. aeruginosa)"
+      ],
+      [
+       "Glycocalyx",
+       "Adhésion ; résistance antiseptiques, désinfectants, ATB"
+      ],
+      [
+       "Fimbriae/pili",
+       "**Adhésion spécifique** (E. coli urinaire)"
+      ],
+      [
+       "Flagelles",
+       "Mobilité = virulence ; atriche, monotriche, lophotriche (touffe 1 pôle), amphitriche (2 pôles), péritriche"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "def",
+     "t": "**Peptidoglycane** (muréine) : chaînes **NAG + NAM** reliées par des peptides de **≥ 4 AA** ; forme, intégrité, protection osmotique. **Lysozyme** → coupe les chaînes accessibles (surtout G+)."
+    },
+    {
+     "k": "table",
+     "cap": "Paroi G+ vs G−",
+     "head": [
+      "",
+      "Gram +",
+      "Gram −"
+     ],
+     "rows": [
+      [
+       "Peptidoglycane",
+       "Épais, **50–90 %** poids sec",
+       "Mince, **< 15 %**, espace périplasmique"
+      ],
+      [
+       "Membrane externe",
+       "**Non**",
+       "Oui : **LPS**, phospholipides, protéines"
+      ],
+      [
+       "Autres",
+       "Ac. téichoïques et lipotéichoïques",
+       "**Porines**, lipoprotéine de Braun"
+      ],
+      [
+       "Gram",
+       "Violet",
+       "Rouge"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Ac. téichoïques : transfert d'ions, fixation de protéines via Ca²⁺ ; lipotéichoïques : + adhésion",
+      "**LPS** = lipide A (toxique) + core (Ag R) + chaîne O (Ag O)",
+      "**Porines** : canaux aqueux, transport sélectif, entrée de certains ATB",
+      "Mycobactéries : lipides externes (acides mycoliques ≤ 70 %) → **Ziehl-Neelsen** (rouge fuchsine)",
+      "Sans paroi = létal (sauf Mollicutes) ; formes L (post-ATB) ≠ protoplastes (expérimentaux)"
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "def",
+     "t": "**Spore** : Bacillus et Clostridium **seulement** ; inactive, non pathogène ; sporulation 6–8 h à 37 °C ; dipicolinate de calcium.",
+     "items": [
+      "Ext. → int. : exosporium → tunique → cortex sporal → cortex interne → membrane → protoplaste",
+      "Résiste : heures à 100 °C, rayonnements, chimiques, siècles, **ATB** (inactive)"
+     ]
+    },
+    {
+     "k": "table",
+     "cap": "Position de la spore",
+     "head": [
+      "Position",
+      "Espèce",
+      "Maladie"
+     ],
+     "rows": [
+      [
+       "Centrale",
+       "B. anthracis",
+       "Charbon (animaux au pâturage)"
+      ],
+      [
+       "Terminale",
+       "C. tetani",
+       "Tétanos (plaies souillées de terre)"
+      ],
+      [
+       "Subterminale",
+       "C. perfringens",
+       "—"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "table",
+     "cap": "Cibles des antimicrobiens",
+     "head": [
+      "Cible",
+      "Molécules"
+     ],
+     "rows": [
+      [
+       "Peptidoglycane",
+       "β-lactamines, glycopeptides, fosfomycine"
+      ],
+      [
+       "Membrane",
+       "Polypeptides, antiseptiques"
+      ],
+      [
+       "Ribosomes",
+       "Phénicols, tétracyclines, synergistines, macrolides, lincosamides, ac. fusidique"
+      ],
+      [
+       "Appareil nucléaire",
+       "Sulfamides, triméthoprime, quinolones, novobiocine"
+      ],
+      [
+       "Paroi mycobactéries",
+       "Isoniazide, éthionamide, pyrazinamide, éthambutol"
+      ]
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "h2",
+     "t": "1.3 Physiologie et culture",
+     "sec": 3
+    },
+    {
+     "k": "meca",
+     "t": "**Fission binaire** : croissance, duplication de l'ADN, septum, 2 cellules filles."
+    },
+    {
+     "k": "table",
+     "cap": "Courbe de croissance",
+     "head": [
+      "Phase",
+      "Vitesse",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "1. Latence",
+       "Nulle",
+       "Synthèse des **enzymes adaptées**"
+      ],
+      [
+       "2. Accélération",
+       "↑",
+       ""
+      ],
+      [
+       "3. Exponentielle",
+       "**Max**, constante",
+       "TG minimal"
+      ],
+      [
+       "4. Ralentissement",
+       "↓",
+       "Épuisement, déchets"
+      ],
+      [
+       "5. Stationnaire",
+       "Nulle",
+       "**Divisions = morts**"
+      ],
+      [
+       "6. Déclin",
+       "Négative",
+       "Lyse (enzymes protéolytiques)"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "table",
+     "cap": "Temps de génération",
+     "head": [
+      "Bactérie",
+      "In vitro (min)",
+      "In vivo (h)"
+     ],
+     "rows": [
+      [
+       "V. cholerae",
+       "20",
+       "2–5"
+      ],
+      [
+       "E. coli",
+       "20–40",
+       "5"
+      ],
+      [
+       "S. Typhimurium",
+       "20–40",
+       "3–5"
+      ],
+      [
+       "S. aureus",
+       "40",
+       "3–5"
+      ],
+      [
+       "P. aeruginosa",
+       "40",
+       "4"
+      ],
+      [
+       "M. tuberculosis",
+       "120–240",
+       "24–48"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Culture **continue** : milieu renouvelé → exponentielle maintenue",
+      "**Synchrone** : divisions simultanées",
+      "**Biofilm** : bactéries fixées dans un **polymère organique** (implants, muqueuses lésées)"
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "table",
+     "cap": "Oxygène",
+     "head": [
+      "Type",
+      "Définition",
+      "Exemples"
+     ],
+     "rows": [
+      [
+       "Aérobie stricte",
+       "Air obligatoire",
+       "Pseudomonas, Acinetobacter, Neisseria"
+      ],
+      [
+       "Microaérophile",
+       "pO₂ < air",
+       "Campylobacter, mycobactéries"
+      ],
+      [
+       "Aéro-anaérobie fac.",
+       "Avec/sans air ; majorité des pathogènes",
+       "Entérobactéries, staphylo, strepto"
+      ],
+      [
+       "Anaérobie stricte",
+       "O₂ **toxique** ; fermentation",
+       "Bacteroides, Fusobacterium, Clostridium"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "meca",
+     "t": "Toxicité de l'O₂ : pas de **superoxyde dismutase** et/ou pas de **catalase** ni peroxydase."
+    },
+    {
+     "k": "table",
+     "cap": "Température",
+     "head": [
+      "Type",
+      "Valeur"
+     ],
+     "rows": [
+      [
+       "Psychrophiles",
+       "~0 °C, opt. 10–15 °C"
+      ],
+      [
+       "Psychrotrophes",
+       "Vers 0 °C, opt. proche mésophiles (Pseudomonas)"
+      ],
+      [
+       "Mésophiles",
+       "~37 °C (E. coli)"
+      ],
+      [
+       "Thermophiles",
+       "45–70 °C"
+      ],
+      [
+       "Hyperthermophiles",
+       "> 80 °C (Archaea)"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "pH : neutrophiles 5,5–8,5 (opt. 7) ; alcalophiles (Vibrio) ; acidophiles (Lactobacillus)",
+      "Sel : halophiles ; halotolérantes (S. aureus)",
+      "Fermentation (glucose incomplet → acides) vs respiration (O₂ accepteur final)"
+     ]
+    },
+    {
+     "k": "list",
+     "items": [
+      "Stérilisation : **autoclave 120 °C / 20 min**",
+      "Solide : 18–24 h à 37 °C",
+      "Chapman : hypersalé + mannitol · Drigalski : sels biliaires + cristal violet + lactose",
+      "Colonies : **S = lisse**, R = rugueuse ; 1er critère d'orientation",
+      "**ONPG = β-galactosidase** ; LDC, ODC, uréase ; galeries API + antibiogramme"
+     ],
+     "cat": "val",
+     "t": "Culture et identification"
+    },
+    {
+     "k": "h2",
+     "t": "2.1 Infection et immunité",
+     "sec": 4
+    },
+    {
+     "k": "def",
+     "t": "**Infection** = germes dans un site + **toujours réponse inflammatoire** (rupture d'équilibre) ; sinon **colonisation**."
+    },
+    {
+     "k": "table",
+     "cap": "Vocabulaire",
+     "head": [
+      "Terme",
+      "Définition"
+     ],
+     "rows": [
+      [
+       "Pathogène obligatoire",
+       "Hors flore, ou pathogène selon le site (méningocoque : gorge = portage, LCR = méningite)"
+      ],
+      [
+       "Occasionnel",
+       "De la flore, pathogène selon circonstances (S. epidermidis sur plaie)"
+      ],
+      [
+       "**Opportuniste**",
+       "Peu agressif, **grave si immunité altérée**"
+      ],
+      [
+       "Réservoir",
+       "Où le germe se multiplie et se maintient"
+      ],
+      [
+       "Source",
+       "Lieu de contact (salmonellose : réservoir = cuisinier ou aliment, source = aliment)"
+      ],
+      [
+       "Incubation",
+       "Entrée → premiers signes"
+      ],
+      [
+       "Latence",
+       "Infection → contagieux"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "table",
+     "cap": "Transmission",
+     "head": [
+      "Mode",
+      "Particularité",
+      "Exemples"
+     ],
+     "rows": [
+      [
+       "Contact",
+       "Peau/muqueuses",
+       "Salmonelles, S. aureus, syphilis, VIH, hép. B"
+      ],
+      [
+       "Gouttelettes",
+       "**> 5 µm**, retombent à 1–2 m",
+       "Grippe, oreillons, VRS, méningocoque"
+      ],
+      [
+       "Aérosols",
+       "**< 5 µm**, suspension des heures",
+       "Varicelle, rougeole, tuberculose"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "clin",
+     "t": "Signes locaux (rougeur, chaleur, douleur, ganglions) ; généraux (fièvre, frissons, hypotension) → sepsis → choc septique."
+    },
+    {
+     "k": "table",
+     "cap": "Biologie",
+     "head": [
+      "Marqueur",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "Leucocytes",
+       "Hyperleucocytose ou leucopénie ; déviation gauche"
+      ],
+      [
+       "VS",
+       "↑ **non spécifique**"
+      ],
+      [
+       "CRP",
+       "Foie ; varie **plus vite** que la VS"
+      ],
+      [
+       "Bactériémie",
+       "Bactéries dans le sang, **prouvée par culture**"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "table",
+     "cap": "Immunité",
+     "head": [
+      "",
+      "Naturelle",
+      "Acquise"
+     ],
+     "rows": [
+      [
+       "Apparition",
+       "Avant exposition",
+       "Après exposition"
+      ],
+      [
+       "Mémoire",
+       "Non",
+       "**Oui** (vaccins)"
+      ],
+      [
+       "Acteurs",
+       "Complément, macrophages, PNN",
+       "LB et LT"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "def",
+     "t": "**Nosocomiale** : acquise en établissement de soins, ni présente ni en incubation à l'admission. Doute : **48–72 h** ; plaie opératoire **30 j** (1 an si prothèse).",
+     "items": [
+      "Endémiques > 95 % ; 4–10 / 100 admissions",
+      "Urinaires 20–40 % · respiratoires 10–30 % · plaies 0–40 % · bactériémies 0–40 %",
+      "Agents : bacilles G− ~50 %, G+ ~25 % (staphylo 15 %, entérocoques 10 %)"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "2.2 Organes lymphoïdes et cellules",
+     "sec": 5
+    },
+    {
+     "k": "table",
+     "cap": "Organes",
+     "head": [
+      "",
+      "Primaires",
+      "Secondaires"
+     ],
+     "rows": [
+      [
+       "Exemples",
+       "Moelle rouge, **thymus**",
+       "Ganglions, rate, amygdales, MALT"
+      ],
+      [
+       "Rôle",
+       "Différenciation sans Ag, soi/non-soi",
+       "Réponse en présence de l'Ag"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "val",
+     "t": "Thymus : **10 %** immunocompétents, **90 %** détruits. Moelle = primaire **et** secondaire."
+    },
+    {
+     "k": "table",
+     "cap": "Organes secondaires",
+     "head": [
+      "Organe",
+      "Rôle",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "Ganglion",
+       "Filtre de la **lymphe**",
+       "Follicules LB ; paracortex LT + CPA ; sortie → canal thoracique"
+      ],
+      [
+       "Rate",
+       "Filtre du **sang**",
+       "**Pas de drainage lymphatique** ; pulpe blanche (LT péri-artériolaires, follicules LB) ; pulpe rouge = destruction des **hématies vieillies**"
+      ],
+      [
+       "MALT",
+       "Barrière des muqueuses",
+       "GALT : **plaques de Peyer, lymphocytes intra-épithéliaux, cellules M** ; BALT : follicules aux bifurcations ; S-IgA > IgG sériques"
+      ]
+     ]
+    },
+    {
+     "k": "def",
+     "t": "**Homing** : migration des lymphocytes puis **retour au MALT**. Voie d'entrée → siège : sang → rate ; peau → ganglions ; muqueuses → MALT."
+    },
+    {
+     "k": "table",
+     "cap": "Lymphocytes",
+     "head": [
+      "Cellule",
+      "Marqueur",
+      "Fonction"
+     ],
+     "rows": [
+      [
+       "LB (2–12 %)",
+       "CD19, CMH II",
+       "Reconnaît l'Ag **natif directement** (BCR) → plasmocyte (1 clone = 1 Ac)"
+      ],
+      [
+       "LT (69–80 %)",
+       "TCR",
+       "Ag seulement **apprêté et présenté**"
+      ],
+      [
+       "Th",
+       "CD4 (CMH II)",
+       "Activent LB et macrophages"
+      ],
+      [
+       "Tc",
+       "CD8 (CMH I)",
+       "Lysent cellules infectées et tumorales"
+      ],
+      [
+       "Ts",
+       "CD8",
+       "Limitent l'expansion clonale"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Macrophage : phagocytose, présentation",
+      "Neutrophile : antibactérien",
+      "Éosinophile : antiparasitaire",
+      "CPA (Langerhans, dendritiques, Kupffer…) : présentent l'Ag avec le **CMH II** aux Th"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "2.2 Anticorps",
+     "sec": 6
+    },
+    {
+     "k": "def",
+     "t": "Ig ≈ **150 kDa** = 2 chaînes **H** (50–70 kDa) + 2 chaînes **L** (25 kDa, κ ou λ). La chaîne H définit la classe : γ G, µ M, α A, δ D, ε E."
+    },
+    {
+     "k": "table",
+     "cap": "Fragments",
+     "head": [
+      "Fragment",
+      "Rôle"
+     ],
+     "rows": [
+      [
+       "Fab",
+       "Fixe l'Ag (paratope ↔ épitope) ; bivalent"
+      ],
+      [
+       "Fc",
+       "Fixation aux cellules et au **C1q**"
+      ],
+      [
+       "Charnière",
+       "Forme en T → Y → **démasque C1q** → voie classique"
+      ]
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "val",
+     "t": "**Papaïne** → 2 Fab + Fc · **pepsine** → F(ab')₂ + Fc fragmenté."
+    },
+    {
+     "k": "table",
+     "cap": "Classes",
+     "head": [
+      "Ig",
+      "%",
+      "Points clés"
+     ],
+     "rows": [
+      [
+       "IgG",
+       "70–80",
+       "**Seule à traverser le placenta** ; opsonine ; taux adulte à **5–8 ans**"
+      ],
+      [
+       "IgA",
+       "17",
+       "S-IgA = **dimère + chaîne J + pièce sécrétoire** ; neutralisation (empêche l'adhésion) ; taux adulte à **10–11 ans**"
+      ],
+      [
+       "IgM",
+       "6–7",
+       "**Pentamère** + J, 900 kDa ; **réponse primaire** ; anti-A/anti-B ; t½ 6 j ; taux adulte à **1 an**"
+      ],
+      [
+       "IgE",
+       "Traces",
+       "Mastocytes, basophiles → **HS type I**"
+      ],
+      [
+       "IgD",
+       "Traces",
+       "Surface de **90 % des LB**"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "h2",
+     "t": "3.1 Staphylocoques",
+     "sec": 7
+    },
+    {
+     "k": "def",
+     "t": "Cocci G+ en **grappes** (division en 3 plans perpendiculaires sans séparation) ; immobiles, non sporulés, aéro-anaérobies, **catalase +**, poussent à **10 % NaCl**."
+    },
+    {
+     "k": "table",
+     "cap": "S. aureus vs SCN",
+     "head": [
+      "",
+      "S. aureus",
+      "SCN"
+     ],
+     "rows": [
+      [
+       "Colonies",
+       "Jaune doré, hémolyse complète",
+       "Non pigmentées"
+      ],
+      [
+       "Coagulase",
+       "**+** (seule espèce + de l'homme)",
+       "−"
+      ],
+      [
+       "DNase",
+       "+",
+       "−"
+      ],
+      [
+       "Protéine A",
+       "Fixe le **Fc** → anti-opsonisation",
+       "Non"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "table",
+     "cap": "Toxines et enzymes",
+     "head": [
+      "Facteur",
+      "Effet"
+     ],
+     "rows": [
+      [
+       "Coagulase",
+       "Fibrinogène → fibrine ; marqueur de virulence"
+      ],
+      [
+       "Leucocidine",
+       "Lyse PNN et macrophages (furoncles)"
+      ],
+      [
+       "Entérotoxines A–E",
+       "**Thermostables** (30 min à 100 °C), résistantes aux enzymes digestives"
+      ],
+      [
+       "Exfoliatine",
+       "Décollement intra-épidermique"
+      ],
+      [
+       "TSST-1",
+       "IL-1, TNF-α → **choc toxique**"
+      ],
+      [
+       "Lipases",
+       "Glandes sébacées → furoncles, anthrax"
+      ]
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Suppurées : impétigo, folliculite, furoncle, anthrax, plaies, bactériémie/endocardite aiguë (> 50 % nosocomiales), ostéomyélite",
+      "Intoxication alimentaire : incubation **~4 h**, brutale, < 24 h ; aliment d'aspect normal",
+      "Maladie de **Ritter** (nouveau-né) : vésicules **stériles**, guérison 7–10 j ; impétigo bulleux = **localisé, culture +**",
+      "Choc toxique (1978) : fièvre + hypotension + érythème ; tampons"
+     ],
+     "cat": "clin",
+     "t": "Maladies"
+    },
+    {
+     "k": "table",
+     "cap": "Résistances",
+     "head": [
+      "Mécanisme",
+      "Souches",
+      "Conséquence"
+     ],
+     "rows": [
+      [
+       "Pénicillinase (plasmide)",
+       "Péni-R, Méti-S",
+       "Sensibles aux **pénicillines M** (oxacilline, méticilline) et inhibiteurs"
+      ],
+      [
+       "PLP supplémentaire",
+       "**SARM**",
+       "Toutes les β-lactamines → **vancomycine** ; 10–25 % des S. aureus, 40 % des SCN"
+      ],
+      [
+       "Naturelle",
+       "Toutes",
+       "Polymyxines, quinolones 1re génération"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "val",
+     "t": "Portage nasal ~**15 %** ; 40–70 % (jusqu'à 90 %) chez hospitalisés, personnel, hémodialysés → **lavage des mains**."
+    },
+    {
+     "k": "clin",
+     "t": "**SCN** : endocardite sur prothèse valvulaire, **cathéters et implants (biofilm)** 20–65 %, prothèses articulaires."
+    },
+    {
+     "k": "h2",
+     "t": "3.1 Streptocoques et pneumocoque",
+     "sec": 8
+    },
+    {
+     "k": "table",
+     "cap": "Hémolyse",
+     "head": [
+      "Type",
+      "Aspect"
+     ],
+     "rows": [
+      [
+       "β",
+       "Complète, claire (pathogènes)"
+      ],
+      [
+       "α'",
+       "Incomplète"
+      ],
+      [
+       "α",
+       "**Verdâtre** (viridans)"
+      ],
+      [
+       "Non hémolytique",
+       "—"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "def",
+     "t": "**Lancefield** : polysaccharide **C** = Ag de **groupe** (A-H, K-V). Protéines M, T, R = Ag de **type**. Pneumocoque et viridans non groupables."
+    },
+    {
+     "k": "table",
+     "cap": "S. pyogenes (groupe A, β)",
+     "head": [
+      "",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "Virulence",
+       "**Protéine M** antiphagocytaire (immunité spécifique du type)"
+      ],
+      [
+       "Toxine",
+       "Érythrogène **A = scarlatine** (superantigènes)"
+      ],
+      [
+       "Enzymes",
+       "Streptolysine **O** (inactivée par l'O₂, antigénique → **ASLO**) ; streptolysine **S** = β-hémolyse sur gélose ; streptokinase"
+      ],
+      [
+       "Infections",
+       "Pharyngite, impétigo, érysipèle, **fasciite nécrosante** (chirurgie + **clindamycine**), scarlatine"
+      ],
+      [
+       "Traitement",
+       "**Aucune résistance** à la pénicilline : péni G ou V, érythromycine"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "table",
+     "cap": "Complications post-streptococciques",
+     "head": [
+      "",
+      "RAA",
+      "GNA"
+     ],
+     "rows": [
+      [
+       "Porte d'entrée",
+       "**Pharynx** uniquement",
+       "**Peau** surtout"
+      ],
+      [
+       "Mécanisme",
+       "**HS II**",
+       "**HS III**"
+      ],
+      [
+       "Délai/âge",
+       "1–5 sem. ; 7–9 ans",
+       "—"
+      ]
+     ],
+     "cat": "piege"
+    },
+    {
+     "k": "val",
+     "t": "**ASLO** : dès la 2e semaine, max à **6 semaines**, puis décroît → 2 sérums."
+    },
+    {
+     "k": "table",
+     "cap": "Autres streptocoques",
+     "head": [
+      "Groupe",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "B (S. agalactiae)",
+       "Flore vaginale ; nouveau-né (septicémie précoce, méningite tardive) ; cultures au 3e trimestre ; péni G/amoxicilline"
+      ],
+      [
+       "Entérocoques",
+       "E. faecalis 80–90 % ; nosocomiaux ; **résistance naturelle aux aminosides**"
+      ],
+      [
+       "Viridans",
+       "**Endocardites subaiguës** après extraction dentaire ; S. mutans = carie"
+      ]
+     ]
+    },
+    {
+     "k": "def",
+     "t": "**Pneumocoque** : cocci G+ **encapsulés**, diplocoques lancéolés ; **α en aérobiose, β en anaérobiose** ; cultures âgées → Gram − ; 80 sérotypes."
+    },
+    {
+     "k": "table",
+     "cap": "Virulence du pneumocoque",
+     "head": [
+      "Facteur",
+      "Action"
+     ],
+     "rows": [
+      [
+       "**Capsule**",
+       "Inhibe la phagocytose en l'absence d'Ac"
+      ],
+      [
+       "Pneumolysine",
+       "Hémolytique, dermotoxique"
+      ],
+      [
+       "Neuraminidase",
+       "Diffusion"
+      ],
+      [
+       "Amidase",
+       "Autolysine (choline indispensable)"
+      ]
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "list",
+     "items": [
+      "> 80 % des pneumonies bactériennes (lobaire, lobe inférieur)",
+      "Otite, sinusite ; méningite 15 % (enfant), 30–50 % (adulte)",
+      "Septicémie : 25–30 % des pneumonies, > 80 % des méningites, **jamais après otite ni sinusite**",
+      "Méningite → **C3G à doses augmentées** ; antibiogramme obligatoire (PLP)",
+      "Vaccin **23-valent**, protection jusqu'à **5 ans**"
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "h2",
+     "t": "3.2 Neisseria",
+     "sec": 9
+    },
+    {
+     "k": "def",
+     "t": "Diplocoques **G−** en **grain de café**, immobiles, **aérobies stricts**, **oxydase +**."
+    },
+    {
+     "k": "table",
+     "cap": "Méningocoque vs gonocoque",
+     "head": [
+      "",
+      "Méningocoque",
+      "Gonocoque"
+     ],
+     "rows": [
+      [
+       "Habitat",
+       "Rhinopharynx ; > 10 % en hiver ; homme seul hôte",
+       "Muqueuses génitales ; parasite humain strict"
+      ],
+      [
+       "Transmission",
+       "Aérienne, < 1 m",
+       "Vénérienne"
+      ],
+      [
+       "Antigènes",
+       "**12 sérogroupes**",
+       "Fimbriae, protéine II"
+      ],
+      [
+       "Virulence",
+       "Capsule (résiste au complément, **masque les adhésines**), IgA protéase, endotoxine",
+       "Fimbriae, protéine II, IgA protéase"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "clin",
+     "t": "Méningocoque : rhinopharyngite puis début **brutal** ; **Waterhouse-Friderichsen** (10–20 %) = choc + **purpura fulminans** ; méningite (purpura pétéchial, herpès labial)."
+    },
+    {
+     "k": "table",
+     "cap": "Conduite autour d'un cas",
+     "head": [
+      "Mesure",
+      "Statut"
+     ],
+     "rows": [
+      [
+       "Isoler, **déclarer**",
+       "Oui"
+      ],
+      [
+       "Chimioprophylaxie : **rifampicine 2 j**",
+       "Oui (contacts proches)"
+      ],
+      [
+       "Prélèvement et désinfection rhinopharyngés des contacts",
+       "**Inutiles**"
+      ]
+     ],
+     "cat": "piege"
+    },
+    {
+     "k": "note",
+     "t": "Traitement : aminopénicillines et **C3G** (céfotaxime, ceftriaxone) ; péni G active mais **plus le traitement de choix**."
+    },
+    {
+     "k": "table",
+     "cap": "Gonococcie",
+     "head": [
+      "Terrain",
+      "Formes"
+     ],
+     "rows": [
+      [
+       "Homme",
+       "**Urétrite antérieure aiguë** (incubation 3–5 j) ; épididymite, orchite, prostatite"
+      ],
+      [
+       "Femme",
+       "Cervicite souvent **muette** ; salpingite → stérilité, GEU"
+      ],
+      [
+       "Extra-génital",
+       "**Ophtalmie du nouveau-né** ; pharyngite ; arthrite ; septicémie 1–3 %"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Contamination : femme **60–90 %**, homme **20–35 %**",
+      "Prévention : dépistage, préservatif, **collyre nitrate d'argent ou ATB** à la naissance ; pas de vaccin",
+      "Pénicillinase depuis 1979 ; restent actifs : phénicols, fluoroquinolones, céphalosporines"
+     ]
+    },
+    {
+     "k": "piege",
+     "t": "**Déficit en complément** → risque élevé pour les deux Neisseria. N. lactamica protège contre N. meningitidis."
+    },
+    {
+     "k": "h2",
+     "t": "Pièges d'examen"
+    },
+    {
+     "k": "list",
+     "items": [
+      "LPS et porines = exclusivement **G−** ; lysozyme surtout G+",
+      "Paroi absente seulement chez les Mollicutes",
+      "Spores : Bacillus et Clostridium seulement",
+      "CD4 = Th (CMH II) ; CD8 = Tc et Ts (CMH I)",
+      "Protéine A fixe le **Fc** (pas le Fab)",
+      "Entérotoxines thermostables : chauffer ne protège pas",
+      "RAA = pharynx, HS II ; GNA = peau, HS III",
+      "Péni G plus le traitement de choix du méningocoque (bien qu'active)"
+     ],
+     "cat": "piege"
+    },
+    {
+     "k": "mnemo",
+     "t": "Ordre du Gram : « **C**omment **I**l **A**ime **F**ort » = Cristal violet, Iode, Alcool, Fuchsine.",
+     "hc": true
+    },
+    {
+     "k": "mnemo",
+     "t": "Taux adultes des Ig : « **M**ille, **G**rand, **A**dulte » = IgM 1 an, IgG 5–8 ans, IgA 10–11 ans.",
+     "hc": true
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "L'essentiel : valeurs, définitions, pièges",
+   "date": "2026-11-29",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Définitions clés"
+    },
+    {
+     "k": "list",
+     "items": [
+      "**Infection** = germe + réponse inflammatoire (sinon colonisation)",
+      "**Opportuniste** = peu agressif, grave si immunité altérée",
+      "**Nosocomiale** = acquise en soins, absente à l'admission (doute 48–72 h ; plaie 30 j, prothèse 1 an)",
+      "**Biofilm** = bactéries fixées dans un polymère organique",
+      "**Bactériémie** = bactéries dans le sang prouvées par culture",
+      "**Homing** = retour des lymphocytes au MALT"
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "h2",
+     "t": "Structure"
+    },
+    {
+     "k": "table",
+     "cap": "G+ vs G−",
+     "head": [
+      "",
+      "G+",
+      "G−"
+     ],
+     "rows": [
+      [
+       "Peptidoglycane",
+       "Épais 50–90 %",
+       "Mince < 15 %"
+      ],
+      [
+       "Membrane externe / LPS / porines",
+       "Non",
+       "Oui"
+      ],
+      [
+       "Gram",
+       "Violet",
+       "Rouge"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Ribosome 70 S (30 + 50) vs eucaryote 80 S",
+      "Gram : cristal violet → iode → alcool → fuchsine",
+      "Spore (Bacillus, Clostridium) : centrale B. anthracis, terminale C. tetani, subterminale C. perfringens",
+      "Anaérobie strict : pas de SOD/catalase · mésophile ~37 °C · autoclave 120 °C/20 min"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Immunité"
+    },
+    {
+     "k": "table",
+     "cap": "Ig",
+     "head": [
+      "Ig",
+      "Repère"
+     ],
+     "rows": [
+      [
+       "IgG",
+       "70–80 % ; placenta ; adulte 5–8 ans"
+      ],
+      [
+       "IgA",
+       "S-IgA dimère + J + pièce sécrétoire ; 10–11 ans"
+      ],
+      [
+       "IgM",
+       "Pentamère ; réponse primaire ; 1 an"
+      ],
+      [
+       "IgE",
+       "HS I"
+      ],
+      [
+       "IgD",
+       "90 % des LB"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "LB : Ag natif ; LT : Ag apprêté",
+      "Thymus 10 % survivent ; rate = filtre du sang, sans lymphatique",
+      "Papaïne → 2 Fab + Fc ; pepsine → F(ab')₂"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Germes"
+    },
+    {
+     "k": "table",
+     "cap": "Cocci",
+     "head": [
+      "Germe",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "S. aureus",
+       "Coagulase + ; protéine A (Fc) ; SARM → vancomycine ; entérotoxines thermostables, incubation ~4 h"
+      ],
+      [
+       "SCN",
+       "Cathéters, prothèses (biofilm)"
+      ],
+      [
+       "S. pyogenes",
+       "β, protéine M ; scarlatine (érythrogène A) ; aucune résistance à la péni ; RAA (pharynx, HS II) / GNA (peau, HS III) ; ASLO max 6 sem."
+      ],
+      [
+       "Pneumocoque",
+       "Capsule ; α aérobie / β anaérobie ; méningite → C3G forte dose ; vaccin 23-valent 5 ans"
+      ],
+      [
+       "Entérocoques",
+       "Résistance naturelle aux aminosides"
+      ],
+      [
+       "Méningocoque",
+       "12 sérogroupes ; Waterhouse-Friderichsen ; déclaration ; rifampicine 2 j"
+      ],
+      [
+       "Gonocoque",
+       "Urétrite 3–5 j ; ophtalmie du nouveau-né → nitrate d'argent"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "h2",
+     "t": "Pièges"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Gouttelettes > 5 µm (1–2 m) vs aérosols < 5 µm (varicelle, rougeole, TBC)",
+      "CRP plus rapide que la VS",
+      "Ritter = vésicules stériles ; impétigo bulleux = culture +",
+      "Prélèvement rhinopharyngé des contacts du méningocoque = inutile",
+      "Septicémie à pneumocoque jamais après otite ni sinusite",
+      "Capsule du méningocoque masque les adhésines"
+     ],
+     "cat": "piege"
+    }
+   ]
+  }
+ }
+}

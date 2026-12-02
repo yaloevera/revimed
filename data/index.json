@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "app": "revimed",
+ "years": [
+  {
+   "id": "a2",
+   "name": "2e année",
+   "subjects": [
+    {
+     "id": "hab",
+     "name": "Habiletés pratiques",
+     "chapters": [
+      {
+       "id": "pv",
+       "title": "Paramètres vitaux",
+       "file": "a2/hab/pv.json",
+       "v": 2,
+       "source": "Cours « Paramètres vitaux » et « Mesure de la pression artérielle »",
+       "counts": {
+        "qcm": 121,
+        "open": 44,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "anat",
+     "name": "Anatomie",
+     "chapters": [
+      {
+       "id": "reins",
+       "title": "Reins",
+       "file": "a2/anat/reins.json",
+       "v": 2,
+       "source": "Cours « Rétropéritoine / Reins », parties 1 à 3",
+       "counts": {
+        "qcm": 98,
+        "open": 21,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "micro",
+     "name": "Microbiologie",
+     "chapters": [
+      {
+       "id": "bact",
+       "title": "Bactériologie, immunité, cocci",
+       "file": "a2/micro/bact.json",
+       "v": 2,
+       "source": "Fiche « Microbiologie — Cours 1 à 3 »",
+       "counts": {
+        "qcm": 168,
+        "open": 23,
+        "fiche": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

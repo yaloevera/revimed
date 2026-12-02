@@ -1,0 +1,4477 @@
+{
+ "schema": 1,
+ "id": "pv",
+ "v": 2,
+ "title": "Paramètres vitaux",
+ "h1": "Prêt pour l'examen d'habileté pratique ?",
+ "lead": "Des mises en situation sur les paramètres vitaux et la pression artérielle.",
+ "source": "Cours « Paramètres vitaux » et « Mesure de la pression artérielle »",
+ "sections": [
+  "Pouls et FC",
+  "Fréquence respiratoire",
+  "Oxymétrie",
+  "Température",
+  "Pression artérielle"
+ ],
+ "axes": [
+  "Définition",
+  "Facteurs",
+  "Valeurs normales",
+  "Technique"
+ ],
+ "axT": "Ce que la prof demande",
+ "docs": [
+  {
+   "id": "pv-c1",
+   "name": "Paramètres vitaux — Pouls et FC",
+   "file": "",
+   "kind": "legacy",
+   "sec": 1,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "La fréquence cardiaque\nLa fréquence cardiaque est le nombre de fois que le cœur se contracte en une minute pour pomper le sang vers les autres organes.\nOn peut la déterminer:\n- mécanique: en mesurant le pouls, on quantifie le nombre de systoles ventriculaires qui pompent le sang dans les artères vers tous les organes du corps,\n- électrique: le nombre des impulsions électriques générées par le cœur est quantifié à l'aide d'un moniteur d'activité électrique ou ECG.\n\nLe pouls\nLe pouls (ou la prise des pulsations) est la perception sensorielle des battements des artères périphériques au travers de la peau permettant de mesurer la fréquence cardiaque. La fréquence cardiaque varie selon l'âge et l'état de santé du patient.\nL'onde provoquée par le sang éjecté de l'aorte à chaque systole ventriculaire;\nl'expansion rythmique des artères sanguines, qui se comprime sur un plan osseux, et qui est synchrone avec la systole ventriculaire\n\nLa palpation du pouls s’effectue généralement au niveau des artères radiales; carotidiennes et brachiales. Cependant, on peut mesurer le pouls à plusieurs endroits (apexien, fémoral, poplité, tibial postérieur, pédieux)\nLe pouls peut être mesuré avec :\nLes doigts de la main\nUn stéthoscope, pour comparer le pouls apexien au pouls radial).\nUn appareil d’ultrasonographie, par exemple un Doppler, si le pouls est difficile à palper)\n\nEvaluer :\nLa fréquence cardiaque du patient (nombre de pulsations par minute)\nLe rythme cardiaque du patient (dysrythmie, régulier ou arythmie)\nL'amplitude du pouls du patient (bondissant, normal, faible ou absent)\nLa symétrie des mesures dans les deux membres (droite et gauche)\nDépister et suivre des anomalies de fréquence, rythme, amplitude, symétrie\nRéaliser une surveillance clinique d'un patient atteint d'une maladie cardiovasculaire\nRECOMMANDATIONS DE PRATIQUE\nMesure :\nLors de la première prise, mesurer le pouls durant 60 secondes et répéter la mesure sur le bras opposé\nEn cas de rythme irrégulier, comparer le pouls radial au pouls apexien (avec stéthoscope)\nEn absence d'un pouls sur l'un des membres périphériques n'étant pas relié à la pathologie du patient, informer immédiatement le médecin\n\nTECHNIQUE DE SOINS\nMatériel :\n1 solution/gel hydro-alcoolique pour la désinfection des mains\n1 boîte de lingettes désinfectantes à base d'éthanol\nUne montre broche avec trotteuse\nSi nécessaire :\nUn stéthoscope\nUn Doppler\nUn tensiomètre, oxymètre, ou monitoring cardiaque pour la prise des paramètres vitaux associés\nPréparation du soin :\nLaisser reposer le patient pendant au moins :\n5 minutes avant la mesure\n15 minutes si le patient a eu une activité physique\nSélectionner le site de prise du pouls le plus approprié\nPouls périphérique :\nSe désinfecter les mains\nPalper l'artère à l'aide de la pulpe de l'index et du majeur, éventuellement de l'annulaire\nAppliquer une légère pression\nCompter le nombre de battements selon les indications ci-dessous :\nBattement régulier : 30 secondes. Multiplier le résultat par 2 afin d'obtenir le bpm\nBattement irrégulier : 1 minute. Puis effectuer une mesure du pouls apexien. Comparer les deux mesures\n\nPouls apexien :\nPlacer les embouts auriculaires du stéthoscope dans les oreilles\nLocaliser l'apex, qui se trouve au milieu de la ligne claviculaire du thorax et le 5ème espace intercostal\nPlacer le diaphragme du stéthoscope sur l'apex\nCompter les battements durant 60 secondes\nSe désinfecter les mains\nDésinfecter le stéthoscope\nINTERPRETATION DES MESURES\nFréquence :\nBradycardie : ≤ 60 Bpm\nNormale : 60–100 Bpm\nTachycardie : ≥ 100 Bpm\nRythme :\nRégulier : Intervalles entre les battements égaux\nRythme irrégulièrement irrégulier : Intervalle entre les battements irrégulier et imprévisible\nRythme régulièrement irrégulier : Intervalle entre les battements irrégulier mais prévisible\nAmplitude :\n0 : Pouls imperceptible, absent\n+1 : Pouls très faible, filant\n+2 : Pouls perceptible, normal\n+3 : Pouls bondissant, très fort",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "pv-c2",
+   "name": "Paramètres vitaux — Fréquence respiratoire",
+   "file": "",
+   "kind": "legacy",
+   "sec": 2,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "La fréquence respiratoire\nLa fréquence respiratoire, également connue sous le nom de rythme respiratoire, se rapporte au nombre de respirations (inspiration + expiration) qu'une personne prend par minute. C'est un signe vital essentiel utilisé pour évaluer l'état de santé général des patients.\n\nFacteurs influençant la fréquence respiratoire\nPlusieurs facteurs peuvent influencer les taux de respiration :\nL'âge : les nouveau-nés et les jeunes enfants ont une fréquence respiratoire plus élevée que les adultes.\nL'activité physique : La fréquence respiratoire a tendance à augmenter lors d'activités intenses.\nL'état de santé : Certaines maladies comme les infections, les affections auto-immunes et autres peuvent de même avoir un impact sur la fréquence respiratoire.\n\nTechniques de mesure de la fréquence respiratoire\nUne mesure précise de la fréquence respiratoire est essentielle pour diagnostiquer et gérer l'état de santé des patients.\nMéthodes conventionnelles de mesure de la fréquence respiratoire\nLa méthode conventionnelle la plus courante pour mesurer la fréquence respiratoire consiste à observer et à compter les mouvements de la poitrine d'un patient pendant une minute.\nExemple : Par exemple, si la poitrine d'un patient se soulève et s'abaisse 18 fois en une minute, sa fréquence respiratoire sera de 18 respirations par minute.\n\nGroupe d'âge : Fréquence normale\nNouveau-nés : 30 à 60 respirations par minute\nNourrissons (6 mois) : 25-40 respirations par minute\nEnfants plus âgés (10 ans) : 15-20 respirations par minute\nAdultes : 12-20 respirations par minute\n\nQu'est-ce qui affecte la fréquence respiratoire chez les patients ?\nPlusieurs facteurs physiologiques et environnementaux influencent la fréquence respiratoire. Comprendre ces facteurs peut aider à mettre en perspective la fréquence respiratoire du patient.\nL'âge : l'âge affecte de manière significative la fréquence respiratoire. Les nouveau-nés et les nourrissons ont une fréquence respiratoire plus élevée que les adultes en raison de l'immaturité de leurs poumons et d'une demande métabolique plus importante.\nMaladies : Diverses affections comme les maladies pulmonaires, les problèmes cardiaques, la fièvre et la douleur peuvent faire grimper la fréquence respiratoire.\nMédicaments : Les médicaments qui contiennent des stimulants ont tendance à augmenter la fréquence respiratoire. À l'inverse, les médicaments dépresseurs comme les opioïdes peuvent diminuer la fréquence respiratoire.\nFacteurs environnementaux : Une altitude élevée avec une diminution de l'oxygène peut augmenter la fréquence respiratoire. L'exposition à certains produits chimiques ou polluants atmosphériques peut également affecter le système respiratoire.\n\nComprendre la fréquence respiratoire de la bradypnée\nLa bradypnée, ou faible fréquence respiratoire, peut être le signe de troubles métaboliques, d'un surdosage de médicaments ou de certaines maladies neurologiques. Le défi consiste à reconnaître rapidement ces faibles taux afin de prévenir tout risque potentiel pour la santé.\nPour approfondir : Par exemple, l'hypothyroïdie, une glande thyroïde sous-active, entraîne un ralentissement du métabolisme et peut conduire à la bradypnée. De même, une surdose de médicaments opioïdes peut déprimer le système nerveux central et provoquer une respiration lente. Une identification à temps peut aider à inverser ces problèmes.\n\nLa respiration régulière fait référence aux respirations qui sont régulièrement espacées et qui varient peu en fréquence ou en profondeur, tandis que la respiration irrégulière décrit les respirations qui ont des intervalles incohérents et des variations en profondeur.\nVoici quelques types de respirations irrégulières que tu devrais connaître :\nLa respiration de Cheyne-Stokes : Il s'agit d'un type de respiration irrégulière où le souffle du patient devient peu profond, puis progressivement plus profond, puis à nouveau peu profond, suivi de périodes d'apnée. Ces schémas sont souvent associés à une insuffisance cardiaque congestive, à un accident vasculaire cérébral ou à une lésion cérébrale.\nLa respiration de Kussmaul : Ce schéma se caractérise par une respiration profonde et laborieuse, que l'on retrouve souvent chez les patients souffrant d'acidose métabolique, en particulier d'acidocétose diabétique.\nRespiration de Biot : Ici, tu trouveras des périodes irrégulières de rythme et de profondeur variables de la respiration, suivies de périodes d'apnée. Les affections telles que les troubles du système nerveux ou les lésions cérébrales graves présentent souvent ces schémas.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "pv-c3",
+   "name": "Paramètres vitaux — Oxymétrie",
+   "file": "",
+   "kind": "legacy",
+   "sec": 3,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "L'oxymétrie de pouls\nDéfinition\nL'oxymétrie de pouls ou la mesure non invasive du pourcentage d'hémoglobine liée à l'oxygène, fournit des estimations en temps réel de la pression de saturation dans la plage de 80% à 100%, et met en garde au cas de la perfusion capillaire réduite, tout en évitant l'inconfort et les risques associés à la collecte de sang. Elle est une technique standard pour le suivi des patients dans une variété de situations cliniques.\nL'oxymétrie est basée sur la loi de Beer-Lambert, ce qui indique que la concentration d'une solution inconnue dissoute dans un solvant peut être déterminée par l'absorption de la lumière. L'oxymétrie de pouls combine les principes de la pléthysmographie optique et de la spectrophotométrie. La sonde, insérée dans une plaque à usage unique ou dans un patch à usage unique, est constituée de deux photodiodes qui produisent de la lumière rouge à 600 nm et de la lumière infrarouge de 900 nm à 940 nm et un photo-détecteur qui est placé sur une région vasculaire pulsatile tel qu'un doigt ou l'oreille. Ces longueurs d'onde particulières sont utilisées puisque les caractéristiques d'absorption réduite de l'oxyhémoglobine et l'hémoglobine sont différents au niveau de deux longueurs d'onde. La plupart de la lumière est absorbée dans le tissu conjonctif, la peau, les os et le sang veineux.\n\nLa quantité de lumière absorbée par ces substances est constante dans le temps et ne varie pas au cours du cycle cardiaque. Une légère augmentation dans le sang artériel se produit à chaque battement cardiaque, ce qui entraîne une augmentation de l'absorption de lumière. En comparant le taux entre les impulsions et l'absorption de base à ces deux longueurs d'onde, on calcule le rapport entre l'oxyhémoglobine et l'hémoglobine réduite.\nEtant donné que l'oxymètre de pouls utilise seulement deux longueurs d'onde de la lumière, il ne peut distinguer que deux substances. Par conséquent, l'oxymètre de pouls mesure la saturation fonctionnelle, qui est la concentration d'oxyhémoglobine rapportée aux concentrations de l'oxyhémoglobine et de l'hémoglobine réduite. L'inconvénient de la saturation fonctionnelle est que le dénominateur ne comprend pas d'autres types d'hémoglobine qui peuvent être présents, tels que la carboxyhémoglobine et la méthémoglobine. L'avantage d'utiliser seulement deux longueurs d'onde chez l'oxymétrie est que le coût, la taille et le poids du dispositif sont réduits.\n\nPhysiologie\nLa saturation artérielle en oxygène (SaO2) mesure la quantité d'oxygène transportée par l'hémoglobine, 20 ml O2 / 100 ml de sang, tandis que la pression partielle de O2 (PaO2) mesure une plus petite quantité d'oxygène dissoute dans le plasma, 0,3 ml d'O2 / 100 ml de sang. SaO2 est bien corrélée avec la PaO2 mais la relation entre eux n'est pas linéaire et elle est décrite par la courbe de dissociation de l'oxyhémoglobine. Chez les patients hypoxiques, de petits changements dans la SaO2 représentent de grands changements dans la PO2 parce que ces valeurs de la SaO2 sont situées à la partie abrupte de la courbe.\n\nIndications\nLes utilisations recommandées de l'oxymètre de pouls sont divisées en deux catégories :\nIndicateur en temps réel de l'hypoxémie, la surveillance continue peut être utilisée comme un système d'alerte, car la plupart des effets secondaires observés chez les patients sont dus à la désaturation\nPoint final de titrage pour des interventions thérapeutiques pour prévenir l'hypoxie.\nProcédure\nLa localisation du dispositif est déterminée par la situation clinique et les dispositifs disponibles. Un dispositif réutilisable est facile à utiliser au niveau des doigts qui sont facilement accessibles. D'autres régions disponibles sont l'oreille, le septum nasal, l'artère temporale et le pied ou la main d'un enfant.\n\nInterprétation\nLes patients présentant des valeurs normales d'échange physiologique de gaz ont des valeurs de saturation entre 97% et 100%. Lorsque SaO2 tombe en dessous de 95%, l'hypoxémie peut être présente et peut représenter le moment initial pour les patients présentant une pathologie cardiaque ou pulmonaire connue. La saturation en oxygène inférieure à 90% représente une hypoxémie importante. L'oxymétrie de pouls peut être influencée par divers facteurs extrinsèques, mais une diminution significative de la saturation en O2 dans les mesures en série détermine toujours une évaluation du système respiratoire et circulatoire.\nLes facteurs qui peuvent influencer les valeurs lues par l'oxymètre de pouls sont :\nL'anémie sévère (les résultats peuvent être considérés comme satisfaisants si l'Hb est supérieur à 5 mg / dl)\nL'hypoperfusion\nLe vernis à ongles noir sur les ongles\nDes niveaux élevés de bilirubine (des résultats satisfaisants jusqu'à un niveau de la bilirubine de 20 mg / dl)\nL'hyperpigmentation\nLa fistule artério-veineuse",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "pv-c4",
+   "name": "Paramètres vitaux — Température",
+   "file": "",
+   "kind": "legacy",
+   "sec": 4,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "La temperature\nDEFINITION\nLa température corporelle correspond à la balance entre la production et la déperdition de chaleur par le corps. Ce processus est géré par le système nerveux central, par le biais de l'hypothalamus. La température corporelle se situe entre 36°C et 37.5 °C afin de permettre aux cellules un bon fonctionnement métabolique. La température corporelle peut varier selon différents facteurs tels que la température de l'environnement, le rythme circadien, l'ovulation, l'exercice, l'activité physique, le fait de s'alimenter et des âges extrêmes.\nAttention à différencier :\nHyperthermie : Elévation de la température corporelle en lien avec l'environnement (insolation, chaleur ambiante, activité physique, etc.).\nFièvre : Elévation de la température corporelle en réaction à une situation pathologique de l'organisme (infections, maladies auto-immunes, lésions cérébrales, cancers, etc.).\nINDICATIONS\nEvaluation clinique de routine\nPostopératoire\nSituation de soins aigus/critiques\nPatient susceptible d'être infectés (neutropénie, chimiothérapie, radiothérapie, stéroïdes, p. ex.)\nPatients avec une infection systémique ou locale\nTransfusion sanguine\nPatient présentant un déséquilibre du métabolisme basal (hypothyroïdisme, hyperthyroïdisme p.ex.)\n\nMETHODES DE MESURE\nLa mesure de la température est sujette à controverse car la température de référence se situe au centre de l'organisme. Les moyens invasifs tels que les sondes œsophagiennes, Swan-Ganz et urinaires sont réservés aux patients sous surveillance intensive. En dehors d'un contexte aigu, les méthodes non invasives accessibles se situent au niveau :\nAisselle :\nPlacer le thermomètre au centre de l'aisselle avec le bras fermement collé au thorax. Il est important que la même aisselle soit systématiquement utilisée car une variation de température entre gauche et droite est régulièrement observée.\nLa mesure axillaire est plus sujette à des variations étant donné que le site de mesure n'est pas proche de gros vaisseaux et que la température à la surface de la peau varie avec les changements de température de l'environnement.\nOreille :\nInsérer la sonde du thermomètre profondément dans le conduit auditif. Pour ce faire, tirer sur le pavillon de l'oreille vers l'arrière et le haut tout en introduisant la sonde qui doit bien épouser le canal auditif.\nUne différence de température allant jusqu'à 2.8°C peut être mesurée entre le pavillon de l'oreille et la membrane du tympan lors d'une mauvaise insertion. Les valeurs mesurées peuvent également être faussées par la présence d'un bouchon de cérumen.\nLes thermomètres tympaniques mesurent la température corporelle en enregistrant les radiations infra-rouge émises par la membrane tympanique et en convertissant cette mesure en température sur un écran digital\nLa mesure tympanique est moins sujette à des variations car la membrane tympanique se situe proche du centre de régulation de la température dans l'hypothalamus et partage la même artère.\n\nFront/tempes :\nPlacer le thermomètre perpendiculairement à l'emplacement choisi, et selon la distance indiquée par l'appareil.\nLes thermomètres frontaux mesurent la température corporelle en enregistrant les radiations infra-rouge émises par l'artère temporale. Ils ne rentrent pas en contact avec la peau du patient.\nLa mesure de la température frontale est sujette à des variations importantes en cas de sudation excessive, de rides importantes sur le front ou utilisation inadéquate de l'appareil. Dans ces situations, il est préférable de prendre la mesure sur la paupière.\nAine :\nPlacer le thermomètre au creux du pli de l'aine\nRectum :\nBien que la mesure rectale est la plus proche de la température centrale, cette méthode a été proscrite dans l'examen clinique courant pour limiter les risques de traumatismes.\nUne sonde thermomètre dans le rectum peut être utilisée exclusivement aux soins intensifs.\nBouche :\nPlacer le thermomètre au niveau sublingual postérieur.\nLa mesure buccale est sujette à de grandes variations car elle est influencée par de nombreux facteurs (absorption de nourriture, de boissons, de fumée, fréquence respiratoire élevée, etc.).",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "pv-c5",
+   "name": "Mesure de la pression artérielle",
+   "file": "",
+   "kind": "legacy",
+   "sec": 5,
+   "slides": [
+    {
+     "n": null,
+     "title": "",
+     "text": "La pression artérielle\nLes artères acheminent le sang du cœur vers les organes. La pression artérielle (ou tension artérielle) mesure la pression exercée par le sang sur la paroi des artères. Un niveau minimal de pression est nécessaire pour que le sang circule dans tout l'organisme. La pression artérielle est évaluée par deux valeurs.\n\n?\nPourquoi il est important de mesurer la tension artérielle?\nL'hypertension artérielle (HTA) est le principal\nfacteur de risque modifiable de morbidité et de mortalité dans le monde.\n\nLes facteurs de risque\nLes facteurs de risque de l'hypertension incluent des éléments liés au mode de vie comme le surpoids, une alimentation riche en sel et pauvre en fruits et légumes, la sédentarité, le tabagisme et la consommation excessive d'alcool. D'autres facteurs de risque non modifiables sont l'âge avancé, les antécédents familiaux (l'hérédité), et certaines maladies comme le diabète et l'hypercholestérolémie\n\nFacteurs liés au mode de vie\nAlimentation déséquilibrée : Consommation excessive de sel, de graisses saturées et de gras trans ; consommation insuffisante de fruits et légumes.\nManque d'activité physique : Sédentarité due à un mode de vie où l'on passe trop de temps devant les écrans ou au travail.\nSurpoids ou obésité : L'excès de poids est un facteur de risque important.\nTabagisme : La nicotine abîme les artères et augmente le risque d'accident cardiovasculaire.\nConsommation excessive d'alcool : L'abus d'alcool peut faire augmenter la pression artérielle.\nStress chronique : Le stress peut provoquer une élivaison transitoire de la pression artérielle et contribuer à l'hypertension.\nMauvais sommeil : Un sommeil de mauvaise qualité ou perturbé peut altérer le contrôle de la pression artérielle.\n\nFacteurs de risque  non modifiables\nÂge : Le risque d'hypertension augmente avec l'âge, particulièrement après 65 ans.\nHérédité : Avoir des antécédents familiaux d'hypertension augmente le risque.\nSexe : La prévalence est légèrement plus élevée chez les hommes avant 65 ans, mais tend à s'équilibrer après, et le risque augmente pour les femmes après la ménopause.\n\nAutres facteurs\nMédicaments : Certains médicaments, y compris la pilule contraceptive, les stéroïdes ou certains anti-inflammatoires, peuvent augmenter la tension artérielle.\nSyndrome d'apnée du sommeil : Peut induire et aggraver une hypertension\nCertaines maladies : Des maladies comme le diabète, l'insuffisance rénale ou des problèmes thyroïdiens peuvent augmenter le risque.\n\nSymptômes\nLa plupart des personnes souffrant d’hypertension ne ressentent aucun symptôme.\nLes personnes ayant une pression artérielle très élevée (habituellement 180/120 ou plus) peuvent notamment éprouver les symptômes suivants :\nmaux de tête intenses\ndouleurs thoraciques\nvertiges\ndifficulté à respirer\nnausées\nvomissements\nvision floue ou autres altérations de la vision\nanxiété\nétat confusionnel\nbourdonnement dans les oreilles\nsaignements de nez\nanomalie du rythme cardiaque.\n\nUne methodologie de mesure inadequate de la PA peuvent conduire soit a un sur-diagnostic et a un traitement inutile, soit a un sous-diagnostic entrainant un risque accru de maladies cardiovasculaires (MCV) evitables.\n\nLa PA au cabinet est mesurée à l'aide de différentes méthodes (auscultatoire, automatisée, sans surveillance avec le patient seul dans le cabinet), et en dehors du cabinet à l'aide de la mesure ambulatoire de la PA (MAPA) ou de la mesure de la PA à domicile (automesure), ainsi que dans d'autres environnements (pharmacies, espaces publics).\nAvec des recommandations sur l'HTA préconisant actuellement des objectifs tensionnels plus bas, la précision de la mesure de la PA est devenue encore plus importante pour obtenir un contrôle optimal et prévenir les effets indésirables liés à un sur-traitement.\n\nPrécision des appareils de mesure de la PA\nDes appareils fiables sont essentiels pour\nmesurer correctement la PA.\nLes appareils electroniques automatises sont maintenant utilises presque exclusivement.\nUne norme universelle a ete elaboree par l'American Association for the Advancement of Medical Instrumentation, l'ESH et l'Organisation Internationale de Standardisation (AAMI/ESH/ISO) pour une utilisation mondiale.\nSeuls les appareils de mesure de la PA qui ont été validés à l'aide d'un protocole établi devraient être utilisés\n\nBrassards pour tensiomètres\nLes tensiometres electroniques sont munis de leurs propres brassards, qui ne sont pas interchangeables avec ceux d'autres tensiometres, meme de la meme marque.\nLa selection d'une taille de brassard appropriee est cruciale pour une mesure precise de la PA et depend du perimetre humeral de chaque individu. Un brassard plus petit que necessaire surestime la PA et un brassard plus grand la sousestime. Un seul brassard ne peut pas s'adapter a toutes les tailles de bras de tous les adultes.\nAppareils de mesure manuels : utiliser un brassard a vessie gonflable dont la longueur est de 75 a 100 % de la circonference mesuree au milieu du bras de la personne et la largeur de 37 a 50 % de la circonference du bras.\n\nProcédure\nPlacer le centre du brassard du tensiomètre sur l'artère humérale dans la fosse antécubitale\nL'extrême inférieure du brassard doit se trouver à 2 - 3 cm au-dessus de la fosse\nLe brassard doit exercer un serrage comparable sur les bords superieur et inferieur. Un doigt doit pouvoir passer facilement sous le brassard en haut et en bas.\n\nLorsque la PA est evaluee a l'aide de mesures effectuees en cabinet et en dehors du cabinet (AMT ou MAPA), les patients sont classes en quatre categories :\nnormotension (PA au cabinet et PA en dehors du cabinet normale) ;\nhypertension arterielle permanente (PA au cabinet et PA en dehors du cabinet elevees) ;\nHTA-BB (blouse blanche) (PA au cabinet elevee mais PA en dehors du cabinet normale) ;\nHTA-masquée HTA-M (PA en dehors du cabinet elevee mais PA au cabinet normale).\nLes diagnostics d'HTA-BB et d'HTA-M doivent etre confirmes par une deuxieme serie de mesures de la PA effectuees en dehors du cabinet, car leur reproductibilite est limitee\n\nMESURE DE LA PA AU CABINET\nLa PA au cabinet reste la methode la plus utilisee, et souvent la seule, pour le diagnostic et la prise en charge de l'hypertension\nUtilisee seule, la PA au cabinet peut conduire a des erreurs dans le diagnostic d'hypertension chez des personnes non traitees et traitees.\nDans la mesure du possible, les decisions de diagnostic et de traitement doivent etre prises a l'aide de mesures de la PA en dehors du cabinet (AMT ou MAPA). Si cela n'est pas possible, des mesures repetees de la PA au cabinet doivent etre effectuees lors de plusieurs visites.\n\nPROCEDURE DE MESURE DE LA PA AU CABINET (Figure 2)\nConditions\n· Piece calme a temperature confortable\n· Ne pas fumer, ne pas prendre de cafeine, ne pas manger et ne pas faire d'exercice pendant les 30 (trente) minutes precedant la mesure\n· Rester assis et detendu pendant 3 a 5 minutes\n· Le patient et le personnel ne doivent pas parler pendant ou entre les mesures\nPosture\n· Assis, le dos soutenu par le dossier de la chaise\n· Jambes non croisees, pieds a plat sur le sol\n· Le bras au repose sur la table ; le milieu du bras est au niveau du coeur\nMesures\n· Prendre 3 mesures de la PA (2 si elles sont normales) avec un intervalle de 1 minute entre les mesures\n· Utiliser la moyenne des 2 dernieres mesures.\n\nDiagnostic de l’hypertension basé sur la mesure de la PA au cabinet\nAu moins 2 ou 3 consultations au cabinet a intervalles de 1 a 4 semaines (en fonction du niveau de la PA et du risque de MCV) sont generalement necessaires pour l'evaluation de la PA au cabinet.\nUn diagnostic ne doit pas etre pose lors d'une seule visite au cabinet medical, a moins que la PA ne soit tres elevee (PA ≥180/110 mmHg)\n(supérieur à cent quatre-vingts/ cent dix)\n\nDifférence de la PA entre les deux bras\nLors de la visite initiale, mesurez la PA aux deux bras (certains appareils electroniques professionnels peuvent mesurer la PA simultanement).\nUne difference de PAS > 10 mmHg entre les deux bras, doit etre confirmee par des mesures repetees. Dans ce cas, il convient d'utiliser le bras dont la PA est la plus elevee.\nUne difference constante de la PA > 20mmHg entre les deux bras, necessite une recherche de maladie arterielle.\n\nMesure de la PA debout\nEn plus de la PA en position assise, la PA en position debout doit etre mesuree chez les patients presentant une hypertension traitee, en cas de symptomes suggerant une hypotension posturale, en particulier chez les personnes agees et chez les patients souffrant de maladies neurodegeneratives (par ex. maladie de Parkinson, demence) ou de diabete.\nMesurer la PA en position debout apres 1 minute et apres 3 minutes.\nL'hypotension orthostatique se definit par une diminution de la PAS de ≥20mmHg survenant dans les 3 minutes en position debout.\n\nTableau 4. Interprétation de la PA moyenne au cabinet (au moins 2 à 3 visites avec 2 à 3 mesures par visite)\nPA normale-optimale (<130/85 mmHg) : Diagnostic : Normotension très probable. Action : Remesurer après 1 an (6 mois chez les personnes présentant d'autres facteurs de risque)\nPA normale élevée (130-139/85-89 mmHg) : Diagnostic : Envisager une HTA Masquée. Action : Effectuer une AMT et/ou une MAPA. Si non disponibles, confirmer par des mesures à des visites répétées au cabinet médical\nHypertension grade 1 (140-159/90-99 mmHg) : Diagnostic : Envisager une HTA Blouse Blanche. Action : Effectuer une AMT et/ou une MAPA. Si non disponibles, confirmer par des mesures à des visites répétées au cabinet médical\nHypertension grade 2 et 3 (>=160/100mmHg) : Diagnostic : Hypertension permanente hautement probable. Action : Confirmer en quelques jours ou semaines*. Idéalement, utiliser l'AMT ou la MAPA\n* Traiter immédiatement si PA au cabinet très élevée (≥180/110mmHg) et qu'il y a une atteinte d'organe cible ou MCV établie.\n\nInferior a cent trente avec quatre vingt cinq\nEntre cent trente et cent trente neuf PAS, et entre quatre vingt cinq et  quatre vingt neuf\nDes valeurs superior a cent quarante avec quatre-vingt-dix sont consideree hypertension\n\nMESURE AMBULATOIRE DE LA PADES 24 HEURES\nFournit plusieurs mesures de la PA en dehors du cabinet, dans l'environnement habituel de chaque individu.\nPermet de mesurer la PA pendant les activites quotidiennes de la journee et le sommeil nocturne.\nPermet d’identifier l’HTA-BB et l’HTA-M.\nPermet d'evaluer le controle de la PA sur 24 heures sous traitement antihypertenseur.\n\nHypotension arterielle\nL’hypotension est diagnostiquée quand la pression artérielle est inférieure à 90/60 mmHg.\n\nCauses de l’hypotension artérielle\nUne hypotension artérielle est généralement due à l’un ou plusieurs des facteurs suivants :\nDilatation des petites artères (artérioles)\nCertains troubles cardiaques\nVolume de sang insuffisant\n\nCauses de l’hypotension artérielle\nLa dilatation des artérioles peut être provoquée par :\nDes toxines produites par des bactéries pendant certaines infections sévères (choc septique, choc toxique)\nCertains médicaments et drogues\nDes lésions de la moelle épinière, dans lesquelles les nerfs qui entraînent une contraction des artérioles sont endommagés.\nDes réactions allergiques (anaphylaxie)\nCertains troubles hormonaux, tels que l’insuffisance surrénalienne\n\nLes différents troubles cardiaques qui altèrent la capacité de pompage du cœur et réduisent le débit cardiaque incluent :\nUne crise cardiaque (infarctus du myocarde)\nUne maladie des valvules cardiaques\nUn battement cardiaque extrêmement rapide (tachycardie)\nUn battement cardiaque très lent (bradycardie)\nUne anomalie du rythme cardiaque (arythmie)\nUn volume de sang insuffisant dans le corps peut être dû à :\nDéshydratation\nSaignement\nMaladie rénale",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "pv-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle est la définition de la fréquence cardiaque ?",
+   "o": [
+    "Le nombre de contractions du cœur en une minute pour pomper le sang vers les organes",
+    "Le nombre de battements perçus à l'apex en 30 secondes, rapporté à la minute",
+    "La force avec laquelle le sang est éjecté dans l'aorte à chaque systole",
+    "Le nombre de respirations associées à chaque battement cardiaque en une minute"
+   ],
+   "h": "Un nombre… par une unité de temps.",
+   "e": "La fréquence cardiaque est le nombre de fois que le cœur se contracte en une minute pour pomper le sang vers les autres organes.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle est la définition du pouls ?",
+   "o": [
+    "Perception, à travers la peau, des battements des artères périphériques ; permet de mesurer la FC",
+    "Nombre d'impulsions électriques du cœur enregistrées par un moniteur ou un ECG en une minute",
+    "Pression exercée par le sang sur la paroi des artères à chaque contraction ventriculaire",
+    "Bruit entendu au stéthoscope à l'apex lors de la fermeture des valves auriculo-ventriculaires"
+   ],
+   "h": "C'est une perception sensorielle, au toucher.",
+   "e": "Le pouls est la perception sensorielle des battements des artères périphériques au travers de la peau ; il permet de mesurer la fréquence cardiaque.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "À quoi correspond physiologiquement l'onde du pouls ?",
+   "o": [
+    "À l'onde provoquée par le sang éjecté dans l'aorte à chaque systole ventriculaire",
+    "À la contraction des oreillettes, juste avant le remplissage des ventricules",
+    "À la fermeture des valves auriculo-ventriculaires au début de la systole",
+    "Au retour veineux vers l'oreillette droite à chaque diastole ventriculaire"
+   ],
+   "h": "Pense à l'éjection ventriculaire.",
+   "e": "Le pouls est l'onde provoquée par le sang éjecté de l'aorte à chaque systole ventriculaire : une expansion rythmique de l'artère, synchrone de la systole.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Pour bien sentir le pouls, l'artère doit être comprimée contre…",
+   "o": [
+    "Un plan osseux",
+    "Un muscle contracté",
+    "Un tendon",
+    "Le tissu adipeux sous-cutané"
+   ],
+   "h": "Un plan dur et fixe.",
+   "e": "Le pouls est l'expansion rythmique de l'artère qui se comprime sur un plan osseux, synchrone de la systole ventriculaire.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "La fréquence cardiaque peut être déterminée de deux façons. Lesquelles ?",
+   "o": [
+    "Mécanique (prise du pouls) et électrique (moniteur ou ECG)",
+    "Visuelle et auditive",
+    "Par la pression artérielle et par l'oxymétrie",
+    "Par la fréquence respiratoire et par la température"
+   ],
+   "h": "Une mesure « au toucher », une mesure « par le courant ».",
+   "e": "Mécanique : en mesurant le pouls on compte les systoles ventriculaires. Électrique : on compte les impulsions du cœur avec un moniteur ou un ECG.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Selon le cours, de quoi dépend principalement la fréquence cardiaque d'un patient ?",
+   "o": [
+    "De son âge et de son état de santé",
+    "Uniquement de son poids",
+    "Uniquement du site de palpation choisi",
+    "De l'heure de la prise uniquement"
+   ],
+   "h": "Deux facteurs cités mot pour mot dans la définition du pouls.",
+   "e": "« La fréquence cardiaque varie selon l'âge et l'état de santé du patient. »",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q007",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Ton patient vient de monter trois étages à pied. Combien de temps le laisses-tu au repos avant de prendre son pouls ?",
+   "o": [
+    "Au moins 15 minutes",
+    "Au moins 5 minutes",
+    "1 minute suffit",
+    "Aucun repos n'est nécessaire"
+   ],
+   "h": "Après un effort, c'est plus long que le repos standard.",
+   "e": "Laisser reposer le patient au moins 5 minutes avant la mesure, et 15 minutes s'il a eu une activité physique.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q008",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Dans quel cas le repos avant la prise du pouls passe-t-il à 15 minutes ?",
+   "o": [
+    "Si le patient a eu une activité physique",
+    "Si le pouls est irrégulier à la palpation",
+    "Si c'est la toute première prise du pouls",
+    "Si on utilise un Doppler pour la mesure"
+   ],
+   "h": "Ce que le patient vient de faire.",
+   "e": "Laisser reposer le patient au moins 5 minutes avant la mesure, 15 minutes s'il a eu une activité physique.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q009",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Lequel de ces éléments le cours fait-il prendre en compte avant de mesurer le pouls ?",
+   "o": [
+    "Une activité physique récente",
+    "La couleur du vernis à ongles",
+    "La taille du brassard",
+    "Un bouchon de cérumen"
+   ],
+   "h": "Le vernis, c'est pour un autre paramètre.",
+   "e": "Préparation du soin : 5 minutes de repos, 15 minutes si le patient a eu une activité physique. Le vernis concerne l'oxymètre, le brassard la PA, le cérumen la température.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q010",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelle est la fréquence cardiaque normale de l'adulte au repos ?",
+   "o": [
+    "60–100 bpm",
+    "40–60 bpm",
+    "100–140 bpm",
+    "12–20 bpm"
+   ],
+   "h": "Entre la bradycardie et la tachycardie.",
+   "e": "Normale : 60–100 bpm. Bradycardie ≤ 60 bpm, tachycardie ≥ 100 bpm.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q011",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Un pouls à 52 bpm, c'est…",
+   "o": [
+    "Une bradycardie (≤ 60 bpm)",
+    "Une fréquence normale (60–100 bpm)",
+    "Une tachycardie (≥ 100 bpm)",
+    "Un pouls filant (amplitude +1)"
+   ],
+   "h": "Sous le seuil des 60.",
+   "e": "Bradycardie : ≤ 60 bpm.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q012",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Un pouls à 118 bpm, c'est…",
+   "o": [
+    "Une tachycardie (≥ 100 bpm)",
+    "Une fréquence normale (60–100 bpm)",
+    "Une bradycardie (≤ 60 bpm)",
+    "Un pouls bondissant (amplitude +3)"
+   ],
+   "h": "Au-dessus de 100.",
+   "e": "Tachycardie : ≥ 100 bpm. « Bondissant » concerne l'amplitude, pas la fréquence.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q013",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Sur l'échelle d'amplitude du pouls, que signifie « +2 » ?",
+   "o": [
+    "Pouls perceptible, normal",
+    "Pouls très faible, filant",
+    "Pouls bondissant, très fort",
+    "Pouls absent"
+   ],
+   "h": "L'échelle va de 0 à +3 ; +2 est la valeur normale.",
+   "e": "0 = absent · +1 = très faible, filant · +2 = perceptible, normal · +3 = bondissant, très fort.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q014",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Un pouls coté « +1 » en amplitude est…",
+   "o": [
+    "Très faible, filant",
+    "Perceptible, normal",
+    "Bondissant, très fort",
+    "Imperceptible, absent"
+   ],
+   "h": "Juste au-dessus de l'absence.",
+   "e": "+1 = pouls très faible, filant.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q015",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Un rythme « irrégulièrement irrégulier » correspond à…",
+   "o": [
+    "Des intervalles irréguliers et imprévisibles entre les battements",
+    "Des intervalles égaux",
+    "Des intervalles irréguliers mais qui se répètent de façon prévisible",
+    "Une absence de pouls"
+   ],
+   "h": "« Irrégulièrement » = sans motif.",
+   "e": "Régulier = intervalles égaux. Irrégulièrement irrégulier = imprévisible. Régulièrement irrégulier = irrégulier mais prévisible.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q016",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Avec quels doigts palpe-t-on le pouls radial ?",
+   "o": [
+    "La pulpe de l'index et du majeur (± annulaire)",
+    "La pulpe du pouce, appuyée fermement sur l'artère",
+    "Le dos de l'index et du majeur, légère pression",
+    "La paume entière posée à plat sur le poignet"
+   ],
+   "h": "La pulpe de deux doigts, éventuellement trois.",
+   "e": "Palper avec la pulpe de l'index et du majeur, éventuellement de l'annulaire, en appliquant une légère pression.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q017",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Le battement est régulier. Comment calcules-tu la fréquence ?",
+   "o": [
+    "Compter 30 secondes et multiplier par 2",
+    "Compter 15 secondes et multiplier par 4",
+    "Compter 10 secondes et multiplier par 6",
+    "Compter 2 minutes et diviser par 2"
+   ],
+   "h": "Une demi-minute suffit.",
+   "e": "Battement régulier : 30 s × 2 = bpm.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q018",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Le battement est irrégulier. Quelle est la bonne conduite ?",
+   "o": [
+    "Compter 1 minute, puis mesurer le pouls apexien et comparer",
+    "Compter 30 s et multiplier par 2, puis noter le rythme",
+    "Changer de bras jusqu'à trouver un rythme régulier",
+    "Passer directement à la mesure de la PA au brassard"
+   ],
+   "h": "Un deuxième site, au stéthoscope.",
+   "e": "Battement irrégulier : 1 minute entière, puis pouls apexien au stéthoscope et comparaison des deux mesures.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q019",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Lors de la toute première prise du pouls d'un patient, que fais-tu ?",
+   "o": [
+    "Je compte 60 s et je répète sur le bras opposé",
+    "Je compte 30 s sur un seul bras, puis × 2",
+    "Je prends seulement le pouls carotidien, 60 s",
+    "Je compte 15 s et je multiplie par 4"
+   ],
+   "h": "Première fois = mesure complète et comparaison droite/gauche.",
+   "e": "Première prise : 60 secondes, et répéter la mesure sur le bras opposé (symétrie).",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q020",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Où places-tu le stéthoscope pour le pouls apexien de l'adulte ?",
+   "o": [
+    "Milieu de la ligne claviculaire du thorax, 5e espace intercostal",
+    "Milieu de la ligne claviculaire du thorax, 2e espace intercostal",
+    "Juste sous le sternum, au niveau de l'appendice xiphoïde",
+    "Ligne axillaire moyenne gauche, 8e espace intercostal"
+   ],
+   "h": "5e espace.",
+   "e": "Apex : milieu de la ligne claviculaire, 5e espace intercostal. On compte 60 secondes avec le diaphragme du stéthoscope.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q021",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Le pouls est très difficile à palper. Quel appareil peut t'aider ?",
+   "o": [
+    "Un Doppler (ultrasonographie)",
+    "Un thermomètre tympanique",
+    "Un oxymètre d'oreille",
+    "Un brassard plus large"
+   ],
+   "h": "Il amplifie le flux sanguin par ultrasons.",
+   "e": "Si le pouls est difficile à palper, on utilise un appareil d'ultrasonographie comme le Doppler.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q022",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Le pouls est absent sur un membre, sans lien connu avec la pathologie du patient. Que fais-tu ?",
+   "o": [
+    "J'informe immédiatement le médecin",
+    "Je note « 0 » et je continue le soin",
+    "Je réessaie dans une heure, au repos",
+    "Je masse le membre puis je recompte"
+   ],
+   "h": "Situation potentiellement grave.",
+   "e": "En absence de pouls sur un membre non expliquée par la pathologie, informer immédiatement le médecin.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q023",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Lequel de ces sites n'est PAS un site de prise du pouls ?",
+   "o": [
+    "Le pouls tympanique",
+    "Le pouls poplité",
+    "Le pouls pédieux",
+    "Le pouls tibial postérieur"
+   ],
+   "h": "Le tympan, c'est pour la température.",
+   "e": "Sites : radial, carotidien, brachial (les plus courants), apexien, fémoral, poplité, tibial postérieur, pédieux.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q024",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quelle est la définition de la fréquence respiratoire ?",
+   "o": [
+    "Le nombre de respirations (inspiration + expiration) par minute",
+    "Le nombre d'inspirations seules, sans les expirations, par minute",
+    "Le volume d'air inspiré puis expiré par le patient en une minute",
+    "Le nombre de respirations (inspiration + expiration) en 10 secondes"
+   ],
+   "h": "Un cycle complet compte pour un.",
+   "e": "La fréquence (ou rythme) respiratoire est le nombre de respirations, inspiration + expiration, qu'une personne prend par minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q025",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Une « respiration » compte pour un cycle de…",
+   "o": [
+    "Une inspiration + une expiration",
+    "Une inspiration seule, sans l'expiration",
+    "Une expiration seule, sans l'inspiration",
+    "Deux inspirations consécutives"
+   ],
+   "h": "Montée + descente du thorax.",
+   "e": "Une respiration = une inspiration + une expiration.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q026",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel autre nom donne le cours à la fréquence respiratoire ?",
+   "o": [
+    "Le rythme respiratoire",
+    "Le débit respiratoire",
+    "La ventilation alvéolaire",
+    "La saturation fonctionnelle"
+   ],
+   "h": "Un synonyme proche de « rythme ».",
+   "e": "La fréquence respiratoire est aussi appelée rythme respiratoire.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q027",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Comment appelle-t-on une fréquence respiratoire anormalement basse ?",
+   "o": [
+    "Une bradypnée",
+    "Une hypoxémie",
+    "Une bradycardie",
+    "Une respiration de Kussmaul"
+   ],
+   "h": "Le cours lui consacre un encadré : troubles métaboliques, surdosage, maladies neurologiques.",
+   "e": "La bradypnée, ou faible fréquence respiratoire.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q028",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Pourquoi le nouveau-né respire-t-il plus vite que l'adulte ?",
+   "o": [
+    "Immaturité des poumons et demande métabolique plus importante",
+    "Davantage d'hémoglobine et demande métabolique plus faible",
+    "Activité physique permanente et poumons proportionnellement plus grands",
+    "Température corporelle plus basse et poumons déjà matures"
+   ],
+   "h": "Deux raisons : l'organe, et les besoins.",
+   "e": "L'âge : nouveau-nés et nourrissons ont une FR plus élevée en raison de l'immaturité de leurs poumons et d'une demande métabolique plus importante.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q029",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel effet ont les opioïdes sur la fréquence respiratoire ?",
+   "o": [
+    "Ils la diminuent (dépression respiratoire)",
+    "Ils l'augmentent",
+    "Aucun effet",
+    "Ils la rendent irrégulière uniquement chez l'enfant"
+   ],
+   "h": "Ce sont des dépresseurs du système nerveux central.",
+   "e": "Les stimulants augmentent la FR ; les dépresseurs comme les opioïdes la diminuent. Une surdose d'opioïdes peut provoquer une bradypnée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q030",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Lequel de ces éléments AUGMENTE la fréquence respiratoire ?",
+   "o": [
+    "La fièvre",
+    "L'hypothyroïdie",
+    "Une surdose d'opioïdes",
+    "Un médicament dépresseur"
+   ],
+   "h": "Les autres la diminuent.",
+   "e": "Maladies pulmonaires, problèmes cardiaques, fièvre et douleur font grimper la FR. L'hypothyroïdie peut conduire à la bradypnée ; les dépresseurs comme les opioïdes diminuent la FR.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q031",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Un randonneur arrive en haute altitude. Que fait sa fréquence respiratoire ?",
+   "o": [
+    "Elle augmente, car l'oxygène diminue",
+    "Elle diminue, car l'air est plus froid",
+    "Elle ne change pas",
+    "Elle devient irrégulière"
+   ],
+   "h": "Facteur environnemental : moins d'oxygène.",
+   "e": "Facteurs environnementaux : une altitude élevée, avec une diminution de l'oxygène, peut augmenter la FR. Les polluants peuvent aussi l'affecter.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q032",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel facteur peut provoquer une bradypnée ?",
+   "o": [
+    "L'hypothyroïdie",
+    "La douleur",
+    "La fièvre",
+    "Une activité physique intense"
+   ],
+   "h": "Une glande « sous-active » ralentit le métabolisme.",
+   "e": "L'hypothyroïdie entraîne un ralentissement du métabolisme et peut conduire à la bradypnée. La bradypnée peut être le signe de troubles métaboliques, d'un surdosage de médicaments ou de certaines maladies neurologiques.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q033",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les grands facteurs qui influencent la FR selon le cours ?",
+   "o": [
+    "Âge, activité physique, état de santé, médicaments, environnement",
+    "Taille du brassard, posture, caféine, tabac, repas récent",
+    "Vernis à ongles, bilirubine, anémie, mouvements du doigt",
+    "Cérumen, transpiration, rides du front, rythme circadien"
+   ],
+   "h": "Les autres listes appartiennent à d'autres paramètres.",
+   "e": "FR : âge, activité physique, état de santé/maladies, médicaments (stimulants ↑, opioïdes ↓), environnement (altitude, polluants).",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q034",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle est la fréquence respiratoire normale chez l'adulte ?",
+   "o": [
+    "12–20 respirations/min",
+    "20–30 respirations/min",
+    "8–12 respirations/min",
+    "30–60 respirations/min"
+   ],
+   "h": "Le plus bas du tableau.",
+   "e": "Adulte : 12–20 respirations par minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q035",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle est la fréquence respiratoire normale d'un nouveau-né ?",
+   "o": [
+    "30–60 respirations/min",
+    "25–40 respirations/min",
+    "15–20 respirations/min",
+    "12–20 respirations/min"
+   ],
+   "h": "La plus élevée de toutes.",
+   "e": "Nouveau-nés : 30–60/min · Nourrissons (6 mois) : 25–40 · Enfants (10 ans) : 15–20 · Adultes : 12–20.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q036",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle est la fréquence respiratoire normale d'un nourrisson de 6 mois ?",
+   "o": [
+    "25–40 respirations/min",
+    "30–60 respirations/min",
+    "15–20 respirations/min",
+    "12–20 respirations/min"
+   ],
+   "h": "Entre le nouveau-né et l'enfant.",
+   "e": "Nourrisson (6 mois) : 25–40 respirations par minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q037",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle est la fréquence respiratoire normale d'un enfant de 10 ans ?",
+   "o": [
+    "15–20 respirations/min",
+    "25–40 respirations/min",
+    "30–60 respirations/min",
+    "8–12 respirations/min"
+   ],
+   "h": "Proche de l'adulte, un peu au-dessus du minimum.",
+   "e": "Enfants plus âgés (10 ans) : 15–20 respirations par minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q038",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Un adulte au repos respire 26 fois par minute. C'est…",
+   "o": [
+    "Au-dessus de la normale (12–20)",
+    "Normal",
+    "En dessous de la normale",
+    "Normal pour un adulte sportif seulement"
+   ],
+   "h": "Compare à 12–20.",
+   "e": "26/min dépasse la norme adulte de 12–20 : c'est une FR élevée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q039",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la méthode conventionnelle de mesure de la FR ?",
+   "o": [
+    "Observer et compter les mouvements de la poitrine pendant une minute",
+    "Compter les mouvements de la poitrine 10 secondes et multiplier par 6",
+    "Lire directement la valeur affichée sur l'écran de l'oxymètre",
+    "Ausculter le cœur au stéthoscope pendant 30 secondes, puis × 2"
+   ],
+   "h": "Observation + une minute entière.",
+   "e": "La méthode la plus courante consiste à observer et compter les mouvements de la poitrine du patient pendant une minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q040",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "La poitrine d'un patient se soulève et s'abaisse 18 fois en une minute. Sa FR est de…",
+   "o": [
+    "18 respirations/min",
+    "36 respirations/min",
+    "9 respirations/min",
+    "18 × 2 = 36 si on compte l'expiration"
+   ],
+   "h": "Un soulèvement + un abaissement = une respiration.",
+   "e": "Exemple du cours : 18 soulèvements/abaissements en une minute = 18 respirations par minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q041",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Pendant combien de temps comptes-tu la FR selon le cours ?",
+   "o": [
+    "Une minute",
+    "15 secondes",
+    "30 secondes, puis × 2",
+    "5 minutes"
+   ],
+   "h": "Comme l'exemple du cours.",
+   "e": "La méthode conventionnelle compte les mouvements de la poitrine pendant une minute.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q042",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Que regardes-tu pour compter la fréquence respiratoire ?",
+   "o": [
+    "Les mouvements de la poitrine (soulèvement et abaissement)",
+    "Les battements de l'artère radiale sous la pulpe des doigts",
+    "La couleur des ongles et des lèvres pendant une minute",
+    "La courbe et la valeur affichées sur l'écran de l'oxymètre"
+   ],
+   "h": "C'est une mesure par observation.",
+   "e": "On observe les mouvements de la poitrine : chaque soulèvement + abaissement compte pour une respiration.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q043",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelle est la définition de l'oxymétrie de pouls ?",
+   "o": [
+    "Mesure non invasive du pourcentage d'hémoglobine liée à l'oxygène",
+    "Mesure invasive de la PaO₂ par ponction de l'artère radiale",
+    "Mesure de la fréquence respiratoire par un capteur au doigt",
+    "Mesure non invasive de l'oxygène dissous dans le plasma"
+   ],
+   "h": "Non invasive, en pourcentage.",
+   "e": "L'oxymétrie de pouls est la mesure non invasive du pourcentage d'hémoglobine liée à l'oxygène, avec des estimations en temps réel entre 80 et 100 %.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q044",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Sur quelle loi physique repose l'oxymétrie de pouls ?",
+   "o": [
+    "La loi de Beer-Lambert",
+    "La loi de Poiseuille",
+    "La loi de Laplace",
+    "La loi de Starling"
+   ],
+   "h": "Concentration et absorption de la lumière.",
+   "e": "Beer-Lambert : la concentration d'une solution peut être déterminée par l'absorption de la lumière. On y combine pléthysmographie optique et spectrophotométrie.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q045",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelles longueurs d'onde utilise la sonde de l'oxymètre ?",
+   "o": [
+    "Rouge (~600 nm) et infrarouge (900–940 nm)",
+    "Ultraviolet (~300 nm) et bleu (~450 nm)",
+    "Vert (~530 nm) et jaune (~580 nm)",
+    "Un seul infrarouge (900–940 nm)"
+   ],
+   "h": "Deux photodiodes : rouge et infrarouge.",
+   "e": "Deux photodiodes : rouge à 600 nm et infrarouge de 900 à 940 nm, plus un photodétecteur placé sur une région vasculaire pulsatile.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q046",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Que mesure exactement l'oxymètre de pouls ?",
+   "o": [
+    "La saturation fonctionnelle : HbO₂ / (HbO₂ + Hb réduite)",
+    "La saturation totale, carboxyhémoglobine comprise",
+    "La PaO₂, c'est-à-dire l'O₂ dissous, en mmHg",
+    "L'oxygène dissous dans le plasma, en pourcentage"
+   ],
+   "h": "Avec deux longueurs d'onde, il ne distingue que deux substances.",
+   "e": "Il mesure la saturation fonctionnelle. Inconvénient : le dénominateur n'inclut pas la carboxyhémoglobine ni la méthémoglobine.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q047",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelle est la différence entre SaO₂ et PaO₂ ?",
+   "o": [
+    "SaO₂ = O₂ transporté par l'Hb ; PaO₂ = O₂ dissous dans le plasma",
+    "SaO₂ = O₂ dissous dans le plasma ; PaO₂ = O₂ transporté par l'Hb",
+    "Ce sont deux noms de la même mesure, exprimée en pourcentage",
+    "SaO₂ se mesure en mmHg ; PaO₂ se mesure en pourcentage"
+   ],
+   "h": "S = saturation de l'hémoglobine, P = pression partielle.",
+   "e": "SaO₂ : O₂ transporté par l'Hb (20 ml/100 ml). PaO₂ : O₂ dissous dans le plasma (0,3 ml/100 ml). Leur relation suit la courbe de dissociation, non linéaire.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q048",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Laquelle de ces situations peut fausser la lecture de l'oxymètre ?",
+   "o": [
+    "Un vernis à ongles noir",
+    "Une fréquence respiratoire de 16/min",
+    "Un patient assis",
+    "Une température de 37 °C"
+   ],
+   "h": "La lumière doit traverser l'ongle.",
+   "e": "Facteurs qui faussent l'oxymètre : anémie sévère, hypoperfusion, vernis noir, bilirubine élevée, hyperpigmentation, fistule artério-veineuse.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q049",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Jusqu'à quel taux d'hémoglobine les résultats restent-ils satisfaisants en cas d'anémie ?",
+   "o": [
+    "Si l'Hb est supérieure à 5 mg/dl",
+    "Si l'Hb est supérieure à 12 mg/dl",
+    "Si l'Hb est inférieure à 5 mg/dl",
+    "L'anémie ne pose jamais de problème"
+   ],
+   "h": "Un chiffre bas, à un seul chiffre.",
+   "e": "Anémie sévère : résultats satisfaisants si l'Hb est supérieure à 5 mg/dl (valeur donnée par le cours).",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q050",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Jusqu'à quel niveau de bilirubine l'oxymètre reste-t-il fiable ?",
+   "o": [
+    "Jusqu'à 20 mg/dl",
+    "Jusqu'à 5 mg/dl",
+    "Jusqu'à 2 mg/dl",
+    "Il n'est jamais fiable en cas d'ictère"
+   ],
+   "h": "Un chiffre rond, plus élevé que celui de l'anémie.",
+   "e": "Bilirubine élevée : résultats satisfaisants jusqu'à 20 mg/dl.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q051",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Pourquoi l'oxymètre de pouls ne tient-il pas compte de la carboxyhémoglobine ?",
+   "o": [
+    "Il n'utilise que deux longueurs d'onde : il ne distingue que deux substances",
+    "La carboxyhémoglobine bloque totalement la lumière infrarouge de la sonde",
+    "La carboxyhémoglobine n'existe pas dans le sang artériel pulsatile",
+    "Le capteur est trop petit pour capter plus d'une forme d'hémoglobine"
+   ],
+   "h": "Deux longueurs d'onde = deux substances seulement.",
+   "e": "L'oxymètre ne distingue que deux substances : le dénominateur ne comprend pas la carboxyhémoglobine ni la méthémoglobine.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q052",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Lequel de ces éléments n'est PAS un facteur qui fausse l'oxymètre selon le cours ?",
+   "o": [
+    "La taille du brassard",
+    "L'hypoperfusion",
+    "L'hyperpigmentation",
+    "La fistule artério-veineuse"
+   ],
+   "h": "Un intrus qui concerne la PA.",
+   "e": "Liste du cours : anémie sévère, hypoperfusion, vernis noir, bilirubine élevée, hyperpigmentation, fistule artério-veineuse.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q053",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quelle est la saturation normale d'un patient aux échanges gazeux normaux ?",
+   "o": [
+    "97–100 %",
+    "90–94 %",
+    "85–90 %",
+    "80–100 %"
+   ],
+   "h": "Très proche de 100.",
+   "e": "Les valeurs normales de saturation sont entre 97 % et 100 %.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q054",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "En dessous de quelle valeur de SaO₂ une hypoxémie peut-elle être présente ?",
+   "o": [
+    "95 %",
+    "99 %",
+    "85 %",
+    "75 %"
+   ],
+   "h": "Un peu en dessous de la normale.",
+   "e": "Lorsque la SaO₂ tombe en dessous de 95 %, une hypoxémie peut être présente.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q055",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Une SaO₂ inférieure à 90 % correspond à…",
+   "o": [
+    "Une hypoxémie importante",
+    "Une valeur normale chez la personne âgée",
+    "Une hypoxémie légère sans conséquence",
+    "Une erreur systématique de l'appareil"
+   ],
+   "h": "Le seuil le plus grave du cours.",
+   "e": "SaO₂ < 90 % = hypoxémie importante.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q056",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Sur quelle plage l'oxymètre de pouls fournit-il ses estimations en temps réel ?",
+   "o": [
+    "De 80 % à 100 %",
+    "De 0 % à 100 %",
+    "De 90 % à 100 % seulement",
+    "De 50 % à 80 %"
+   ],
+   "h": "Donnée dans la définition.",
+   "e": "L'oxymètre fournit des estimations en temps réel de la saturation dans la plage de 80 % à 100 %.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q057",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Un patient a une saturation de 93 %. Comment l'interprètes-tu ?",
+   "o": [
+    "Sous 95 % : une hypoxémie peut être présente",
+    "Saturation normale, aucune hypoxémie possible",
+    "Hypoxémie importante, car sous 90 %",
+    "Impossible à interpréter sans PaO₂ associée"
+   ],
+   "h": "Entre 90 et 95.",
+   "e": "< 95 % : hypoxémie possible. < 90 % : hypoxémie importante. Normale : 97–100 %.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q058",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Où un dispositif d'oxymétrie réutilisable est-il facile à utiliser ?",
+   "o": [
+    "Le doigt",
+    "Le lobe de l'oreille",
+    "La tempe",
+    "Le pied"
+   ],
+   "h": "Facile d'accès.",
+   "e": "Un dispositif réutilisable est facile à utiliser au niveau des doigts, qui sont facilement accessibles.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q059",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Lequel de ces sites est cité par le cours pour placer un capteur d'oxymétrie ?",
+   "o": [
+    "Le septum nasal",
+    "Le creux axillaire",
+    "Le pli de l'aine",
+    "La fosse antécubitale"
+   ],
+   "h": "Les autres sont des sites de température ou de PA.",
+   "e": "Sites possibles : doigt, oreille, septum nasal, artère temporale, et pied ou main chez l'enfant.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q060",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Chez un petit enfant, où peut-on placer le capteur ?",
+   "o": [
+    "Sur le pied ou la main",
+    "Uniquement sur le lobe de l'oreille",
+    "Sous la langue",
+    "Au creux de l'aisselle"
+   ],
+   "h": "Des extrémités adaptées à sa taille.",
+   "e": "Chez l'enfant, le capteur peut se placer sur le pied ou la main.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q061",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Comment choisis-tu le site de l'oxymètre ?",
+   "o": [
+    "Selon la situation clinique et les dispositifs disponibles",
+    "Toujours le lobe de l'oreille droite, quel que soit le cas",
+    "Toujours le gros orteil, pour éviter le vernis à ongles",
+    "Le site le plus froid, pour limiter les mouvements"
+   ],
+   "h": "Ça dépend du patient et du matériel.",
+   "e": "La localisation du dispositif est déterminée par la situation clinique et les dispositifs disponibles.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q062",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Le capteur de l'oxymètre doit être placé sur…",
+   "o": [
+    "Une région vasculaire pulsatile (doigt, oreille)",
+    "Une zone osseuse pauvre en vaisseaux (tibia)",
+    "Une veine superficielle bien visible (dos de la main)",
+    "N'importe quelle zone de peau nue et sèche"
+   ],
+   "h": "L'appareil s'appelle oxymètre « de pouls ».",
+   "e": "La sonde est placée sur une région vasculaire pulsatile ; l'appareil compare la lumière absorbée à chaque battement.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q063",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle est la définition de la température corporelle ?",
+   "o": [
+    "La balance entre la production et la déperdition de chaleur par le corps",
+    "La chaleur produite par les muscles uniquement, mesurée au repos",
+    "La température de la peau mesurée au niveau du front",
+    "La température ambiante telle qu'elle est perçue par le patient"
+   ],
+   "h": "Production et perte.",
+   "e": "La température corporelle correspond à la balance entre la production et la déperdition de chaleur par le corps.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q064",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle structure régule la température corporelle ?",
+   "o": [
+    "L'hypothalamus",
+    "Le cervelet",
+    "La thyroïde seule",
+    "Le bulbe rachidien"
+   ],
+   "h": "Système nerveux central.",
+   "e": "La thermorégulation est gérée par le système nerveux central, par le biais de l'hypothalamus.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q065",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle est la différence entre hyperthermie et fièvre ?",
+   "o": [
+    "Hyperthermie : liée à l'environnement ; fièvre : réaction à une situation pathologique",
+    "Ce sont deux mots pour la même élévation de température, quelle qu'en soit la cause",
+    "Fièvre : liée au soleil et à la chaleur ; hyperthermie : réaction aux infections",
+    "Hyperthermie : réservée à l'enfant ; fièvre : réservée à l'adulte, quelle que soit la cause"
+   ],
+   "h": "Cause extérieure ou maladie ?",
+   "e": "Hyperthermie : élévation liée à l'environnement (insolation, chaleur, activité physique). Fièvre : réaction à une pathologie (infection, maladie auto-immune, lésion cérébrale, cancer).",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q066",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Un patient a 39 °C à cause d'une pneumonie. C'est…",
+   "o": [
+    "Une fièvre",
+    "Une hyperthermie",
+    "Une hypothermie",
+    "Une température normale"
+   ],
+   "h": "Cause pathologique.",
+   "e": "Élévation en réaction à une situation pathologique (infection) = fièvre.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q067",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Un ouvrier a 38,5 °C après des heures en plein soleil. C'est…",
+   "o": [
+    "Une hyperthermie",
+    "Une fièvre",
+    "Une hypothermie",
+    "Une température normale"
+   ],
+   "h": "Cause environnementale.",
+   "e": "Élévation liée à l'environnement (insolation, chaleur ambiante, activité physique) = hyperthermie.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q068",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Lesquels de ces facteurs font varier la température corporelle selon le cours ?",
+   "o": [
+    "Environnement, rythme circadien, ovulation, exercice, alimentation, âges extrêmes",
+    "Taille du brassard, posture, bras non soutenu, vessie pleine, conversation",
+    "Vernis à ongles, bilirubine, anémie, mouvements, mauvaise perfusion du doigt",
+    "Couleur de peau, pilosité, taille du patient, groupe sanguin, latéralité"
+   ],
+   "h": "La liste de la définition.",
+   "e": "La température varie selon la température de l'environnement, le rythme circadien, l'ovulation, l'exercice/activité physique, le fait de s'alimenter et les âges extrêmes.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q069",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel facteur hormonal féminin fait varier la température ?",
+   "o": [
+    "L'ovulation",
+    "La lactation uniquement",
+    "La ménopause uniquement",
+    "Aucun"
+   ],
+   "h": "Cité dans la définition du cours.",
+   "e": "L'ovulation fait partie des facteurs qui font varier la température corporelle.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q070",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Pourquoi la mesure buccale varie-t-elle beaucoup ?",
+   "o": [
+    "Elle est influencée par nourriture, boissons, fumée et FR élevée",
+    "La langue est toujours plus froide que le reste de la bouche",
+    "La bouche est trop éloignée du centre de régulation thermique",
+    "Elle ne varie pas : c'est la mesure la plus stable du cours"
+   ],
+   "h": "Tout ce qui passe par la bouche.",
+   "e": "Mesure buccale : grandes variations dues à l'absorption de nourriture, de boissons, de fumée, ou à une fréquence respiratoire élevée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q071",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel facteur fausse la mesure frontale ?",
+   "o": [
+    "Une sudation excessive ou des rides importantes",
+    "Un bouchon de cérumen ou une mauvaise insertion",
+    "Du vernis à ongles ou des faux ongles",
+    "Une pression artérielle élevée au moment de la mesure"
+   ],
+   "h": "Ça touche la surface du front.",
+   "e": "Mesure frontale : variations en cas de sudation excessive, de rides importantes ou d'utilisation inadéquate. On préfère alors la paupière.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q072",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel facteur fausse la mesure tympanique ?",
+   "o": [
+    "Un bouchon de cérumen ou une mauvaise insertion",
+    "Le rythme circadien, seul facteur à prendre en compte",
+    "La sueur ou des rides importantes sur le front",
+    "Une saturation basse ou du vernis à ongles"
+   ],
+   "h": "Ce qui bloque le conduit auditif.",
+   "e": "Oreille : une mauvaise insertion peut donner jusqu'à 2,8 °C d'écart entre le pavillon et le tympan ; le cérumen fausse aussi la valeur.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q073",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Pourquoi la mesure axillaire est-elle sujette à des variations ?",
+   "o": [
+    "Le site n'est pas proche de gros vaisseaux et la peau varie avec l'environnement",
+    "On y transpire toujours, ce qui refroidit la sonde à chaque mesure",
+    "Le thermomètre y chauffe trop vite au contact des poils et du vêtement",
+    "Elle n'est jamais sujette à variations : c'est le site de référence"
+   ],
+   "h": "Loin des gros vaisseaux.",
+   "e": "Aisselle : pas proche de gros vaisseaux, et la température de la peau varie avec l'environnement.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q074",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quelle est la température corporelle normale selon le cours ?",
+   "o": [
+    "Entre 36 °C et 37,5 °C",
+    "Entre 35 °C et 36 °C",
+    "Entre 37,5 °C et 38,5 °C",
+    "Exactement 37 °C"
+   ],
+   "h": "Une fourchette, pas un chiffre unique.",
+   "e": "La température corporelle se situe entre 36 °C et 37,5 °C pour permettre un bon fonctionnement métabolique des cellules.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q075",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Un patient a 37,2 °C à l'aisselle. C'est…",
+   "o": [
+    "Normal (36–37,5 °C)",
+    "Une fièvre",
+    "Une hyperthermie",
+    "Une hypothermie"
+   ],
+   "h": "Compare à 36–37,5.",
+   "e": "37,2 °C est dans la fourchette normale de 36 à 37,5 °C.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q076",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Pourquoi la température doit-elle rester entre 36 et 37,5 °C ?",
+   "o": [
+    "Pour permettre aux cellules un bon fonctionnement métabolique",
+    "Pour que le thermomètre reste précis quel que soit le site",
+    "Pour éviter la transpiration et la perte d'eau par la peau",
+    "Pour garder une fréquence cardiaque proche de 60 bpm"
+   ],
+   "h": "C'est écrit dans la définition.",
+   "e": "La plage 36–37,5 °C permet aux cellules un bon fonctionnement métabolique.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q077",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Entre l'aisselle droite et gauche, que peut-on observer ?",
+   "o": [
+    "Une variation de température régulièrement observée",
+    "Toujours exactement la même valeur des deux côtés",
+    "Toujours 1 °C de plus du côté gauche, côté cœur",
+    "Aucune mesure fiable possible du côté gauche"
+   ],
+   "h": "D'où l'intérêt d'utiliser toujours le même côté.",
+   "e": "Il est important d'utiliser systématiquement la même aisselle car une variation entre gauche et droite est régulièrement observée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q078",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quel écart peut créer une mauvaise insertion du thermomètre tympanique ?",
+   "o": [
+    "Jusqu'à 2,8 °C",
+    "0,1 °C",
+    "Jusqu'à 10 °C",
+    "Aucun écart"
+   ],
+   "h": "Presque 3 degrés.",
+   "e": "Une différence allant jusqu'à 2,8 °C peut être mesurée entre le pavillon et la membrane du tympan en cas de mauvaise insertion.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q079",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Comment places-tu le thermomètre axillaire ?",
+   "o": [
+    "Au centre de l'aisselle, bras fermement collé au thorax",
+    "Au bord de l'aisselle, le bras levé au-dessus de la tête",
+    "Sur le vêtement, sous l'aisselle, bras le long du corps",
+    "Dans le pli du coude, avant-bras replié contre le bras"
+   ],
+   "h": "Bien au centre, bras serré.",
+   "e": "Placer le thermomètre au centre de l'aisselle avec le bras fermement collé au thorax, et toujours utiliser la même aisselle.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q080",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Comment introduis-tu le thermomètre tympanique ?",
+   "o": [
+    "Pavillon tiré vers l'arrière et le haut, sonde profondément dans le conduit",
+    "Lobe tiré vers le bas et l'avant, sonde posée à l'entrée du conduit",
+    "Sans toucher l'oreille, la sonde tenue à 5 cm du conduit auditif",
+    "Sonde appuyée sur le tragus, pavillon laissé en position normale"
+   ],
+   "h": "Pour redresser le conduit auditif.",
+   "e": "Tirer le pavillon de l'oreille vers l'arrière et le haut, puis introduire la sonde profondément dans le conduit auditif, qu'elle doit épouser.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q081",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Pourquoi la mesure tympanique est-elle moins sujette à variations ?",
+   "o": [
+    "Le tympan est proche de l'hypothalamus et partage la même artère",
+    "L'oreille est toujours plus chaude que le reste du corps",
+    "Le thermomètre tympanique est plus coûteux, donc plus précis",
+    "Le conduit auditif est stérile et protégé de l'air ambiant"
+   ],
+   "h": "Proximité avec le « thermostat ».",
+   "e": "La membrane tympanique est proche de l'hypothalamus et partage la même artère.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q082",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Comment places-tu un thermomètre frontal ?",
+   "o": [
+    "Perpendiculairement au site, à la distance indiquée par l'appareil",
+    "En contact appuyé sur le milieu du front, sans laisser de distance",
+    "En biais, orienté vers la tempe opposée, à environ 10 cm du front",
+    "Sous la frange, la sonde posée directement contre les cheveux"
+   ],
+   "h": "Il ne rentre pas en contact avec la peau.",
+   "e": "Placer perpendiculairement à l'emplacement choisi, selon la distance indiquée. Il mesure l'infrarouge émis par l'artère temporale.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q083",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Où places-tu le thermomètre pour une mesure buccale ?",
+   "o": [
+    "En position sublinguale postérieure",
+    "Sur la langue, en position antérieure",
+    "Entre la joue et les gencives, sur le côté",
+    "Entre les dents, mâchoires serrées"
+   ],
+   "h": "Sous la langue, vers l'arrière.",
+   "e": "Mesure buccale : niveau sublingual postérieur.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q084",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Pourquoi la voie rectale n'est-elle plus utilisée en examen clinique courant ?",
+   "o": [
+    "Elle a été proscrite pour limiter les risques de traumatisme",
+    "Elle est trop éloignée de la température centrale réelle",
+    "Elle est trop rapide pour obtenir une valeur stable",
+    "Elle donne toujours 2 °C de moins que la voie buccale"
+   ],
+   "h": "Malgré qu'elle soit la plus proche de la température centrale.",
+   "e": "La voie rectale est la plus proche de la température centrale, mais elle a été proscrite en examen courant pour limiter les traumatismes. Une sonde rectale reste possible aux soins intensifs.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q085",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Où places-tu le thermomètre pour une mesure inguinale ?",
+   "o": [
+    "Au creux du pli de l'aine",
+    "Sur la face interne de la cuisse",
+    "Sous le genou",
+    "Sur l'ombilic"
+   ],
+   "h": "Le pli.",
+   "e": "Aine : placer le thermomètre au creux du pli de l'aine.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q086",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelles méthodes invasives de mesure de la température sont réservées aux soins intensifs ?",
+   "o": [
+    "Sondes œsophagiennes, Swan-Ganz, sondes urinaires",
+    "Thermomètres axillaires et inguinaux électroniques",
+    "Thermomètres frontaux à infrarouge, sans contact",
+    "Thermomètres tympaniques et thermomètres buccaux"
+   ],
+   "h": "Des sondes placées à l'intérieur du corps.",
+   "e": "La référence est le centre de l'organisme ; les moyens invasifs (sondes œsophagiennes, Swan-Ganz, urinaires) sont réservés à la surveillance intensive.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q087",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quelle est la définition de la pression artérielle ?",
+   "o": [
+    "La pression exercée par le sang sur la paroi des artères",
+    "Le nombre de battements des artères périphériques par minute",
+    "La quantité de sang éjectée par le cœur à chaque systole",
+    "La vitesse d'écoulement du sang dans l'aorte ascendante"
+   ],
+   "h": "Le sang qui pousse sur les parois.",
+   "e": "La pression (ou tension) artérielle mesure la pression exercée par le sang sur la paroi des artères. Elle est évaluée par deux valeurs.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q088",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Par combien de valeurs la pression artérielle est-elle évaluée ?",
+   "o": [
+    "Deux",
+    "Une seule",
+    "Trois",
+    "Quatre"
+   ],
+   "h": "Pense à 140/90 ou 90/60.",
+   "e": "La pression artérielle est évaluée par deux valeurs.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q089",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Pourquoi un niveau minimal de pression artérielle est-il nécessaire ?",
+   "o": [
+    "Pour que le sang circule dans tout l'organisme",
+    "Pour que le cœur puisse se reposer entre deux systoles",
+    "Pour que la peau reste chaude aux extrémités",
+    "Pour faire baisser la fréquence respiratoire au repos"
+   ],
+   "h": "Le sang doit atteindre tous les organes.",
+   "e": "Un niveau minimal de pression est nécessaire pour que le sang circule dans tout l'organisme.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q090",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Pourquoi est-il important de mesurer la PA ?",
+   "o": [
+    "L'HTA est le principal facteur de risque modifiable de morbi-mortalité dans le monde",
+    "L'HTA donne toujours des symptômes, qu'il faut confirmer par une mesure chiffrée",
+    "La PA sert à calculer la fréquence respiratoire et à interpréter la saturation",
+    "La PA permet de mesurer la saturation en oxygène sans utiliser d'oxymètre"
+   ],
+   "h": "Le facteur de risque n° 1 que l'on peut corriger.",
+   "e": "L'hypertension artérielle est le principal facteur de risque modifiable de morbidité et de mortalité dans le monde, et elle est le plus souvent asymptomatique.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q091",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Que transportent les artères ?",
+   "o": [
+    "Le sang du cœur vers les organes",
+    "Le sang des organes vers le cœur",
+    "La lymphe",
+    "L'air vers les poumons"
+   ],
+   "h": "Elles partent du cœur.",
+   "e": "Les artères acheminent le sang du cœur vers les organes.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q092",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Lequel de ces facteurs de risque de l'HTA est NON modifiable ?",
+   "o": [
+    "L'hérédité",
+    "Le tabagisme",
+    "La sédentarité",
+    "L'alimentation riche en sel"
+   ],
+   "h": "On ne choisit pas ses parents.",
+   "e": "Non modifiables : âge (surtout après 65 ans), hérédité, sexe. Modifiables : mode de vie.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q093",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Lequel de ces facteurs est lié au mode de vie ?",
+   "o": [
+    "La consommation excessive d'alcool",
+    "L'âge, surtout après 65 ans",
+    "Le sexe masculin avant 65 ans",
+    "Les antécédents familiaux d'HTA"
+   ],
+   "h": "Ça se change.",
+   "e": "Mode de vie : alimentation déséquilibrée (sel, graisses), sédentarité, surpoids, tabac, alcool, stress chronique, mauvais sommeil.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q094",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Comment le sexe influence-t-il le risque d'HTA ?",
+   "o": [
+    "Plus fréquent chez l'homme avant 65 ans, puis risque accru chez la femme après la ménopause",
+    "Toujours plus fréquent chez la femme, à tout âge, avant comme après la ménopause",
+    "Aucune influence : le risque est identique chez l'homme et chez la femme à tout âge",
+    "Uniquement chez l'homme ; la femme n'est pas concernée, même après la ménopause"
+   ],
+   "h": "Ça s'équilibre avec l'âge.",
+   "e": "Prévalence légèrement plus élevée chez l'homme avant 65 ans, puis équilibre ; le risque augmente pour la femme après la ménopause.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q095",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quels médicaments peuvent augmenter la tension selon le cours ?",
+   "o": [
+    "La pilule contraceptive, les stéroïdes, certains anti-inflammatoires",
+    "Le paracétamol, les antibiotiques et les antihistaminiques oraux",
+    "Les diurétiques, les bêtabloquants et les antiacides gastriques",
+    "Les opioïdes, les benzodiazépines et les laxatifs osmotiques"
+   ],
+   "h": "Trois exemples cités.",
+   "e": "Médicaments : pilule contraceptive, stéroïdes, certains anti-inflammatoires. Autres facteurs : apnée du sommeil, diabète, insuffisance rénale, problèmes thyroïdiens.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q096",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Un brassard trop petit pour le bras du patient va…",
+   "o": [
+    "Surestimer la PA",
+    "Sous-estimer la PA",
+    "Ne rien changer",
+    "Donner une PA nulle"
+   ],
+   "h": "L'inverse du brassard trop grand.",
+   "e": "Brassard plus petit que nécessaire : surestime la PA. Plus grand : la sous-estime.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q097",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Un brassard trop grand pour le bras du patient va…",
+   "o": [
+    "Sous-estimer la PA",
+    "Surestimer la PA",
+    "Ne rien changer",
+    "Empêcher la mesure"
+   ],
+   "h": "L'inverse du brassard trop petit.",
+   "e": "Brassard trop grand : sous-estime la PA.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q098",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Le patient a bu un café il y a 10 minutes. Que fais-tu ?",
+   "o": [
+    "J'attends : ni caféine, tabac, repas ni exercice dans les 30 min avant",
+    "Je mesure tout de suite, la caféine n'agit pas sur la PA au repos",
+    "Je mesure tout de suite et je retire 10 mmHg à la valeur obtenue",
+    "J'attends 3 minutes au repos assis, puis je mesure normalement"
+   ],
+   "h": "Le délai est d'une demi-heure.",
+   "e": "Ne pas fumer, ne pas prendre de caféine, ne pas manger et ne pas faire d'exercice pendant les 30 minutes précédant la mesure.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q099",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quel facteur peut provoquer une élévation transitoire de la PA ?",
+   "o": [
+    "Le stress",
+    "Un régime riche en fruits",
+    "Le sommeil de bonne qualité",
+    "La position allongée au repos"
+   ],
+   "h": "Facteur psychologique.",
+   "e": "Le stress peut provoquer une élévation transitoire de la PA et contribuer à l'hypertension.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q100",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Que ne doivent pas faire le patient et le personnel pendant ou entre les mesures de PA ?",
+   "o": [
+    "Parler",
+    "Rester assis",
+    "Garder le dos soutenu",
+    "Garder les pieds à plat"
+   ],
+   "h": "C'est une des conditions de mesure du cours.",
+   "e": "Conditions : le patient et le personnel ne doivent pas parler pendant ou entre les mesures.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q101",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quelle valeur de PA est « normale-optimale » au cabinet ?",
+   "o": [
+    "Inférieure à 130/85 mmHg",
+    "Inférieure à 140/90 mmHg",
+    "Entre 130/85 et 139/89 mmHg",
+    "Supérieure à 90/60 seulement"
+   ],
+   "h": "130 et 85.",
+   "e": "< 130/85 : normale-optimale · 130–139 / 85–89 : normale élevée · 140–159 / 90–99 : hypertension grade 1 · ≥ 160/100 : grade 2 et 3.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q102",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "À partir de quelle valeur parle-t-on d'hypertension ?",
+   "o": [
+    "140/90 mmHg",
+    "130/85 mmHg",
+    "120/80 mmHg",
+    "180/110 mmHg"
+   ],
+   "h": "140 sur 90.",
+   "e": "Hypertension grade 1 : 140–159 / 90–99 mmHg. Les valeurs à partir de 140/90 sont considérées comme une hypertension.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q103",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Une PA de 134/87 mmHg correspond à…",
+   "o": [
+    "Une PA normale élevée (130–139 / 85–89)",
+    "Une PA normale-optimale (< 130/85)",
+    "Une hypertension",
+    "Une hypotension"
+   ],
+   "h": "Entre les deux seuils.",
+   "e": "130–139 / 85–89 mmHg : PA normale élevée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q104",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Sous quelle valeur parle-t-on d'hypotension artérielle ?",
+   "o": [
+    "90/60 mmHg",
+    "100/70 mmHg",
+    "110/75 mmHg",
+    "80/50 mmHg"
+   ],
+   "h": "90 sur 60.",
+   "e": "L'hypotension est diagnostiquée quand la PA est inférieure à 90/60 mmHg.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q105",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quelle valeur de PA permet un diagnostic d'HTA en une seule visite ?",
+   "o": [
+    "≥ 180/110 mmHg",
+    "≥ 140/90 mmHg",
+    "≥ 160/100 mmHg",
+    "Aucune : il faut toujours plusieurs visites"
+   ],
+   "h": "Très élevée.",
+   "e": "Le diagnostic ne se pose pas en une seule visite, sauf si la PA est très élevée : ≥ 180/110 mmHg.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q106",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Comment définit-on l'hypotension orthostatique ?",
+   "o": [
+    "Baisse de PAS ≥ 20 mmHg dans les 3 min en position debout",
+    "Baisse de PAS ≥ 10 mmHg dans les 3 min en position assise",
+    "PA < 90/60 mmHg mesurée en position couchée, au repos",
+    "Hausse de PAS ≥ 20 mmHg dans les 3 min en position debout"
+   ],
+   "h": "20 mmHg, 3 minutes.",
+   "e": "Hypotension orthostatique : diminution de la PAS de ≥ 20 mmHg survenant dans les 3 minutes en position debout.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q107",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Tu trouves une différence de PAS de 14 mmHg entre les deux bras. Que fais-tu ?",
+   "o": [
+    "Je confirme par des mesures répétées et j'utilise le bras le plus élevé",
+    "Je confirme par des mesures répétées et j'utilise le bras le plus bas",
+    "Je fais la moyenne des deux bras et je la note comme valeur de référence",
+    "J'ignore la différence : elle est normale et ne change pas la conduite"
+   ],
+   "h": "Seuil : 10 mmHg.",
+   "e": "> 10 mmHg : confirmer par des mesures répétées et utiliser le bras dont la PA est la plus élevée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q108",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Une différence constante de PA entre les deux bras de plus de 20 mmHg nécessite…",
+   "o": [
+    "Une recherche de maladie artérielle",
+    "Uniquement de changer de brassard",
+    "Rien de particulier",
+    "Une mesure de température"
+   ],
+   "h": "Au-delà de 20, on cherche une cause.",
+   "e": "Différence constante > 20 mmHg entre les deux bras : rechercher une maladie artérielle.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q109",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Combien de temps le patient doit-il rester assis et détendu avant la mesure ?",
+   "o": [
+    "3 à 5 minutes",
+    "30 secondes",
+    "15 minutes",
+    "30 minutes"
+   ],
+   "h": "Quelques minutes.",
+   "e": "Rester assis et détendu pendant 3 à 5 minutes avant la mesure.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q110",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle est la bonne posture pour la mesure au cabinet ?",
+   "o": [
+    "Assis, dos soutenu, jambes non croisées, pieds à plat, milieu du bras au niveau du cœur",
+    "Debout, dos droit, bras le long du corps, brassard au niveau du coude, sans parler",
+    "Allongé à plat, bras au-dessus de la tête, jambes tendues, brassard sous le coude",
+    "Assis, jambes croisées, bras pendant le long du corps, dos décollé du dossier"
+   ],
+   "h": "Dos, jambes, pieds, bras.",
+   "e": "Assis, dos soutenu par le dossier, jambes non croisées, pieds à plat, bras au repos sur la table avec le milieu du bras au niveau du cœur.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q111",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Combien de mesures prends-tu au cabinet, et laquelle retiens-tu ?",
+   "o": [
+    "3 mesures à 1 min d'intervalle (2 si normales), moyenne des 2 dernières",
+    "1 seule mesure, à condition que le patient soit resté assis 5 minutes",
+    "2 mesures à 5 min d'intervalle, on garde la plus basse des deux",
+    "5 mesures à 1 min d'intervalle, on garde uniquement la première"
+   ],
+   "h": "On écarte la première.",
+   "e": "Prendre 3 mesures (2 si elles sont normales) à 1 minute d'intervalle, et utiliser la moyenne des 2 dernières.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q112",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Où places-tu le centre du brassard ?",
+   "o": [
+    "Sur l'artère humérale, au niveau de la fosse antécubitale",
+    "Sur l'artère radiale, au niveau du poignet, face palmaire",
+    "Sur le biceps, à mi-bras, sans repère artériel particulier",
+    "Sur le deltoïde, juste sous l'épaule, face externe du bras"
+   ],
+   "h": "L'artère du bras, au pli du coude.",
+   "e": "Placer le centre du brassard sur l'artère humérale dans la fosse antécubitale.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q113",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "À quelle distance de la fosse antécubitale se trouve le bord inférieur du brassard ?",
+   "o": [
+    "2 à 3 cm au-dessus",
+    "Pile sur la fosse",
+    "10 cm au-dessus",
+    "En dessous de la fosse"
+   ],
+   "h": "Quelques centimètres.",
+   "e": "L'extrémité inférieure du brassard doit se trouver 2 à 3 cm au-dessus de la fosse.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q114",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Comment vérifies-tu que le brassard est bien serré ?",
+   "o": [
+    "Un doigt doit passer facilement dessous, en haut et en bas",
+    "Il ne doit pas pouvoir bouger du tout, ni en haut ni en bas",
+    "Deux poings fermés doivent pouvoir passer sous le brassard",
+    "On le serre jusqu'à ce que le patient ressente une gêne"
+   ],
+   "h": "Le test du doigt.",
+   "e": "Serrage comparable en haut et en bas ; un doigt doit pouvoir passer facilement sous le brassard en haut et en bas.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q115",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Pour un appareil manuel, quelles dimensions doit avoir la vessie du brassard ?",
+   "o": [
+    "Longueur 75–100 % et largeur 37–50 % du tour de bras",
+    "Longueur 50–60 % et largeur 20–25 % du tour de bras",
+    "Longueur 120–150 % et largeur 80 % du tour de bras",
+    "Peu importe : la taille de la vessie ne compte pas"
+   ],
+   "h": "Presque le tour du bras en longueur.",
+   "e": "Appareils manuels : vessie gonflable de longueur 75–100 % et largeur 37–50 % de la circonférence mesurée au milieu du bras.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q116",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Lors de la première visite, sur quel(s) bras mesures-tu la PA ?",
+   "o": [
+    "Sur les deux bras",
+    "Toujours le bras gauche",
+    "Toujours le bras dominant",
+    "Sur un seul bras au hasard"
+   ],
+   "h": "Pour comparer.",
+   "e": "Lors de la visite initiale, mesurer la PA aux deux bras.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q117",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quand mesures-tu la PA debout, et après combien de temps ?",
+   "o": [
+    "Hypertendu traité ou symptômes d'hypotension posturale, à 1 et 3 min",
+    "Chez tout patient, systématiquement, après 10 minutes debout",
+    "Jamais : la mesure se fait uniquement assis, au cabinet",
+    "Seulement chez l'enfant, immédiatement après le passage debout"
+   ],
+   "h": "Deux temps de mesure.",
+   "e": "PA debout : patients hypertendus traités, symptômes d'hypotension posturale (surtout âgés, Parkinson, démence, diabète). Mesurer après 1 et 3 minutes.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q118",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Combien de consultations faut-il en général pour diagnostiquer une HTA au cabinet ?",
+   "o": [
+    "2 ou 3 consultations à 1–4 semaines d'intervalle",
+    "Une seule consultation, quelle que soit la valeur",
+    "10 consultations réparties sur plusieurs mois",
+    "Une consultation par an pendant 3 ans de suite"
+   ],
+   "h": "Plusieurs, espacées de quelques semaines.",
+   "e": "Au moins 2 ou 3 consultations à intervalles de 1 à 4 semaines, sauf PA ≥ 180/110.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q119",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quels appareils de mesure de la PA doit-on utiliser ?",
+   "o": [
+    "Uniquement des appareils validés (protocole AAMI/ESH/ISO)",
+    "N'importe quel tensiomètre, s'il est récent et étalonné",
+    "Uniquement des appareils à mercure, dans tous les cas",
+    "Les montres connectées, validées pour l'automesure"
+   ],
+   "h": "Une norme universelle.",
+   "e": "Seuls les appareils validés à l'aide d'un protocole établi doivent être utilisés (norme AAMI/ESH/ISO).",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q120",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Peut-on utiliser le brassard d'un autre tensiomètre électronique de la même marque ?",
+   "o": [
+    "Non, les brassards ne sont pas interchangeables",
+    "Oui, toujours, si la marque est la même",
+    "Oui, si le brassard a la même couleur",
+    "Seulement chez l'enfant, avec un petit brassard"
+   ],
+   "h": "Chaque appareil a le sien.",
+   "e": "Les tensiomètres électroniques ont leurs propres brassards, non interchangeables, même au sein d'une même marque.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-q121",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle méthode mesure la PA sur 24 h pendant les activités et le sommeil ?",
+   "o": [
+    "La MAPA (mesure ambulatoire de la PA)",
+    "L'automesure ponctuelle au domicile",
+    "La mesure répétée au cabinet médical",
+    "L'oxymétrie de pouls en continu (24 h)"
+   ],
+   "h": "Ambulatoire.",
+   "e": "La MAPA fournit plusieurs mesures en dehors du cabinet, dans l'environnement habituel, pendant les activités quotidiennes et le sommeil nocturne ; elle permet d'identifier l'HTA blouse blanche et l'HTA masquée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o001",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Définis la fréquence cardiaque et le pouls.",
+   "a": [
+    "Fréquence cardiaque : nombre de contractions du cœur en une minute pour pomper le sang vers les organes",
+    "Pouls : perception sensorielle des battements des artères périphériques à travers la peau, qui permet de mesurer la FC",
+    "Onde provoquée par le sang éjecté dans l'aorte à chaque systole ventriculaire",
+    "Expansion rythmique de l'artère, comprimée sur un plan osseux, synchrone de la systole"
+   ],
+   "h": "Un nombre par minute, puis une perception à travers la peau.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o002",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "De quelles deux façons peut-on déterminer la fréquence cardiaque ?",
+   "a": [
+    "Mécanique : prise du pouls, on compte les systoles ventriculaires",
+    "Électrique : on compte les impulsions électriques du cœur avec un moniteur ou un ECG"
+   ],
+   "h": "Une méthode mécanique, une méthode électrique.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o003",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Quels facteurs influencent la fréquence cardiaque, et quelles précautions prends-tu avant la mesure ?",
+   "a": [
+    "L'âge du patient",
+    "L'état de santé du patient",
+    "Une activité physique récente est prise en compte avant la mesure",
+    "Repos d'au moins 5 minutes avant la mesure",
+    "Repos de 15 minutes si le patient a eu une activité physique"
+   ],
+   "h": "Deux facteurs de la définition, puis le repos.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o004",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Combien de temps laisses-tu le patient au repos avant la prise du pouls, selon la situation ?",
+   "a": [
+    "Laisser reposer le patient avant la mesure",
+    "Au moins 5 minutes avant la mesure",
+    "15 minutes si le patient a eu une activité physique"
+   ],
+   "h": "Ça dépend de ce que le patient vient de faire.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o005",
+   "type": "open",
+   "c": 1,
+   "t": 3,
+   "q": "Donne les valeurs normales et anormales de la fréquence cardiaque de l'adulte.",
+   "a": [
+    "Normale : 60–100 bpm",
+    "Bradycardie : ≤ 60 bpm",
+    "Tachycardie : ≥ 100 bpm"
+   ],
+   "h": "Trois catégories.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o006",
+   "type": "open",
+   "c": 1,
+   "t": 3,
+   "q": "Donne la cotation de l'amplitude du pouls et les trois types de rythme.",
+   "a": [
+    "0 : pouls imperceptible, absent",
+    "+1 : très faible, filant",
+    "+2 : perceptible, normal",
+    "+3 : bondissant, très fort",
+    "Rythme régulier : intervalles égaux",
+    "Irrégulièrement irrégulier : intervalles irréguliers et imprévisibles",
+    "Régulièrement irrégulier : irrégulier mais prévisible"
+   ],
+   "h": "Amplitude de 0 à +3.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o007",
+   "type": "open",
+   "c": 1,
+   "t": 4,
+   "q": "Décris la technique de prise du pouls radial, de la préparation jusqu'au calcul.",
+   "a": [
+    "Se désinfecter les mains",
+    "Patient au repos (5 min, 15 min après une activité physique)",
+    "Choisir le site le plus approprié",
+    "Palper avec la pulpe de l'index et du majeur (± annulaire)",
+    "Appliquer une légère pression",
+    "Rythme régulier : 30 secondes × 2",
+    "Rythme irrégulier : 1 minute, puis pouls apexien et comparaison"
+   ],
+   "h": "Mains, repos, doigts, pression, durée selon le rythme.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o008",
+   "type": "open",
+   "c": 1,
+   "t": 4,
+   "q": "Décris la prise du pouls apexien.",
+   "a": [
+    "Placer les embouts du stéthoscope dans les oreilles",
+    "Localiser l'apex : milieu de la ligne claviculaire du thorax, 5e espace intercostal",
+    "Placer le diaphragme du stéthoscope sur l'apex",
+    "Compter les battements pendant 60 secondes",
+    "Se désinfecter les mains et désinfecter le stéthoscope"
+   ],
+   "h": "Stéthoscope, repère anatomique, durée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o009",
+   "type": "open",
+   "c": 1,
+   "t": 4,
+   "q": "Cite les sites de prise du pouls et les recommandations pour la première mesure.",
+   "a": [
+    "Sites courants : radial, carotidien, brachial",
+    "Autres : apexien, fémoral, poplité, tibial postérieur, pédieux",
+    "Première prise : 60 secondes, puis répéter sur le bras opposé",
+    "Pouls difficile à palper : Doppler",
+    "Pouls absent sans lien avec la pathologie : prévenir immédiatement le médecin"
+   ],
+   "h": "Les trois plus courants, puis les autres.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o010",
+   "type": "open",
+   "c": 2,
+   "t": 1,
+   "q": "Définis la fréquence respiratoire.",
+   "a": [
+    "Nombre de respirations par minute",
+    "Une respiration = inspiration + expiration",
+    "Aussi appelée rythme respiratoire",
+    "Signe vital essentiel pour évaluer l'état de santé général"
+   ],
+   "h": "Ce qu'on compte, et sur quelle durée.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o011",
+   "type": "open",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce que la bradypnée et pourquoi faut-il la reconnaître rapidement ?",
+   "a": [
+    "Bradypnée : faible fréquence respiratoire",
+    "Reconnaître rapidement ces faibles taux permet de prévenir tout risque potentiel pour la santé",
+    "Une identification à temps peut aider à inverser ces problèmes"
+   ],
+   "h": "Une fréquence faible, et un risque à prévenir.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o012",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Quels facteurs influencent la fréquence respiratoire ? Donne un exemple pour chacun.",
+   "a": [
+    "Âge : nouveau-nés et nourrissons respirent plus vite (poumons immatures, demande métabolique plus élevée)",
+    "Activité physique : la FR a tendance à augmenter lors d'activités intenses",
+    "État de santé : maladies pulmonaires, problèmes cardiaques, fièvre, douleur font grimper la FR ; infections et affections auto-immunes ont un impact",
+    "Médicaments : stimulants ↑ ; dépresseurs comme les opioïdes ↓",
+    "Environnement : altitude élevée (moins d'oxygène) ↑ ; produits chimiques ou polluants atmosphériques"
+   ],
+   "h": "Cinq familles.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o013",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Quelles peuvent être les causes d'une bradypnée ?",
+   "a": [
+    "Troubles métaboliques, par exemple hypothyroïdie",
+    "Surdosage de médicaments, par exemple opioïdes (dépriment le SNC)",
+    "Certaines maladies neurologiques"
+   ],
+   "h": "Métabolisme, médicaments, système nerveux.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o014",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Donne les valeurs normales de la fréquence respiratoire selon l'âge.",
+   "a": [
+    "Nouveau-nés : 30–60 /min",
+    "Nourrissons (6 mois) : 25–40 /min",
+    "Enfants (10 ans) : 15–20 /min",
+    "Adultes : 12–20 /min"
+   ],
+   "h": "Quatre tranches d'âge, de la plus rapide à la plus lente.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o015",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Un adulte respire 9 fois par minute, un autre 24 fois. Interprète.",
+   "a": [
+    "Norme adulte : 12–20 /min",
+    "9 /min : en dessous de la normale, faible fréquence respiratoire (bradypnée)",
+    "24 /min : au-dessus de la normale"
+   ],
+   "h": "Compare à 12–20.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o016",
+   "type": "open",
+   "c": 2,
+   "t": 4,
+   "q": "Décris la technique de mesure de la fréquence respiratoire.",
+   "a": [
+    "Méthode conventionnelle : observer les mouvements de la poitrine",
+    "Compter pendant une minute entière",
+    "Une respiration = un soulèvement + un abaissement (inspiration + expiration)",
+    "Exemple : 18 soulèvements en 1 min = 18 respirations/min"
+   ],
+   "h": "Observer, compter, combien de temps.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o017",
+   "type": "open",
+   "c": 2,
+   "t": 4,
+   "q": "Ton patient a soulevé la poitrine 7 fois en 30 secondes. Pourquoi ne faut-il pas t'arrêter là, selon le cours ?",
+   "a": [
+    "La méthode conventionnelle compte pendant une minute entière",
+    "Une mesure précise de la FR est essentielle pour diagnostiquer et gérer l'état de santé du patient"
+   ],
+   "h": "Durée de la méthode conventionnelle.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o018",
+   "type": "open",
+   "c": 3,
+   "t": 1,
+   "q": "Définis l'oxymétrie de pouls et explique son principe.",
+   "a": [
+    "Mesure non invasive du pourcentage d'hémoglobine liée à l'oxygène",
+    "Estimations en temps réel de 80 à 100 %",
+    "Basée sur la loi de Beer-Lambert (absorption de la lumière)",
+    "Combine pléthysmographie optique et spectrophotométrie",
+    "Deux photodiodes : rouge (600 nm) et infrarouge (900–940 nm) + un photodétecteur sur une région pulsatile"
+   ],
+   "h": "Non invasive, une loi physique, deux lumières.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o019",
+   "type": "open",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce que la saturation fonctionnelle et quelle est sa limite ?",
+   "a": [
+    "L'oxymètre n'utilise que deux longueurs d'onde : il ne distingue que deux substances",
+    "Saturation fonctionnelle : oxyhémoglobine rapportée à oxyhémoglobine + hémoglobine réduite",
+    "Limite : ne tient pas compte de la carboxyhémoglobine ni de la méthémoglobine",
+    "Avantage : coût, taille et poids réduits"
+   ],
+   "h": "Deux longueurs d'onde = deux substances.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o020",
+   "type": "open",
+   "c": 3,
+   "t": 1,
+   "q": "Explique la différence entre SaO₂ et PaO₂.",
+   "a": [
+    "SaO₂ : O₂ transporté par l'hémoglobine (20 ml O₂/100 ml de sang)",
+    "PaO₂ : O₂ dissous dans le plasma (0,3 ml O₂/100 ml)",
+    "Relation non linéaire : courbe de dissociation de l'oxyhémoglobine",
+    "Partie abrupte : petits changements de SaO₂ = grands changements de PaO₂"
+   ],
+   "h": "Transporté par l'Hb ou dissous.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o021",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Quels facteurs peuvent fausser les valeurs lues par l'oxymètre de pouls ?",
+   "a": [
+    "Anémie sévère (satisfaisant si Hb > 5 mg/dl)",
+    "Hypoperfusion",
+    "Vernis à ongles noir",
+    "Bilirubine élevée (satisfaisant jusqu'à 20 mg/dl)",
+    "Hyperpigmentation",
+    "Fistule artério-veineuse"
+   ],
+   "h": "Six facteurs.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o022",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Donne les valeurs normales de saturation et leur interprétation.",
+   "a": [
+    "Normale : 97–100 %",
+    "< 95 % : l'hypoxémie peut être présente (moment initial chez un patient avec pathologie cardiaque ou pulmonaire connue)",
+    "< 90 % : hypoxémie importante",
+    "Une diminution significative dans les mesures en série détermine toujours une évaluation du système respiratoire et circulatoire"
+   ],
+   "h": "Trois seuils.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o023",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Un patient a 91 % de saturation. Interprète, et dis ce qui pourrait fausser cette valeur.",
+   "a": [
+    "91 % est sous 95 % : l'hypoxémie peut être présente",
+    "91 % reste au-dessus de 90 %, seuil de l'hypoxémie importante",
+    "Vérifier les facteurs extrinsèques : vernis noir, hypoperfusion, anémie sévère, bilirubine, hyperpigmentation, fistule AV"
+   ],
+   "h": "Seuils, puis facteurs extrinsèques.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o024",
+   "type": "open",
+   "c": 3,
+   "t": 4,
+   "q": "Où peut-on placer un oxymètre de pouls et comment choisit-on le site ?",
+   "a": [
+    "Choix selon la situation clinique et les dispositifs disponibles",
+    "Doigt : dispositif réutilisable, facile d'accès",
+    "Oreille",
+    "Septum nasal",
+    "Artère temporale",
+    "Pied ou main chez l'enfant"
+   ],
+   "h": "Le plus courant, puis les autres.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o025",
+   "type": "open",
+   "c": 3,
+   "t": 4,
+   "q": "Quelles sont les indications de l'oxymètre de pouls ?",
+   "a": [
+    "Indicateur en temps réel de l'hypoxémie : surveillance continue comme système d'alerte",
+    "Point final de titrage des interventions thérapeutiques pour prévenir l'hypoxie"
+   ],
+   "h": "Deux catégories.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c3",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o026",
+   "type": "open",
+   "c": 4,
+   "t": 1,
+   "q": "Définis la température corporelle et différencie hyperthermie et fièvre.",
+   "a": [
+    "Balance entre production et déperdition de chaleur par le corps",
+    "Régulée par le SNC via l'hypothalamus",
+    "Hyperthermie : élévation liée à l'environnement (insolation, chaleur, activité physique)",
+    "Fièvre : élévation en réaction à une pathologie (infection, maladie auto-immune, lésion cérébrale, cancer)"
+   ],
+   "h": "Balance, hypothalamus, puis environnement vs pathologie.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o027",
+   "type": "open",
+   "c": 4,
+   "t": 1,
+   "q": "Quelles sont les indications de la mesure de la température ?",
+   "a": [
+    "Évaluation clinique de routine",
+    "Postopératoire",
+    "Soins aigus ou critiques",
+    "Patient à risque infectieux (neutropénie, chimiothérapie, radiothérapie, stéroïdes)",
+    "Infection systémique ou locale",
+    "Transfusion sanguine",
+    "Déséquilibre du métabolisme basal (hypo/hyperthyroïdie)"
+   ],
+   "h": "Routine, chirurgie, infection, métabolisme.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o028",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Quels facteurs physiologiques et environnementaux font varier la température corporelle ?",
+   "a": [
+    "Température de l'environnement",
+    "Rythme circadien",
+    "Ovulation",
+    "Exercice / activité physique",
+    "Le fait de s'alimenter",
+    "Âges extrêmes"
+   ],
+   "h": "Six facteurs dans la définition.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o029",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Pour chaque site de mesure, quel facteur peut fausser la valeur ?",
+   "a": [
+    "Aisselle : loin des gros vaisseaux, peau influencée par l'environnement, différence gauche/droite",
+    "Oreille : mauvaise insertion (jusqu'à 2,8 °C d'écart), bouchon de cérumen",
+    "Front : sudation excessive, rides, mauvaise utilisation (préférer la paupière)",
+    "Bouche : nourriture, boissons, fumée, FR élevée"
+   ],
+   "h": "Aisselle, oreille, front, bouche.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o030",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Quelle est la valeur normale de la température corporelle et pourquoi ?",
+   "a": [
+    "Entre 36 °C et 37,5 °C",
+    "Permet aux cellules un bon fonctionnement métabolique"
+   ],
+   "h": "Une fourchette.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o031",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Un patient a 37,4 °C à l'aisselle gauche et 37,0 °C à droite. Comment l'expliques-tu et que fais-tu ?",
+   "a": [
+    "Les deux valeurs sont normales (36–37,5 °C)",
+    "Une variation entre l'aisselle gauche et droite est régulièrement observée",
+    "Utiliser systématiquement la même aisselle pour le suivi"
+   ],
+   "h": "Variation gauche/droite connue.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o032",
+   "type": "open",
+   "c": 4,
+   "t": 4,
+   "q": "Décris la mesure axillaire et la mesure tympanique.",
+   "a": [
+    "Aisselle : thermomètre au centre de l'aisselle, bras fermement collé au thorax",
+    "Toujours utiliser la même aisselle",
+    "Oreille : tirer le pavillon vers l'arrière et le haut",
+    "Introduire la sonde profondément dans le conduit auditif",
+    "Le thermomètre tympanique mesure l'infrarouge émis par le tympan, proche de l'hypothalamus"
+   ],
+   "h": "Bras collé ; pavillon tiré.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o033",
+   "type": "open",
+   "c": 4,
+   "t": 4,
+   "q": "Décris la mesure frontale, inguinale, buccale et rectale.",
+   "a": [
+    "Front/tempes : perpendiculaire au site, à la distance indiquée (infrarouge de l'artère temporale)",
+    "Aine : au creux du pli de l'aine",
+    "Bouche : niveau sublingual postérieur",
+    "Rectum : le plus proche de la température centrale, mais proscrit en examen courant (traumatismes) ; sonde aux soins intensifs"
+   ],
+   "h": "Quatre sites, une consigne chacun.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o034",
+   "type": "open",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle est la température de référence et quels moyens invasifs permettent de la mesurer ?",
+   "a": [
+    "Référence : température au centre de l'organisme",
+    "Moyens invasifs : sondes œsophagiennes, Swan-Ganz, sondes urinaires",
+    "Réservés aux patients sous surveillance intensive"
+   ],
+   "h": "Le centre de l'organisme.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o035",
+   "type": "open",
+   "c": 5,
+   "t": 1,
+   "q": "Définis la pression artérielle et explique pourquoi il est important de la mesurer.",
+   "a": [
+    "Pression exercée par le sang sur la paroi des artères",
+    "Les artères acheminent le sang du cœur vers les organes",
+    "Un niveau minimal est nécessaire pour que le sang circule dans tout l'organisme",
+    "Elle est évaluée par deux valeurs",
+    "L'HTA est le principal facteur de risque modifiable de morbidité et mortalité dans le monde"
+   ],
+   "h": "Sang, paroi, deux valeurs, HTA.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o036",
+   "type": "open",
+   "c": 5,
+   "t": 1,
+   "q": "Pourquoi une méthode de mesure inadéquate de la PA est-elle dangereuse ?",
+   "a": [
+    "Sur-diagnostic : traitement inutile, effets indésirables du sur-traitement",
+    "Sous-diagnostic : risque accru de maladies cardiovasculaires évitables"
+   ],
+   "h": "Deux erreurs opposées.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o037",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Cite les facteurs de risque modifiables et non modifiables de l'HTA.",
+   "a": [
+    "Mode de vie : alimentation riche en sel et graisses, pauvre en fruits et légumes",
+    "Sédentarité, surpoids/obésité",
+    "Tabac, alcool",
+    "Stress chronique, mauvais sommeil",
+    "Non modifiables : âge (surtout > 65 ans), hérédité, sexe (homme < 65 ans, femme après ménopause)",
+    "Autres : médicaments (pilule, stéroïdes, anti-inflammatoires), apnée du sommeil, diabète, insuffisance rénale, thyroïde"
+   ],
+   "h": "Mode de vie / âge, hérédité, sexe / autres.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o038",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Quels éléments liés à la mesure faut-il contrôler pour mesurer correctement la PA ?",
+   "a": [
+    "Taille du brassard : plus petit que nécessaire surestime la PA, plus grand la sous-estime",
+    "Ne pas fumer, pas de caféine, ne pas manger ni faire d'exercice pendant les 30 min précédentes",
+    "Rester assis et détendu 3 à 5 minutes",
+    "Ne pas parler pendant ou entre les mesures",
+    "Posture : dos soutenu, jambes non croisées, pieds à plat, milieu du bras au niveau du cœur",
+    "Appareil validé, avec son propre brassard (non interchangeable)"
+   ],
+   "h": "Brassard, préparation, posture, parole, appareil.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o039",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Donne les valeurs de référence de la PA au cabinet (normale-optimale, normale élevée, hypertension par grade, hypotension).",
+   "a": [
+    "PA normale-optimale : < 130/85 mmHg",
+    "PA normale élevée : 130–139 / 85–89 mmHg",
+    "Hypertension grade 1 : 140–159 / 90–99 mmHg",
+    "Hypertension grade 2 et 3 : ≥ 160/100 mmHg",
+    "Diagnostic possible en une visite si PA très élevée : ≥ 180/110 mmHg",
+    "Hypotension : < 90/60 mmHg"
+   ],
+   "h": "130/85, 140/90, 160/100, 90/60.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o040",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Quels seuils retiens-tu pour la différence entre les bras et pour la PA debout ?",
+   "a": [
+    "Différence de PAS > 10 mmHg : confirmer, puis utiliser le bras le plus élevé",
+    "Différence constante > 20 mmHg : rechercher une maladie artérielle",
+    "Hypotension orthostatique : baisse de PAS ≥ 20 mmHg dans les 3 minutes debout"
+   ],
+   "h": "10, 20, et 20 en 3 minutes.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o041",
+   "type": "open",
+   "c": 5,
+   "t": 4,
+   "q": "Décris les conditions et la posture pour mesurer la PA au cabinet.",
+   "a": [
+    "Pièce calme, température confortable",
+    "Pas de tabac, caféine, repas ni exercice 30 min avant",
+    "Assis et détendu 3–5 minutes",
+    "Patient et soignant ne parlent pas",
+    "Dos soutenu par le dossier",
+    "Jambes non croisées, pieds à plat",
+    "Bras posé sur la table, milieu du bras au niveau du cœur"
+   ],
+   "h": "Pièce, 30 min, repos, silence ; dos, jambes, pieds, bras.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o042",
+   "type": "open",
+   "c": 5,
+   "t": 4,
+   "q": "Comment choisis-tu et places-tu le brassard ?",
+   "a": [
+    "Taille selon le périmètre du bras (trop petit surestime, trop grand sous-estime)",
+    "Appareil manuel : vessie de longueur 75–100 % et largeur 37–50 % de la circonférence",
+    "Centre du brassard sur l'artère humérale, fosse antécubitale",
+    "Bord inférieur 2–3 cm au-dessus de la fosse",
+    "Serrage égal en haut et en bas : un doigt passe dessous"
+   ],
+   "h": "Taille selon le périmètre ; artère humérale ; 2–3 cm ; un doigt.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o043",
+   "type": "open",
+   "c": 5,
+   "t": 4,
+   "q": "Décris le protocole de mesure : nombre de mesures, bras, position debout et nombre de visites.",
+   "a": [
+    "3 mesures (2 si normales) à 1 minute d'intervalle",
+    "Retenir la moyenne des 2 dernières",
+    "Première visite : mesurer aux deux bras",
+    "PA debout après 1 et 3 minutes chez l'hypertendu traité ou en cas de symptômes d'hypotension posturale",
+    "Diagnostic : 2–3 consultations à 1–4 semaines d'intervalle (sauf ≥ 180/110)",
+    "Utiliser des appareils validés (AAMI/ESH/ISO)"
+   ],
+   "h": "3 mesures, 2 bras, 1 et 3 min, 2–3 visites.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  },
+  {
+   "id": "pv-o044",
+   "type": "open",
+   "c": 5,
+   "t": 4,
+   "q": "Quelles méthodes de mesure de la PA existent en dehors du cabinet, et à quoi servent-elles ?",
+   "a": [
+    "MAPA : mesure ambulatoire sur 24 h, pendant les activités quotidiennes et le sommeil nocturne",
+    "Mesure de la PA à domicile : automesure (AMT)",
+    "La MAPA permet d'identifier l'HTA blouse blanche et l'HTA masquée",
+    "MAPA : évalue le contrôle de la PA sur 24 h sous traitement"
+   ],
+   "h": "Ambulatoire et domicile.",
+   "tags": [],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": ""
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Toutes les infos des cours, condensées",
+   "date": "2026-11-29",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "1. Pouls et fréquence cardiaque",
+     "sec": 1
+    },
+    {
+     "k": "def",
+     "t": "**FC** = nb de contractions du cœur / min pour pomper le sang vers les organes."
+    },
+    {
+     "k": "def",
+     "t": "**Pouls** = perception sensorielle des battements des artères périphériques à travers la peau → mesure la FC. Varie selon **âge** et **état de santé**.",
+     "items": [
+      "Onde provoquée par le sang éjecté de l'aorte à chaque systole ventriculaire",
+      "Expansion rythmique de l'artère, comprimée sur un **plan osseux**, synchrone de la systole ventriculaire"
+     ]
+    },
+    {
+     "k": "table",
+     "cap": "Déterminer la FC",
+     "head": [
+      "Méthode",
+      "Principe"
+     ],
+     "rows": [
+      [
+       "Mécanique",
+       "Prise du pouls → nb de systoles ventriculaires"
+      ],
+      [
+       "Électrique",
+       "Nb d'impulsions électriques → moniteur ou ECG"
+      ]
+     ]
+    },
+    {
+     "k": "list",
+     "items": [
+      "Courants : **radial, carotidien, brachial**",
+      "Autres : apexien, fémoral, poplité, tibial postérieur, pédieux",
+      "Outils : doigts · stéthoscope (comparer apexien/radial) · Doppler (pouls difficile à palper)"
+     ],
+     "t": "Sites et outils"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Fréquence (pulsations/min)",
+      "Rythme (régulier, dysrythmie, arythmie)",
+      "Amplitude (bondissant, normal, faible, absent)",
+      "Symétrie D/G",
+      "But : dépister/suivre anomalies ; surveillance d'un patient cardiovasculaire"
+     ],
+     "t": "Évaluer"
+    },
+    {
+     "k": "h3",
+     "t": "Recommandations"
+    },
+    {
+     "k": "list",
+     "items": [
+      "1re prise : **60 s**, puis répéter sur le **bras opposé**",
+      "Rythme irrégulier → comparer radial vs **apexien** (stéthoscope)",
+      "Pouls absent sur un membre, sans lien avec la pathologie → **informer immédiatement le médecin**"
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "h3",
+     "t": "Technique"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Matériel : SHA, lingettes à l'éthanol, montre à trotteuse ; si besoin stéthoscope, Doppler, tensiomètre/oxymètre/monitoring",
+      "Repos : **≥ 5 min** ; **15 min** si activité physique",
+      "Choisir le site le plus approprié"
+     ]
+    },
+    {
+     "k": "table",
+     "cap": "Prise du pouls",
+     "head": [
+      "Pouls périphérique",
+      "Pouls apexien"
+     ],
+     "rows": [
+      [
+       "Mains désinfectées",
+       "Embouts du stéthoscope dans les oreilles"
+      ],
+      [
+       "Pulpe **index + majeur** (± annulaire)",
+       "Apex : milieu de la **ligne claviculaire**, **5e EIC**"
+      ],
+      [
+       "Légère pression",
+       "Diaphragme sur l'apex"
+      ],
+      [
+       "Régulier : **30 s × 2** · Irrégulier : **1 min** puis apexien et comparer",
+       "Compter **60 s** ; désinfecter mains + stéthoscope"
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Interprétation"
+    },
+    {
+     "k": "table",
+     "cap": "Fréquence",
+     "head": [
+      "Statut",
+      "Valeur"
+     ],
+     "rows": [
+      [
+       "Bradycardie",
+       "≤ 60 bpm"
+      ],
+      [
+       "Normale",
+       "60–100 bpm"
+      ],
+      [
+       "Tachycardie",
+       "≥ 100 bpm"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "table",
+     "cap": "Amplitude",
+     "head": [
+      "Cote",
+      "Pouls"
+     ],
+     "rows": [
+      [
+       "0",
+       "Imperceptible, absent"
+      ],
+      [
+       "+1",
+       "Très faible, filant"
+      ],
+      [
+       "+2",
+       "Perceptible, normal"
+      ],
+      [
+       "+3",
+       "Bondissant, très fort"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "**Régulier** : intervalles égaux",
+      "**Irrégulièrement irrégulier** : intervalles irréguliers et imprévisibles",
+      "**Régulièrement irrégulier** : irréguliers mais prévisibles"
+     ],
+     "cat": "def",
+     "t": "Rythme"
+    },
+    {
+     "k": "piege",
+     "t": "« Bondissant » / « filant » = **amplitude**, pas fréquence."
+    },
+    {
+     "k": "h2",
+     "t": "2. Fréquence respiratoire",
+     "sec": 2
+    },
+    {
+     "k": "def",
+     "t": "**FR** (= rythme respiratoire) : nb de respirations (**inspiration + expiration**) / min. Signe vital essentiel."
+    },
+    {
+     "k": "table",
+     "cap": "Valeurs normales",
+     "head": [
+      "Âge",
+      "FR / min"
+     ],
+     "rows": [
+      [
+       "Nouveau-né",
+       "30–60"
+      ],
+      [
+       "Nourrisson (6 mois)",
+       "25–40"
+      ],
+      [
+       "Enfant (10 ans)",
+       "15–20"
+      ],
+      [
+       "Adulte",
+       "12–20"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "meca",
+     "t": "Mesure conventionnelle : observer et compter les **mouvements de la poitrine pendant 1 min** (ex. 18 soulèvements → 18/min)."
+    },
+    {
+     "k": "list",
+     "items": [
+      "**Âge** : NN et nourrissons > adulte (poumons immatures + demande métabolique ↑)",
+      "**Activité physique** intense → ↑",
+      "**Maladies** : pulmonaires, cardiaques, fièvre, douleur → ↑ ; infections, auto-immunes",
+      "**Médicaments** : stimulants → ↑ ; dépresseurs (opioïdes) → ↓",
+      "**Environnement** : altitude (↓ O₂) → ↑ ; produits chimiques, polluants"
+     ],
+     "t": "Facteurs"
+    },
+    {
+     "k": "def",
+     "t": "**Bradypnée** = FR faible : troubles métaboliques, surdosage médicamenteux, maladies neurologiques (ex. hypothyroïdie, surdose d'opioïdes → dépression du SNC)."
+    },
+    {
+     "k": "def",
+     "t": "Régulière = espacement régulier, peu de variation de fréquence/profondeur. Irrégulière = intervalles incohérents, profondeur variable."
+    },
+    {
+     "k": "table",
+     "cap": "Respirations irrégulières",
+     "head": [
+      "Type",
+      "Description",
+      "Contexte"
+     ],
+     "rows": [
+      [
+       "Cheyne-Stokes",
+       "Superficielle → de plus en plus profonde → superficielle, puis **apnée**",
+       "Insuffisance cardiaque congestive, AVC, lésion cérébrale"
+      ],
+      [
+       "Kussmaul",
+       "Profonde et laborieuse",
+       "Acidose métabolique, surtout **acidocétose diabétique**"
+      ],
+      [
+       "Biot",
+       "Rythme et profondeur irréguliers, puis **apnée**",
+       "Troubles du SN, lésions cérébrales graves"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "h2",
+     "t": "3. Oxymétrie de pouls",
+     "sec": 3
+    },
+    {
+     "k": "def",
+     "t": "Mesure **non invasive** du % d'Hb liée à l'O₂ ; estimation en temps réel dans la plage **80–100 %** ; alerte si perfusion capillaire réduite ; évite la prise de sang."
+    },
+    {
+     "k": "meca",
+     "t": "Loi de **Beer-Lambert** + pléthysmographie optique + spectrophotométrie.",
+     "items": [
+      "Sonde : 2 photodiodes → **rouge 600 nm** + **infrarouge 900–940 nm** ; photodétecteur sur région vasculaire **pulsatile** (doigt, oreille)",
+      "Absorption de base (tissus, os, sang veineux) constante ; ↑ pulsatile artérielle à chaque battement → rapport HbO₂ / Hb réduite",
+      "2 longueurs d'onde → ne distingue que **2 substances** → **saturation fonctionnelle** = HbO₂ / (HbO₂ + Hb réduite)"
+     ]
+    },
+    {
+     "k": "piege",
+     "t": "Saturation fonctionnelle : le dénominateur **n'inclut pas** carboxyhémoglobine ni méthémoglobine. Avantage des 2 longueurs d'onde : coût, taille, poids ↓."
+    },
+    {
+     "k": "table",
+     "cap": "SaO₂ vs PaO₂",
+     "head": [
+      "",
+      "SaO₂",
+      "PaO₂"
+     ],
+     "rows": [
+      [
+       "Mesure",
+       "O₂ transporté par l'Hb",
+       "O₂ dissous dans le plasma"
+      ],
+      [
+       "Quantité",
+       "20 ml O₂ / 100 ml de sang",
+       "0,3 ml O₂ / 100 ml de sang"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "meca",
+     "t": "Corrélation **non linéaire** (courbe de dissociation de l'HbO₂) : chez l'hypoxique, petit Δ SaO₂ = grand Δ PO₂ (partie abrupte)."
+    },
+    {
+     "k": "list",
+     "items": [
+      "Indicateur en temps réel de l'**hypoxémie** (alerte : effets secondaires surtout dus à la désaturation)",
+      "Point final de **titrage** des interventions pour prévenir l'hypoxie"
+     ],
+     "cat": "clin",
+     "t": "Indications"
+    },
+    {
+     "k": "note",
+     "t": "Site : selon la situation clinique et les dispositifs disponibles — doigts ; aussi oreille, septum nasal, artère temporale, pied/main de l'enfant."
+    },
+    {
+     "k": "table",
+     "cap": "Interprétation",
+     "head": [
+      "SaO₂",
+      "Signification"
+     ],
+     "rows": [
+      [
+       "97–100 %",
+       "Normale"
+      ],
+      [
+       "< 95 %",
+       "Hypoxémie **peut** être présente"
+      ],
+      [
+       "< 90 %",
+       "Hypoxémie **importante**"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Anémie sévère (satisfaisant si Hb > 5 mg/dl)",
+      "Hypoperfusion",
+      "Vernis à ongles **noir**",
+      "Bilirubine élevée (satisfaisant jusqu'à 20 mg/dl)",
+      "Hyperpigmentation",
+      "Fistule artério-veineuse"
+     ],
+     "cat": "piege",
+     "t": "Faussent la mesure"
+    },
+    {
+     "k": "clin",
+     "t": "Baisse significative de SaO₂ sur des mesures en série → toujours évaluer les systèmes respiratoire et circulatoire."
+    },
+    {
+     "k": "h2",
+     "t": "4. Température",
+     "sec": 4
+    },
+    {
+     "k": "def",
+     "t": "Balance **production / déperdition** de chaleur, régulée par le SNC via l'**hypothalamus**."
+    },
+    {
+     "k": "val",
+     "t": "Normale : **36–37,5 °C** (bon fonctionnement métabolique des cellules)."
+    },
+    {
+     "k": "list",
+     "items": [
+      "T° de l'environnement",
+      "Rythme circadien",
+      "Ovulation",
+      "Exercice, activité physique",
+      "Alimentation",
+      "Âges extrêmes"
+     ],
+     "t": "Facteurs de variation"
+    },
+    {
+     "k": "table",
+     "cap": "À différencier",
+     "head": [
+      "",
+      "Cause"
+     ],
+     "rows": [
+      [
+       "Hyperthermie",
+       "Liée à l'**environnement** (insolation, chaleur, activité physique)"
+      ],
+      [
+       "Fièvre",
+       "Réaction à une situation **pathologique** (infections, auto-immun, lésions cérébrales, cancers)"
+      ]
+     ],
+     "cat": "piege"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Routine",
+      "Postopératoire",
+      "Soins aigus/critiques",
+      "Risque infectieux (neutropénie, chimio, radiothérapie, stéroïdes)",
+      "Infection systémique ou locale",
+      "Transfusion",
+      "Déséquilibre du métabolisme basal (hypo/hyperthyroïdie)"
+     ],
+     "cat": "clin",
+     "t": "Indications"
+    },
+    {
+     "k": "note",
+     "t": "Référence = température **centrale**. Invasif (sondes œsophagiennes, Swan-Ganz, urinaires) → surveillance intensive uniquement."
+    },
+    {
+     "k": "table",
+     "cap": "Sites non invasifs",
+     "head": [
+      "Site",
+      "Technique",
+      "Limites"
+     ],
+     "rows": [
+      [
+       "Aisselle",
+       "Centre de l'aisselle, bras collé au thorax ; **toujours la même aisselle**",
+       "Variations : loin des gros vaisseaux, peau sensible à l'environnement ; écart G/D fréquent"
+      ],
+      [
+       "Oreille (tympan)",
+       "Tirer le pavillon **en arrière et en haut**, sonde profondément",
+       "Mauvaise insertion → jusqu'à **2,8 °C** d'écart ; cérumen. Peu de variations : tympan proche de l'hypothalamus, même artère"
+      ],
+      [
+       "Front / tempes",
+       "Perpendiculaire, à la distance indiquée ; sans contact (IR de l'artère temporale)",
+       "Sudation, rides, mauvais usage → mesurer sur la **paupière**"
+      ],
+      [
+       "Aine",
+       "Au creux du pli",
+       "—"
+      ],
+      [
+       "Rectum",
+       "Le plus proche de la T° centrale",
+       "**Proscrit** en examen courant (traumatisme) ; sonde réservée aux soins intensifs"
+      ],
+      [
+       "Bouche",
+       "**Sublingual postérieur**",
+       "Grandes variations : nourriture, boissons, fumée, FR élevée"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "5. Pression artérielle",
+     "sec": 5
+    },
+    {
+     "k": "def",
+     "t": "PA (tension) = pression du sang sur la **paroi des artères** ; niveau minimal nécessaire pour la circulation ; 2 valeurs."
+    },
+    {
+     "k": "clin",
+     "t": "**HTA** = principal facteur de risque **modifiable** de morbidité et mortalité dans le monde."
+    },
+    {
+     "k": "table",
+     "cap": "Facteurs de risque d'HTA",
+     "head": [
+      "Mode de vie (modifiables)",
+      "Non modifiables",
+      "Autres"
+     ],
+     "rows": [
+      [
+       "Alimentation : sel, graisses saturées/trans ↑ ; fruits et légumes ↓",
+       "Âge (surtout > 65 ans)",
+       "Médicaments : pilule, stéroïdes, certains AINS"
+      ],
+      [
+       "Sédentarité · surpoids/obésité",
+       "Hérédité",
+       "Apnée du sommeil"
+      ],
+      [
+       "Tabac (nicotine abîme les artères) · alcool",
+       "Sexe : ♂ un peu plus avant 65 ans ; ↑ chez la ♀ après la ménopause",
+       "Diabète, insuffisance rénale, thyroïde ; hypercholestérolémie"
+      ],
+      [
+       "Stress chronique · mauvais sommeil",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "clin",
+     "t": "Le plus souvent **asymptomatique**. Si PA très élevée (≥ 180/120) : céphalées intenses, douleur thoracique, vertiges, dyspnée, nausées/vomissements, troubles visuels, anxiété, confusion, acouphènes, épistaxis, troubles du rythme."
+    },
+    {
+     "k": "piege",
+     "t": "Méthode inadéquate → sur-diagnostic (traitement inutile) ou sous-diagnostic (MCV évitables)."
+    },
+    {
+     "k": "h3",
+     "t": "Appareils et brassard"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Électroniques automatisés, quasi exclusifs",
+      "Uniquement des appareils **validés** (protocole **AAMI/ESH/ISO**)",
+      "Brassards **non interchangeables**, même de la même marque"
+     ]
+    },
+    {
+     "k": "val",
+     "t": "Brassard manuel : vessie **longueur 75–100 %** et **largeur 37–50 %** de la circonférence du bras (mesurée au milieu)."
+    },
+    {
+     "k": "piege",
+     "t": "Brassard **trop petit → surestime** la PA ; trop grand → sous-estime."
+    },
+    {
+     "k": "list",
+     "items": [
+      "Centre du brassard sur l'**artère humérale**, fosse antécubitale",
+      "Bord inférieur **2–3 cm** au-dessus de la fosse",
+      "Serrage égal en haut et en bas : **un doigt** passe facilement"
+     ],
+     "t": "Pose"
+    },
+    {
+     "k": "h3",
+     "t": "Mesure au cabinet"
+    },
+    {
+     "k": "table",
+     "cap": "Procédure",
+     "head": [
+      "Conditions",
+      "Posture",
+      "Mesures"
+     ],
+     "rows": [
+      [
+       "Pièce calme, T° confortable",
+       "Assis, **dos soutenu**",
+       "**3 mesures** (2 si normales), **1 min** d'intervalle"
+      ],
+      [
+       "Pas de tabac, caféine, repas, exercice **30 min** avant",
+       "Jambes non croisées, pieds à plat",
+       "**Moyenne des 2 dernières**"
+      ],
+      [
+       "Assis, détendu **3–5 min** ; ne pas parler",
+       "Bras posé, milieu du bras **au niveau du cœur**",
+       ""
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Méthode la plus utilisée ; seule → erreurs possibles",
+      "Idéal : décider avec mesures hors cabinet (AMT, MAPA) ; sinon visites répétées",
+      "Diagnostic : **2–3 consultations** à **1–4 semaines** d'intervalle",
+      "Pas de diagnostic en 1 visite sauf **PA ≥ 180/110**"
+     ]
+    },
+    {
+     "k": "table",
+     "cap": "Les deux bras / debout",
+     "head": [
+      "Situation",
+      "Conduite"
+     ],
+     "rows": [
+      [
+       "1re visite",
+       "Mesurer aux **deux bras**"
+      ],
+      [
+       "Δ PAS > 10 mmHg",
+       "Confirmer par mesures répétées ; utiliser le **bras le plus élevé**"
+      ],
+      [
+       "Δ constant > 20 mmHg",
+       "Rechercher une **maladie artérielle**"
+      ],
+      [
+       "HTA traitée, symptômes posturaux (surtout âgés, Parkinson, démence, diabète)",
+       "PA debout à **1 min et 3 min**"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "def",
+     "t": "**Hypotension orthostatique** : ↓ PAS **≥ 20 mmHg** dans les **3 min** debout."
+    },
+    {
+     "k": "table",
+     "cap": "4 catégories (cabinet vs hors cabinet)",
+     "head": [
+      "Catégorie",
+      "Cabinet",
+      "Hors cabinet"
+     ],
+     "rows": [
+      [
+       "Normotension",
+       "Normale",
+       "Normale"
+      ],
+      [
+       "HTA permanente",
+       "Élevée",
+       "Élevée"
+      ],
+      [
+       "HTA blouse blanche",
+       "**Élevée**",
+       "Normale"
+      ],
+      [
+       "HTA masquée",
+       "Normale",
+       "**Élevée**"
+      ]
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "piege",
+     "t": "HTA-BB et HTA-M : à **confirmer** par une 2e série hors cabinet (reproductibilité limitée)."
+    },
+    {
+     "k": "table",
+     "cap": "Interprétation de la PA moyenne au cabinet",
+     "head": [
+      "PA (mmHg)",
+      "Diagnostic",
+      "Action"
+     ],
+     "rows": [
+      [
+       "Normale-optimale < 130/85",
+       "Normotension très probable",
+       "Remesurer à 1 an (6 mois si autres FdR)"
+      ],
+      [
+       "Normale élevée 130–139/85–89",
+       "Envisager HTA masquée",
+       "AMT et/ou MAPA ; sinon visites répétées"
+      ],
+      [
+       "Grade 1 : 140–159/90–99",
+       "Envisager HTA blouse blanche",
+       "AMT et/ou MAPA ; sinon visites répétées"
+      ],
+      [
+       "Grades 2–3 : ≥ 160/100",
+       "HTA permanente hautement probable",
+       "Confirmer en jours/semaines ; idéal AMT/MAPA"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "clin",
+     "t": "Traiter **immédiatement** si PA ≥ 180/110 **et** atteinte d'organe cible ou MCV établie."
+    },
+    {
+     "k": "list",
+     "items": [
+      "Plusieurs mesures hors cabinet, environnement habituel",
+      "Jour (activités) + nuit (sommeil)",
+      "Identifie HTA-BB et HTA-M",
+      "Évalue le contrôle sur 24 h sous traitement"
+     ],
+     "t": "MAPA (24 h)"
+    },
+    {
+     "k": "h3",
+     "t": "Hypotension"
+    },
+    {
+     "k": "val",
+     "t": "**Hypotension** : PA **< 90/60 mmHg**."
+    },
+    {
+     "k": "table",
+     "cap": "Causes",
+     "head": [
+      "Mécanisme",
+      "Exemples"
+     ],
+     "rows": [
+      [
+       "Dilatation des artérioles",
+       "Toxines bactériennes (choc septique, toxique), médicaments/drogues, lésions médullaires, anaphylaxie, insuffisance surrénalienne"
+      ],
+      [
+       "Troubles cardiaques (débit ↓)",
+       "Infarctus, valvulopathie, tachycardie, bradycardie, arythmie"
+      ],
+      [
+       "Volume sanguin insuffisant",
+       "Déshydratation, saignement, maladie rénale"
+      ]
+     ],
+     "cat": "meca"
+    },
+    {
+     "k": "mnemo",
+     "t": "Cheyne-Stokes = « crescendo-decrescendo puis pause » ; Kussmaul = « Kétose → respiration Kolossale ».",
+     "hc": true
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "L'essentiel : valeurs, définitions, pièges",
+   "date": "2026-11-29",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Valeurs à connaître"
+    },
+    {
+     "k": "table",
+     "cap": "Paramètres vitaux (adulte)",
+     "head": [
+      "Paramètre",
+      "Normal",
+      "Anormal"
+     ],
+     "rows": [
+      [
+       "FC",
+       "60–100 bpm",
+       "Brady ≤ 60 · tachy ≥ 100"
+      ],
+      [
+       "FR",
+       "12–20 /min",
+       "NN 30–60 · 6 mois 25–40 · 10 ans 15–20"
+      ],
+      [
+       "SaO₂",
+       "97–100 %",
+       "< 95 % hypoxémie possible · < 90 % importante"
+      ],
+      [
+       "T°",
+       "36–37,5 °C",
+       "Tympan mal inséré : jusqu'à 2,8 °C d'écart"
+      ],
+      [
+       "PA",
+       "< 130/85 (optimale)",
+       "HTA ≥ 140/90 · hypotension < 90/60"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "table",
+     "cap": "Amplitude du pouls",
+     "head": [
+      "0",
+      "+1",
+      "+2",
+      "+3"
+     ],
+     "rows": [
+      [
+       "Absent",
+       "Filant",
+       "Normal",
+       "Bondissant"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "h2",
+     "t": "Définitions clés"
+    },
+    {
+     "k": "list",
+     "items": [
+      "**Pouls** : perception des battements des artères périphériques à travers la peau (onde d'éjection systolique, plan osseux)",
+      "**FR** : inspiration + expiration / min",
+      "**Oxymétrie** : % Hb liée à l'O₂, non invasif ; **saturation fonctionnelle** (2 longueurs d'onde : 600 / 900–940 nm)",
+      "**T°** : balance production/déperdition, hypothalamus",
+      "**HTA** : 1er facteur de risque modifiable de morbi-mortalité",
+      "**Hypotension orthostatique** : ↓ PAS ≥ 20 mmHg en ≤ 3 min debout"
+     ],
+     "cat": "def"
+    },
+    {
+     "k": "h2",
+     "t": "Gestes"
+    },
+    {
+     "k": "table",
+     "cap": "Technique",
+     "head": [
+      "Mesure",
+      "À retenir"
+     ],
+     "rows": [
+      [
+       "Pouls",
+       "Repos 5 min (15 si effort) · index + majeur · régulier 30 s × 2 · irrégulier 1 min + apexien (ligne claviculaire, 5e EIC, 60 s) · 1re prise 60 s + bras opposé"
+      ],
+      [
+       "FR",
+       "Compter les mouvements de la poitrine 1 min"
+      ],
+      [
+       "T°",
+       "Aisselle : même côté · oreille : pavillon arrière-haut · front : perpendiculaire · bouche : sublingual postérieur · rectal proscrit"
+      ],
+      [
+       "PA",
+       "30 min sans tabac/café/repas/effort · assis 3–5 min, dos soutenu, jambes décroisées, bras au niveau du cœur · 3 mesures à 1 min, moyenne des 2 dernières · brassard : 75–100 % × 37–50 % du tour de bras, 2–3 cm au-dessus du pli"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Classifications"
+    },
+    {
+     "k": "table",
+     "cap": "PA au cabinet",
+     "head": [
+      "PA",
+      "Conduite"
+     ],
+     "rows": [
+      [
+       "< 130/85",
+       "Remesurer à 1 an"
+      ],
+      [
+       "130–139/85–89",
+       "Penser HTA masquée → AMT/MAPA"
+      ],
+      [
+       "140–159/90–99",
+       "Penser blouse blanche → AMT/MAPA"
+      ],
+      [
+       "≥ 160/100",
+       "HTA permanente probable"
+      ],
+      [
+       "≥ 180/110",
+       "Diagnostic possible en 1 visite"
+      ]
+     ],
+     "cat": "val"
+    },
+    {
+     "k": "table",
+     "cap": "Respirations irrégulières",
+     "head": [
+      "Type",
+      "Signe",
+      "Contexte"
+     ],
+     "rows": [
+      [
+       "Cheyne-Stokes",
+       "Crescendo-decrescendo + apnée",
+       "ICC, AVC"
+      ],
+      [
+       "Kussmaul",
+       "Profonde, laborieuse",
+       "Acidocétose diabétique"
+      ],
+      [
+       "Biot",
+       "Irrégulière + apnée",
+       "Lésion cérébrale"
+      ]
+     ],
+     "cat": "clin"
+    },
+    {
+     "k": "h2",
+     "t": "Pièges"
+    },
+    {
+     "k": "list",
+     "items": [
+      "Bondissant/filant = amplitude, pas fréquence",
+      "Hyperthermie (environnement) ≠ fièvre (pathologie)",
+      "Brassard trop petit → PA surestimée ; brassards non interchangeables",
+      "Δ PAS > 10 mmHg entre bras → bras le plus élevé ; > 20 constant → maladie artérielle",
+      "Oxymètre : ne voit ni COHb ni MetHb ; faussé par vernis noir, anémie sévère, bilirubine, hypoperfusion",
+      "HTA-BB et HTA-M à confirmer hors cabinet"
+     ],
+     "cat": "piege"
+    }
+   ]
+  }
+ }
+}

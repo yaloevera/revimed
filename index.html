@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr" data-skin="clinique">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RéviMed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+<div id="decor" aria-hidden="true"></div>
+<header class="top">
+  <button class="brand" id="homeBtn" type="button" aria-label="RéviMed : retour à la bibliothèque">
+    <span class="logo" aria-hidden="true">RM</span>
+    <span class="brand-t">RéviMed</span>
+  </button>
+  <div class="wallet">
+    <span class="pill" title="Étoiles gagnées"><span class="star" aria-hidden="true">★</span><span id="starCount">0</span></span>
+    <span class="pill" title="Indices disponibles"><span aria-hidden="true">💡</span><span id="hintCount">0</span></span>
+    <button class="shop-btn" id="shopBtn" type="button" aria-haspopup="dialog">
+      <span class="coin" aria-hidden="true"></span><span id="coinCount">0</span>
+      <span class="shop-l">Boutique</span>
+    </button>
+  </div>
+</header>
+<main id="app"></main>
+<button id="gadget" type="button"></button>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="shop" aria-labelledby="shopTitle">
+  <div class="shop-head">
+    <h2 id="shopTitle">Boutique</h2>
+    <span class="pill big"><span class="coin" aria-hidden="true"></span><span id="shopCoins">0</span> RéviCoins</span>
+    <button class="x" id="shopClose" type="button" aria-label="Fermer la boutique">✕</button>
+  </div>
+  <p class="shop-msg" id="shopMsg" hidden></p>
+  <div id="shopBody"></div>
+  <div class="shop-foot">
+    <button class="link" id="resetBtn" type="button">Réinitialiser ma progression</button>
+  </div>
+</dialog>
+<dialog id="ficheDlg" aria-label="Passage de la fiche">
+  <div class="shop-head"><h2>Dans la fiche</h2><button class="x" id="ficheClose" type="button" aria-label="Fermer la fiche">✕</button></div>
+  <div id="ficheBody"></div>
+</dialog>
+
+<div id="fx" aria-hidden="true"></div>
+<script src="js/schema.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/themes.js"></script>
+<script src="js/fiche.js"></script>
+<script src="js/zip.js"></script>
+<script src="js/import.js"></script>
+<script src="js/gen.js"></script>
+<script src="js/importer.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
