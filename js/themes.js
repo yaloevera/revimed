@@ -162,8 +162,7 @@ const THEMES = (() => {
   /* ============ 1. CLINIQUE ============ */
   { id: "clinique", n: "Clinique", d: "Le thème de départ, clair et net.", sp: "Clique sur le moniteur : il prend un pouls.", p: 0, sw: ["#eef4f5", "#0e7c86"], sym: "✚", burst: "★",
     gf: "family=IBM+Plex+Sans:wght@400;600;700", label: "Moniteur cardiaque",
-    illu: svg("0 0 130 160", `<rect x="14" y="20" width="102" height="132" rx="10" fill="#c9a36b"/><rect x="22" y="30" width="86" height="114" rx="4" fill="#fff"/><rect x="42" y="10" width="46" height="22" rx="6" fill="#8fa6ab"/><circle cx="65" cy="17" r="4" fill="#eef4f5"/>
-      ${[52, 76, 100, 124].map((y, i) => `<rect x="46" y="${y}" width="${[50, 42, 54, 36][i]}" height="5" rx="2.5" fill="#d5e0e3"/><path d="M29 ${y + 2}l4 4 7-9" fill="none" stroke="${i < 3 ? "#1e8e5a" : "#d5e0e3"}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`).join("")}`),
+    illu: "",   /* presse-papiers retiré à la demande */
     gadget: svg("0 0 140 110", `<rect x="6" y="6" width="128" height="80" rx="10" fill="#dfe9eb" stroke="#0e7c86" stroke-width="3"/><rect x="14" y="14" width="112" height="56" rx="5" fill="#0b2a30"/>
       <path d="M14 42h112M14 28h112M14 56h112M42 14v56M70 14v56M98 14v56" stroke="#17434b" stroke-width="1"/>
       <path class="ecg" pathLength="100" d="M16 46h18l5-6 5 6h8l4 10 6-34 6 30 4-6h10l6-8 6 8h22" fill="none" stroke="#3ef0c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
