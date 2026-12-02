@@ -538,11 +538,11 @@
           ${ok ? sw : ""}</div>
         ${art ? "" : `<div class="keyrow"><label class="sr" for="aiKey">Clé API Anthropic</label><input id="aiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" value="${esc(AI.key)}">
           <button type="button" class="buy" id="aiSave">Enregistrer et tester</button>${AI.key ? `<button type="button" class="try" id="aiDel">Effacer</button>` : ""}</div>
-        <div class="keyrow"><label for="aiModel" style="flex:none;font-size:.85rem">Modèle (correction)</label><input id="aiModel" list="aiModels" spellcheck="false" value="${esc(AI.model)}">
+        <div class="keyrow"><label for="aiModel" style="flex:none;font-size:.85rem">Modèle (correction)</label>${modelSel("aiModel", AI.model)}
           <button type="button" class="try" id="aiModelSave">Appliquer</button></div>
-        <div class="keyrow"><label for="aiGenModel" style="flex:none;font-size:.85rem">Modèle (génération des cours)</label><input id="aiGenModel" list="aiModels" spellcheck="false" value="${esc(AI.genModel)}">
+        <div class="keyrow"><label for="aiGenModel" style="flex:none;font-size:.85rem">Modèle (génération des cours)</label>${modelSel("aiGenModel", AI.genModel)}
           <button type="button" class="try" id="aiGenModelSave">Appliquer</button></div>
-        <datalist id="aiModels">${AI.SUGGEST.map((m) => `<option value="${esc(m)}">`).join("")}</datalist>`}
+`}
       </div></div>
       <div class="sec"><h3>Sauvegarde</h3><div class="items">
         <div class="item"><span class="ic">💾</span><div><div class="nm">Exporter / importer ma progression</div>
@@ -559,6 +559,8 @@
     a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   };
   const pickFile = (accept, cb) => { const inp = document.createElement("input"); inp.type = "file"; inp.accept = accept; inp.onchange = () => { if (inp.files[0]) cb(inp.files[0]); }; inp.click(); };
+  /* Liste déroulante des modèles (+ valeur actuelle si elle n'y est pas) */
+  const modelSel = (id, cur) => `<select id="${id}" class="msel">${[...new Set([...AI.SUGGEST, cur])].map((m) => `<option value="${esc(m)}"${m === cur ? " selected" : ""}>${esc(m)}</option>`).join("")}</select>`;
   function note(t) { const m = $("#shopMsg"); m.hidden = !t; m.textContent = t || ""; }
   function openShop(msg) {
     if (G && G.snap) { G.snap = null; const u = $("#aiUndo"); if (u) u.remove(); }   // un achat fige la note
