@@ -14,10 +14,24 @@ Site de révision pour les études de médecine : QCM, questions ouvertes (corri
 
 Un double-clic sur `index.html` (adresse `file://`) **ne marche pas** : le navigateur bloque la lecture des fichiers `data/*.json`. Le site l'explique à l'écran.
 
+## Appli sur téléphone (hors connexion)
+
+Sur l'adresse GitHub Pages (https), le site s'installe comme une appli :
+- **Android / Chrome** : bandeau « Installer l'appli » en haut de la page (ou menu ⋮ › Installer l'application).
+- **iPhone / Safari** : bouton Partager › « Sur l'écran d'accueil » (le site l'explique dans un bandeau).
+
+Après une première visite avec du réseau, le site et **tous les chapitres** de `data/index.json` sont enregistrés sur l'appareil : QCM, questions ouvertes (auto-correction), fiches et progression marchent sans connexion. La correction par Claude et l'import de cours demandent le réseau.
+Mises à jour : en ligne, le site va toujours chercher la dernière version (le cache ne sert qu'en secours), donc un `git push` suffit. Augmente `VERSION` dans `sw.js` seulement si tu ajoutes un fichier JS ou CSS (et ajoute-le à la liste `SHELL`).
+Ne marche pas en `file://` ni dans un artifact Claude (le site reste utilisable, sans mode hors connexion).
+
 ## Structure
 
 ```
 index.html
+manifest.webmanifest nom, couleurs et icônes de l'appli installable
+sw.js                service worker : site et cours disponibles hors connexion
+icons/               icônes de l'appli (192, 512, maskable, Apple)
+js/pwa.js            enregistrement du service worker, bouton « Installer l'appli », bandeau hors connexion
 css/style.css        mise en page, fiches dans le site, import, bibliothèque
 css/themes.css       les 11 thèmes de la boutique
 js/schema.js         schéma des données + vérifications (partagé avec tools/validate.js)
@@ -46,7 +60,7 @@ tools/validate.js    vérification des données (Node, sans dépendance)
   "years": [ { "id": "a2", "name": "2e année",
     "subjects": [ { "id": "anat", "name": "Anatomie",
       "chapters": [ { "id": "reins", "title": "Reins", "file": "a2/anat/reins.json", "v": 2,
-                      "source": "Cours « Rétropéritoine / Reins »", "counts": { "qcm": 98, "open": 21, "fiche": 2 } } ] } ] } ] }
+                      "source": "Cours « Rétropéritoine / Reins »", "counts": { "qcm": 98, "cm": 4, "open": 21, "fiche": 2 } } ] } ] } ] }
 ```
 `counts`, `v` et `title` sont recopiés depuis le chapitre par `node tools/validate.js --fix`.
 
@@ -73,6 +87,7 @@ tools/validate.js    vérification des données (Node, sans dépendance)
 ```
 - `id` = `<id du chapitre>-<suite>`, **jamais réutilisé ni renuméroté** : la progression y est attachée.
 - `type` : `qcm` (4 options, la **bonne en premier**, le site mélange) ou `open` (`a` = points attendus, pas de `o`/`e`).
+- QCM à **complément multiple** (format des grile) : ajoute `"n"` = nombre de bonnes réponses (2 ou plus), avec 4 ou 5 options dont les `n` bonnes **en premier**, et au moins une fausse. Sans `n`, c'est un complément simple (4 options, une juste). Exemple : `{ "id": "pv-m002", "type": "qcm", "n": 3, "o": ["juste", "juste", "juste", "faux", "faux"], … }`. Dans une série, on coche puis on valide ; les étoiles demandent un sans-faute, et la note partielle (propositions bien jugées) s'affiche après chaque carte et dans le bilan. L'indice retire une seule mauvaise réponse. Un filtre « Format des QCM » apparaît dès qu'un chapitre en contient.
 - `c` : numéro de partie (1 = première de `sections`) ; `t` : numéro d'axe (1 = premier de `axes`).
 - `source.quote` : facultatif pour les cartes écrites à la main, **obligatoire** pour le contenu généré ; s'il est présent, il doit exister dans le cours (comparaison sans accents, casse ni ponctuation ; chiffres, décimales et ≤ ≥ < > conservés).
 

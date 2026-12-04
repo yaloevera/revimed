@@ -75,7 +75,7 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:20px max(
 .q{font-family:var(--font);font-size:1.17rem;font-weight:600;margin:12px 0 16px;line-height:1.35;text-wrap:pretty}
 .opts{display:grid;gap:9px}
 .opt{text-align:left;padding:12px 14px;border-radius:var(--rb);border:2px solid var(--line);background:var(--card);line-height:1.35;display:flex;gap:10px;align-items:flex-start}
-.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+@media (hover:hover){.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}}
 .opt .k{flex:none;width:24px;height:24px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:700;font-size:.8rem}
 .opt:disabled{cursor:default}
 .opt.gone{opacity:.35;text-decoration:line-through}
@@ -283,3 +283,28 @@ dialog::backdrop{background:rgb(10 15 25 / .55)}
 .hit-b{display:grid;gap:2px;width:100%;text-align:left;padding:8px 10px;border:var(--bw) solid var(--line);border-radius:var(--rb);background:var(--card);color:var(--ink)}
 .hit-b span{font-size:.82rem;color:var(--mut)}.hit-b b{font-weight:600}
 .msel{flex:1;min-width:0;font:inherit;padding:8px 10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+/* QCM à complément multiple */
+.tag.multi{color:var(--card);background:var(--accent);margin-left:4px}
+.multi-ask{margin:4px 0 10px;font-weight:600;color:var(--mut)}
+.opts.multi .opt .k{border-radius:6px}
+.opts.multi .opt[aria-pressed="true"]{border-color:var(--accent);background:var(--soft)}
+.opts.multi .opt[aria-pressed="true"] .k{background:var(--accent);color:var(--card)}
+.mnote{margin:6px 0 10px}
+.mlist{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px}
+.mres{display:grid;grid-template-columns:24px 1fr;gap:4px 10px;padding:8px 10px;border-radius:var(--rb);border:2px solid var(--line);line-height:1.35;text-align:left}
+.mres .k{width:24px;height:24px;border-radius:6px;background:var(--soft);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.mres small{grid-column:2;font-weight:700;font-size:.75rem}
+.mres.ok{background:var(--good-bg);color:var(--good);border-color:var(--good)}
+.mres.ko{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.mres.miss{border-style:dashed;border-color:var(--good);color:var(--good)}
+.mres.na{opacity:.7}
+/* Appli installable / hors connexion */
+.install-bar,.net-state{max-width:860px;margin:10px auto 0;padding:10px 14px;border-radius:var(--rb);display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.92rem;line-height:1.35}
+.install-bar{background:var(--card);border:2px solid var(--accent);color:var(--ink)}
+.install-bar span{flex:1 1 220px}
+.install-bar .btn{padding:8px 14px}
+.install-bar .x{margin-left:auto}
+.net-state{background:var(--soft);color:var(--ink);border:1px dashed var(--line)}
+.install-bar[hidden],.net-state[hidden]{display:none}
+@media (max-width:900px){.install-bar,.net-state{margin:10px 16px 0}}
+@media (display-mode:standalone){.top{padding-top:calc(10px + env(safe-area-inset-top))}}

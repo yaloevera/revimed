@@ -3538,6 +3538,106 @@
     "slide": null,
     "quote": ""
    }
+  },
+  {
+   "id": "pv-m001",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 4,
+   "q": "À quels endroits le cours indique-t-il que le pouls peut être palpé ?",
+   "o": [
+    "Au niveau de l'artère radiale",
+    "Au niveau de l'artère carotide",
+    "Au niveau de l'artère fémorale",
+    "Au niveau de l'artère mésentérique",
+    "Au niveau de l'artère rénale"
+   ],
+   "h": "Pense aux artères superficielles, sur un plan osseux.",
+   "e": "La palpation du pouls s'effectue généralement au niveau des artères radiales, carotidiennes et brachiales ; on peut aussi le mesurer aux sites apexien, fémoral, poplité, tibial postérieur et pédieux.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pv-c1",
+    "slide": null,
+    "quote": "La palpation du pouls s’effectue généralement au niveau des artères radiales; carotidiennes et brachiales"
+   }
+  },
+  {
+   "id": "pv-m002",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 3,
+   "q": "Parmi ces fréquences respiratoires, lesquelles sont normales pour l'âge indiqué ?",
+   "o": [
+    "Nouveau-né : 45 respirations par minute",
+    "Adulte : 16 respirations par minute",
+    "Enfant de 10 ans : 18 respirations par minute",
+    "Adulte : 26 respirations par minute",
+    "Nourrisson de 6 mois : 15 respirations par minute"
+   ],
+   "h": "Plus on est jeune, plus on respire vite.",
+   "e": "Normes du cours : nouveau-nés 30 à 60, nourrissons (6 mois) 25-40, enfants (10 ans) 15-20, adultes 12-20 respirations par minute.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pv-c2",
+    "slide": null,
+    "quote": "Adultes : 12-20 respirations par minute"
+   }
+  },
+  {
+   "id": "pv-m003",
+   "type": "qcm",
+   "n": 3,
+   "c": 4,
+   "t": 1,
+   "q": "Selon le cours, quelles élévations de température correspondent à une fièvre (et non à une hyperthermie) ?",
+   "o": [
+    "Élévation au cours d'une infection",
+    "Élévation liée à une maladie auto-immune",
+    "Élévation liée à un cancer",
+    "Élévation après une insolation",
+    "Élévation après une activité physique"
+   ],
+   "h": "Cause pathologique ou cause environnementale ?",
+   "e": "Fièvre : réaction à une situation pathologique (infections, maladies auto-immunes, lésions cérébrales, cancers). Hyperthermie : liée à l'environnement (insolation, chaleur ambiante, activité physique).",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pv-c4",
+    "slide": null,
+    "quote": "Fièvre : Elévation de la température corporelle en réaction à une situation pathologique de l'organisme"
+   }
+  },
+  {
+   "id": "pv-m004",
+   "type": "qcm",
+   "n": 3,
+   "c": 5,
+   "t": 2,
+   "q": "Quels facteurs de risque de l'HTA le cours classe-t-il parmi les facteurs non modifiables ?",
+   "o": [
+    "L'âge",
+    "L'hérédité",
+    "Le sexe",
+    "Le tabagisme",
+    "La sédentarité"
+   ],
+   "h": "Ce sur quoi le patient ne peut pas agir.",
+   "e": "Facteurs non modifiables : âge (surtout après 65 ans), hérédité, sexe. Tabagisme et sédentarité sont liés au mode de vie, donc modifiables.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pv-c5",
+    "slide": null,
+    "quote": "Âge : Le risque d'hypertension augmente avec l'âge, particulièrement après 65 ans."
+   }
   }
  ],
  "fiches": {

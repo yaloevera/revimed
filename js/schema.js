@@ -1,6 +1,8 @@
 /* Schéma des données (version 1) — partagé entre le site (window.SCHEMA) et tools/validate.js (Node).
    Un chapitre : { schema:1, id, v, title, h1?, lead?, source, sections[], axes[], axT?, docs[], cards[], fiches{long,short} }
-   Une carte   : { id, type:"qcm"|"open", c, t, q, o?[4], h, e?, a?[], tags[], source{doc, slide, quote}, fiche? }
+   Une carte   : { id, type:"qcm"|"open", c, t, q, o?[4|5], n?, h, e?, a?[], tags[], source{doc, slide, quote}, fiche? }
+                 n = nombre de bonnes réponses d'un QCM (1 par défaut = complément simple ; 2 ou plus = complément multiple),
+                 les n bonnes réponses sont toujours placées EN PREMIER dans o.
    Une fiche   : { format:"long"|"short", title, date?, blocks:[{ id, k, ... }] }  (détail dans le README) */
 (function (root) {
   "use strict";
@@ -45,9 +47,12 @@
     if (flat(docText(d, src.slide == null ? null : src.slide)).includes(q)) return true;
     return src.slide != null && flat(docText(d)).includes(q) ? "autre-diapo" : false;
   }
+  /* Nombre de bonnes réponses d'un QCM (1 = complément simple) */
+  const goods = (card) => (card && card.n !== undefined ? card.n : 1);
+  const isMulti = (card) => !!card && card.type === "qcm" && goods(card) > 1;
   /* Indice involontaire : la bonne réponse nettement plus longue que les distracteurs */
   function lengthBias(card) {
-    if (!Array.isArray(card.o) || card.o.length !== 4) return false;
+    if (isMulti(card) || !Array.isArray(card.o) || card.o.length !== 4) return false;
     const l = card.o.map((x) => String(x).length), mx = Math.max(l[1], l[2], l[3]);
     return l[0] > mx * 1.3 && l[0] - mx >= 8;
   }
@@ -65,17 +70,22 @@
     if (!str(c.q)) E.push(`${at} : question vide`);
     if (!str(c.h)) E.push(`${at} : indice (h) vide`);
     if (c.type === "qcm") {
-      if (!Array.isArray(c.o) || c.o.length !== 4 || !c.o.every(str)) E.push(`${at} : il faut exactement 4 options non vides`);
+      const n = goods(c);
+      if (!Number.isInteger(n) || n < 1) E.push(`${at} : n (nombre de bonnes réponses) doit être un entier ≥ 1`);
+      else if (n === 1 && (!Array.isArray(c.o) || c.o.length !== 4 || !c.o.every(str))) E.push(`${at} : il faut exactement 4 options non vides`);
+      else if (n > 1 && (!Array.isArray(c.o) || (c.o.length !== 4 && c.o.length !== 5) || !c.o.every(str))) E.push(`${at} : complément multiple : il faut 4 ou 5 options non vides`);
+      else if (n >= c.o.length) E.push(`${at} : n doit laisser au moins une mauvaise réponse (n < ${c.o.length})`);
       else {
-        if (new Set(c.o.map((x) => x.trim().toLowerCase())).size !== 4) E.push(`${at} : options en double`);
+        if (new Set(c.o.map((x) => x.trim().toLowerCase())).size !== c.o.length) E.push(`${at} : options en double`);
         if (c.o.some((x) => BANNED.test(x))) E.push(`${at} : option du type « toutes / aucune des réponses »`);
         if (lengthBias(c)) W.push(`${at} : bonne réponse nettement plus longue que les distracteurs`);
-        const h = flat(c.h), good = flat(c.o[0]);
-        if (good.length >= 6 && h.includes(good)) W.push(`${at} : l'indice contient la bonne réponse`);
+        const h = flat(c.h);
+        if (c.o.slice(0, n).some((g) => { g = flat(g); return g.length >= 6 && h.includes(g); })) W.push(`${at} : l'indice contient une bonne réponse`);
       }
       if (!str(c.e)) E.push(`${at} : explication (e) vide`);
       if (/\bne\b[^.?!]*\bpas\b[^.?!]*\bne\b[^.?!]*\bpas\b/i.test(c.q)) W.push(`${at} : double négation probable`);
     }
+    if (c.type === "open" && c.n !== undefined) E.push(`${at} : n est réservé aux QCM`);
     if (c.type === "open" && (!Array.isArray(c.a) || !c.a.length || !c.a.every(str))) E.push(`${at} : points attendus (a) manquants`);
     if (c.tags !== undefined && (!Array.isArray(c.tags) || !c.tags.every((x) => typeof x === "string"))) E.push(`${at} : tags doit être une liste de textes`);
     const s = c.source;
@@ -143,8 +153,9 @@
     return { errors: E, warnings: W };
   }
   const counts = (ch) => ({ qcm: ch.cards.filter((c) => c.type === "qcm").length, open: ch.cards.filter((c) => c.type === "open").length,
+    cm: ch.cards.filter(isMulti).length,
     fiche: (ch.fiches && ch.fiches.long ? 1 : 0) + (ch.fiches && ch.fiches.short ? 1 : 0) });
 
-  const api = { VERSION, KINDS, CATS, ID_CHAP, flat, docText, coursOf, quoteFound, lengthBias, checkChapter, checkCard, checkFiche, counts, normQ };
+  const api = { VERSION, KINDS, CATS, ID_CHAP, goods, isMulti, flat, docText, coursOf, quoteFound, lengthBias, checkChapter, checkCard, checkFiche, counts, normQ };
   if (typeof module === "object" && module.exports) module.exports = api; else root.SCHEMA = api;
 })(typeof window !== "undefined" ? window : globalThis);

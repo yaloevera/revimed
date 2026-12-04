@@ -1,0 +1,2759 @@
+{
+ "schema": 1,
+ "id": "histo1",
+ "v": 1,
+ "title": "Sang, muscles et vaisseaux",
+ "h1": "Histologie",
+ "lead": "Tissu sanguin, tissus musculaires et système circulatoire, uniquement à partir de ta fiche d'histologie.",
+ "source": "Fiche « Révision d'histologie — tissu sanguin, tissus musculaires et système circulatoire »",
+ "sections": [
+  "Érythrocytes et polynucléaires",
+  "Lymphocytes et monocytes",
+  "Muscle lisse",
+  "Muscle strié",
+  "Cellules cardionectrices",
+  "Capillaires",
+  "Artères et artérioles",
+  "Veines"
+ ],
+ "axes": [
+  "Définition",
+  "Morphologie",
+  "Fonction",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "histo1-s1",
+   "name": "Fiche d'histologie — Érythrocytes et polynucléaires",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 1,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Érythrocytes et polynucléaires",
+     "text": "Globules rouges / Érythrocytes (Diapo 7)\nAspect en microscopie optique (MO) sur frottis : cellules arrondies, de couleur rose-clair et\nanucléées. La zone centrale apparaît plus claire en raison de leur forme biconcave.\nAspect en microscopie électronique à balayage (MEB) : forme de disque biconcave évidente,\noffrant un rapport surface/volume optimal qui facilite les échanges gazeux.\nPolynucléaires neutrophiles (Diapo 18)\nAspect en microscopie optique (MO) :\nNoyau : comporte 3 à 5 lobes (selon le degré de maturation) reliés entre eux par de fins ponts\nnucléaires.\nCytoplasme : pâle, contenant de discrètes granulations azurophiles (qui correspondent à des\nlysosomes) ainsi que des granulations spécifiques peu colorées.\nPolynucléaires éosinophiles (Diapos 20, 21, 22)\nQuantité et dimensions (Diapo 20) : représentent 1 à 3 % de l'ensemble des leucocytes (soit 50 à\n300/mm3) ; diamètre de l'ordre de 12 à 15 µm.\nNoyau (Diapos 20, 22) : généralement bilobé, moins lobé que celui des neutrophiles, souvent en\nforme de bissac.\nGranulations cytoplasmiques (Diapos 20, 22) : volumineuses granulations spécifiques éosinophiles\n(acidophiles) de 0,5 à 1,5 µm. Elles contiennent en abondance une protéine basique, correspondent à\ndes lysosomes (renfermant phosphatases acides, cathepsine, ribonucléases) et présentent un cristal\ndistinct en microscopie électronique.\nDurée de vie et fonctions (Diapo 21) : durée de vie dans le sang probablement très courte ; cellules\nmobiles douées d'un pouvoir de phagocytose (notamment dirigée contre les complexes antigène-\nanticorps et plus particulièrement les réagines impliquées dans les processus allergiques).",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s2",
+   "name": "Fiche d'histologie — Lymphocytes et monocytes",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 2,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Lymphocytes et monocytes",
+     "text": "Lymphocytes (Diapos 28, 29)\nPopulations fonctionnelles et activation (Diapo 28) :",
+     "notes": "",
+     "images": 0
+    },
+    {
+     "n": 2,
+     "title": "Lymphocytes et monocytes (suite)",
+     "text": "Lymphocytes T : impliqués dans les réactions d'immunité à médiation cellulaire (infections virales,\nrejet de greffe, hypersensibilité retardée).\nLymphocytes B : impliqués dans les réactions d'immunité à médiation humorale (infections\nbactériennes).\nCoopération et activation : la plupart des réactions immunitaires font intervenir les deux\npopulations T et B. L'activation par des antigènes entraîne une transformation blastique spécifique\net une différenciation en lymphocytes à mémoire et en lymphocytes effecteurs.\nLymphocytes T effecteurs (Diapo 29) : correspondent morphologiquement à des petits lymphocytes\nclassiques ; comprennent les sous-types vicaires (helper), cytotoxiques ou suppresseurs. Ils sécrètent\ndes médiateurs chimiques (les lymphokines) et se distinguent par leurs marqueurs membranaires (CD)\n: CD4 pour les helper (T4) et CD8 pour les cytotoxiques/suppresseurs (T8).\nLymphocytes B effecteurs = Plasmocytes (Diapo 29) : rarement présents dans le sang circulant, ils\nsynthétisent les anticorps (immunoglobulines). Taille d'environ 15 µm ; noyau arrondi excentré (refoulé\nà un pôle) avec chromatine en mottes (aspect en « rayon de roue ») ; cytoplasme fortement basophile\n(riche en ergastoplasme) ; appareil de Golgi juxta-nucléaire visible en MO sous forme d'un croissant\nclair (arcoplasme).\nMonocytes (Diapo 33)\nRôle et devenir tissulaire : précurseurs des cellules histiocytaires. En quittant la circulation sanguine,\nils se transforment en histiocytes, qui deviennent des macrophages lorsqu'ils phagocytent.\nÉvolutions particulières : au voisinage de corps étrangers « indigestes », les cellules histiocytaires\nperdent leur mobilité et deviennent des cellules épithélioïdes, lesquelles peuvent fusionner pour\nformer des cellules géantes multinucléées.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s3",
+   "name": "Fiche d'histologie — Tissu musculaire lisse",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 3,
+   "slides": [
+    {
+     "n": 2,
+     "title": "Tissu musculaire lisse",
+     "text": "Tissu musculaire lisse (Diapos 11, 13, 14)\nStructure générale et léiomyocyte (Diapo 11) :\nCellule musculaire lisse (léiomyocyte) : cellule allongée, fusiforme, mononucléée et dépourvue de\nstriation transversale.\nNoyau : unique, en forme de bâtonnet finement structuré, toujours en position centrale.\nCytoplasme (sarcoplasme) : contient des myofibrilles assurant la contractilité.\nOrganisation tissulaire : groupés en faisceaux de calibre variable formant la tunique musculaire\ndes organes creux (exemple : le jéjunum).\nAspect en coupe longitudinale (Diapo 13) : cellules fusiformes, généralement de petite taille,\nagencées en quinconce ; noyau unique, central, allongé et souvent plicaturé ; présence d'un manchon\npellucide.\nAspect en coupe transversale (Diapo 14) : sections de petits calibres et de diamètres inégaux (selon\nque la coupe passe par le centre renflé ou les extrémités effilées des cellules) ; noyau unique occupant\npresque toute la largeur du cytoplasme ; présence de jonctions entre les cellules.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s4",
+   "name": "Fiche d'histologie — Tissu musculaire strié",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 4,
+   "slides": [
+    {
+     "n": 3,
+     "title": "Tissu musculaire strié",
+     "text": "Tissu musculaire strié (squelettique) (Diapos 15, 16, 17)\nHistogenèse de la fibre striée multinucléée (Diapo 15) : issue d'une cellule fusiforme primitive\nmononucléée à haute activité mitotique, qui se différencie en myoblastes (sans activité mitotique,\nsynthétisant les protéines musculaires spécifiques). Ces myoblastes fusionnent ensuite pour former\ndes fibres musculaires fœtales.\nAspect en coupe longitudinale (Diapo 16) : très longues cellules cylindriques (calibre régulier), de\ngrand diamètre, disposées parallèlement ; nombreux noyaux en position périphérique ; double striation\ndu cytoplasme : striation transversale et striation longitudinale (due aux myofibrilles parcourant\ntoute la longueur de la cellule, parfois regroupées en colonnettes de Leydig).\nAspect en coupe transversale (Diapo 17) : grandes sections arrondies ou polyédriques de diamètre\nplus ou moins constant ; nombreux noyaux périphériques ; regroupement des myofibrilles en champs\nde Conheim.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s5",
+   "name": "Fiche d'histologie — Cellules cardionectrices",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 5,
+   "slides": [
+    {
+     "n": 3,
+     "title": "Cellules cardionectrices",
+     "text": "Les cellules cardionectrices (Diapos 34, 35)\nRôle et fonctionnement (Diapo 34) :\nLes contractions involontaires du myocarde naissent d'impulsions générées automatiquement par\nun « pace-maker » intrinsèque au muscle cardiaque (le système nerveux ne régule que la\nfréquence des battements).\nLes cellules cardionectrices sont des cellules myocardiques modifiées formant le système\ncardionecteur, qui conduit l'influx à tout le myocarde.\nElles sont étroitement unies par des jonctions de type gap permettant la transmission de l'onde\nd'excitation et la coordination des contractions des cavités cardiaques.\nExemple des cellules de Purkinje (Diapo 35) : localisées et groupées en amas dans le tissu\nconjonctif sous-endocardique (l'endocarde étant la couche la plus interne de la paroi cardiaque,\ncomposée d'un endothélium doublé d'un tissu conjonctif fibro-élastique).",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s6",
+   "name": "Fiche d'histologie — Capillaires",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 6,
+   "slides": [
+    {
+     "n": 3,
+     "title": "Capillaires",
+     "text": "Capillaires sanguins continus (Diapos 6, 7)\nStructure de la paroi (Diapos 6, 7) :\nVaisseau tubulaire à calibre régulier, de 5 à 10 µm de diamètre (comparable au diamètre d'un\nglobule rouge qui est de 7 µm).\nEndothélium : une assise de cellules endothéliales jointives, unies par des jonctions serrées.\nLame basale : continue autour de l'endothélium ; elle se dédouble par endroits pour inclure des\npéricytes (cellules aux propriétés contractiles).\nRépartition et fonction (Diapo 7) : ce sont les capillaires les plus nombreux ; ils assurent une\nfonction de barrière, notamment dans le système nerveux central (barrière hémato-encéphalique).",
+     "notes": "",
+     "images": 0
+    },
+    {
+     "n": 4,
+     "title": "Capillaires (suite)",
+     "text": "Capillaires fenêtrés (Diapo 16)\nStructure des cellules endothéliales : présentent des orifices trans-cytoplasmiques (pores ou\nfenestrations) et reposent sur une membrane basale continue.\nLocalisation et fonction : présents dans les tissus à échanges moléculaires importants (intestin, rein,\nglandes endocrines) ; ils permettent le passage de macromolécules.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s7",
+   "name": "Fiche d'histologie — Artères et artérioles",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 7,
+   "slides": [
+    {
+     "n": 4,
+     "title": "Artères et artérioles",
+     "text": "Les artères (Diapos 22, 23)\nFonction et généralités (Diapos 22, 23) : conduisent le sang du cœur vers les capillaires en se\nramifiant ; leur calibre décroît de l'aorte jusqu'aux artérioles. En coupe transversale, leur calibre régulier\ndonne une lumière ronde. Leur paroi est adaptée à une pression importante.\nOrganisation de la paroi en 3 tuniques concentriques (de l'intérieur vers l'extérieur) (Diapos 22,\n23) :\n1. L'intima : endothélium (épithélium pavimenteux simple) + membrane basale + parfois une couche\nconjonctive sous-endothéliale.\n2. La média : cellules musculaires lisses et ± fibres élastiques.\n3. L'adventice : tissu conjonctif.\nClassification en 3 types selon le calibre et la structure pariétale (Diapo 23) : les artères\nélastiques, les artères musculaires et les artères pré-capillaires (ou artérioles).\nArtères élastiques (Diapo 33)\nDéfinition : regroupent les artères de gros calibre, à savoir l'aorte et le départ de ses ramifications.\nStructure de la paroi et fonction : la paroi, et particulièrement la média riche en lames élastiques\nconcentriques, est adaptée pour résister aux fortes variations de pression (pointes systoliques). Elles\nemmagasinent l'énergie de la pression systolique et en restituent une partie durant la phase\ndiastolique.\nArtérioles (Diapos 38, 39, 40)\nDéfinition et calibre (Diapos 38, 39) : branches artérielles pré-capillaires s'ouvrant sur les réseaux\ncapillaires ; calibre inférieur à 0,5 mm (diapo 38) / inférieur à 100 µm pour les artères pré-capillaires\nstricto sensu (diapo 39).\nStructure de la paroi (Diapos 38, 39, 40) :\nIntima : réduite à l'endothélium reposant sur la membrane basale (en coupe histologique, les\nnoyaux des cellules endothéliales font hernie dans la lumière). La limitante élastique interne est\ninconstante (se devine à peine sous forme d'un fin liseré blanc).\nMédia : toujours présente, constituée de 1 à 3 couches maximum de cellules musculaires lisses\nformant un manchon éosinophile continu (critère de distinction avec les veinules). Convention : à\npartir de 4 couches de cellules musculaires lisses, le vaisseau est classé comme une artère de petit\ncalibre.\nAdventice : très mince, discrète, se fondant dans le tissu conjonctif environnant, voire parfois\nabsente.\nFonction (Diapo 38) : ce sont des vaisseaux de résistance, principaux responsables du maintien de la\npression artérielle.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  },
+  {
+   "id": "histo1-s8",
+   "name": "Fiche d'histologie — Veines",
+   "file": "Fiche de Révision dHistologie.pdf",
+   "kind": "pdf",
+   "sec": 8,
+   "slides": [
+    {
+     "n": 5,
+     "title": "Veines",
+     "text": "Les veines (Diapos 42, 43, 44)\nDéfinition et types selon la taille (Diapo 42) : ramènent le sang vers le cœur en accompagnant le\ntrajet des artères. Selon leur calibre, on distingue les veinules, les veines de moyen calibre et les\nveines de gros calibre.\nCaractéristiques hémodynamiques (Diapo 43) : circulation sanguine à basse pression, s'effectuant\nparfois contre la pesanteur.\nStructure de la paroi (comparée aux artères) (Diapo 43) : architecture générale en 3 tuniques, mais\n:\nParoi globalement plus mince et lumière plus grande, souvent ovale en coupe transversale.\nIntima : montre des noyaux aplatis (lisses) ; la limitante élastique interne est inconstante.\nMédia : forme un manchon concentrique moins dense en cellules musculaires lisses, lesquelles\nadoptent une disposition irrégulière.\nAdventice : constitue la tunique la plus développée.\nClassification selon la paroi, la fonction et la topographie (Diapo 44) :\nVeines propulsives infra-cardiaques.\nVeines réceptrices supra-cardiaques.\nVeinules : petits vaisseaux faisant suite aux capillaires, dont certaines ont une paroi spécialisée\nselon l'organe : veinules sinusoïdes de la rate et veinules post-capillaires épithélioïdes des organes\nlymphoïdes.",
+     "notes": "",
+     "images": 0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "histo1-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel est l'aspect des globules rouges en MO sur frottis ?",
+   "o": [
+    "Arrondies, rose clair, anucléées, centre plus clair",
+    "Cellules arrondies, bleu foncé, à noyau central dense",
+    "Cellules fusiformes, rose clair, à noyau en bâtonnet",
+    "Cellules polyédriques, rose foncé, à noyau excentré"
+   ],
+   "h": "Pense à ce qui manque au globule rouge mature.",
+   "e": "En MO sur frottis : cellules arrondies, de couleur rose-clair et anucléées ; zone centrale plus claire (forme biconcave).",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "cellules arrondies, de couleur rose-clair et anucléées"
+   }
+  },
+  {
+   "id": "histo1-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Pourquoi la zone centrale du globule rouge apparaît-elle plus claire en MO ?",
+   "o": [
+    "En raison de sa forme biconcave",
+    "En raison d'une vacuole centrale",
+    "En raison de la perte récente du noyau",
+    "En raison d'un centre pauvre en membrane"
+   ],
+   "h": "Une question de forme, pas de contenu.",
+   "e": "La zone centrale apparaît plus claire en raison de leur forme biconcave",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "La zone centrale apparaît plus claire en raison de leur forme biconcave"
+   }
+  },
+  {
+   "id": "histo1-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel avantage offre la forme en disque biconcave du globule rouge (vue au MEB) ?",
+   "o": [
+    "Un rapport surface/volume optimal pour les échanges gazeux",
+    "Une résistance accrue aux pointes de pression systolique",
+    "Une meilleure adhérence à l'endothélium capillaire",
+    "Un stockage plus important de fer dans la membrane"
+   ],
+   "h": "Surface et volume…",
+   "e": "offrant un rapport surface/volume optimal qui facilite les échanges gazeux",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "offrant un rapport surface/volume optimal qui facilite les échanges gazeux"
+   }
+  },
+  {
+   "id": "histo1-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Combien de lobes comporte le noyau d'un polynucléaire neutrophile ?",
+   "o": [
+    "3 à 5 lobes reliés par de fins ponts",
+    "2 lobes, souvent en forme de bissac",
+    "1 seul lobe, arrondi et excentré",
+    "6 à 8 lobes totalement séparés"
+   ],
+   "h": "Le nombre dépend du degré de maturation.",
+   "e": "Noyau : comporte 3 à 5 lobes (selon le degré de maturation) reliés entre eux par de fins ponts nucléaires",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "Noyau : comporte 3 à 5 lobes (selon le degré de maturation) reliés entre eux par de fins ponts nucléaires"
+   }
+  },
+  {
+   "id": "histo1-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "À quoi correspondent les granulations azurophiles du cytoplasme du neutrophile ?",
+   "o": [
+    "À des lysosomes",
+    "À des mitochondries",
+    "À des grains de glycogène",
+    "À des vésicules d'anticorps"
+   ],
+   "h": "Le même organite que dans les granulations de l'éosinophile.",
+   "e": "granulations azurophiles (qui correspondent à des lysosomes)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "granulations azurophiles (qui correspondent à des lysosomes)"
+   }
+  },
+  {
+   "id": "histo1-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle proportion des leucocytes représentent les polynucléaires éosinophiles ?",
+   "o": [
+    "1 à 3 %",
+    "10 à 15 %",
+    "25 à 33 %",
+    "0,1 à 0,5 %"
+   ],
+   "h": "Soit 50 à 300/mm3.",
+   "e": "représentent 1 à 3 % de l'ensemble des leucocytes (soit 50 à 300/mm3)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "représentent 1 à 3 % de l'ensemble des leucocytes (soit 50 à 300/mm3)"
+   }
+  },
+  {
+   "id": "histo1-q007",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le diamètre d'un polynucléaire éosinophile ?",
+   "o": [
+    "12 à 15 µm",
+    "7 µm",
+    "5 à 10 µm",
+    "20 à 25 µm"
+   ],
+   "h": "Plus grand qu'un globule rouge.",
+   "e": "diamètre de l'ordre de 12 à 15 µm",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "diamètre de l'ordre de 12 à 15 µm"
+   }
+  },
+  {
+   "id": "histo1-q008",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle est la forme habituelle du noyau de l'éosinophile ?",
+   "o": [
+    "Bilobé, souvent en forme de bissac",
+    "Trilobé à pentalobé, relié par de fins ponts",
+    "Arrondi, excentré, en rayon de roue",
+    "En bâtonnet, central et finement structuré"
+   ],
+   "h": "Moins lobé que celui du neutrophile.",
+   "e": "généralement bilobé, moins lobé que celui des neutrophiles, souvent en forme de bissac",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "généralement bilobé, moins lobé que celui des neutrophiles, souvent en forme de bissac"
+   }
+  },
+  {
+   "id": "histo1-q009",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle est la taille des granulations spécifiques de l'éosinophile ?",
+   "o": [
+    "0,5 à 1,5 µm",
+    "5 à 10 µm",
+    "0,01 à 0,05 µm",
+    "12 à 15 µm"
+   ],
+   "h": "Volumineuses, mais bien plus petites que la cellule.",
+   "e": "volumineuses granulations spécifiques éosinophiles (acidophiles) de 0,5 à 1,5 µm",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "volumineuses granulations spécifiques éosinophiles (acidophiles) de 0,5 à 1,5 µm"
+   }
+  },
+  {
+   "id": "histo1-q010",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Contre quoi est notamment dirigée la phagocytose des éosinophiles ?",
+   "o": [
+    "Les complexes antigène-anticorps (réagines allergiques)",
+    "Les globules rouges vieillis séquestrés dans la rate",
+    "Les bactéries encapsulées, en particulier les cocci",
+    "Les corps étrangers « indigestes » des tissus"
+   ],
+   "h": "Pense aux processus allergiques.",
+   "e": "phagocytose (notamment dirigée contre les complexes antigène-anticorps et plus particulièrement les réagines impliquées dans les processus allergiques)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "phagocytose (notamment dirigée contre les complexes antigène-anticorps et plus particulièrement les réagines impliquées dans les processus allergiques)"
+   }
+  },
+  {
+   "id": "histo1-m001",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 2,
+   "q": "Quelles caractéristiques des granulations spécifiques de l'éosinophile sont décrites dans le cours ?",
+   "o": [
+    "Elles contiennent en abondance une protéine basique",
+    "Elles correspondent à des lysosomes",
+    "Elles présentent un cristal en microscopie électronique",
+    "Elles sont basophiles (bleu foncé)",
+    "Elles sont petites et peu colorées"
+   ],
+   "h": "Elles sont acidophiles et volumineuses.",
+   "e": "Elles contiennent en abondance une protéine basique, correspondent à des lysosomes (renfermant phosphatases acides, cathepsine, ribonucléases) et présentent un cristal distinct en microscopie électronique",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "Elles contiennent en abondance une protéine basique, correspondent à des lysosomes (renfermant phosphatases acides, cathepsine, ribonucléases) et présentent un cristal distinct en microscopie électronique"
+   }
+  },
+  {
+   "id": "histo1-m002",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 3,
+   "q": "Concernant les fonctions des polynucléaires éosinophiles, quelles affirmations sont conformes au cours ?",
+   "o": [
+    "Ce sont des cellules mobiles",
+    "Ils ont un pouvoir de phagocytose",
+    "Ils phagocytent notamment les complexes antigène-anticorps",
+    "Leur durée de vie dans le sang est très longue",
+    "Ils synthétisent les immunoglobulines"
+   ],
+   "h": "Leur passage dans le sang est bref.",
+   "e": "durée de vie dans le sang probablement très courte ; cellules mobiles douées d'un pouvoir de phagocytose",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "durée de vie dans le sang probablement très courte ; cellules mobiles douées d'un pouvoir de phagocytose"
+   }
+  },
+  {
+   "id": "histo1-m003",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 2,
+   "q": "Quelles caractéristiques du polynucléaire neutrophile en MO sont décrites dans le cours ?",
+   "o": [
+    "Noyau de 3 à 5 lobes",
+    "Lobes reliés par de fins ponts nucléaires",
+    "Cytoplasme pâle",
+    "Volumineuses granulations acidophiles de 0,5 à 1,5 µm",
+    "Noyau bilobé en bissac"
+   ],
+   "h": "Deux propositions décrivent l'éosinophile.",
+   "e": "Neutrophile : noyau de 3 à 5 lobes reliés par de fins ponts nucléaires ; cytoplasme pâle, granulations azurophiles discrètes et granulations spécifiques peu colorées. Les grosses granulations acidophiles et le noyau en bissac sont ceux de l'éosinophile.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "Cytoplasme : pâle, contenant de discrètes granulations azurophiles"
+   }
+  },
+  {
+   "id": "histo1-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Décris l'aspect d'un polynucléaire éosinophile (taille, noyau, granulations).",
+   "a": [
+    "Diamètre de 12 à 15 µm",
+    "Noyau généralement bilobé, en bissac",
+    "Volumineuses granulations spécifiques acidophiles de 0,5 à 1,5 µm",
+    "Granulations riches en protéine basique, lysosomales, avec un cristal en ME"
+   ],
+   "h": "Taille, forme du noyau, puis les granulations.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "souvent en forme de bissac"
+   }
+  },
+  {
+   "id": "histo1-o002",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Décris l'aspect des globules rouges en MO et en MEB.",
+   "a": [
+    "MO : cellules arrondies, rose clair, anucléées",
+    "Zone centrale plus claire (forme biconcave)",
+    "MEB : disque biconcave",
+    "Rapport surface/volume optimal → échanges gazeux"
+   ],
+   "h": "Deux microscopes, deux aspects.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s1",
+    "slide": null,
+    "quote": "forme de disque biconcave évidente"
+   }
+  },
+  {
+   "id": "histo1-q011",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Dans quel type d'immunité les lymphocytes T sont-ils impliqués ?",
+   "o": [
+    "L'immunité à médiation cellulaire",
+    "L'immunité à médiation humorale",
+    "L'immunité innée par phagocytose",
+    "L'immunité passive transplacentaire"
+   ],
+   "h": "Rejet de greffe, infections virales…",
+   "e": "Lymphocytes T : impliqués dans les réactions d'immunité à médiation cellulaire",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "Lymphocytes T : impliqués dans les réactions d'immunité à médiation cellulaire"
+   }
+  },
+  {
+   "id": "histo1-m004",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 3,
+   "q": "Quelles réactions le cours rattache-t-il à l'immunité à médiation cellulaire (lymphocytes T) ?",
+   "o": [
+    "Les infections virales",
+    "Le rejet de greffe",
+    "L'hypersensibilité retardée",
+    "Les infections bactériennes",
+    "La synthèse d'anticorps"
+   ],
+   "h": "Les deux dernières propositions relèvent des lymphocytes B.",
+   "e": "Lymphocytes T : immunité à médiation cellulaire (infections virales, rejet de greffe, hypersensibilité retardée). Infections bactériennes et anticorps : lymphocytes B (immunité humorale).",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "(infections virales, rejet de greffe, hypersensibilité retardée)"
+   }
+  },
+  {
+   "id": "histo1-q012",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "À quel type d'infections le cours associe-t-il les lymphocytes B (immunité humorale) ?",
+   "o": [
+    "Les infections bactériennes",
+    "Les infections virales",
+    "Les infections parasitaires",
+    "Les infections fongiques"
+   ],
+   "h": "Les infections virales sont du côté des T.",
+   "e": "immunité à médiation humorale (infections bactériennes)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "immunité à médiation humorale (infections bactériennes)"
+   }
+  },
+  {
+   "id": "histo1-q013",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Qu'entraîne l'activation des lymphocytes par des antigènes ?",
+   "o": [
+    "Transformation blastique puis cellules mémoire et effectrices",
+    "Apoptose immédiate de tous les lymphocytes activés",
+    "Transformation en histiocytes puis en macrophages tissulaires",
+    "Fusion des lymphocytes en cellules géantes multinucléées"
+   ],
+   "h": "Deux types de cellules filles.",
+   "e": "L'activation par des antigènes entraîne une transformation blastique spécifique et une différenciation en lymphocytes à mémoire et en lymphocytes effecteurs",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "L'activation par des antigènes entraîne une transformation blastique spécifique et une différenciation en lymphocytes à mémoire et en lymphocytes effecteurs"
+   }
+  },
+  {
+   "id": "histo1-q014",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel marqueur membranaire porte le lymphocyte T helper ?",
+   "o": [
+    "CD4",
+    "CD8",
+    "CD19",
+    "CD34"
+   ],
+   "h": "T4…",
+   "e": "CD4 pour les helper (T4)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "CD4 pour les helper (T4)"
+   }
+  },
+  {
+   "id": "histo1-q015",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel marqueur portent les lymphocytes T cytotoxiques/suppresseurs ?",
+   "o": [
+    "CD8",
+    "CD4",
+    "CD3",
+    "CD20"
+   ],
+   "h": "T8…",
+   "e": "CD8 pour les cytotoxiques/suppresseurs (T8)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "CD8 pour les cytotoxiques/suppresseurs (T8)"
+   }
+  },
+  {
+   "id": "histo1-q016",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Comment s'appellent les médiateurs chimiques sécrétés par les lymphocytes T effecteurs ?",
+   "o": [
+    "Les lymphokines",
+    "Les immunoglobulines",
+    "Les réagines",
+    "Les cathepsines"
+   ],
+   "h": "Leur nom rappelle la cellule qui les sécrète.",
+   "e": "Ils sécrètent des médiateurs chimiques (les lymphokines)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "Ils sécrètent des médiateurs chimiques (les lymphokines)"
+   }
+  },
+  {
+   "id": "histo1-q017",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "À quelles cellules correspondent les lymphocytes B effecteurs ?",
+   "o": [
+    "Aux plasmocytes",
+    "Aux histiocytes",
+    "Aux petits lymphocytes T4",
+    "Aux cellules épithélioïdes"
+   ],
+   "h": "Les cellules qui fabriquent les anticorps.",
+   "e": "Lymphocytes B effecteurs = Plasmocytes",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "Lymphocytes B effecteurs = Plasmocytes"
+   }
+  },
+  {
+   "id": "histo1-q018",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la taille d'un plasmocyte ?",
+   "o": [
+    "Environ 15 µm",
+    "Environ 7 µm",
+    "Environ 30 µm",
+    "Environ 100 µm"
+   ],
+   "h": "Proche de celle d'un éosinophile.",
+   "e": "Taille d'environ 15 µm",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "Taille d'environ 15 µm"
+   }
+  },
+  {
+   "id": "histo1-q019",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Comment l'appareil de Golgi du plasmocyte apparaît-il en MO ?",
+   "o": [
+    "Un croissant clair juxta-nucléaire (arcoplasme)",
+    "Un cristal distinct dans des granulations",
+    "Un manchon pellucide autour de la cellule",
+    "Des colonnettes parallèles au grand axe"
+   ],
+   "h": "Une zone claire contre le noyau.",
+   "e": "appareil de Golgi juxta-nucléaire visible en MO sous forme d'un croissant clair (arcoplasme)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "appareil de Golgi juxta-nucléaire visible en MO sous forme d'un croissant clair (arcoplasme)"
+   }
+  },
+  {
+   "id": "histo1-q020",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que synthétisent les plasmocytes ?",
+   "o": [
+    "Les anticorps (immunoglobulines)",
+    "Les lymphokines (médiateurs chimiques)",
+    "Les protéines basiques des granulations",
+    "Les enzymes des lysosomes azurophiles"
+   ],
+   "h": "Ce sont les effecteurs de l'immunité humorale.",
+   "e": "ils synthétisent les anticorps (immunoglobulines)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "ils synthétisent les anticorps (immunoglobulines)"
+   }
+  },
+  {
+   "id": "histo1-q021",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Pourquoi le cytoplasme du plasmocyte est-il fortement basophile ?",
+   "o": [
+    "Il est riche en ergastoplasme",
+    "Il est riche en granulations azurophiles",
+    "Il est riche en myofibrilles",
+    "Il est riche en lames élastiques"
+   ],
+   "h": "Regarde ce que le cours met entre parenthèses après « basophile ».",
+   "e": "cytoplasme fortement basophile (riche en ergastoplasme)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "cytoplasme fortement basophile (riche en ergastoplasme)"
+   }
+  },
+  {
+   "id": "histo1-q022",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que deviennent les monocytes en quittant la circulation sanguine ?",
+   "o": [
+    "Des histiocytes (macrophages s'ils phagocytent)",
+    "Des plasmocytes (qui sécrètent des anticorps)",
+    "Des péricytes (autour des capillaires)",
+    "Des lymphocytes à mémoire (après activation)"
+   ],
+   "h": "Ce sont des précurseurs de cellules tissulaires.",
+   "e": "En quittant la circulation sanguine, ils se transforment en histiocytes, qui deviennent des macrophages lorsqu'ils phagocytent",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "En quittant la circulation sanguine, ils se transforment en histiocytes, qui deviennent des macrophages lorsqu'ils phagocytent"
+   }
+  },
+  {
+   "id": "histo1-q023",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que deviennent les cellules histiocytaires au voisinage de corps étrangers « indigestes » ?",
+   "o": [
+    "Des cellules épithélioïdes, puis géantes",
+    "Des plasmocytes riches en ergastoplasme",
+    "Des polynucléaires neutrophiles",
+    "Des cellules endothéliales fenêtrées"
+   ],
+   "h": "Elles perdent leur mobilité, puis peuvent fusionner.",
+   "e": "les cellules histiocytaires perdent leur mobilité et deviennent des cellules épithélioïdes, lesquelles peuvent fusionner pour former des cellules géantes multinucléées",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "les cellules histiocytaires perdent leur mobilité et deviennent des cellules épithélioïdes, lesquelles peuvent fusionner pour former des cellules géantes multinucléées"
+   }
+  },
+  {
+   "id": "histo1-m005",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 2,
+   "q": "Quelles caractéristiques morphologiques du plasmocyte sont décrites dans le cours ?",
+   "o": [
+    "Noyau arrondi excentré",
+    "Chromatine en mottes, en « rayon de roue »",
+    "Cytoplasme fortement basophile",
+    "Noyau de 3 à 5 lobes",
+    "Cytoplasme pâle et acidophile"
+   ],
+   "h": "Pense à une cellule qui fabrique beaucoup de protéines.",
+   "e": "noyau arrondi excentré (refoulé à un pôle) avec chromatine en mottes (aspect en « rayon de roue ») ; cytoplasme fortement basophile",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "noyau arrondi excentré (refoulé à un pôle) avec chromatine en mottes (aspect en « rayon de roue ») ; cytoplasme fortement basophile"
+   }
+  },
+  {
+   "id": "histo1-m006",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 3,
+   "q": "Concernant les lymphocytes T effecteurs, quelles affirmations sont exactes ?",
+   "o": [
+    "Ils ressemblent à des petits lymphocytes classiques",
+    "Ils comprennent des sous-types helper, cytotoxiques ou suppresseurs",
+    "Ils sécrètent des lymphokines",
+    "Ils synthétisent les immunoglobulines",
+    "Ils sont rarement présents dans le sang circulant"
+   ],
+   "h": "Les deux dernières propositions décrivent les plasmocytes.",
+   "e": "Lymphocytes T effecteurs : aspect de petits lymphocytes classiques ; sous-types helper (CD4), cytotoxiques ou suppresseurs (CD8) ; sécrètent des lymphokines. Les plasmocytes, eux, synthétisent les immunoglobulines et sont rares dans le sang.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "correspondent morphologiquement à des petits lymphocytes classiques ; comprennent les sous-types vicaires (helper), cytotoxiques ou suppresseurs"
+   }
+  },
+  {
+   "id": "histo1-o003",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Décris l'aspect du plasmocyte en MO.",
+   "a": [
+    "Taille d'environ 15 µm",
+    "Noyau arrondi excentré, chromatine en mottes (rayon de roue)",
+    "Cytoplasme fortement basophile (riche en ergastoplasme)",
+    "Golgi juxta-nucléaire : croissant clair (arcoplasme)"
+   ],
+   "h": "Taille, noyau, cytoplasme, Golgi.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "chromatine en mottes (aspect en « rayon de roue »)"
+   }
+  },
+  {
+   "id": "histo1-o004",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Explique le devenir tissulaire des monocytes.",
+   "a": [
+    "Précurseurs des cellules histiocytaires",
+    "Hors du sang → histiocytes",
+    "Histiocytes qui phagocytent = macrophages",
+    "Près de corps étrangers indigestes → cellules épithélioïdes, immobiles",
+    "Fusion des cellules épithélioïdes → cellules géantes multinucléées"
+   ],
+   "h": "Trois étapes, puis le cas des corps étrangers.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "précurseurs des cellules histiocytaires"
+   }
+  },
+  {
+   "id": "histo1-o005",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Compare les lymphocytes T et B (type d'immunité, exemples, cellules effectrices).",
+   "a": [
+    "T : immunité à médiation cellulaire (infections virales, rejet de greffe, hypersensibilité retardée)",
+    "B : immunité à médiation humorale (infections bactériennes)",
+    "T effecteurs : helper (CD4), cytotoxiques/suppresseurs (CD8), sécrètent des lymphokines",
+    "B effecteurs = plasmocytes, qui synthétisent les anticorps"
+   ],
+   "h": "Type d'immunité, exemples, effecteurs.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s2",
+    "slide": null,
+    "quote": "la plupart des réactions immunitaires font intervenir les deux populations T et B"
+   }
+  },
+  {
+   "id": "histo1-q024",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Comment est décrite la cellule musculaire lisse (léiomyocyte) ?",
+   "o": [
+    "Allongée, fusiforme, mononucléée, sans striation",
+    "Cylindrique, multinucléée, à double striation",
+    "Ramifiée, mononucléée, à striation transversale",
+    "Arrondie, anucléée, de forme biconcave"
+   ],
+   "h": "« Lisse » : pas de stries.",
+   "e": "cellule allongée, fusiforme, mononucléée et dépourvue de striation transversale",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "cellule allongée, fusiforme, mononucléée et dépourvue de striation transversale"
+   }
+  },
+  {
+   "id": "histo1-q025",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel est l'aspect du noyau du léiomyocyte ?",
+   "o": [
+    "Unique, en bâtonnet, toujours central",
+    "Multiples, en position périphérique",
+    "Unique, arrondi et refoulé à un pôle",
+    "Bilobé, souvent en forme de bissac"
+   ],
+   "h": "Un seul, au milieu.",
+   "e": "unique, en forme de bâtonnet finement structuré, toujours en position centrale",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "unique, en forme de bâtonnet finement structuré, toujours en position centrale"
+   }
+  },
+  {
+   "id": "histo1-q026",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Où trouve-t-on des faisceaux de cellules musculaires lisses, selon l'exemple du cours ?",
+   "o": [
+    "Dans la tunique musculaire des organes creux (jéjunum)",
+    "Dans les muscles squelettiques des membres inférieurs",
+    "Dans le myocarde des ventricules et des oreillettes",
+    "Dans le tissu conjonctif sous-endocardique du cœur"
+   ],
+   "h": "Le cours parle des organes creux.",
+   "e": "formant la tunique musculaire des organes creux (exemple : le jéjunum)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "formant la tunique musculaire des organes creux (exemple : le jéjunum)"
+   }
+  },
+  {
+   "id": "histo1-q027",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Pourquoi, en coupe transversale de muscle lisse, les sections ont-elles des diamètres inégaux ?",
+   "o": [
+    "Coupe passant par le centre renflé ou les extrémités",
+    "Les cellules ont des âges et des tailles très variables",
+    "Certaines cellules sont en cours de division",
+    "Les cellules fusionnent en fibres de taille croissante"
+   ],
+   "h": "Pense à la forme fusiforme.",
+   "e": "selon que la coupe passe par le centre renflé ou les extrémités effilées des cellules",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "selon que la coupe passe par le centre renflé ou les extrémités effilées des cellules"
+   }
+  },
+  {
+   "id": "histo1-q028",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "En coupe transversale de muscle lisse, quelle place occupe le noyau ?",
+   "o": [
+    "Presque toute la largeur du cytoplasme",
+    "Une position périphérique, sous la membrane",
+    "Un pôle de la cellule, refoulé",
+    "Le centre d'un croissant clair"
+   ],
+   "h": "Les cellules sont de petit calibre.",
+   "e": "noyau unique occupant presque toute la largeur du cytoplasme",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "noyau unique occupant presque toute la largeur du cytoplasme"
+   }
+  },
+  {
+   "id": "histo1-q029",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel élément est présent en coupe longitudinale de muscle lisse ?",
+   "o": [
+    "Un manchon pellucide",
+    "Un croissant clair (arcoplasme)",
+    "Des colonnettes de Leydig",
+    "Des champs de Conheim"
+   ],
+   "h": "Les autres propositions appartiennent au plasmocyte et au muscle strié.",
+   "e": "présence d'un manchon pellucide",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "présence d'un manchon pellucide"
+   }
+  },
+  {
+   "id": "histo1-m007",
+   "type": "qcm",
+   "n": 3,
+   "c": 3,
+   "t": 2,
+   "q": "Quels éléments caractérisent le muscle lisse en coupe longitudinale ?",
+   "o": [
+    "Cellules fusiformes de petite taille",
+    "Agencement en quinconce",
+    "Noyau unique, central, souvent plicaturé",
+    "Nombreux noyaux périphériques",
+    "Double striation du cytoplasme"
+   ],
+   "h": "Les deux dernières propositions décrivent le muscle strié.",
+   "e": "cellules fusiformes, généralement de petite taille, agencées en quinconce ; noyau unique, central, allongé et souvent plicaturé",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "cellules fusiformes, généralement de petite taille, agencées en quinconce ; noyau unique, central, allongé et souvent plicaturé"
+   }
+  },
+  {
+   "id": "histo1-m008",
+   "type": "qcm",
+   "n": 3,
+   "c": 3,
+   "t": 2,
+   "q": "Quels éléments caractérisent le muscle lisse en coupe transversale ?",
+   "o": [
+    "Sections de petits calibres",
+    "Diamètres inégaux selon le niveau de coupe",
+    "Jonctions entre les cellules",
+    "Myofibrilles regroupées en champs de Conheim",
+    "Grandes sections polyédriques de diamètre constant"
+   ],
+   "h": "Les deux dernières propositions décrivent le muscle strié.",
+   "e": "Muscle lisse en coupe transversale : petites sections de diamètres inégaux, noyau unique occupant presque toute la largeur, jonctions entre les cellules. Champs de Conheim et grandes sections de diamètre constant : muscle strié.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "sections de petits calibres et de diamètres inégaux"
+   }
+  },
+  {
+   "id": "histo1-m009",
+   "type": "qcm",
+   "n": 3,
+   "c": 3,
+   "t": 2,
+   "q": "Quels caractères appartiennent au muscle lisse, et non au muscle strié squelettique ?",
+   "o": [
+    "Cellule mononucléée",
+    "Noyau en position centrale",
+    "Absence de striation transversale",
+    "Noyaux nombreux et périphériques",
+    "Myofibrilles en colonnettes de Leydig"
+   ],
+   "h": "Lisse : un seul noyau, au centre.",
+   "e": "mononucléée et dépourvue de striation transversale",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "mononucléée et dépourvue de striation transversale"
+   }
+  },
+  {
+   "id": "histo1-o006",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Décris le muscle lisse en coupe longitudinale et en coupe transversale.",
+   "a": [
+    "Longitudinale : cellules fusiformes, petites, en quinconce",
+    "Longitudinale : noyau unique, central, allongé, souvent plicaturé ; manchon pellucide",
+    "Transversale : petites sections de diamètres inégaux (centre renflé / extrémités effilées)",
+    "Transversale : noyau occupant presque toute la largeur ; jonctions entre les cellules"
+   ],
+   "h": "Deux coupes, deux aspects.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s3",
+    "slide": null,
+    "quote": "agencées en quinconce"
+   }
+  },
+  {
+   "id": "histo1-q030",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "De quelle cellule est issue la fibre musculaire striée ?",
+   "o": [
+    "D'une cellule fusiforme primitive mononucléée",
+    "D'un monocyte sorti de la circulation",
+    "D'un léiomyocyte ayant perdu son noyau",
+    "D'une cellule cardionectrice modifiée"
+   ],
+   "h": "Une cellule à haute activité mitotique.",
+   "e": "issue d'une cellule fusiforme primitive mononucléée à haute activité mitotique",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "issue d'une cellule fusiforme primitive mononucléée à haute activité mitotique"
+   }
+  },
+  {
+   "id": "histo1-q031",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Que font les myoblastes au cours de l'histogenèse du muscle strié ?",
+   "o": [
+    "Ils fusionnent pour former des fibres fœtales",
+    "Ils se divisent activement par mitose",
+    "Ils deviennent des cellules épithélioïdes",
+    "Ils migrent sous l'endocarde"
+   ],
+   "h": "La fibre striée est multinucléée.",
+   "e": "Ces myoblastes fusionnent ensuite pour former des fibres musculaires fœtales",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "Ces myoblastes fusionnent ensuite pour former des fibres musculaires fœtales"
+   }
+  },
+  {
+   "id": "histo1-q032",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "À quoi est due la striation longitudinale du muscle strié ?",
+   "o": [
+    "Aux myofibrilles parcourant toute la cellule",
+    "Aux jonctions gap entre cellules voisines",
+    "À l'alignement des noyaux périphériques",
+    "Aux lames élastiques concentriques"
+   ],
+   "h": "Des éléments contractiles allongés.",
+   "e": "due aux myofibrilles parcourant toute la longueur de la cellule",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "due aux myofibrilles parcourant toute la longueur de la cellule"
+   }
+  },
+  {
+   "id": "histo1-q033",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Comment s'appellent les regroupements de myofibrilles vus en coupe longitudinale de muscle strié ?",
+   "o": [
+    "Colonnettes de Leydig",
+    "Champs de Conheim",
+    "Ponts nucléaires",
+    "Manchons pellucides"
+   ],
+   "h": "En longueur, ça forme des colonnes.",
+   "e": "parfois regroupées en colonnettes de Leydig",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "parfois regroupées en colonnettes de Leydig"
+   }
+  },
+  {
+   "id": "histo1-q034",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Comment s'appellent les regroupements de myofibrilles vus en coupe transversale de muscle strié ?",
+   "o": [
+    "Champs de Conheim",
+    "Colonnettes de Leydig",
+    "Amas de Purkinje",
+    "Granulations azurophiles"
+   ],
+   "h": "En coupe, ça forme des surfaces.",
+   "e": "regroupement des myofibrilles en champs de Conheim",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "regroupement des myofibrilles en champs de Conheim"
+   }
+  },
+  {
+   "id": "histo1-q035",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel est l'aspect du muscle strié en coupe transversale ?",
+   "o": [
+    "Grandes sections polyédriques, noyaux périphériques",
+    "Petites sections inégales, noyau central",
+    "Sections ovales à lumière et adventice épaisse",
+    "Sections étoilées à noyau en rayon de roue"
+   ],
+   "h": "De grosses fibres multinucléées.",
+   "e": "grandes sections arrondies ou polyédriques de diamètre plus ou moins constant ; nombreux noyaux périphériques",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "grandes sections arrondies ou polyédriques de diamètre plus ou moins constant ; nombreux noyaux périphériques"
+   }
+  },
+  {
+   "id": "histo1-m010",
+   "type": "qcm",
+   "n": 3,
+   "c": 4,
+   "t": 3,
+   "q": "Concernant les myoblastes, quelles affirmations sont conformes au cours ?",
+   "o": [
+    "Ils n'ont pas d'activité mitotique",
+    "Ils synthétisent les protéines musculaires spécifiques",
+    "Ils fusionnent en fibres musculaires fœtales",
+    "Ils ont une haute activité mitotique",
+    "Ils sont multinucléés dès leur formation"
+   ],
+   "h": "La haute activité mitotique appartient à la cellule d'origine.",
+   "e": "myoblastes (sans activité mitotique, synthétisant les protéines musculaires spécifiques)",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "myoblastes (sans activité mitotique, synthétisant les protéines musculaires spécifiques)"
+   }
+  },
+  {
+   "id": "histo1-m011",
+   "type": "qcm",
+   "n": 3,
+   "c": 4,
+   "t": 2,
+   "q": "Quels caractères du muscle strié squelettique en coupe longitudinale sont décrits ?",
+   "o": [
+    "Très longues cellules cylindriques de calibre régulier",
+    "Nombreux noyaux en position périphérique",
+    "Double striation, transversale et longitudinale",
+    "Noyau unique central en bâtonnet",
+    "Cellules agencées en quinconce"
+   ],
+   "h": "Les deux dernières propositions décrivent le muscle lisse.",
+   "e": "très longues cellules cylindriques (calibre régulier), de grand diamètre, disposées parallèlement ; nombreux noyaux en position périphérique",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "très longues cellules cylindriques (calibre régulier), de grand diamètre, disposées parallèlement ; nombreux noyaux en position périphérique"
+   }
+  },
+  {
+   "id": "histo1-o007",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Décris le muscle strié squelettique en coupe longitudinale et en coupe transversale.",
+   "a": [
+    "Longitudinale : très longues cellules cylindriques, calibre régulier, parallèles",
+    "Longitudinale : nombreux noyaux périphériques ; double striation (transversale et longitudinale), colonnettes de Leydig",
+    "Transversale : grandes sections arrondies ou polyédriques, diamètre à peu près constant",
+    "Transversale : noyaux périphériques ; myofibrilles en champs de Conheim"
+   ],
+   "h": "Deux coupes, deux aspects.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "double striation du cytoplasme"
+   }
+  },
+  {
+   "id": "histo1-o008",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Décris l'histogenèse de la fibre musculaire striée.",
+   "a": [
+    "Cellule fusiforme primitive mononucléée à haute activité mitotique",
+    "Différenciation en myoblastes",
+    "Myoblastes : sans activité mitotique, synthèse des protéines musculaires spécifiques",
+    "Fusion des myoblastes → fibres musculaires fœtales (multinucléées)"
+   ],
+   "h": "De la cellule primitive à la fibre fœtale.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s4",
+    "slide": null,
+    "quote": "se différencie en myoblastes"
+   }
+  },
+  {
+   "id": "histo1-q036",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "D'où naissent les contractions involontaires du myocarde ?",
+   "o": [
+    "D'impulsions générées par un pace-maker intrinsèque",
+    "D'influx moteurs venus de la moelle épinière",
+    "De la libération d'adrénaline par les surrénales",
+    "De l'étirement des parois par le retour veineux"
+   ],
+   "h": "Le cœur s'active lui-même.",
+   "e": "impulsions générées automatiquement par un « pace-maker » intrinsèque au muscle cardiaque",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "impulsions générées automatiquement par un « pace-maker » intrinsèque au muscle cardiaque"
+   }
+  },
+  {
+   "id": "histo1-q037",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Selon le cours, quel est le rôle du système nerveux sur le cœur ?",
+   "o": [
+    "Il ne régule que la fréquence des battements",
+    "Il déclenche chacune des contractions cardiaques",
+    "Il conduit l'influx à tout le myocarde",
+    "Il n'a absolument aucun effet sur le cœur"
+   ],
+   "h": "Il module, il ne déclenche pas.",
+   "e": "le système nerveux ne régule que la fréquence des battements",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "le système nerveux ne régule que la fréquence des battements"
+   }
+  },
+  {
+   "id": "histo1-q038",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Que sont les cellules cardionectrices ?",
+   "o": [
+    "Des cellules myocardiques modifiées",
+    "Des neurones intracardiaques",
+    "Des fibroblastes sous-endocardiques",
+    "Des cellules musculaires lisses"
+   ],
+   "h": "Elles appartiennent au muscle cardiaque.",
+   "e": "Les cellules cardionectrices sont des cellules myocardiques modifiées formant le système cardionecteur",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "Les cellules cardionectrices sont des cellules myocardiques modifiées formant le système cardionecteur"
+   }
+  },
+  {
+   "id": "histo1-q039",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quel type de jonction unit les cellules cardionectrices ?",
+   "o": [
+    "Des jonctions de type gap",
+    "Des jonctions serrées",
+    "Des ponts nucléaires",
+    "Des synapses chimiques"
+   ],
+   "h": "Elles laissent passer l'onde d'excitation.",
+   "e": "Elles sont étroitement unies par des jonctions de type gap",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "Elles sont étroitement unies par des jonctions de type gap"
+   }
+  },
+  {
+   "id": "histo1-q040",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Où sont localisées les cellules de Purkinje ?",
+   "o": [
+    "Dans le tissu conjonctif sous-endocardique",
+    "Dans le tissu conjonctif sous-épicardique",
+    "Dans la média des artères coronaires",
+    "Dans l'adventice de la crosse aortique"
+   ],
+   "h": "Sous la couche la plus interne du cœur.",
+   "e": "groupées en amas dans le tissu conjonctif sous-endocardique",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "groupées en amas dans le tissu conjonctif sous-endocardique"
+   }
+  },
+  {
+   "id": "histo1-q041",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "De quoi est composé l'endocarde ?",
+   "o": [
+    "Endothélium + tissu conjonctif fibro-élastique",
+    "Muscle strié cardiaque + cellules de Purkinje",
+    "Épithélium cubique + tissu adipeux sous-jacent",
+    "Média musculaire lisse + adventice conjonctive"
+   ],
+   "h": "C'est la couche la plus interne de la paroi cardiaque.",
+   "e": "composée d'un endothélium doublé d'un tissu conjonctif fibro-élastique",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "composée d'un endothélium doublé d'un tissu conjonctif fibro-élastique"
+   }
+  },
+  {
+   "id": "histo1-m012",
+   "type": "qcm",
+   "n": 3,
+   "c": 5,
+   "t": 3,
+   "q": "Quelles affirmations sur le système cardionecteur sont conformes au cours ?",
+   "o": [
+    "Il conduit l'influx à tout le myocarde",
+    "Ses cellules sont unies par des jonctions gap",
+    "Il coordonne les contractions des cavités cardiaques",
+    "Il est formé de neurones spécialisés",
+    "Le système nerveux déclenche chaque battement"
+   ],
+   "h": "Les cellules sont des cellules myocardiques modifiées.",
+   "e": "Système cardionecteur : cellules myocardiques modifiées, unies par des jonctions gap, qui conduisent l'influx à tout le myocarde et coordonnent les contractions des cavités. Le système nerveux ne régule que la fréquence.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "qui conduit l'influx à tout le myocarde"
+   }
+  },
+  {
+   "id": "histo1-o009",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Explique le rôle et le fonctionnement des cellules cardionectrices.",
+   "a": [
+    "Contractions involontaires nées d'un pace-maker intrinsèque",
+    "Système nerveux : régule seulement la fréquence",
+    "Cellules myocardiques modifiées formant le système cardionecteur, qui conduit l'influx à tout le myocarde",
+    "Jonctions gap → transmission de l'onde d'excitation et coordination des cavités",
+    "Exemple : cellules de Purkinje, en amas dans le conjonctif sous-endocardique"
+   ],
+   "h": "Origine, nature, jonctions, exemple.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s5",
+    "slide": null,
+    "quote": "coordination des contractions des cavités cardiaques"
+   }
+  },
+  {
+   "id": "histo1-q042",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quel est le diamètre d'un capillaire continu ?",
+   "o": [
+    "5 à 10 µm",
+    "50 à 100 µm",
+    "0,5 à 1 mm",
+    "1 à 2 µm"
+   ],
+   "h": "Comparable au diamètre d'un globule rouge.",
+   "e": "de 5 à 10 µm de diamètre",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "de 5 à 10 µm de diamètre"
+   }
+  },
+  {
+   "id": "histo1-q043",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quel diamètre du globule rouge le cours donne-t-il pour comparaison ?",
+   "o": [
+    "7 µm",
+    "12 µm",
+    "15 µm",
+    "3 µm"
+   ],
+   "h": "Un peu moins que le capillaire le plus large.",
+   "e": "globule rouge qui est de 7 µm",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "globule rouge qui est de 7 µm"
+   }
+  },
+  {
+   "id": "histo1-q044",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Par quoi les cellules endothéliales des capillaires continus sont-elles unies ?",
+   "o": [
+    "Des jonctions serrées",
+    "Des jonctions gap",
+    "Des ponts nucléaires",
+    "Des fenestrations"
+   ],
+   "h": "Elles forment une barrière.",
+   "e": "unies par des jonctions serrées",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "unies par des jonctions serrées"
+   }
+  },
+  {
+   "id": "histo1-q045",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Que sont les péricytes ?",
+   "o": [
+    "Des cellules contractiles de la lame basale dédoublée",
+    "Des cellules endothéliales à pores trans-cytoplasmiques",
+    "Des macrophages fixés dans la paroi capillaire",
+    "Des fibroblastes de l'adventice des veinules"
+   ],
+   "h": "La lame basale se dédouble pour les inclure.",
+   "e": "elle se dédouble par endroits pour inclure des péricytes (cellules aux propriétés contractiles)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "elle se dédouble par endroits pour inclure des péricytes (cellules aux propriétés contractiles)"
+   }
+  },
+  {
+   "id": "histo1-q046",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle fonction assurent notamment les capillaires continus dans le système nerveux central ?",
+   "o": [
+    "Une barrière (barrière hémato-encéphalique)",
+    "Le passage des macromolécules",
+    "Le maintien de la pression artérielle",
+    "L'amortissement des pointes systoliques"
+   ],
+   "h": "Pense à leurs jonctions serrées.",
+   "e": "ils assurent une fonction de barrière, notamment dans le système nerveux central (barrière hémato-encéphalique)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "ils assurent une fonction de barrière, notamment dans le système nerveux central (barrière hémato-encéphalique)"
+   }
+  },
+  {
+   "id": "histo1-q047",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Qu'est-ce qui caractérise les cellules endothéliales des capillaires fenêtrés ?",
+   "o": [
+    "Des orifices trans-cytoplasmiques (pores)",
+    "Des jonctions gap très nombreuses",
+    "L'absence de membrane basale",
+    "Des noyaux faisant hernie dans la lumière"
+   ],
+   "h": "Le nom du capillaire donne la réponse.",
+   "e": "présentent des orifices trans-cytoplasmiques (pores ou fenestrations)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "présentent des orifices trans-cytoplasmiques (pores ou fenestrations)"
+   }
+  },
+  {
+   "id": "histo1-q048",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "Quelle est la fonction des capillaires fenêtrés ?",
+   "o": [
+    "Permettre le passage de macromolécules",
+    "Former la barrière hémato-encéphalique",
+    "Résister aux fortes variations de pression",
+    "Régler la fréquence cardiaque"
+   ],
+   "h": "Tissus à échanges moléculaires importants.",
+   "e": "ils permettent le passage de macromolécules",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "ils permettent le passage de macromolécules"
+   }
+  },
+  {
+   "id": "histo1-m013",
+   "type": "qcm",
+   "n": 3,
+   "c": 6,
+   "t": 3,
+   "q": "Dans quels tissus le cours situe-t-il les capillaires fenêtrés ?",
+   "o": [
+    "L'intestin",
+    "Le rein",
+    "Les glandes endocrines",
+    "Le système nerveux central",
+    "Le muscle strié squelettique"
+   ],
+   "h": "Des tissus à échanges moléculaires importants.",
+   "e": "tissus à échanges moléculaires importants (intestin, rein, glandes endocrines)",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "tissus à échanges moléculaires importants (intestin, rein, glandes endocrines)"
+   }
+  },
+  {
+   "id": "histo1-m014",
+   "type": "qcm",
+   "n": 3,
+   "c": 6,
+   "t": 1,
+   "q": "Concernant les capillaires continus, quelles affirmations sont conformes au cours ?",
+   "o": [
+    "Ce sont les capillaires les plus nombreux",
+    "Leur lame basale est continue",
+    "Leur calibre est régulier",
+    "Leurs cellules endothéliales sont percées de pores",
+    "Ils laissent passer les macromolécules"
+   ],
+   "h": "Les pores, c'est le capillaire fenêtré.",
+   "e": "Capillaires continus : les plus nombreux, calibre régulier de 5 à 10 µm, endothélium jointif (jonctions serrées), lame basale continue avec péricytes, fonction de barrière. Pores et passage de macromolécules : capillaires fenêtrés.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "ce sont les capillaires les plus nombreux"
+   }
+  },
+  {
+   "id": "histo1-o010",
+   "type": "open",
+   "c": 6,
+   "t": 2,
+   "q": "Compare capillaires continus et capillaires fenêtrés.",
+   "a": [
+    "Continus : endothélium jointif, jonctions serrées, lame basale continue (péricytes)",
+    "Continus : les plus nombreux, fonction de barrière (barrière hémato-encéphalique)",
+    "Fenêtrés : orifices trans-cytoplasmiques (pores), membrane basale continue",
+    "Fenêtrés : intestin, rein, glandes endocrines ; passage de macromolécules"
+   ],
+   "h": "Structure, puis fonction et localisation.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s6",
+    "slide": null,
+    "quote": "reposent sur une membrane basale continue"
+   }
+  },
+  {
+   "id": "histo1-q049",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Quel est l'ordre des tuniques artérielles, de l'intérieur vers l'extérieur ?",
+   "o": [
+    "Intima, média, adventice",
+    "Média, intima, adventice",
+    "Adventice, média, intima",
+    "Intima, adventice, média"
+   ],
+   "h": "L'intima touche le sang.",
+   "e": "De l'intérieur vers l'extérieur : intima (endothélium + membrane basale ± conjonctif sous-endothélial), média (cellules musculaires lisses ± fibres élastiques), adventice (tissu conjonctif).",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "Organisation de la paroi en 3 tuniques concentriques (de l'intérieur vers l'extérieur)"
+   }
+  },
+  {
+   "id": "histo1-q050",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "De quoi est constituée la média artérielle ?",
+   "o": [
+    "Cellules musculaires lisses ± fibres élastiques",
+    "Tissu conjonctif seul, sans cellules musculaires",
+    "Endothélium reposant sur une membrane basale",
+    "Cellules musculaires striées et péricytes"
+   ],
+   "h": "La tunique du milieu, contractile.",
+   "e": "La média : cellules musculaires lisses et ± fibres élastiques",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "La média : cellules musculaires lisses et ± fibres élastiques"
+   }
+  },
+  {
+   "id": "histo1-q051",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "De quoi est constituée l'intima artérielle ?",
+   "o": [
+    "Endothélium, membrane basale ± conjonctif",
+    "Cellules musculaires lisses ± fibres élastiques",
+    "Tissu conjonctif seul",
+    "Lames élastiques concentriques épaisses"
+   ],
+   "h": "C'est la tunique au contact du sang.",
+   "e": "L'intima : endothélium (épithélium pavimenteux simple) + membrane basale + parfois une couche conjonctive sous-endothéliale",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "L'intima : endothélium (épithélium pavimenteux simple) + membrane basale + parfois une couche conjonctive sous-endothéliale"
+   }
+  },
+  {
+   "id": "histo1-q052",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Quelles artères sont des artères élastiques ?",
+   "o": [
+    "L'aorte et le départ de ses ramifications",
+    "Les artères de moyen calibre des membres",
+    "Les artérioles pré-capillaires",
+    "Les artères à moins de 4 couches musculaires"
+   ],
+   "h": "Les artères de gros calibre.",
+   "e": "regroupent les artères de gros calibre, à savoir l'aorte et le départ de ses ramifications",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "regroupent les artères de gros calibre, à savoir l'aorte et le départ de ses ramifications"
+   }
+  },
+  {
+   "id": "histo1-q053",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Quel est le rôle des artères élastiques ?",
+   "o": [
+    "Stocker l'énergie systolique, la restituer en diastole",
+    "Maintenir la pression artérielle par leur résistance",
+    "Permettre le passage des macromolécules plasmatiques",
+    "Ramener le sang vers le cœur à basse pression"
+   ],
+   "h": "Pense aux phases systolique et diastolique.",
+   "e": "Elles emmagasinent l'énergie de la pression systolique et en restituent une partie durant la phase diastolique",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "Elles emmagasinent l'énergie de la pression systolique et en restituent une partie durant la phase diastolique"
+   }
+  },
+  {
+   "id": "histo1-q054",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "Combien de couches de cellules musculaires lisses compte la média d'une artériole ?",
+   "o": [
+    "1 à 3 couches",
+    "4 à 6 couches",
+    "10 à 15 couches",
+    "Aucune couche"
+   ],
+   "h": "Au-delà, ce n'est plus une artériole.",
+   "e": "constituée de 1 à 3 couches maximum de cellules musculaires lisses",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "constituée de 1 à 3 couches maximum de cellules musculaires lisses"
+   }
+  },
+  {
+   "id": "histo1-q055",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "À partir de combien de couches musculaires lisses classe-t-on le vaisseau comme artère de petit calibre ?",
+   "o": [
+    "4 couches",
+    "2 couches",
+    "10 couches",
+    "1 couche"
+   ],
+   "h": "Juste au-dessus du maximum de l'artériole.",
+   "e": "à partir de 4 couches de cellules musculaires lisses, le vaisseau est classé comme une artère de petit calibre",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "à partir de 4 couches de cellules musculaires lisses, le vaisseau est classé comme une artère de petit calibre"
+   }
+  },
+  {
+   "id": "histo1-q056",
+   "type": "qcm",
+   "c": 7,
+   "t": 4,
+   "q": "Quel calibre le cours donne-t-il pour les artères pré-capillaires stricto sensu ?",
+   "o": [
+    "Inférieur à 100 µm",
+    "Inférieur à 10 µm",
+    "Entre 0,5 et 1 mm",
+    "Supérieur à 2 mm"
+   ],
+   "h": "La diapo 38 parle de 0,5 mm pour les artérioles au sens large.",
+   "e": "inférieur à 100 µm pour les artères pré-capillaires stricto sensu",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "inférieur à 100 µm pour les artères pré-capillaires stricto sensu"
+   }
+  },
+  {
+   "id": "histo1-q057",
+   "type": "qcm",
+   "c": 7,
+   "t": 3,
+   "q": "Quelle est la fonction des artérioles ?",
+   "o": [
+    "Vaisseaux de résistance, maintien de la pression",
+    "Vaisseaux de capacité, réservoir de sang",
+    "Vaisseaux d'échange de macromolécules",
+    "Vaisseaux élastiques, amortissement systolique"
+   ],
+   "h": "Le cours les classe selon leur rôle sur la pression artérielle.",
+   "e": "ce sont des vaisseaux de résistance, principaux responsables du maintien de la pression artérielle",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "ce sont des vaisseaux de résistance, principaux responsables du maintien de la pression artérielle"
+   }
+  },
+  {
+   "id": "histo1-q058",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quel critère distingue une artériole d'une veinule ?",
+   "o": [
+    "Un manchon musculaire éosinophile continu",
+    "Une adventice épaisse, très développée",
+    "Une lumière large, souvent ovale",
+    "Des noyaux endothéliaux aplatis et lisses"
+   ],
+   "h": "Regarde la média.",
+   "e": "formant un manchon éosinophile continu (critère de distinction avec les veinules)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "formant un manchon éosinophile continu (critère de distinction avec les veinules)"
+   }
+  },
+  {
+   "id": "histo1-m015",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 1,
+   "q": "Quels sont les 3 types d'artères selon le calibre et la structure pariétale ?",
+   "o": [
+    "Les artères élastiques",
+    "Les artères musculaires",
+    "Les artérioles (artères pré-capillaires)",
+    "Les artères fenêtrées",
+    "Les artères propulsives"
+   ],
+   "h": "Du plus gros au plus petit calibre.",
+   "e": "les artères élastiques, les artères musculaires et les artères pré-capillaires (ou artérioles)",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "les artères élastiques, les artères musculaires et les artères pré-capillaires (ou artérioles)"
+   }
+  },
+  {
+   "id": "histo1-m016",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 2,
+   "q": "Quels caractères de la paroi des artérioles sont décrits dans le cours ?",
+   "o": [
+    "Noyaux endothéliaux faisant hernie dans la lumière",
+    "Limitante élastique interne inconstante",
+    "Adventice très mince, voire absente",
+    "Média de 4 couches musculaires ou plus",
+    "Adventice : tunique la plus développée"
+   ],
+   "h": "L'adventice épaisse, c'est la veine.",
+   "e": "Artériole : intima réduite à l'endothélium (noyaux en hernie dans la lumière), limitante élastique interne inconstante ; média de 1 à 3 couches ; adventice très mince voire absente. À 4 couches ou plus : artère de petit calibre.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "les noyaux des cellules endothéliales font hernie dans la lumière"
+   }
+  },
+  {
+   "id": "histo1-m017",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 1,
+   "q": "Quelles caractéristiques générales des artères sont conformes au cours ?",
+   "o": [
+    "Elles conduisent le sang du cœur vers les capillaires",
+    "Leur calibre décroît de l'aorte aux artérioles",
+    "Leur lumière est ronde en coupe transversale",
+    "Leur paroi est adaptée à une basse pression",
+    "Leur adventice est la tunique la plus développée"
+   ],
+   "h": "Les deux dernières propositions décrivent les veines.",
+   "e": "Artères : conduisent le sang du cœur vers les capillaires ; calibre décroissant de l'aorte aux artérioles ; lumière ronde ; paroi adaptée à une pression importante.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "En coupe transversale, leur calibre régulier donne une lumière ronde"
+   }
+  },
+  {
+   "id": "histo1-o011",
+   "type": "open",
+   "c": 7,
+   "t": 1,
+   "q": "Décris l'organisation de la paroi artérielle et la classification des artères.",
+   "a": [
+    "3 tuniques de l'intérieur vers l'extérieur : intima, média, adventice",
+    "Intima : endothélium + membrane basale ± conjonctif sous-endothélial",
+    "Média : cellules musculaires lisses ± fibres élastiques ; adventice : tissu conjonctif",
+    "3 types : élastiques, musculaires, pré-capillaires (artérioles)"
+   ],
+   "h": "Tuniques, puis classification.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "Classification en 3 types selon le calibre et la structure pariétale"
+   }
+  },
+  {
+   "id": "histo1-o012",
+   "type": "open",
+   "c": 7,
+   "t": 2,
+   "q": "Décris la paroi d'une artériole et sa fonction.",
+   "a": [
+    "Calibre < 0,5 mm (< 100 µm pour les pré-capillaires stricto sensu)",
+    "Intima réduite à l'endothélium (noyaux en hernie), limitante élastique interne inconstante",
+    "Média : 1 à 3 couches de cellules musculaires lisses, manchon éosinophile continu (≠ veinule)",
+    "Adventice très mince, voire absente",
+    "Vaisseaux de résistance : maintien de la pression artérielle"
+   ],
+   "h": "Calibre, trois tuniques, fonction.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s7",
+    "slide": null,
+    "quote": "branches artérielles pré-capillaires s'ouvrant sur les réseaux capillaires"
+   }
+  },
+  {
+   "id": "histo1-q059",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Selon leur calibre, quels types de veines distingue-t-on ?",
+   "o": [
+    "Veinules, veines de moyen et de gros calibre",
+    "Veines élastiques, musculaires et pré-capillaires",
+    "Veines continues, fenêtrées et sinusoïdes",
+    "Veines propulsives, réceptrices et résistives"
+   ],
+   "h": "Une classification de taille, simplement.",
+   "e": "on distingue les veinules, les veines de moyen calibre et les veines de gros calibre",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "on distingue les veinules, les veines de moyen calibre et les veines de gros calibre"
+   }
+  },
+  {
+   "id": "histo1-q060",
+   "type": "qcm",
+   "c": 8,
+   "t": 3,
+   "q": "Quelles sont les caractéristiques hémodynamiques de la circulation veineuse ?",
+   "o": [
+    "Basse pression, parfois contre la pesanteur",
+    "Haute pression, avec des pointes systoliques",
+    "Pression constante, maintenue par la média",
+    "Pression nulle, sans écoulement continu"
+   ],
+   "h": "Le cours parle de pression et de pesanteur.",
+   "e": "circulation sanguine à basse pression, s'effectuant parfois contre la pesanteur",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "circulation sanguine à basse pression, s'effectuant parfois contre la pesanteur"
+   }
+  },
+  {
+   "id": "histo1-q061",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quelle est la tunique la plus développée de la paroi veineuse ?",
+   "o": [
+    "L'adventice",
+    "La média",
+    "L'intima",
+    "La limitante élastique interne"
+   ],
+   "h": "La tunique la plus externe.",
+   "e": "Adventice : constitue la tunique la plus développée",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "Adventice : constitue la tunique la plus développée"
+   }
+  },
+  {
+   "id": "histo1-q062",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quel est l'aspect des noyaux de l'intima veineuse ?",
+   "o": [
+    "Aplatis (lisses)",
+    "Faisant hernie dans la lumière",
+    "En bâtonnet plicaturé",
+    "Arrondis et excentrés"
+   ],
+   "h": "Ils ne bombent pas dans la lumière.",
+   "e": "Intima : montre des noyaux aplatis (lisses)",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "Intima : montre des noyaux aplatis (lisses)"
+   }
+  },
+  {
+   "id": "histo1-q063",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Que sont les veinules ?",
+   "o": [
+    "De petits vaisseaux faisant suite aux capillaires",
+    "Des branches pré-capillaires de résistance",
+    "Des vaisseaux de gros calibre supra-cardiaques",
+    "Des capillaires à pores trans-cytoplasmiques"
+   ],
+   "h": "Elles viennent juste après les capillaires.",
+   "e": "petits vaisseaux faisant suite aux capillaires",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "petits vaisseaux faisant suite aux capillaires"
+   }
+  },
+  {
+   "id": "histo1-m018",
+   "type": "qcm",
+   "n": 3,
+   "c": 8,
+   "t": 2,
+   "q": "Comparée à la paroi artérielle, quelles caractéristiques présente la paroi veineuse ?",
+   "o": [
+    "Une paroi plus mince",
+    "Une lumière plus grande, souvent ovale",
+    "Une média moins dense, aux cellules irrégulières",
+    "Une média riche en lames élastiques concentriques",
+    "Une lumière ronde à calibre régulier"
+   ],
+   "h": "Les deux dernières propositions décrivent les artères.",
+   "e": "Paroi globalement plus mince et lumière plus grande, souvent ovale en coupe transversale",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "Paroi globalement plus mince et lumière plus grande, souvent ovale en coupe transversale"
+   }
+  },
+  {
+   "id": "histo1-m019",
+   "type": "qcm",
+   "n": 3,
+   "c": 8,
+   "t": 1,
+   "q": "Quelles catégories figurent dans la classification des veines selon la paroi, la fonction et la topographie ?",
+   "o": [
+    "Les veines propulsives infra-cardiaques",
+    "Les veines réceptrices supra-cardiaques",
+    "Les veinules",
+    "Les veines élastiques",
+    "Les veines fenêtrées"
+   ],
+   "h": "Sous le cœur, au-dessus du cœur, et les plus petites.",
+   "e": "Classification selon la paroi, la fonction et la topographie : veines propulsives infra-cardiaques, veines réceptrices supra-cardiaques, veinules.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "Veines propulsives infra-cardiaques"
+   }
+  },
+  {
+   "id": "histo1-m020",
+   "type": "qcm",
+   "n": 2,
+   "c": 8,
+   "t": 1,
+   "q": "Quelles veinules à paroi spécialisée sont citées dans le cours ?",
+   "o": [
+    "Les veinules sinusoïdes de la rate",
+    "Les veinules post-capillaires épithélioïdes des organes lymphoïdes",
+    "Les veinules fenêtrées du glomérule",
+    "Les veinules élastiques de l'aorte",
+    "Les veinules musculaires du myocarde"
+   ],
+   "h": "Deux organes du système immunitaire.",
+   "e": "veinules sinusoïdes de la rate et veinules post-capillaires épithélioïdes des organes lymphoïdes",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "veinules sinusoïdes de la rate et veinules post-capillaires épithélioïdes des organes lymphoïdes"
+   }
+  },
+  {
+   "id": "histo1-o013",
+   "type": "open",
+   "c": 8,
+   "t": 2,
+   "q": "Compare la paroi d'une veine à celle d'une artère.",
+   "a": [
+    "Veine : 3 tuniques mais paroi plus mince",
+    "Lumière plus grande, souvent ovale (artère : ronde)",
+    "Intima : noyaux aplatis ; limitante élastique interne inconstante",
+    "Média : moins dense, cellules musculaires lisses irrégulières",
+    "Adventice : tunique la plus développée"
+   ],
+   "h": "Épaisseur, lumière, puis chaque tunique.",
+   "tags": [],
+   "source": {
+    "doc": "histo1-s8",
+    "slide": null,
+    "quote": "Structure de la paroi (comparée aux artères)"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Histologie : sang, muscles et vaisseaux",
+   "date": "2026-12-04",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "1. Érythrocytes et polynucléaires",
+     "sec": 1,
+     "id": "b1"
+    },
+    {
+     "k": "def",
+     "t": "**Globule rouge (érythrocyte)**",
+     "items": [
+      "MO (frottis) : arrondi, rose clair, **anucléé**, centre plus clair (forme **biconcave**)",
+      "MEB : **disque biconcave** → rapport surface/volume optimal → échanges gazeux"
+     ],
+     "id": "b2"
+    },
+    {
+     "k": "def",
+     "t": "**Polynucléaire neutrophile** (MO)",
+     "items": [
+      "Noyau : **3 à 5 lobes** (selon maturation) reliés par de fins ponts nucléaires",
+      "Cytoplasme **pâle** : granulations **azurophiles** discrètes (= lysosomes) + granulations spécifiques peu colorées"
+     ],
+     "id": "b3"
+    },
+    {
+     "k": "table",
+     "cap": "Polynucléaire éosinophile",
+     "head": [
+      "",
+      "Repère"
+     ],
+     "rows": [
+      [
+       "Proportion",
+       "**1 à 3 %** des leucocytes (50 à 300/mm3)"
+      ],
+      [
+       "Diamètre",
+       "**12 à 15 µm**"
+      ],
+      [
+       "Noyau",
+       "Généralement **bilobé**, en **bissac** (moins lobé que le neutrophile)"
+      ],
+      [
+       "Granulations",
+       "Volumineuses, **acidophiles**, **0,5 à 1,5 µm** ; protéine basique ; lysosomes (phosphatases acides, cathepsine, ribonucléases) ; **cristal** en ME"
+      ],
+      [
+       "Fonction",
+       "Mobile, **phagocytose** des complexes Ag-Ac, surtout les **réagines** (allergie)"
+      ],
+      [
+       "Durée de vie",
+       "Dans le sang : probablement **très courte**"
+      ]
+     ],
+     "cat": "val",
+     "id": "b4"
+    },
+    {
+     "k": "piege",
+     "t": "Neutrophile = 3 à 5 lobes, cytoplasme pâle · Éosinophile = bilobé en bissac, grosses granulations acidophiles",
+     "id": "b5"
+    },
+    {
+     "k": "h2",
+     "t": "2. Lymphocytes et monocytes",
+     "sec": 2,
+     "id": "b6"
+    },
+    {
+     "k": "table",
+     "cap": "Lymphocytes T et B",
+     "head": [
+      "",
+      "T",
+      "B"
+     ],
+     "rows": [
+      [
+       "Immunité",
+       "Médiation **cellulaire**",
+       "Médiation **humorale**"
+      ],
+      [
+       "Exemples",
+       "Infections **virales**, **rejet de greffe**, **hypersensibilité retardée**",
+       "Infections **bactériennes**"
+      ],
+      [
+       "Effecteurs",
+       "Petits lymphocytes : helper **CD4** (T4), cytotoxiques/suppresseurs **CD8** (T8) → **lymphokines**",
+       "**Plasmocytes** → anticorps (Ig)"
+      ]
+     ],
+     "id": "b7"
+    },
+    {
+     "k": "meca",
+     "t": "**Activation** par l'antigène → transformation **blastique** spécifique → lymphocytes **à mémoire** + lymphocytes **effecteurs** ; la plupart des réactions font coopérer T et B",
+     "id": "b8"
+    },
+    {
+     "k": "def",
+     "t": "**Plasmocyte** (= LB effecteur)",
+     "items": [
+      "Rare dans le sang circulant ; ≈ **15 µm**",
+      "Noyau arrondi **excentré**, chromatine en mottes (**rayon de roue**)",
+      "Cytoplasme **très basophile** (ergastoplasme)",
+      "Golgi juxta-nucléaire : **croissant clair** (arcoplasme)"
+     ],
+     "id": "b9"
+    },
+    {
+     "k": "meca",
+     "t": "**Monocyte** → hors du sang : **histiocyte** → **macrophage** s'il phagocyte",
+     "items": [
+      "Près d'un corps étranger « indigeste » : histiocytes immobiles → **cellules épithélioïdes** → fusion → **cellules géantes multinucléées**"
+     ],
+     "id": "b10"
+    },
+    {
+     "k": "h2",
+     "t": "3. Tissu musculaire lisse",
+     "sec": 3,
+     "id": "b11"
+    },
+    {
+     "k": "def",
+     "t": "**Léiomyocyte** : allongé, **fusiforme**, **mononucléé**, **sans striation transversale**",
+     "items": [
+      "Noyau unique, en **bâtonnet**, toujours **central**",
+      "Sarcoplasme : myofibrilles (contractilité)",
+      "Faisceaux → tunique musculaire des **organes creux** (ex. jéjunum)"
+     ],
+     "id": "b12"
+    },
+    {
+     "k": "table",
+     "cap": "Coupes du muscle lisse",
+     "head": [
+      "Coupe",
+      "Aspect"
+     ],
+     "rows": [
+      [
+       "Longitudinale",
+       "Cellules fusiformes, petites, **en quinconce** ; noyau unique central, allongé, souvent **plicaturé** ; **manchon pellucide**"
+      ],
+      [
+       "Transversale",
+       "Petites sections de **diamètres inégaux** (centre renflé / extrémités effilées) ; noyau occupant presque toute la largeur ; **jonctions** entre cellules"
+      ]
+     ],
+     "id": "b13"
+    },
+    {
+     "k": "h2",
+     "t": "4. Tissu musculaire strié squelettique",
+     "sec": 4,
+     "id": "b14"
+    },
+    {
+     "k": "meca",
+     "t": "**Histogenèse** : cellule fusiforme primitive mononucléée (forte activité mitotique) → **myoblastes** (sans mitose, synthèse des protéines musculaires) → **fusion** → fibres musculaires fœtales multinucléées",
+     "id": "b15"
+    },
+    {
+     "k": "table",
+     "cap": "Coupes du muscle strié",
+     "head": [
+      "Coupe",
+      "Aspect"
+     ],
+     "rows": [
+      [
+       "Longitudinale",
+       "Très longues cellules **cylindriques**, calibre régulier, grand diamètre, parallèles ; **nombreux noyaux périphériques** ; **double striation** (transversale + longitudinale) ; myofibrilles parfois en **colonnettes de Leydig**"
+      ],
+      [
+       "Transversale",
+       "Grandes sections arrondies ou **polyédriques**, diamètre ≈ constant ; noyaux **périphériques** ; myofibrilles en **champs de Conheim**"
+      ]
+     ],
+     "id": "b16"
+    },
+    {
+     "k": "piege",
+     "t": "Lisse : 1 noyau **central**, pas de stries · Strié : **nombreux** noyaux **périphériques**, double striation · Leydig = longitudinal, Conheim = transversal",
+     "id": "b17"
+    },
+    {
+     "k": "h2",
+     "t": "5. Cellules cardionectrices",
+     "sec": 5,
+     "id": "b18"
+    },
+    {
+     "k": "meca",
+     "t": "Contractions **involontaires** nées d'un **pace-maker intrinsèque** ; le système nerveux ne règle que la **fréquence**",
+     "items": [
+      "Cellules myocardiques **modifiées** = système cardionecteur → conduit l'influx à tout le myocarde",
+      "Jonctions **gap** → transmission de l'onde d'excitation, coordination des cavités"
+     ],
+     "id": "b19"
+    },
+    {
+     "k": "def",
+     "t": "**Cellules de Purkinje** : en amas dans le conjonctif **sous-endocardique**",
+     "items": [
+      "Endocarde = couche la plus interne : endothélium + conjonctif fibro-élastique"
+     ],
+     "id": "b20"
+    },
+    {
+     "k": "h2",
+     "t": "6. Capillaires",
+     "sec": 6,
+     "id": "b21"
+    },
+    {
+     "k": "table",
+     "cap": "Capillaires continus et fenêtrés",
+     "head": [
+      "",
+      "Continus",
+      "Fenêtrés"
+     ],
+     "rows": [
+      [
+       "Endothélium",
+       "Jointif, **jonctions serrées**",
+       "**Orifices trans-cytoplasmiques** (pores)"
+      ],
+      [
+       "Lame basale",
+       "Continue, dédoublée pour inclure des **péricytes** (contractiles)",
+       "Continue"
+      ],
+      [
+       "Où",
+       "Les **plus nombreux** ; SNC (**barrière hémato-encéphalique**)",
+       "Intestin, rein, glandes endocrines"
+      ],
+      [
+       "Fonction",
+       "**Barrière**",
+       "Passage de **macromolécules**"
+      ]
+     ],
+     "id": "b22"
+    },
+    {
+     "k": "val",
+     "t": "Capillaire continu : **5 à 10 µm**, calibre régulier (globule rouge : **7 µm**)",
+     "id": "b23"
+    },
+    {
+     "k": "h2",
+     "t": "7. Artères et artérioles",
+     "sec": 7,
+     "id": "b24"
+    },
+    {
+     "k": "def",
+     "t": "**Artères** : du cœur vers les capillaires ; calibre décroissant (aorte → artérioles) ; lumière **ronde** ; paroi adaptée à une **pression importante**",
+     "id": "b25"
+    },
+    {
+     "k": "list",
+     "t": "3 tuniques (de l'intérieur vers l'extérieur)",
+     "items": [
+      "**Intima** : endothélium (pavimenteux simple) + membrane basale ± conjonctif sous-endothélial",
+      "**Média** : cellules musculaires lisses ± fibres élastiques",
+      "**Adventice** : tissu conjonctif"
+     ],
+     "cat": "def",
+     "id": "b26"
+    },
+    {
+     "k": "note",
+     "t": "3 types : **élastiques**, **musculaires**, **pré-capillaires (artérioles)**",
+     "id": "b27"
+    },
+    {
+     "k": "meca",
+     "t": "**Artères élastiques** (aorte + départ des branches) : média riche en **lames élastiques** → résistent aux pointes systoliques, **stockent** l'énergie systolique et la **restituent** en diastole",
+     "id": "b28"
+    },
+    {
+     "k": "table",
+     "cap": "Artérioles",
+     "head": [
+      "",
+      "Repère"
+     ],
+     "rows": [
+      [
+       "Calibre",
+       "< **0,5 mm** (diapo 38) ; < **100 µm** pour les pré-capillaires stricto sensu (diapo 39)"
+      ],
+      [
+       "Intima",
+       "Endothélium + membrane basale ; noyaux **en hernie** dans la lumière ; limitante élastique interne **inconstante**"
+      ],
+      [
+       "Média",
+       "**1 à 3 couches** de CML, manchon **éosinophile continu** (≠ veinule) ; dès **4 couches** = artère de petit calibre"
+      ],
+      [
+       "Adventice",
+       "Très mince, voire absente"
+      ],
+      [
+       "Fonction",
+       "Vaisseaux de **résistance** → maintien de la pression artérielle"
+      ]
+     ],
+     "cat": "val",
+     "id": "b29"
+    },
+    {
+     "k": "h2",
+     "t": "8. Veines",
+     "sec": 8,
+     "id": "b30"
+    },
+    {
+     "k": "def",
+     "t": "**Veines** : ramènent le sang au cœur, le long des artères ; **basse pression**, parfois contre la pesanteur",
+     "items": [
+      "Selon le calibre : veinules, veines de moyen et de gros calibre"
+     ],
+     "id": "b31"
+    },
+    {
+     "k": "table",
+     "cap": "Paroi veineuse et paroi artérielle",
+     "head": [
+      "",
+      "Veine",
+      "Artère"
+     ],
+     "rows": [
+      [
+       "Paroi",
+       "Plus **mince**",
+       "Adaptée à une pression importante"
+      ],
+      [
+       "Lumière",
+       "Plus grande, souvent **ovale**",
+       "**Ronde**, calibre régulier"
+      ],
+      [
+       "Intima",
+       "Noyaux **aplatis** ; limitante élastique interne inconstante",
+       "Endothélium + membrane basale"
+      ],
+      [
+       "Média",
+       "Moins dense, CML **irrégulières**",
+       "CML ± fibres élastiques"
+      ],
+      [
+       "Adventice",
+       "Tunique **la plus développée**",
+       "Tissu conjonctif"
+      ]
+     ],
+     "id": "b32"
+    },
+    {
+     "k": "list",
+     "t": "Classification (paroi, fonction, topographie)",
+     "items": [
+      "Veines **propulsives infra-cardiaques**",
+      "Veines **réceptrices supra-cardiaques**",
+      "**Veinules** (suite des capillaires) ; paroi spécialisée : veinules **sinusoïdes de la rate**, veinules **post-capillaires épithélioïdes** des organes lymphoïdes"
+     ],
+     "cat": "note",
+     "id": "b33"
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "L'essentiel : repères et pièges",
+   "date": "2026-12-04",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Sang",
+     "sec": 1,
+     "id": "b1"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**GR** : anucléé, disque **biconcave** → surface/volume optimal",
+      "**Neutrophile** : **3 à 5 lobes**, cytoplasme pâle, granulations azurophiles = lysosomes",
+      "**Éosinophile** : **1 à 3 %**, **12 à 15 µm**, noyau **en bissac**, granulations acidophiles **0,5 à 1,5 µm** (protéine basique, cristal) ; phagocytose des complexes Ag-Ac (allergie)"
+     ],
+     "cat": "def",
+     "id": "b2"
+    },
+    {
+     "k": "h2",
+     "t": "Lymphocytes et monocytes",
+     "sec": 2,
+     "id": "b3"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**T** = cellulaire (virus, greffe, HS retardée) ; **CD4** helper, **CD8** cytotoxique ; lymphokines",
+      "**B** = humorale (bactéries) → **plasmocyte** : 15 µm, noyau excentré en **rayon de roue**, cytoplasme basophile, arcoplasme",
+      "**Monocyte** → histiocyte → macrophage ; corps étranger → cellules épithélioïdes → cellules géantes"
+     ],
+     "id": "b4"
+    },
+    {
+     "k": "h2",
+     "t": "Muscles",
+     "sec": 3,
+     "id": "b5"
+    },
+    {
+     "k": "table",
+     "cap": "Lisse ou strié",
+     "head": [
+      "",
+      "Lisse",
+      "Strié squelettique"
+     ],
+     "rows": [
+      [
+       "Cellule",
+       "Fusiforme, petite",
+       "Cylindrique, très longue"
+      ],
+      [
+       "Noyau",
+       "1, **central**, en bâtonnet",
+       "**Nombreux**, **périphériques**"
+      ],
+      [
+       "Striation",
+       "Aucune",
+       "Double (transversale + longitudinale)"
+      ],
+      [
+       "Repères",
+       "Quinconce, manchon pellucide",
+       "Leydig (long.), **Conheim** (transv.)"
+      ]
+     ],
+     "id": "b6"
+    },
+    {
+     "k": "note",
+     "t": "**Cardionectrices** : cellules myocardiques modifiées, pace-maker intrinsèque, jonctions **gap** ; **Purkinje** sous l'endocarde",
+     "id": "b7"
+    },
+    {
+     "k": "h2",
+     "t": "Vaisseaux",
+     "sec": 6,
+     "id": "b8"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Capillaire continu** : 5 à 10 µm, jonctions serrées, péricytes, **barrière** (BHE) ; les plus nombreux",
+      "**Fenêtré** : pores, intestin/rein/glandes endocrines, **macromolécules**",
+      "**Artère** : intima / média / adventice ; élastiques (aorte : stockent l'énergie systolique), musculaires, artérioles",
+      "**Artériole** : **1 à 3 couches** de CML (≥ 4 = petite artère), vaisseau de **résistance**",
+      "**Veine** : paroi mince, lumière ovale, **adventice la plus développée**, basse pression"
+     ],
+     "cat": "val",
+     "id": "b9"
+    },
+    {
+     "k": "piege",
+     "t": "Artériole ≠ veinule : manchon musculaire **continu** · noyaux endothéliaux en **hernie** (artériole) vs **aplatis** (veine)",
+     "id": "b10"
+    }
+   ]
+  }
+ }
+}

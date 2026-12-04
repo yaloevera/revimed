@@ -32,12 +32,12 @@ for (const y of index.years || []) {
       r.errors.forEach((m) => out("E", `${c.file} : ${m}`)); r.warnings.forEach((m) => out("W", `${c.file} : ${m}`));
       if (!Array.isArray(ch.cards)) continue;
       const k = S.counts(ch); nQ += k.qcm; nO += k.open; nF += k.fiche;
-      const same = c.counts && c.counts.qcm === k.qcm && c.counts.open === k.open && c.counts.fiche === k.fiche;
+      const same = c.counts && c.counts.qcm === k.qcm && (c.counts.cm || 0) === k.cm && c.counts.open === k.open && c.counts.fiche === k.fiche;
       if (!same || c.v !== ch.v || c.title !== ch.title) {
         if (fix) { c.counts = k; c.v = ch.v; c.title = ch.title; changed = true; }
         else out("E", `${where} : counts/v/title de index.json périmés (lance avec --fix)`);
       }
-      console.log(`  ${where.padEnd(28)} QCM ${String(k.qcm).padStart(4)} · ouvertes ${String(k.open).padStart(3)} · fiches ${k.fiche}`);
+      console.log(`  ${where.padEnd(28)} QCM ${String(k.qcm).padStart(4)} (dont ${k.cm} multiples) · ouvertes ${String(k.open).padStart(3)} · fiches ${k.fiche}`);
     }
   }
 }
