@@ -7,18 +7,19 @@ const PROG = (() => {
   const KEY = "apflash.v2", OLD = "apflash.v1";
   const RUB2CHAP = { ap: "pv", reins: "reins", micro: "bact" };
   const fresh = () => ({ schema: 2, coins: 0, hints: 2, shields: 0, boost: 0, best: {}, ver: {}, owned: ["clinique"], skin: "clinique",
-    chap: "pv", cat: 0, axe: 0, mode: "qcm", migrated: null });
+    chap: "pv", cat: 0, axe: 0, qf: 0, mode: "qcm", migrated: null });
   const num = (v, d) => (Number.isFinite(+v) && +v >= 0 ? Math.floor(+v) : d);
 
   /* Remet d'aplomb un objet lu sur disque (types vérifiés un par un) */
   function sanitize(r) {
     const S = fresh();
     if (!r || typeof r !== "object") return S;
-    ["coins", "hints", "shields", "boost", "cat", "axe"].forEach((k) => { S[k] = num(r[k], S[k]); });
+    ["coins", "hints", "shields", "boost", "cat", "axe", "qf"].forEach((k) => { S[k] = num(r[k], S[k]); });
     if (r.best && typeof r.best === "object" && !Array.isArray(r.best))
       for (const [k, v] of Object.entries(r.best)) { const n = num(v, 0); if (n >= 1 && n <= 3) S.best[String(k)] = n; }
     if (r.ver && typeof r.ver === "object") for (const [k, v] of Object.entries(r.ver)) S.ver[String(k)] = num(v, 0);
     if (Array.isArray(r.owned)) S.owned = [...new Set(["clinique", ...r.owned.filter((x) => typeof x === "string")])];
+    if (S.qf > 2) S.qf = 0;
     if (typeof r.skin === "string") S.skin = r.skin;
     if (typeof r.chap === "string") S.chap = r.chap;
     if (r.mode === "open" || r.mode === "qcm" || r.mode === "fiche") S.mode = r.mode;

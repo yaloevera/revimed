@@ -2558,6 +2558,106 @@
     "slide": null,
     "quote": ""
    }
+  },
+  {
+   "id": "reins-m001",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 1,
+   "q": "Quelles fonctions des reins sont citées dans le cours ?",
+   "o": [
+    "Filtration du sang et élimination des déchets",
+    "Régulation de la tension artérielle via la rénine",
+    "Production d'érythropoïétine",
+    "Production de la bile",
+    "Production de l'insuline"
+   ],
+   "h": "Urine, tension, globules rouges.",
+   "e": "Fonctions principales : filtration du sang (urine), équilibre hydrique et électrolytique, régulation de la tension artérielle (rénine), production d'érythropoïétine.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "reins-c1",
+    "slide": null,
+    "quote": "Production d’érythropoïétine (stimulation de la production de globules rouges)"
+   }
+  },
+  {
+   "id": "reins-m002",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 4,
+   "q": "Quelles dimensions d'un rein adulte sont conformes au cours ?",
+   "o": [
+    "Longueur d'environ 12 cm",
+    "Largeur d'environ 6 cm",
+    "Épaisseur d'environ 3 cm",
+    "Poids moyen de 300 à 350 g",
+    "Longueur d'environ 20 cm"
+   ],
+   "h": "12 · 6 · 3, et un poids bien plus faible.",
+   "e": "Rein adulte : environ 12 cm de long, 6 cm de large, 3 cm d'épaisseur, 120 à 150 g.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "reins-c1",
+    "slide": null,
+    "quote": "Longueur : environ 12 cm;"
+   }
+  },
+  {
+   "id": "reins-m003",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 2,
+   "q": "Concernant l'aspect des reins, quelles affirmations sont conformes au cours ?",
+   "o": [
+    "Leur couleur normale est rouge brunâtre",
+    "Leur parenchyme est fragile et peut se rompre lors d'un traumatisme",
+    "Le foie peut laisser une empreinte sur le rein droit",
+    "Leur consistance est molle et friable",
+    "La rate peut laisser une empreinte sur le rein droit"
+   ],
+   "h": "Ferme mais fragile ; foie à droite, rate à gauche.",
+   "e": "Couleur rouge brunâtre, consistance ferme mais parenchyme fragile (rupture possible en cas de traumatisme). Empreintes : foie à droite, rate à gauche.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "reins-c1",
+    "slide": null,
+    "quote": "Leur consistance est ferme, mais le parenchyme reste fragile"
+   }
+  },
+  {
+   "id": "reins-m004",
+   "type": "qcm",
+   "n": 3,
+   "c": 5,
+   "t": 2,
+   "q": "Quelles affirmations sur la situation des reins sont exactes ?",
+   "o": [
+    "Ils sont situés dans la région lombaire",
+    "Ils sont situés dans l'espace rétropéritonéal",
+    "Ils sont situés de part et d'autre de la colonne vertébrale",
+    "Ils sont situés dans la cavité péritonéale",
+    "Ils sont situés dans la région pelvienne"
+   ],
+   "h": "Derrière le péritoine, de chaque côté du rachis.",
+   "e": "Les reins sont situés dans la région lombaire, de part et d'autre de la colonne vertébrale, dans l'espace rétropéritonéal.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "reins-c1",
+    "slide": null,
+    "quote": "situés dans la région lombaire, de part et d’autre de la colonne vertébrale"
+   }
   }
  ],
  "fiches": {

@@ -17,12 +17,13 @@ ${SOURCE_RULE}
 ${coursBlock(c)}
 
 À PRODUIRE
-- ${nq} QCM et ${no} questions ouvertes au maximum (moins si le cours ne le permet pas).
+- ${nq} QCM et ${no} questions ouvertes au maximum (moins si le cours ne le permet pas). Environ un tiers des QCM en complément multiple, quand le cours s'y prête.
 - Couvre tout le cours, sans doublon, en priorisant ce qui tombe à l'examen.
 - Champ "t" (type de question) : ${axes.map((a, i) => `${i + 1} = ${a}`).join(", ")}.
 
 QCM
-- Exactement 4 options, UNE seule juste, placée EN PREMIER dans "o" (le site mélange l'ordre).
+- Complément simple : exactement 4 options, UNE seule juste, placée EN PREMIER dans "o" (le site mélange l'ordre). Pas de champ "n".
+- Complément multiple (format des grile roumaines) : exactement 5 options, dont 2 à 4 justes, placées EN PREMIER dans "o", et "n" = nombre de réponses justes. Chaque proposition, juste ou fausse, doit pouvoir être tranchée avec le cours.
 - Distracteurs plausibles (de préférence d'autres notions du même cours), de longueur comparable à la bonne réponse (écart inférieur à 20 %).
 - Jamais « toutes les réponses », « aucune des réponses », ni double négation.
 - "h" : indice qui aide sans donner la réponse. "e" : explication tirée du cours.
@@ -35,7 +36,7 @@ SOURCE DE CHAQUE CARTE
 - Le site vérifie chaque extrait dans le texte du cours : une carte dont l'extrait est introuvable est rejetée.
 
 FORMAT : réponds uniquement par un objet JSON valide, sans texte autour ni balises de code :
-{"cards":[{"type":"qcm","t":1,"q":"…","o":["bonne réponse","faux","faux","faux"],"h":"…","e":"…","slide":3,"quote":"…"},{"type":"open","t":2,"q":"…","a":["…","…"],"h":"…","slide":5,"quote":"…"}]}`;
+{"cards":[{"type":"qcm","t":1,"q":"…","o":["bonne réponse","faux","faux","faux"],"h":"…","e":"…","slide":3,"quote":"…"},{"type":"qcm","n":2,"t":1,"q":"…","o":["juste","juste","faux","faux","faux"],"h":"…","e":"…","slide":4,"quote":"…"},{"type":"open","t":2,"q":"…","a":["…","…"],"h":"…","slide":5,"quote":"…"}]}`;
   }
 
   const BLOCKS_DOC = `BLOCS AUTORISÉS (champ "k")
@@ -119,7 +120,11 @@ Réponds uniquement par la transcription, sans phrase d'introduction.`;
       const type = r.type === "open" ? "open" : "qcm";
       const t = Number.isInteger(+r.t) && +r.t >= 1 && +r.t <= ctx.axes ? +r.t : 1;
       const card = { id: `${ctx.chap}-g${rid()}`, type, c: ctx.sec, t, q: S(r.q, 500) };
-      if (type === "qcm") { card.o = SL(r.o, 300, 4); card.h = S(r.h, 400); card.e = S(r.e, 1200); }
+      if (type === "qcm") {
+        const n = Number.isInteger(+r.n) && +r.n > 1 ? +r.n : 1;
+        card.o = SL(r.o, 300, n > 1 ? 5 : 4); if (n > 1) card.n = n;
+        card.h = S(r.h, 400); card.e = S(r.e, 1200);
+      }
       else { card.a = SL(r.a, 400, 10); card.h = S(r.h, 400); }
       card.tags = ["généré"];
       card.source = { doc: ctx.doc, slide: slideNum(r.slide), quote: S(r.quote, 400) };

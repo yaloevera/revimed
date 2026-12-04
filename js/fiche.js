@@ -122,7 +122,7 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
   function locate(f, card) {
     if (!f || !f.blocks.length) return -1;
     if (card.fiche != null) { const i = f.blocks.findIndex((b) => b.id === card.fiche); if (i >= 0) return i; }
-    const s = secs(f), W = words([card.q, ...(card.o ? [card.o[0]] : []), ...(card.a || []), card.e].join(" "));
+    const s = secs(f), W = words([card.q, ...(card.o ? card.o.slice(0, SCHEMA.goods(card)) : []), ...(card.a || []), card.e].join(" "));
     let best = -1, score = 0;
     f.blocks.forEach((b, i) => {
       if (b.k === "h2" || b.k === "h3" || (s[i] != null && s[i] !== card.c)) return;

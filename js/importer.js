@@ -316,10 +316,10 @@ const IMPORTER = (() => {
     const c = x.card, v = GEN.check(c, ch)._v, unit = (ch.docs.find((d) => d.id === c.source.doc) || {}).kind === "pdf" ? "page" : "diapo";
     const st = v.found && !v.errors.length ? `<span class="ok">✓ extrait vérifié</span>` : `<span class="err">✗ ${esc((v.errors[0] || "extrait introuvable dans le cours").replace(/^carte [^:]+ : /, ""))}</span>`;
     const f = (k, val, rows, lab) => `<label class="rf"><span>${lab}</span><textarea class="inp" rows="${rows || 1}" data-cf="${i}:${k}">${esc(val)}</textarea></label>`;
-    return `<li class="rcard${x.keep ? "" : " off"}"><div class="rhead"><label><input type="checkbox" data-keep="${i}"${x.keep ? " checked" : ""}> ${c.type === "qcm" ? "QCM" : "Ouverte"} · ${esc(ch.sections[c.c - 1] || "")} · ${esc(ch.axes[c.t - 1] || "")}</label> ${st}
+    return `<li class="rcard${x.keep ? "" : " off"}"><div class="rhead"><label><input type="checkbox" data-keep="${i}"${x.keep ? " checked" : ""}> ${c.type === "qcm" ? (SCHEMA.isMulti(c) ? `QCM multiple (${c.n} justes)` : "QCM") : "Ouverte"} · ${esc(ch.sections[c.c - 1] || "")} · ${esc(ch.axes[c.t - 1] || "")}</label> ${st}
         <button type="button" class="link" data-del="${i}">Supprimer</button></div>
       ${f("q", c.q, 2, "Question")}
-      ${c.type === "qcm" ? c.o.map((o, k) => f("o" + k, o, 1, k === 0 ? "✔ Bonne réponse" : "✘ Distracteur")).join("") + f("h", c.h, 1, "Indice") + f("e", c.e, 2, "Explication")
+      ${c.type === "qcm" ? c.o.map((o, k) => f("o" + k, o, 1, k < SCHEMA.goods(c) ? "✔ Bonne réponse" : "✘ Distracteur")).join("") + f("h", c.h, 1, "Indice") + f("e", c.e, 2, "Explication")
         : f("a", c.a.join("\n"), Math.min(8, c.a.length + 1), "Points attendus (un par ligne)") + f("h", c.h, 1, "Indice")}
       ${f("quote", c.source.quote, 2, `Extrait du cours (${unit} ${c.source.slide == null ? "?" : c.source.slide})`)}
       ${v.warnings.length ? `<p class="warn">⚠ ${v.warnings.map(esc).join(" · ")}</p>` : ""}</li>`;

@@ -17,8 +17,9 @@
        "v": 2,
        "source": "Cours « Paramètres vitaux » et « Mesure de la pression artérielle »",
        "counts": {
-        "qcm": 121,
+        "qcm": 125,
         "open": 44,
+        "cm": 4,
         "fiche": 2
        }
       }
@@ -35,8 +36,9 @@
        "v": 2,
        "source": "Cours « Rétropéritoine / Reins », parties 1 à 3",
        "counts": {
-        "qcm": 98,
+        "qcm": 102,
         "open": 21,
+        "cm": 4,
         "fiche": 2
        }
       }
@@ -53,8 +55,28 @@
        "v": 2,
        "source": "Fiche « Microbiologie — Cours 1 à 3 »",
        "counts": {
-        "qcm": 168,
+        "qcm": 172,
         "open": 23,
+        "cm": 4,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "histo",
+     "name": "Histologie",
+     "chapters": [
+      {
+       "id": "histo1",
+       "title": "Sang, muscles et vaisseaux",
+       "file": "a2/histo/histo1.json",
+       "v": 1,
+       "source": "Fiche « Révision d'histologie — tissu sanguin, tissus musculaires et système circulatoire »",
+       "counts": {
+        "qcm": 83,
+        "open": 13,
+        "cm": 20,
         "fiche": 2
        }
       }

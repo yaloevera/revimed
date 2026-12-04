@@ -46,7 +46,11 @@
   /* cat = 0 : toutes les sections ; axe = null : pas de filtre d'axe (bandeau, totaux) */
   const fit = (c, cat, axe) => (!cat || c.c === cat) && (!axe || c.t === axe);
   const list = (type, cat, axe, chap = S.chap) => BY[chap][type].filter((id) => fit(CARD.get(id), cat, axe));
-  const pool = (cat) => list(S.mode === "open" ? "open" : "qcm", cat, S.axe);
+  /* Format des QCM : 0 = tous, 1 = complément simple, 2 = complément multiple */
+  const fmtOk = (id) => !S.qf || (SCHEMA.isMulti(CARD.get(id)) ? S.qf === 2 : S.qf === 1);
+  const hasMulti = (chap = S.chap) => !!BY[chap] && BY[chap].qcm.some((id) => SCHEMA.isMulti(CARD.get(id)));
+  const pool = (cat) => (S.mode === "open" ? list("open", cat, S.axe) : list("qcm", cat, S.axe).filter((id) => !hasMulti() || fmtOk(id)));
+  const goodTxt = (c) => c.o.slice(0, SCHEMA.goods(c)).join(" · ");
   const starsOf = (list) => list.reduce((n, i) => n + (S.best[i] || 0), 0);
   const coinHTML = '<span class="coin" aria-hidden="true"></span>';
 
@@ -69,7 +73,7 @@
     fx.appendChild(p); setTimeout(() => p.remove(), 1850);
   }
   /* Rappel du thème Médecin : un fait du chapitre en cours (question → bonne réponse) */
-  const rappel = () => { const l = BY[S.chap] ? BY[S.chap].qcm : []; if (!l.length) return ""; const c = CARD.get(l[Math.floor(Math.random() * l.length)]); return `${c.q} → ${c.o[0]}`; };
+  const rappel = () => { const l = BY[S.chap] ? BY[S.chap].qcm : []; if (!l.length) return ""; const c = CARD.get(l[Math.floor(Math.random() * l.length)]); return `${c.q} → ${goodTxt(c)}`; };
   const ctx = { root, say, burstAt, floatAt, rappel,
     burst: (n, sym) => burstAt(n, sym),
     float: (sym, el) => { const r = el.getBoundingClientRect(); floatAt(sym, r.left + r.width * (.25 + Math.random() * .5), r.top + r.height * .3); } };
@@ -130,7 +134,7 @@
         <div class="chap-head"><h1>${esc(R().h1 || R().title)}</h1><button type="button" class="buy own" id="impOpen">＋ Importer des cours</button></div>
         <p class="lead">${esc(R().lead || "Questions tirées uniquement de tes cours.")}${fiche ? "" : " Chaque bonne réponse rapporte des étoiles et des RéviCoins à dépenser dans la boutique."}</p>
         <div class="modes three" role="group" aria-label="Mode de révision">
-          ${modeBtn("qcm", "QCM", "4 réponses, une seule est juste")}
+          ${modeBtn("qcm", "QCM", hasMulti() ? "Complément simple ou multiple" : "4 réponses, une seule est juste")}
           ${modeBtn("open", "Réponse ouverte", AI.active() ? "Tu écris, Claude corrige" : "Tu écris, puis tu te corriges")}
           ${modeBtn("fiche", "Fiche", "Longue ou courte, à imprimer")}
         </div>
@@ -173,7 +177,7 @@
             <span class="meter" role="img" aria-label="Progression ${esc(sb.name)} : ${Math.round(pct(g, m))} %"><i style="width:${pct(g, m)}%"></i></span>
             <div class="chaps">${chapters.map((c) => { const st = PROG.starsOfChap(c.id), mc = maxStars(c), k = c.counts || {};
               return `<button type="button" class="cat chap" data-chap="${esc(c.id)}"><span class="n">${esc(c.title)}${c.user ? ' <span class="tagu">perso</span>' : c.override ? ' <span class="tagu">modifié</span>' : ""}</span>
-                <span class="s">${k.qcm || 0} QCM · ${k.open || 0} ouvertes · ${k.fiche ? k.fiche + " fiche" + (k.fiche > 1 ? "s" : "") : "pas de fiche"} · ★ ${st}/${mc}</span>
+                <span class="s">${k.qcm || 0} QCM${k.cm ? ` (dont ${k.cm} multiples)` : ""} · ${k.open || 0} ouvertes · ${k.fiche ? k.fiche + " fiche" + (k.fiche > 1 ? "s" : "") : "pas de fiche"} · ★ ${st}/${mc}</span>
                 <span class="meter"><i style="width:${pct(st, mc)}%"></i></span></button>`; }).join("")}</div></div>`; }).join("")}</details>`;
     }).join("");
   }
@@ -190,7 +194,7 @@
     const hits = [];
     for (const [id, ch] of Object.entries(LIB.all)) {
       const e = DATA.entry(id); if (!e) continue;
-      ch.cards.forEach((c) => { const txt = [c.q, ...(c.o ? [c.o[0]] : c.a || [])].join(" "); if (SCHEMA.flat(txt).includes(q)) hits.push({ id, e, kind: c.type === "qcm" ? "QCM" : "Ouverte", t: c.q, a: c.o ? c.o[0] : (c.a || []).join(" · ") }); });
+      ch.cards.forEach((c) => { const txt = [c.q, ...(c.o ? c.o.slice(0, SCHEMA.goods(c)) : c.a || [])].join(" "); if (SCHEMA.flat(txt).includes(q)) hits.push({ id, e, kind: c.type === "qcm" ? "QCM" : "Ouverte", t: c.q, a: c.o ? goodTxt(c) : (c.a || []).join(" · ") }); });
       ["long", "short"].forEach((f) => { const fi = ch.fiches && ch.fiches[f]; if (!fi) return; fi.blocks.forEach((b, i) => { const txt = [b.t, b.cap, ...(b.items || []), ...((b.rows || []).flat())].filter(Boolean).join(" · "); if (b.k !== "h2" && b.k !== "h3" && SCHEMA.flat(txt).includes(q)) hits.push({ id, e, kind: "Fiche " + (f === "long" ? "longue" : "courte"), t: txt.slice(0, 160), fiche: f, i }); }); });
     }
     const box = $("#libRes"); if (!box || SCHEMA.flat(LIB.q) !== q) return;
@@ -207,6 +211,10 @@
           <div class="stat"><b>${mastered}<small> / ${all.length}</small></b><span>cartes maîtrisées</span></div>
           <div class="stat"><b>${S.owned.length}<small> / ${THEMES.length}</small></b><span>thèmes débloqués</span></div>
         </div>
+        ${!open && hasMulti() ? `<h2 style="font-size:1rem">Format des QCM</h2>
+        <div class="axes" role="group" aria-label="Format des QCM">
+          ${["Tous", "Complément simple", "Complément multiple"].map((n, k) => `<button type="button" class="axe${(S.qf || 0) === k ? " on" : ""}" data-qf="${k}" aria-pressed="${(S.qf || 0) === k}">${n}</button>`).join("")}
+        </div>` : ""}
         <h2 style="font-size:1rem">${esc(R().axT || "Type de question")}</h2>
         <div class="axes" role="group" aria-label="Type de question">
           ${["Tous", ...R().axes].map((n, k) => `<button type="button" class="axe${S.axe === k ? " on" : ""}" data-axe="${k}" aria-pressed="${S.axe === k}">${esc(n)}</button>`).join("")}
@@ -223,6 +231,7 @@
           <li><b>★★★</b> bonne réponse du premier coup · <b>★★</b> avec un indice · <b>★</b> au rattrapage</li>
           ${open ? (AI.active() ? "<li>Écris ta réponse et envoie-la : Claude la compare point par point à la correction, avec ton cours comme seule source.</li>" : `<li>Écris ta réponse, envoie-la, puis compare-la à la correction et dis honnêtement si tu avais juste.${AI.usable() ? "" : " Pour une correction automatique : Boutique, « Correction par IA »."}</li>`) : ""}
           ${S.boost ? `<li>✨ Doubleur prêt : RéviCoins ×2 sur la prochaine série.</li>` : ""}
+          ${!open && hasMulti() ? "<li><b>Complément multiple</b> : coche toutes les réponses justes (au moins une, jamais toutes), puis valide. Les étoiles demandent un sans-faute ; la note partielle (propositions bien jugées) s'affiche après chaque carte et dans le bilan.</li>" : ""}
           <li>Une carte ratée revient à la fin de la série. Les cartes les moins réussies sortent en premier.</li>
         </ul>`;
   }
@@ -299,7 +308,7 @@
 
   function start() {
     const p = shuffle(pool(S.cat)).sort((a, b) => (S.best[a] || 0) - (S.best[b] || 0)).slice(0, SERIE);
-    G = { mode: S.mode, queue: shuffle(p), i: 0, n: p.length, streak: 0, first: 0, coins: 0, stars: 0, retry: new Set(), hint: false, done: false, sent: false, opts: null, text: "", x2: false, snap: null, ctl: null };
+    G = { mode: S.mode, queue: shuffle(p), i: 0, n: p.length, streak: 0, first: 0, coins: 0, stars: 0, retry: new Set(), hint: false, done: false, sent: false, opts: null, pick: null, multiN: 0, multiSum: 0, text: "", x2: false, snap: null, ctl: null };
     if (S.boost > 0) { S.boost--; G.x2 = true; save(); say("✨ Doubleur activé : RéviCoins ×2 sur cette série."); }
     emit("streak", { streak: 0 });
     card();
@@ -324,15 +333,21 @@
   function card() {
     const id = G.queue[G.i], c = cardOf(id), isRetry = G.retry.has(id);
     G.hint = false; G.done = false; G.sent = false; G.text = "";
-    const head = `<span class="tag">${esc(secName(c))}</span> <span class="tag axe-t">${esc(axeName(c))}</span>${isOpen(id) ? '<span class="tag retry">Réponse ouverte</span>' : ""}${isRetry ? '<span class="tag retry">Rattrapage</span>' : ""}<h2 class="q">${esc(c.q)}</h2>`;
+    const multi = SCHEMA.isMulti(c); G.pick = multi ? new Set() : null;
+    const head = `<span class="tag">${esc(secName(c))}</span> <span class="tag axe-t">${esc(axeName(c))}</span>${isOpen(id) ? '<span class="tag retry">Réponse ouverte</span>' : ""}${multi ? '<span class="tag multi">Complément multiple</span>' : ""}${isRetry ? '<span class="tag retry">Rattrapage</span>' : ""}<h2 class="q">${esc(c.q)}</h2>`;
     let body;
     if (isOpen(id)) {
       body = `<label class="sr" for="ansText">Ta réponse</label>
           <div class="bubble-in"><textarea id="ansText" rows="6" placeholder="Écris ta réponse ici, avec tes mots…"></textarea></div>
           <div class="send-row"><button type="button" class="btn" id="send">Envoyer ma réponse</button><button type="button" class="link" id="idk">Je ne sais pas</button><span class="kbd">Ctrl + Entrée pour envoyer</span></div>`;
     } else {
-      G.opts = shuffle(c.o.map((t, k) => ({ t, ok: k === 0 })));
-      body = `<div class="opts">${G.opts.map((o, k) => `<button type="button" class="opt" data-o="${k}"><span class="k">${"ABCD"[k]}</span><span>${esc(o.t)}</span></button>`).join("")}</div>`;
+      const n = SCHEMA.goods(c);
+      G.opts = shuffle(c.o.map((t, k) => ({ t, ok: k < n })));
+      body = multi
+        ? `<p class="multi-ask">Coche toutes les réponses justes, puis valide.</p>
+          <div class="opts multi" role="group" aria-label="Propositions (plusieurs réponses possibles)">${G.opts.map((o, k) => `<button type="button" class="opt" data-o="${k}" aria-pressed="false"><span class="k">${"ABCDE"[k]}</span><span>${esc(o.t)}</span></button>`).join("")}</div>
+          <div class="send-row"><button type="button" class="btn" id="checkMulti" disabled>Valider mes réponses</button><span class="kbd">Lettres pour cocher · Entrée pour valider</span></div>`
+        : `<div class="opts">${G.opts.map((o, k) => `<button type="button" class="opt" data-o="${k}"><span class="k">${"ABCD"[k]}</span><span>${esc(o.t)}</span></button>`).join("")}</div>`;
     }
     app.innerHTML = `${hudHTML()}
       <div class="flip" id="flip"><div class="flip-in">
@@ -353,8 +368,9 @@
     const id = G.queue[G.i], c = cardOf(id), box = $("#hintBox");
     box.hidden = false; box.innerHTML = "<b>Indice :</b> " + esc(c.h);
     if (!isOpen(id)) {
-      const wrong = shuffle(G.opts.map((o, k) => k).filter((k) => !G.opts[k].ok)).slice(0, 2);
-      wrong.forEach((k) => { const b = app.querySelector(`[data-o="${k}"]`); b.disabled = true; b.classList.add("gone"); });
+      const wrong = shuffle(G.opts.map((o, k) => k).filter((k) => !G.opts[k].ok)).slice(0, G.pick ? 1 : 2);   // multiple : une seule fausse retirée
+      wrong.forEach((k) => { const b = app.querySelector(`[data-o="${k}"]`); b.disabled = true; b.classList.add("gone"); b.setAttribute("aria-pressed", "false"); if (G.pick) G.pick.delete(k); });
+      if (G.pick) multiBtn();
     } else box.innerHTML += `<br><b>Points attendus :</b> ${c.a.length}`;
     const hb = $("#hintBtn"); hb.disabled = true; hb.textContent = "💡 Indice utilisé";
     hud("#hintCount");
@@ -388,8 +404,37 @@
     setTimeout(() => { const n = $("#next"); if (n) n.focus({ preventScroll: true }); }, 350);
   }
 
+  /* Complément multiple : on coche, puis on valide */
+  function multiBtn() { const b = $("#checkMulti"); if (b) b.disabled = !G.pick.size || G.pick.size === G.opts.length; }
+  function toggle(k) {
+    if (!G || G.done || !G.pick) return;
+    const b = app.querySelector(`[data-o="${k}"]`); if (!b || b.disabled) return;
+    if (G.pick.has(k)) G.pick.delete(k); else G.pick.add(k);
+    b.setAttribute("aria-pressed", String(G.pick.has(k))); b.classList.toggle("picked", G.pick.has(k));
+    multiBtn();
+  }
+  function checkMulti() {
+    if (!G || G.done || !G.pick || !G.pick.size || G.pick.size === G.opts.length) return;
+    G.done = true;
+    const id = G.queue[G.i], c = cardOf(id);
+    const right = G.opts.filter((o, k) => o.ok === G.pick.has(k)).length, tot = G.opts.length, ok = right === tot;
+    if (!G.retry.has(id)) { G.multiN++; G.multiSum += right / tot; }
+    const r = score(id, ok);
+    const line = (o, k) => { const p = G.pick.has(k), cls = o.ok ? (p ? "ok" : "miss") : (p ? "ko" : "na");
+      const lab = o.ok ? (p ? "✓ juste, cochée" : "○ juste, oubliée") : (p ? "✗ fausse, cochée" : "· fausse, non cochée");
+      return `<li class="mres ${cls}"><span class="k">${"ABCDE"[k]}</span><span>${esc(o.t)}</span><small>${lab}</small></li>`; };
+    $("#back").innerHTML = `
+      <div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Sans faute !" : right >= tot - 1 ? "Presque : une proposition mal jugée" : "Pas tout à fait"}</div>
+      <p class="mnote">Note partielle : <b>${right} / ${tot}</b> propositions bien jugées · ${SCHEMA.goods(c)} réponses justes</p>
+      <ul class="mlist">${G.opts.map(line).join("")}</ul>
+      <p class="expl">${esc(c.e)}</p>${resultHTML(ok, r)}${ok ? "" : ficheLinkHTML(c)}`;
+    turn();
+    after(ok, r);
+  }
+
   function answer(k) {
     if (!G || G.done || G.mode === "open") return;
+    if (G.pick) return toggle(k);
     G.done = true;
     const id = G.queue[G.i], c = cardOf(id), ok = G.opts[k].ok, r = score(id, ok);
     $("#back").innerHTML = `
@@ -494,6 +539,7 @@
           <span class="pill big"><span class="star">★</span>+${G.stars}</span>
           <span class="pill big">${coinHTML}+${G.coins} RéviCoins</span>
           ${bonus ? `<span class="pill big">Bonus 80 % : +${bonus}</span>` : ""}
+          ${G.multiN ? `<span class="pill big" title="Moyenne des propositions bien jugées, au premier passage">Note des QCM multiples : ${Math.round(G.multiSum / G.multiN * 100)} %</span>` : ""}
         </div>
         <div class="acts">
           <button type="button" class="btn wide" id="go">Nouvelle série</button>
@@ -657,6 +703,7 @@
     if (t.dataset.chap) { if (t.dataset.ff) { const [f, i] = t.dataset.ff.split(":"); S.mode = "fiche"; FE.fmt = f; FE.focus = +i; FE.edit = false; } else if (t.dataset.fq && S.mode === "fiche") S.mode = "qcm"; openChap(t.dataset.chap); }
     else if (t.dataset.cat !== undefined) { S.cat = +t.dataset.cat; save(); home(); }
     else if (t.dataset.axe !== undefined) { S.axe = +t.dataset.axe; save(); home(); }
+    else if (t.dataset.qf !== undefined) { S.qf = +t.dataset.qf; save(); home(); }
     else if (t.id === "go") start();
     else if (t.id === "toHome") home();
     else if (t.id === "hintBtn") useHint();
@@ -674,6 +721,7 @@
     else if (t.id === "fSaveHtml") ficheSaveHtml();
     else if (t.id === "fPdf") FICHE.print();
     else if (t.id === "toFiche") { const id = G && G.queue[G.i]; if (id) showFicheFor(cardOf(id)); }
+    else if (t.id === "checkMulti") checkMulti();
     else if (t.dataset.o !== undefined) answer(+t.dataset.o);
   });
   app.addEventListener("input", (e) => {
@@ -685,7 +733,8 @@
     if (shop.open || ficheDlg.open || !G) return;
     if (G.mode === "open") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey) && !G.sent) { e.preventDefault(); send(false); } return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    const k = "abcd".indexOf(e.key.toLowerCase());
+    if (G.pick && e.key === "Enter" && !G.done && e.target.id !== "checkMulti") { e.preventDefault(); checkMulti(); return; }
+    const k = (G.pick ? "abcde" : "abcd").indexOf(e.key.toLowerCase());
     if (k >= 0 && !G.done) { const b = app.querySelector(`[data-o="${k}"]`); if (b && !b.disabled) answer(k); }
   });
 
@@ -701,6 +750,7 @@
     const file = DATA.why === "file";
     app.innerHTML = `<section class="panel"><h1>Cours introuvables</h1>
       <p class="lead">${file ? "La page est ouverte directement depuis un fichier (file://) : le navigateur bloque la lecture des cours (data/*.json)."
+        : !navigator.onLine ? "Tu es hors connexion et les cours ne sont pas encore enregistrés sur cet appareil. Ouvre le site une fois avec du réseau : ensuite, il marchera sans."
         : "Le fichier data/index.json n'a pas pu être lu (" + esc(DATA.why) + ")."}</p>
       <ul class="rules"><li><b>En ligne</b> : ouvre l'adresse GitHub Pages du site.</li>
         <li><b>Sur ton ordinateur</b> : double-clique sur <code>serve.bat</code> (Windows) ou lance <code>./serve.sh</code> (Mac/Linux), puis ouvre <code>http://localhost:8000</code>.</li>

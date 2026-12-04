@@ -1,0 +1,19 @@
+{
+ "name": "RéviMed",
+ "short_name": "RéviMed",
+ "description": "Révision de médecine : QCM, questions ouvertes et fiches tirés de tes cours.",
+ "lang": "fr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef4f5",
+ "theme_color": "#0e7c86",
+ "categories": ["education", "medical"],
+ "icons": [
+  { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}

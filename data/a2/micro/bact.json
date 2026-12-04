@@ -4206,6 +4206,106 @@
     "slide": null,
     "quote": ""
    }
+  },
+  {
+   "id": "bact-m001",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 1,
+   "q": "Quels caractères distinguent S. aureus des staphylocoques à coagulase négative (SCN) ?",
+   "o": [
+    "Coagulase positive",
+    "DNase positive",
+    "Présence de protéine A",
+    "Colonies non pigmentées",
+    "Hémolyse incomplète"
+   ],
+   "h": "S. aureus : doré, coagulase…",
+   "e": "S. aureus : colonies jaune doré à hémolyse complète, coagulase + (seule espèce coagulase + de l'homme), DNase +, protéine A. SCN : colonies non pigmentées, hémolyse incomplète, coagulase et DNase −.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": "+ (seule espèce coagulase + de l'homme)"
+   }
+  },
+  {
+   "id": "bact-m002",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 1,
+   "q": "Quels caractères généraux des staphylocoques sont décrits dans le cours ?",
+   "o": [
+    "Cocci Gram positif",
+    "Catalase positive",
+    "Aéro-anaérobies facultatifs",
+    "Mobiles et sporulés",
+    "Croissance impossible avec 10 % de NaCl"
+   ],
+   "h": "Ils sont immobiles et tolèrent le sel.",
+   "e": "Cocci G+ de 0,5-1,5 µm, immobiles, non sporulés, aéro-anaérobies facultatifs, catalase +, poussent à 10 % de NaCl.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": "immobiles, non sporulés, non encapsulés en général, aéro-anaérobies fac., catalase +"
+   }
+  },
+  {
+   "id": "bact-m003",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 2,
+   "q": "Concernant les entérotoxines staphylococciques, quelles affirmations sont conformes au cours ?",
+   "o": [
+    "Elles résistent 30 min à 100 °C",
+    "Elles résistent aux enzymes digestives",
+    "Elles sont solubles",
+    "Elles sont détruites en quelques minutes de cuisson",
+    "Elles sont produites par toutes les souches"
+   ],
+   "h": "Elles résistent à la chaleur comme à la digestion.",
+   "e": "Entérotoxines A-E (50 % des souches) : solubles, thermostables (30 min à 100 °C), résistantes aux enzymes digestives.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": "Solubles, thermostables : 30 min à 100 °C, résistantes aux enzymes digestives"
+   }
+  },
+  {
+   "id": "bact-m004",
+   "type": "qcm",
+   "n": 4,
+   "c": 7,
+   "t": 3,
+   "q": "Quelles infections suppurées à S. aureus sont citées dans le cours ?",
+   "o": [
+    "Impétigo",
+    "Furoncle",
+    "Orgelet",
+    "Ostéomyélite",
+    "Scarlatine"
+   ],
+   "h": "Une seule de ces maladies n'est pas suppurée à staphylocoque.",
+   "e": "Infections suppurées à S. aureus : impétigo, folliculite (paupière = orgelet), furoncle, anthrax, ostéomyélite, arthrite septique… La scarlatine n'en fait pas partie.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bact-c7",
+    "slide": null,
+    "quote": "Suppurées : impétigo · folliculite (paupière = orgelet) · furoncle"
+   }
   }
  ],
  "fiches": {
