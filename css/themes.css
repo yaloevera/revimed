@@ -252,4 +252,13 @@
 .r-vol input{flex:1;min-width:0;height:4px;margin:0;-webkit-appearance:none;appearance:none;border-radius:2px;background:linear-gradient(to right,var(--accent) var(--v,80%),var(--line) var(--v,80%));cursor:pointer}
 .r-vol input::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--card)}
 .r-vol input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--card)}
-@media (max-width:1239px){.radio{top:auto;bottom:8px;left:8px;width:calc(100vw - 124px);max-width:340px;padding:9px 11px}.r-i,.r-bar,.r-st{display:none}.r-tr{margin:6px 0 2px}.r-n{font-size:1.15rem}.r-row{margin-top:4px}.r-btns button{width:28px;height:28px}.r-vol{margin-top:4px}.r-vp{display:none}}
+.r-more{margin-top:8px;display:grid;gap:6px}
+.r-sel{width:100%;padding:5px 8px;border-radius:9px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:600 .82rem/1.2 var(--font)}
+.r-chips{display:flex;flex-wrap:wrap;gap:5px}
+.r-chip{height:30px;min-width:30px;padding:0 7px;border-radius:15px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-size:.85rem;display:inline-flex;align-items:center;gap:4px;opacity:.55;font-variant-numeric:tabular-nums}
+.r-chip[aria-pressed="true"]{opacity:1;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.r-chip:hover{opacity:1}
+.r-hint{font-size:.74rem;color:var(--mut);margin:0}
+.gold .vinyl circle[r="45"]{fill:#2a2210}.gold .vinyl g circle{stroke:#b8902a}.gold .vinyl circle[r="16"]{fill:#e0b13a}.gold .vinyl path{fill:#f7dc84}
+.gold .vinyl{filter:drop-shadow(0 0 5px rgb(224 177 58 / .6))}
+@media (max-width:1239px){.radio{top:auto;bottom:8px;left:8px;width:calc(100vw - 124px);max-width:340px;padding:9px 11px}.r-i,.r-bar,.r-st{display:none}.r-tr{margin:6px 0 2px}.r-n{font-size:1.15rem}.r-row{margin-top:4px}.r-btns button{width:28px;height:28px}.r-vol{margin-top:4px}.r-vp{display:none}.r-more{margin-top:5px;gap:4px}.r-hint{display:none}.r-chip{height:26px;min-width:26px}}
