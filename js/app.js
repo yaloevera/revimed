@@ -95,6 +95,7 @@
     gadget.innerHTML = t.gadget; gadget.setAttribute("aria-label", t.label); gadget.removeAttribute("title");
     old.replaceWith(gadget);
     t.init({ gadget, illu: decor.querySelector(".illu"), extra: decor.querySelector(".extra") }, ctx);
+    if (typeof lofiBtn === "function") try { lofiBtn(); } catch (e) { /* boutique lofi pas encore prête au premier affichage */ }
     if (G && t.on) t.on("streak", { streak: G.streak });
   }
   const emit = (evt, d) => { if (live && live.on) live.on(evt, d || {}); };
@@ -111,7 +112,7 @@
     $("#starCount").parentElement.title = VIEW === "lib" ? "Étoiles gagnées (tous les cours)" : "Étoiles gagnées dans ce chapitre";
     $("#hintCount").textContent = S.hints;
     $("#coinCount").textContent = S.coins;
-    $("#shopCoins").textContent = S.coins;
+    $("#shopCoins").textContent = S.coins; $("#lofiCoins").textContent = S.coins;
     if (bumpId) { const el = $(bumpId); el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump"); }
   }
   const celebrate = (n) => burstAt(n, theme(skinId()).burst || "★");
@@ -561,7 +562,6 @@
         ${ITEMS.map((it) => `<div class="item"><span class="ic">${it.ic}</span><div><div class="nm">${it.n}</div><div class="ds">${it.d}</div></div>
           <button type="button" class="buy" data-buy="${it.id}" ${S.coins < it.p ? "disabled" : ""}>${coinHTML}${it.p}</button></div>`).join("")}
       </div></div>
-      ${lofiHTML()}
       ${aiHTML()}
       <div class="sec"><h3>Thèmes · ${S.owned.length} sur ${THEMES.length}</h3><div class="items">
         ${THEMES.map((k) => { const own = S.owned.includes(k.id), cur = S.skin === k.id;
@@ -573,17 +573,46 @@
       </div></div>`;
     hud();
   }
-  /* Radio lofi : albums, ambiances et options achetés avec les RéviCoins (js/lofi.js) */
-  function lofiHTML() {
-    /* seulement quand le thème Cozy lofi est acheté ET actif (pas pendant un aperçu) */
-    if (typeof LOFI === "undefined" || previewId || S.skin !== "cozy" || !S.owned.includes("cozy")) return "";
+  /* Boutique lofi (dialogue à part) : albums, ambiances et options achetés avec les RéviCoins (js/lofi.js).
+     Son bouton n'existe que si le thème Cozy lofi est acheté ET actif (pas pendant un aperçu). */
+  const lofiShop = $("#lofiShop");
+  const lofiOK = () => typeof LOFI !== "undefined" && !previewId && S.skin === "cozy" && S.owned.includes("cozy");
+  function lofiNote(t) { const m = $("#lofiMsg"); m.hidden = !t; m.textContent = t || ""; }
+  function drawLofi() {
+    if (!lofiOK()) return;
     const own = (id) => (S.lofi || []).includes(id), n = LOFI.SHOP.filter((x) => own(x.id)).length;
-    return `<div class="sec"><h3>Radio lofi · ${n} sur ${LOFI.SHOP.length}</h3><p class="lofi-note">Clique sur la platine pour lancer la radio. Bouton « Extrait » : 20 secondes pour écouter avant d'acheter.</p><div class="items">
-      ${LOFI.SHOP.map((it) => { const o = own(it.id), pv = LOFI.previewing === it.id;
+    const grp = (k, h) => `<div class="sec"><h3>${h}</h3><div class="items">${LOFI.SHOP.filter((x) => x.k === k).map((it) => { const o = own(it.id), pv = LOFI.previewing === it.id;
         return `<div class="item"><span class="ic">${it.ic}</span><div><div class="nm">${it.n}</div><div class="ds">${it.d}</div></div>
-          <div class="acts2">${o ? `<button type="button" class="buy own" disabled>Acquis</button>` : `<button type="button" class="buy" data-buylofi="${it.id}" ${S.coins < it.p ? `disabled title="Il te manque ${it.p - S.coins} RéviCoins"` : ""}>${coinHTML}${it.p}</button>`}${it.k !== "up" ? `<button type="button" class="try" data-lofipre="${it.id}">${pv ? "■ Stop" : "▶ Extrait"}</button>` : ""}</div></div>`; }).join("")}
-    </div></div>`;
+          <div class="acts2">${o ? `<button type="button" class="buy own" disabled>Acquis</button>` : `<button type="button" class="buy" data-buylofi="${it.id}" ${S.coins < it.p ? `disabled title="Il te manque ${it.p - S.coins} RéviCoins"` : ""}>${coinHTML}${it.p}</button>`}${it.k !== "up" ? `<button type="button" class="try" data-lofipre="${it.id}">${pv ? "■ Stop" : "▶ Extrait"}</button>` : ""}</div></div>`; }).join("")}</div></div>`;
+    $("#lofiBody").innerHTML = `<p class="lofi-note">${n} sur ${LOFI.SHOP.length} acquis. Clique sur la platine pour lancer la radio ; « Extrait » fait écouter 20 secondes avant d'acheter.</p>
+      ${grp("st", "Albums")}${grp("amb", "Ambiances")}${grp("up", "Options")}`;
+    hud();
   }
+  function openLofi() {
+    if (!lofiOK()) return;
+    lofiNote(""); drawLofi();
+    if (typeof lofiShop.showModal === "function") { if (!lofiShop.open) lofiShop.showModal(); } else lofiShop.setAttribute("open", "");
+  }
+  function closeLofi() {
+    if (LOFI.previewing) LOFI.stop();
+    if (typeof lofiShop.close === "function") { if (lofiShop.open) lofiShop.close(); } else lofiShop.removeAttribute("open");
+  }
+  function lofiBtn() { const ok = lofiOK(); $("#lofiBtn").hidden = !ok; if (!ok && lofiShop.open) closeLofi(); }
+  lofiShop.addEventListener("click", (e) => {
+    const t = e.target.closest("button"); if (!t) { if (e.target === lofiShop) closeLofi(); return; }
+    if (t.id === "lofiClose") return closeLofi();
+    if (t.dataset.buylofi) {
+      const it = LOFI.SHOP.find((x) => x.id === t.dataset.buylofi);
+      if (!it || S.coins < it.p || (S.lofi || []).includes(it.id)) return;
+      S.coins -= it.p; S.lofi = [...(S.lofi || []), it.id]; save();
+      lofiNote(`« ${it.n} » ajouté à ta radio lofi.`); window.dispatchEvent(new Event("lofi-owned")); drawLofi(); celebrate(10);
+    } else if (t.dataset.lofipre) {
+      if (LOFI.preview(t.dataset.lofipre, () => { if (lofiShop.open) drawLofi(); }) === false) lofiNote("Arrête d'abord la radio pour écouter un extrait.");
+      drawLofi();
+    }
+  });
+  lofiShop.addEventListener("cancel", (e) => { e.preventDefault(); closeLofi(); });
+  $("#lofiBtn").addEventListener("click", openLofi);
   /* Réglages de la correction par IA (gratuits, rangés dans la boutique) */
   function aiHTML() {
     const art = AI.mode() === "artifact", ok = AI.usable();
@@ -626,7 +655,6 @@
     if (typeof shop.showModal === "function") { if (!shop.open) shop.showModal(); } else shop.setAttribute("open", "");
   }
   function closeShop() {
-    if (typeof LOFI !== "undefined" && LOFI.previewing) LOFI.stop();
     if (typeof shop.close === "function") shop.close(); else shop.removeAttribute("open");
     const hb = $("#hintBtn"); if (hb && G && !G.hint && !G.done) hb.textContent = `💡 Utiliser un indice (${S.hints})`;
     streakHud();
@@ -690,14 +718,6 @@
     } else if (t.dataset.skin) {
       if (!S.owned.includes(t.dataset.skin)) return;
       stopPreview(); S.skin = t.dataset.skin; save(); applySkin(); note(`Thème « ${theme(S.skin).n} » activé.`); drawShop();
-    } else if (t.dataset.buylofi) {
-      const it = LOFI.SHOP.find((x) => x.id === t.dataset.buylofi);
-      if (!it || S.coins < it.p || (S.lofi || []).includes(it.id)) return;
-      S.coins -= it.p; S.lofi = [...(S.lofi || []), it.id]; save();
-      note(`« ${it.n} » ajouté à ta radio lofi.`); window.dispatchEvent(new Event("lofi-owned")); drawShop(); celebrate(10);
-    } else if (t.dataset.lofipre) {
-      if (LOFI.preview(t.dataset.lofipre, () => { if (shop.open) drawShop(); }) === false) note("Arrête d'abord la radio pour écouter un extrait.");
-      drawShop();
     } else if (t.dataset.try) { closeShop(); preview(t.dataset.try); }
   });
   shop.addEventListener("cancel", (e) => { e.preventDefault(); closeShop(); });
