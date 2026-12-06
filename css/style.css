@@ -310,3 +310,21 @@ dialog::backdrop{background:rgb(10 15 25 / .55)}
 .install-bar[hidden],.net-state[hidden]{display:none}
 @media (max-width:900px){.install-bar,.net-state{margin:10px 16px 0}}
 @media (display-mode:standalone){.top{padding-top:calc(10px + env(safe-area-inset-top))}}
+/* ---- Page d'accueil (choix du domaine) ---- */
+.welcome{text-align:center;padding:40px 20px 32px}
+.w-kick{margin:0;color:var(--mut);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem}
+.w-title{font-size:clamp(2.2rem,6vw,3.4rem);margin:4px 0 6px}
+.welcome .lead{margin:0 auto 26px}
+.dom{display:grid;justify-items:center;gap:4px;padding:16px 18px;border:2px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink);font:inherit;min-width:0}
+button.dom{cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+button.dom:hover{border-color:var(--accent);background:var(--soft);transform:translateY(-2px)}
+.dom b{font-size:1.15rem}
+.dom-ic{font-size:1.8rem;line-height:1}
+.dom-s{font-size:.84rem;color:var(--mut)}
+.dom-main{margin:0 auto;width:min(340px,100%);padding:26px 24px 22px;border-color:var(--accent);box-shadow:var(--shadow)}
+.dom-main .dom-ic{font-size:3rem}
+.dom-main b{font-size:1.8rem;font-family:var(--display,inherit)}
+.dom-main .meter{width:80%;margin-top:6px}
+.dom-more{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:22px}
+.dom-more .dom{width:min(170px,calc(50% - 6px))}
+.dom-soon{opacity:.55;border-style:dashed}

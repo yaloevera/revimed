@@ -6,7 +6,7 @@ const PROG = (() => {
   "use strict";
   const KEY = "apflash.v2", OLD = "apflash.v1";
   const RUB2CHAP = { ap: "pv", reins: "reins", micro: "bact" };
-  const fresh = () => ({ schema: 2, coins: 0, hints: 2, shields: 0, boost: 0, best: {}, ver: {}, owned: ["clinique"], skin: "clinique", lofi: [],
+  const fresh = () => ({ schema: 2, coins: 0, hints: 2, shields: 0, boost: 0, best: {}, ver: {}, owned: ["clinique"], skin: "clinique", lofi: [], dom: "med",
     chap: "pv", cat: 0, axe: 0, qf: 0, mode: "qcm", migrated: null });
   const num = (v, d) => (Number.isFinite(+v) && +v >= 0 ? Math.floor(+v) : d);
 
@@ -23,6 +23,7 @@ const PROG = (() => {
     if (S.qf > 2) S.qf = 0;
     if (typeof r.skin === "string") S.skin = r.skin;
     if (typeof r.chap === "string") S.chap = r.chap;
+    if (typeof r.dom === "string") S.dom = r.dom;
     if (r.mode === "open" || r.mode === "qcm" || r.mode === "fiche") S.mode = r.mode;
     if (typeof r.migrated === "string") S.migrated = r.migrated;
     return S;

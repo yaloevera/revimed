@@ -107,9 +107,9 @@
   function stopPreview() { if (previewId) { clearTimeout(previewT); previewId = null; } }
 
   function hud(bumpId) {
-    $("#starCount").textContent = VIEW === "lib" ? DATA.ids().reduce((n, id) => n + PROG.starsOfChap(id), 0)
+    $("#starCount").textContent = VIEW !== "chap" ? DATA.ids().reduce((n, id) => n + PROG.starsOfChap(id), 0)
       : BY[S.chap] ? starsOf(list("qcm", 0, 0).concat(list("open", 0, 0))) : 0;   // bibliothèque : tout ; chapitre : tout le chapitre, sans filtre d'axe
-    $("#starCount").parentElement.title = VIEW === "lib" ? "Étoiles gagnées (tous les cours)" : "Étoiles gagnées dans ce chapitre";
+    $("#starCount").parentElement.title = VIEW !== "chap" ? "Étoiles gagnées (tous les cours)" : "Étoiles gagnées dans ce chapitre";
     $("#hintCount").textContent = S.hints;
     $("#coinCount").textContent = S.coins;
     $("#shopCoins").textContent = S.coins; $("#lofiCoins").textContent = S.coins;
@@ -146,6 +146,26 @@
     if (fiche && FE.focus != null) { const el = app.querySelector(`.fiche [data-i="${FE.focus}"]`); FE.focus = null; if (el) { el.classList.add("hit"); setTimeout(() => el.scrollIntoView({ block: "center" }), 30); } }
   }
 
+  /* ---------- Page d'accueil : choix du domaine (Médecine, puis Informatique, Économie…) ---------- */
+  const dom = () => DATA.domains.find((d) => d.id === S.dom) || DATA.domains[0];
+  function welcome() {
+    VIEW = "home";
+    if (IMPORTER.active) IMPORTER.close();
+    if (G && G.ctl) G.ctl.abort();
+    G = null; emit("streak", { streak: 0 });
+    const info = (d) => { const ids = DATA.ids().filter((id) => (DATA.entry(id).domain || "med") === d.id), got = ids.reduce((n, id) => n + PROG.starsOfChap(id), 0), mx = ids.reduce((n, id) => n + maxStars(DATA.entry(id)), 0); return { n: ids.length, got, mx }; };
+    const ds = DATA.domains.map((d) => Object.assign({ d }, info(d))), main = ds.find((x) => x.d.id === "med") || ds[0];
+    const card = ({ d, n, got, mx }, big) => n
+      ? `<button type="button" class="dom${big ? " dom-main" : ""}" data-dom="${esc(d.id)}"><span class="dom-ic" aria-hidden="true">${esc(d.ic || "📚")}</span><b>${esc(d.name)}</b><span class="dom-s">${n} chapitre${n > 1 ? "s" : ""} · ★ ${got}/${mx}</span>${big ? `<span class="meter"><i style="width:${pct(got, mx)}%"></i></span>` : ""}</button>`
+      : `<div class="dom dom-soon" aria-disabled="true"><span class="dom-ic" aria-hidden="true">${esc(d.ic || "📚")}</span><b>${esc(d.name)}</b><span class="dom-s">Bientôt</span></div>`;
+    app.innerHTML = `<section class="panel welcome">
+      <p class="w-kick">Bienvenue sur</p><h1 class="w-title">RéviMed</h1>
+      <p class="lead">Que veux-tu réviser aujourd'hui ?</p>
+      ${card(main, true)}
+      <div class="dom-more">${ds.filter((x) => x !== main).map((x) => card(x)).join("")}</div></section>`;
+    hud();
+  }
+
   /* ---------- Bibliothèque : années > matières > chapitres, recherche, progression ---------- */
   const LIB = { q: "", all: null, loading: false, t: 0 };
   const maxStars = (c) => ((c.counts && c.counts.qcm) || 0) * 3 + ((c.counts && c.counts.open) || 0) * 3;
@@ -155,10 +175,11 @@
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
-    const last = DATA.entry(S.chap);
+    const last = DATA.entry(S.chap), dm = dom();
     app.innerHTML = `<section class="panel lib">
-      <div class="chap-head"><h1>Mes cours</h1><button type="button" class="buy own" id="impOpen">＋ Importer des cours</button></div>
-      ${last ? `<p class="lead">Reprendre : <button type="button" class="link" data-chap="${esc(last.id)}">${esc(last.subjectName)} › ${esc(last.title)}</button></p>` : ""}
+      <nav class="crumbs" aria-label="Fil d'Ariane"><button type="button" class="link" data-welcome="1">← Accueil</button></nav>
+      <div class="chap-head"><h1>${esc(dm.ic || "")} ${esc(dm.name)}</h1><button type="button" class="buy own" id="impOpen">＋ Importer des cours</button></div>
+      ${last && (last.domain || "med") === S.dom ? `<p class="lead">Reprendre : <button type="button" class="link" data-chap="${esc(last.id)}">${esc(last.subjectName)} › ${esc(last.title)}</button></p>` : ""}
       <div class="search"><label class="sr" for="libQ">Rechercher</label><input id="libQ" type="search" class="inp" placeholder="Rechercher un chapitre, une notion, une question…" value="${esc(LIB.q)}" autocomplete="off"></div>
       <div id="libRes" aria-live="polite"></div>
       <div id="libTree">${treeHTML()}</div></section>`;
@@ -168,7 +189,7 @@
   function treeHTML() {
     const q = SCHEMA.flat(LIB.q);
     const match = (y, sb, c) => !q || SCHEMA.flat([y.name, sb.name, c.title, c.source].join(" ")).includes(q);
-    const years = DATA.tree.years.map((y) => ({ y, subjects: y.subjects.map((sb) => ({ sb, chapters: sb.chapters.filter((c) => match(y, sb, c)) })).filter((x) => x.chapters.length) })).filter((x) => x.subjects.length);
+    const years = DATA.years(S.dom).map((y) => ({ y, subjects: y.subjects.map((sb) => ({ sb, chapters: sb.chapters.filter((c) => match(y, sb, c)) })).filter((x) => x.chapters.length) })).filter((x) => x.subjects.length);
     if (!years.length) return `<p class="lead">${LIB.q ? "Aucun chapitre ne correspond." : "Aucun cours pour l'instant : importe tes premiers cours."}</p>`;
     return years.map(({ y, subjects }) => {
       const ys = subjects.flatMap((x) => x.chapters), got = ys.reduce((n, c) => n + PROG.starsOfChap(c.id), 0), mx = ys.reduce((n, c) => n + maxStars(c), 0);
@@ -194,7 +215,7 @@
     }
     const hits = [];
     for (const [id, ch] of Object.entries(LIB.all)) {
-      const e = DATA.entry(id); if (!e) continue;
+      const e = DATA.entry(id); if (!e || (e.domain || "med") !== S.dom) continue;
       ch.cards.forEach((c) => { const txt = [c.q, ...(c.o ? c.o.slice(0, SCHEMA.goods(c)) : c.a || [])].join(" "); if (SCHEMA.flat(txt).includes(q)) hits.push({ id, e, kind: c.type === "qcm" ? "QCM" : "Ouverte", t: c.q, a: c.o ? goodTxt(c) : (c.a || []).join(" · ") }); });
       ["long", "short"].forEach((f) => { const fi = ch.fiches && ch.fiches[f]; if (!fi) return; fi.blocks.forEach((b, i) => { const txt = [b.t, b.cap, ...(b.items || []), ...((b.rows || []).flat())].filter(Boolean).join(" · "); if (b.k !== "h2" && b.k !== "h3" && SCHEMA.flat(txt).includes(q)) hits.push({ id, e, kind: "Fiche " + (f === "long" ? "longue" : "courte"), t: txt.slice(0, 160), fiche: f, i }); }); });
     }
@@ -658,7 +679,7 @@
     if (typeof shop.close === "function") shop.close(); else shop.removeAttribute("open");
     const hb = $("#hintBtn"); if (hb && G && !G.hint && !G.done) hb.textContent = `💡 Utiliser un indice (${S.hints})`;
     streakHud();
-    if (!G && !$("#toHome") && !IMPORTER.active && R()) { if (VIEW === "lib") library(); else home(); }
+    if (!G && !$("#toHome") && !IMPORTER.active && R()) { if (VIEW === "lib") library(); else if (VIEW === "home") welcome(); else home(); }
   }
   function disarm() { clearTimeout(armed); armed = 0; const r = $("#resetBtn"); r.classList.remove("arm"); r.textContent = "Réinitialiser ma progression"; }
 
@@ -724,14 +745,14 @@
 
   /* ---------- Événements ---------- */
   $("#shopBtn").addEventListener("click", () => openShop());
-  $("#homeBtn").addEventListener("click", () => { if (DATA.ids().length) library(); });
+  $("#homeBtn").addEventListener("click", () => { if (DATA.ids().length) welcome(); });
   /* ---------- Import de cours (importer.js) ---------- */
   IMPORTER.bind(app);
   function openImporter() {
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
     const from = VIEW;
-    IMPORTER.open(app, { say, current: from === "chap" ? S.chap : null,
+    IMPORTER.open(app, { say, current: from === "chap" ? S.chap : null, domain: S.dom,
       back: () => (from === "lib" ? library() : home()),
       after: (id) => { delete CH[id]; LIB.all = null; S.mode = "fiche"; FE.edit = false; openChap(id); } });
   }
@@ -741,6 +762,8 @@
     const t = e.target.closest("button"); if (!t) return;
     if (t.id === "impOpen") return openImporter();
     if (t.dataset.lib) return library();
+    if (t.dataset.welcome) return welcome();
+    if (t.dataset.dom) { S.dom = t.dataset.dom; LIB.q = ""; save(); return library(); }
     if (t.dataset.chap) { if (t.dataset.ff) { const [f, i] = t.dataset.ff.split(":"); S.mode = "fiche"; FE.fmt = f; FE.focus = +i; FE.edit = false; } else if (t.dataset.fq && S.mode === "fiche") S.mode = "qcm"; openChap(t.dataset.chap); }
     else if (t.dataset.cat !== undefined) { S.cat = +t.dataset.cat; save(); home(); }
     else if (t.dataset.axe !== undefined) { S.axe = +t.dataset.axe; save(); home(); }
@@ -785,6 +808,7 @@
     if (!DATA.has(id)) return;
     try { await ensure(id); } catch (e) { say("Chapitre impossible à charger : " + (e.message || e), 5000); return; }
     if (S.chap !== id) { S.chap = id; S.cat = 0; S.axe = 0; }
+    S.dom = DATA.entry(id).domain || "med";
     fixSel(); save(); home();
   }
   function offlineHTML() {
@@ -806,7 +830,7 @@
     DATA.ids().forEach((id) => { const e = DATA.entry(id); if (e && e.v) PROG.syncVersion(id, e.v); }); S = PROG.S;   // versions lues dans l'index : pas besoin de charger les chapitres
     if (!DATA.has(S.chap)) S.chap = DATA.ids()[0];
     try { await ensure(S.chap); } catch (e) { S.chap = DATA.ids()[0]; try { await ensure(S.chap); } catch (x) { offlineHTML(); return; } }
-    fixSel(); save(); applySkin(); library();
-    if (AI.mode() === "artifact") AI.ready.then(() => { if (!G && !shop.open && !IMPORTER.active) { if (VIEW === "lib") library(); else home(); } });   // Claude répond après le premier affichage
+    fixSel(); save(); applySkin(); welcome();
+    if (AI.mode() === "artifact") AI.ready.then(() => { if (!G && !shop.open && !IMPORTER.active) { if (VIEW === "lib") library(); else if (VIEW === "home") welcome(); else home(); } });   // Claude répond après le premier affichage
   })();
 })();

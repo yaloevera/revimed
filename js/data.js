@@ -5,7 +5,9 @@
 const DATA = (() => {
   "use strict";
   const DB = "revimed", VER = 1;
-  let db = null, tree = { years: [] }, offline = false, why = "";
+  let db = null, tree = { years: [], domains: [] }, offline = false, why = "";
+  /* Domaines (page d'accueil) : chaque année appartient à un domaine ; « med » par défaut */
+  const DOMAINS = [{ id: "med", name: "Médecine", ic: "🩺" }, { id: "info", name: "Informatique", ic: "💻" }, { id: "eco", name: "Économie", ic: "📈" }];
   const cache = new Map(), entries = new Map();     // id → chapitre complet ; id → entrée d'index (+ année, matière)
 
   const slug = (s) => String(s || "").replace(/œ/g, "oe").replace(/Œ/g, "Oe").replace(/æ/g, "ae").replace(/Æ/g, "Ae").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, 40) || "x";
@@ -40,14 +42,14 @@ const DATA = (() => {
   };
 
   /* ---------- Arbre ---------- */
-  function place(yearId, yearName, subjId, subjName, entry) {
+  function place(yearId, yearName, subjId, subjName, entry, dom) {
     let y = tree.years.find((x) => x.id === yearId);
-    if (!y) { y = { id: yearId, name: yearName || yearId, subjects: [] }; tree.years.push(y); }
+    if (!y) { y = { id: yearId, name: yearName || yearId, domain: dom || "med", subjects: [] }; tree.years.push(y); }
     let s = y.subjects.find((x) => x.id === subjId);
     if (!s) { s = { id: subjId, name: subjName || subjId, chapters: [] }; y.subjects.push(s); }
     const i = s.chapters.findIndex((c) => c.id === entry.id);
     if (i >= 0) s.chapters[i] = Object.assign({}, s.chapters[i], entry); else s.chapters.push(entry);
-    entries.set(entry.id, Object.assign({}, entry, { year: y.id, yearName: y.name, subject: s.id, subjectName: s.name }));
+    entries.set(entry.id, Object.assign({}, entry, { year: y.id, yearName: y.name, subject: s.id, subjectName: s.name, domain: y.domain }));
   }
   function unplace(id) {
     tree.years.forEach((y) => y.subjects.forEach((s) => { s.chapters = s.chapters.filter((c) => c.id !== id); }));
@@ -69,7 +71,8 @@ const DATA = (() => {
       if (!r.ok) throw new Error("HTTP " + r.status);
       const idx = await r.json();
       if (idx.schema !== SCHEMA.VERSION) throw new Error("schéma " + idx.schema);
-      (idx.years || []).forEach((y) => (y.subjects || []).forEach((s) => (s.chapters || []).forEach((c) => place(y.id, y.name, s.id, s.name, Object.assign({}, c, { repo: true })))));
+      if (Array.isArray(idx.domains) && idx.domains.length) tree.domains = idx.domains;
+      (idx.years || []).forEach((y) => (y.subjects || []).forEach((s) => (s.chapters || []).forEach((c) => place(y.id, y.name, s.id, s.name, Object.assign({}, c, { repo: true }), y.domain))));
     } catch (e) {
       offline = true;
       why = location.protocol === "file:" ? "file" : String(e.message || e);
@@ -77,9 +80,10 @@ const DATA = (() => {
     (await idb.all("chapters")).forEach((rec) => {
       if (!rec || !rec.chapter) return;
       const base = entries.get(rec.id), m = rec.meta || {};
-      if (base && base.repo) place(base.year, base.yearName, base.subject, base.subjectName, entryOf(rec.chapter, { repo: true, override: true, file: base.file }));
-      else place(m.year || "perso", m.yearName || "Mes cours", m.subject || "divers", m.subjectName || "Divers", entryOf(rec.chapter, { user: true }));
+      if (base && base.repo) place(base.year, base.yearName, base.subject, base.subjectName, entryOf(rec.chapter, { repo: true, override: true, file: base.file }), base.domain);
+      else place(m.year || "perso", m.yearName || "Mes cours", m.subject || "divers", m.subjectName || "Divers", entryOf(rec.chapter, { user: true }), m.domain);
     });
+    if (!tree.domains.length) tree.domains = DOMAINS;
     sortTree();
     return tree;
   }
@@ -106,20 +110,20 @@ const DATA = (() => {
     const e = entries.get(ch.id), rec = { id: ch.id, chapter: ch, updated: new Date().toISOString(), meta: null };
     if (e && e.repo) rec.meta = { override: true };
     else {
-      const m = Object.assign({}, e ? { year: e.year, yearName: e.yearName, subject: e.subject, subjectName: e.subjectName } : {}, meta || {});
-      rec.meta = { year: m.year || slug(m.yearName), yearName: m.yearName || "Mes cours", subject: m.subject || slug(m.subjectName), subjectName: m.subjectName || "Divers" };
+      const m = Object.assign({}, e ? { year: e.year, yearName: e.yearName, subject: e.subject, subjectName: e.subjectName, domain: e.domain } : {}, meta || {});
+      rec.meta = { year: m.year || slug(m.yearName), yearName: m.yearName || "Mes cours", subject: m.subject || slug(m.subjectName), subjectName: m.subjectName || "Divers", domain: m.domain || "med" };
     }
     await idb.put("chapters", rec);
     cache.set(ch.id, ch);
-    if (e && e.repo) place(e.year, e.yearName, e.subject, e.subjectName, entryOf(ch, { repo: true, override: true, file: e.file }));
-    else { if (e) unplace(ch.id); place(rec.meta.year, rec.meta.yearName, rec.meta.subject, rec.meta.subjectName, entryOf(ch, { user: true })); }
+    if (e && e.repo) place(e.year, e.yearName, e.subject, e.subjectName, entryOf(ch, { repo: true, override: true, file: e.file }), e.domain);
+    else { if (e) unplace(ch.id); place(rec.meta.year, rec.meta.yearName, rec.meta.subject, rec.meta.subjectName, entryOf(ch, { user: true }), rec.meta.domain); }
     sortTree();
   }
   /* Supprime un chapitre local, ou la surcharge locale d'un chapitre du dépôt (retour à l'original) */
   async function remove(id) {
     const e = entries.get(id); if (!e) return;
     await idb.del("chapters", id); cache.delete(id);
-    if (e.override) place(e.year, e.yearName, e.subject, e.subjectName, Object.assign({}, e, { override: false }));
+    if (e.override) place(e.year, e.yearName, e.subject, e.subjectName, Object.assign({}, e, { override: false }), e.domain);
     else unplace(id);
   }
   /* Nouveau chapitre vide, prêt à recevoir des cours importés */
@@ -135,7 +139,7 @@ const DATA = (() => {
     const chapters = [];
     for (const id of ids) {
       const ch = await load(id), e = entries.get(id);
-      chapters.push({ meta: { year: e.year, yearName: e.yearName, subject: e.subject, subjectName: e.subjectName, file: `${e.year}/${e.subject}/${ch.id}.json` }, chapter: ch });
+      chapters.push({ meta: { year: e.year, yearName: e.yearName, subject: e.subject, subjectName: e.subjectName, domain: e.domain, file: `${e.year}/${e.subject}/${ch.id}.json` }, chapter: ch });
     }
     return JSON.stringify({ app: "revimed-pack", schema: SCHEMA.VERSION, date: new Date().toISOString(), chapters }, null, 1);
   }
@@ -157,7 +161,8 @@ const DATA = (() => {
 
   return {
     init, load, save, remove, blank, exportPack, importPack, slug, uid, idb,
-    get tree() { return tree; }, get offline() { return offline; }, get why() { return why; }, get hasDB() { return !!db; },
+    get tree() { return tree; }, get domains() { return tree.domains.length ? tree.domains : DOMAINS; },
+    years: (dom) => tree.years.filter((y) => (y.domain || "med") === dom), get offline() { return offline; }, get why() { return why; }, get hasDB() { return !!db; },
     entry: (id) => entries.get(id), has: (id) => entries.has(id), ids: () => [...entries.keys()], cached: (id) => cache.get(id)
   };
 })();
