@@ -81,14 +81,23 @@
   /* ---------- Application d'un thème ---------- */
   let live = null, previewT = 0, previewId = null;
   const skinId = () => previewId || S.skin;
+  function skinFont(gf) {
+    let lk = $("#skinFont");
+    if (!lk) { lk = document.createElement("link"); lk.id = "skinFont"; lk.rel = "stylesheet"; document.head.appendChild(lk); }
+    const href = "https://fonts.googleapis.com/css2?" + gf + "&display=swap";
+    if (lk.getAttribute("href") !== href) lk.setAttribute("href", href);
+  }
+  /* Page d'accueil : aucun thème (ni décor ni objet), seulement les couleurs et polices du thème Cozy lofi.
+     Le thème choisi reste chargé en arrière-plan (la radio lofi continue) et revient dès qu'on quitte l'accueil. */
+  function homeSkin(on) {
+    if (on) { root.dataset.skin = "home"; skinFont(theme("cozy").gf); }
+    else if (root.dataset.skin === "home") { const t = theme(skinId()); root.dataset.skin = t.id; skinFont(t.gf); }
+  }
   function applySkin() {
     if (live && live.off) live.off(ctx);
     const t = theme(skinId()); live = t;
     root.dataset.skin = t.id;
-    let lk = $("#skinFont");
-    if (!lk) { lk = document.createElement("link"); lk.id = "skinFont"; lk.rel = "stylesheet"; document.head.appendChild(lk); }
-    const href = "https://fonts.googleapis.com/css2?" + t.gf + "&display=swap";
-    if (lk.getAttribute("href") !== href) lk.setAttribute("href", href);
+    skinFont(t.gf);
     const decor = $("#decor"), old = $("#gadget"), gadget = old.cloneNode(false); // nouveau bouton = anciens écouteurs retirés
     decor.className = ""; decor.innerHTML = `<div class="extra">${t.extra || ""}</div><div class="illu">${t.illu}</div>`;
     gadget.className = t.hang ? "hang" : ""; gadget.removeAttribute("style");
@@ -97,9 +106,11 @@
     t.init({ gadget, illu: decor.querySelector(".illu"), extra: decor.querySelector(".extra") }, ctx);
     if (typeof lofiBtn === "function") try { lofiBtn(); } catch (e) { /* boutique lofi pas encore prête au premier affichage */ }
     if (G && t.on) t.on("streak", { streak: G.streak });
+    if (VIEW === "home") homeSkin(true);
   }
   const emit = (evt, d) => { if (live && live.on) live.on(evt, d || {}); };
   function preview(id) {
+    if (VIEW === "home") library();   // l'aperçu d'un thème ne se voit pas sur l'accueil
     clearTimeout(previewT); previewId = id; applySkin();
     say(`Aperçu du thème « ${theme(id).n} » pendant ${PREVIEW_S} secondes.`, 5000);
     previewT = setTimeout(() => { previewId = null; applySkin(); say("Fin de l'aperçu."); }, PREVIEW_S * 1000);
@@ -122,7 +133,7 @@
 
   let VIEW = "lib";
   function home() {
-    VIEW = "chap";
+    VIEW = "chap"; homeSkin(false);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
@@ -149,7 +160,7 @@
   /* ---------- Page d'accueil : choix du domaine (Médecine, puis Informatique, Économie…) ---------- */
   const dom = () => DATA.domains.find((d) => d.id === S.dom) || DATA.domains[0];
   function welcome() {
-    VIEW = "home";
+    VIEW = "home"; homeSkin(true);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
@@ -171,7 +182,7 @@
   const maxStars = (c) => ((c.counts && c.counts.qcm) || 0) * 3 + ((c.counts && c.counts.open) || 0) * 3;
   const pct = (a, b) => (b ? Math.min(100, a / b * 100) : 0).toFixed(1);
   function library() {
-    VIEW = "lib";
+    VIEW = "lib"; homeSkin(false);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
@@ -751,7 +762,7 @@
   function openImporter() {
     if (G && G.ctl) G.ctl.abort();
     G = null; emit("streak", { streak: 0 });
-    const from = VIEW;
+    const from = VIEW; homeSkin(false);
     IMPORTER.open(app, { say, current: from === "chap" ? S.chap : null, domain: S.dom,
       back: () => (from === "lib" ? library() : home()),
       after: (id) => { delete CH[id]; LIB.all = null; S.mode = "fiche"; FE.edit = false; openChap(id); } });
