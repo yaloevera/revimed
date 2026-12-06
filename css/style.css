@@ -173,6 +173,7 @@ dialog::backdrop{background:rgb(10 15 25 / .55)}
 .item .ic{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;font-size:1.4rem;background:var(--soft);flex:none;overflow:hidden;border:1px solid var(--line)}
 .item .nm{font-weight:700}
 .item .ds{font-size:.84rem;color:var(--mut)}
+.lofi-note{font-size:.82rem;color:var(--mut);margin:-2px 0 8px}
 .item .sp{font-size:.8rem;margin-top:3px}
 .item .sp b{color:var(--accent)}
 .acts2{display:grid;gap:6px;justify-items:stretch}

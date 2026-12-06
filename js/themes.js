@@ -47,130 +47,7 @@ const THEMES = (() => {
     "TON EXAMEN EST DÉJÀ EN POCHE, DOCTEUR !!!!!!!" /* 100 et plus */
   ];
 
-  /* Radio RéviMed : musique lofi hip-hop originale, générée en direct par le navigateur (20 pistes × 3 min = 1 h) */
-  const Lofi = (() => {
-    const TR = [
-      { n: "Pluie sur l'internat", bpm: 74, k: 50, min: 1, p: [[0, "m9"], [5, "m9"], [10, "M7"], [3, "M9"]], d: 0 },
-      { n: "Café froid, fiches chaudes", bpm: 82, k: 53, min: 0, p: [[2, "m9"], [7, "9"], [0, "M9"], [9, "m7"]], d: 1 },
-      { n: "Garde de trois heures", bpm: 70, k: 48, min: 1, p: [[0, "m7"], [8, "M7"], [3, "M9"], [10, "9"]], d: 2 },
-      { n: "Sous la lampe de bureau", bpm: 78, k: 55, min: 0, p: [[5, "M9"], [4, "m7"], [2, "m9"], [0, "M7"]], d: 0 },
-      { n: "Stéthoscope et vinyle", bpm: 85, k: 51, min: 0, p: [[9, "m9"], [2, "m7"], [7, "9"], [0, "M9"]], d: 1 },
-      { n: "Le chat dort sur les cours", bpm: 72, k: 57, min: 1, p: [[0, "m9"], [3, "M7"], [8, "M9"], [7, "m7"]], d: 2 },
-      { n: "Dernier tram", bpm: 80, k: 52, min: 0, p: [[0, "M7"], [9, "m9"], [5, "M7"], [4, "m7"]], d: 0 },
-      { n: "Tension 120/80", bpm: 76, k: 49, min: 1, p: [[0, "m7"], [5, "m9"], [7, "m7"], [3, "M9"]], d: 1 },
-      { n: "Le thé qui refroidit", bpm: 68, k: 54, min: 0, p: [[2, "m7"], [7, "9"], [4, "m7"], [9, "m9"]], d: 2 },
-      { n: "Aube avant l'examen", bpm: 84, k: 50, min: 0, p: [[5, "M9"], [7, "9"], [4, "m7"], [9, "m9"]], d: 0 },
-      { n: "Couloirs de l'hôpital à minuit", bpm: 71, k: 52, min: 1, p: [[0, "m11"], [10, "69"], [8, "M7"], [7, "m7"]], d: 3 },
-      { n: "Atlas d'anatomie ouvert", bpm: 79, k: 55, min: 0, p: [[0, "69"], [4, "m7"], [9, "m9"], [5, "M7s11"]], d: 4 },
-      { n: "Neige sur Bucarest", bpm: 66, k: 50, min: 1, p: [[0, "m9"], [8, "M7s11"], [3, "69"], [5, "m11"]], d: 3 },
-      { n: "Lame et lamelle", bpm: 83, k: 49, min: 0, p: [[0, "M9"], [2, "m11"], [4, "m7"], [5, "69"]], d: 4 },
-      { n: "Pause de midi à la fac", bpm: 77, k: 53, min: 0, p: [[5, "M7s11"], [4, "m9"], [2, "m11"], [7, "9"]], d: 0 },
-      { n: "Grile jusqu'à l'aube", bpm: 74, k: 56, min: 1, p: [[0, "m11"], [5, "m9"], [3, "M9"], [8, "69"]], d: 2 },
-      { n: "Le microscope ronronne", bpm: 69, k: 51, min: 1, p: [[0, "m9"], [3, "69"], [10, "9"], [5, "m11"]], d: 3 },
-      { n: "Bibliothèque presque vide", bpm: 81, k: 48, min: 0, p: [[0, "69"], [9, "m11"], [2, "m9"], [7, "9"]], d: 4 },
-      { n: "Carnet de garde", bpm: 75, k: 54, min: 1, p: [[0, "m7"], [8, "M9"], [10, "69"], [7, "m9"]], d: 1 },
-      { n: "Lumière du matin sur les fiches", bpm: 86, k: 52, min: 0, p: [[0, "M7s11"], [9, "m9"], [4, "m11"], [5, "69"]], d: 4 }
-    ];
-    const TD = 179, GAP = 1, SLOT = TD + GAP;
-    const IV = { m7: [0, 3, 7, 10], m9: [0, 3, 7, 10, 14], M7: [0, 4, 7, 11], M9: [0, 4, 7, 11, 14], "9": [0, 4, 10, 14],
-      m11: [0, 3, 10, 14, 17], "69": [0, 4, 9, 14], M7s11: [0, 4, 11, 14, 18] };
-    /* motifs de grosse caisse : 0-2 d'origine, 3 = lent et lourd, 4 = sautillant */
-    const KICK = [[0, 10], [0, 7, 10], [0, 3, 10], [0, 11], [0, 6, 9]];
-    const f = (m) => 440 * Math.pow(2, (m - 69) / 12);
-    let ac = null, bus, keys, lead, mg, vg, wow, vol = store.get("revimed.lofiVol", 0.8), noise, timer = 0, ti = 0, tStart = 0, next = 0, step = 0, onEnd = null;
-
-    function env(g, t, a, peak, end) {
-      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t + a);
-      g.gain.exponentialRampToValueAtTime(peak * .35, t + a + Math.min(.7, (end - t) * .5)); g.gain.exponentialRampToValueAtTime(0.0001, end);
-    }
-    function tone(type, fr, t, dur, vol, dest) {
-      const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.value = fr;
-      wow.connect(o.detune); o.onended = () => { try { wow.disconnect(o.detune); } catch (e) {} };
-      o.connect(g); g.connect(dest); env(g, t, .02, vol, t + dur); o.start(t); o.stop(t + dur + .05);
-    }
-    function nz(t, len, type, fq, vol, q) {
-      const s = ac.createBufferSource(), fl = ac.createBiquadFilter(), g = ac.createGain();
-      s.buffer = noise; fl.type = type; fl.frequency.value = fq; if (q) fl.Q.value = q;
-      s.connect(fl); fl.connect(g); g.connect(bus);
-      g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
-      s.start(t, Math.random() * .5); s.stop(t + len + .05);
-    }
-    function kick(t) {
-      const o = ac.createOscillator(), g = ac.createGain(); o.type = "sine";
-      o.frequency.setValueAtTime(118, t); o.frequency.exponentialRampToValueAtTime(44, t + .12);
-      g.gain.setValueAtTime(.9, t); g.gain.exponentialRampToValueAtTime(0.0001, t + .42);
-      o.connect(g); g.connect(bus); o.start(t); o.stop(t + .45);
-    }
-    function snare(t, v) { nz(t, .2, "bandpass", 1900, v, .7); const o = ac.createOscillator(), g = ac.createGain(); o.type = "triangle"; o.frequency.value = 185; g.gain.setValueAtTime(v * .5, t); g.gain.exponentialRampToValueAtTime(0.0001, t + .1); o.connect(g); g.connect(bus); o.start(t); o.stop(t + .12); }
-
-    function play(step, t) {
-      const tr = TR[ti], s = step % 16, b = Math.floor(step / 16), sp = 60 / tr.bpm / 4, bars = Math.floor(TD / (sp * 16));
-      if (b >= bars) return;
-      const drums = b >= 2 && b < bars - 2 && b % 16 < 14;
-      const [off, ty] = tr.p[b % 4]; let r = tr.k + off; while (r > 55) r -= 12;
-      if (s === 0) {
-        IV[ty].forEach((iv, i) => { tone("sine", f(r + iv), t + i * .02, sp * 15, .05, keys); tone("triangle", f(r + iv + 12), t + i * .02, sp * 6, .01, keys); });
-        tone("sine", f(r - 12), t, sp * 7, .24, bus);
-      }
-      if (s === 10 && drums) tone("sine", f(r - 12), t, sp * 4, .18, bus);
-      if (drums) {
-        if (KICK[tr.d].includes(s)) kick(t);
-        if (s === 4 || s === 12) snare(t, .32);
-        if ((tr.d === 2 || tr.d === 4) && s === 15) snare(t, .07);
-        if (tr.d === 3 && s === 7 && b % 2) snare(t, .05);
-        if (s % 2 === 0) nz(t + (s % 4 === 2 ? sp * .33 : 0), s === 14 && b % 2 ? .2 : .05, "highpass", 7500, s % 4 === 0 ? .06 : .04);
-        if (b >= 4 && s % 2 === 0 && Math.random() < .22) {
-          const sc = tr.min ? [0, 3, 5, 7, 10] : [0, 2, 4, 7, 9];
-          tone("triangle", f(tr.k + 24 + sc[Math.floor(Math.random() * 5)] + (Math.random() < .25 ? 12 : 0)), t, sp * (2 + Math.random() * 3), .045, lead);
-        }
-      }
-    }
-    function tick() {
-      if (!ac) return;
-      while (next < ac.currentTime + .15) {
-        if (next >= tStart + TD) {
-          if (ti + 1 >= TR.length) { const cb = onEnd; stop(); if (cb) cb(); return; }
-          ti++; tStart = tStart + SLOT; next = tStart; step = 0; continue;
-        }
-        play(step, next); next += 60 / TR[ti].bpm / 4; step++;
-      }
-    }
-    function start(end) {
-      stop(); onEnd = end;
-      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return false;
-      ac = new AC(); const sr = ac.sampleRate;
-      noise = ac.createBuffer(1, sr, sr); const nd = noise.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
-      bus = ac.createGain(); bus.gain.value = .8;
-      const sh = ac.createWaveShaper(), cv = new Float32Array(1024); for (let i = 0; i < 1024; i++) { const x = i / 511.5 - 1; cv[i] = Math.tanh(1.6 * x); } sh.curve = cv;
-      const lp = ac.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 3200;
-      const comp = ac.createDynamicsCompressor(); mg = ac.createGain(); mg.gain.setValueAtTime(0.0001, ac.currentTime); mg.gain.exponentialRampToValueAtTime(.75, ac.currentTime + 2.5);
-      bus.connect(sh); sh.connect(lp); lp.connect(comp); comp.connect(mg); vg = ac.createGain(); vg.gain.value = vol * vol; mg.connect(vg); vg.connect(ac.destination);
-      keys = ac.createBiquadFilter(); keys.type = "lowpass"; keys.frequency.value = 1500; keys.connect(bus);
-      lead = ac.createBiquadFilter(); lead.type = "lowpass"; lead.frequency.value = 2300; lead.connect(bus);
-      const lfo = ac.createOscillator(); lfo.frequency.value = .45; wow = ac.createGain(); wow.gain.value = 7; lfo.connect(wow); lfo.start();
-      const cb = ac.createBuffer(1, sr * 4, sr), cd = cb.getChannelData(0);
-      for (let i = 0; i < cd.length; i++) cd[i] = (Math.random() * 2 - 1) * .006 + (Math.random() < .0005 ? (Math.random() * 2 - 1) * (.25 + Math.random() * .5) : 0);
-      const cs = ac.createBufferSource(), chp = ac.createBiquadFilter(), cg = ac.createGain(); cs.buffer = cb; cs.loop = true; chp.type = "highpass"; chp.frequency.value = 900; cg.gain.value = .6;
-      cs.connect(chp); chp.connect(cg); cg.connect(comp); cs.start();
-      ti = 0; tStart = ac.currentTime + .3; next = tStart; step = 0;
-      timer = setInterval(tick, 25);
-      return true;
-    }
-    function stop() {
-      clearInterval(timer); timer = 0; onEnd = null;
-      if (ac) { const a = ac, g = mg; ac = null; try { g.gain.cancelScheduledValues(a.currentTime); g.gain.setTargetAtTime(0.0001, a.currentTime, .12); } catch (e) {} setTimeout(() => { try { a.close(); } catch (e) {} }, 600); }
-    }
-    function jump(i) { if (!ac) return; ti = Math.max(0, Math.min(TR.length - 1, i)); tStart = ac.currentTime + .25; next = tStart; step = 0; }
-    return {
-      start, stop, n: TR.length, total: TR.length * SLOT,
-      get vol() { return vol; },
-      setVol(v) { vol = Math.max(0, Math.min(1, v)); store.set("revimed.lofiVol", vol); if (ac && vg) vg.gain.setTargetAtTime(vol * vol, ac.currentTime, .03); },
-      toggle() { if (!ac) return; if (ac.state === "running") ac.suspend(); else ac.resume(); },
-      next() { if (ti + 1 < TR.length) jump(ti + 1); },
-      prev() { if (!ac) return; jump(ac.currentTime - tStart > 5 ? ti : ti - 1); },
-      state() { if (!ac) return null; const inT = Math.max(0, Math.min(TD, ac.currentTime - tStart)); return { i: ti, name: TR[ti].n, elapsed: ti * SLOT + inT, paused: ac.state !== "running" }; }
-    };
-  })();
+  /* La radio lofi (moteur, stations, ambiances) est dans js/lofi.js : objet LOFI */
   const mmss = (s) => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 
   return [
@@ -332,43 +209,83 @@ const THEMES = (() => {
       <circle cx="150" cy="44" r="10" fill="#e9dccb" stroke="#6f523f" stroke-width="3"/><g class="arm" style="transform-origin:150px 44px"><path d="M150 44L126 104" stroke="#e9dccb" stroke-width="5" stroke-linecap="round"/><rect x="117" y="98" width="16" height="12" rx="3" fill="#6f523f" transform="rotate(22 125 104)"/></g>
       <circle cx="150" cy="118" r="5" fill="#fffaf2"/><circle class="led" cx="132" cy="118" r="4"/>`),
     init(el, ctx) {
-      let on = false, ft = 0, ut = 0, panel = null;
+      let on = false, ft = 0, ut = 0, panel = null, last = 0;
+      const pomo = { on: false, brk: false, left: 25 * 60 };
       const eq = "<span class='eq' aria-hidden='true'><i></i><i></i><i></i><i></i></span>";
+      const gold = () => el.gadget.classList.toggle("gold", LOFI.has("or"));
+      gold();
+      /* contrôles qui dépendent des achats : station, ambiances, aléatoire, Pomodoro */
+      const extras = () => {
+        const sts = LOFI.stations(), ambs = LOFI.AMB.filter((a) => LOFI.has(a.id));
+        let h = "";
+        if (sts.length > 1) h += `<select class="r-sel" aria-label="Station">${sts.map((s) => `<option value="${s.id}"${s.id === LOFI.station ? " selected" : ""}>${s.ic} ${s.n}</option>`).join("")}</select>`;
+        const chips = ambs.map((a) => `<button type="button" class="r-chip" data-amb="${a.id}" aria-pressed="${LOFI.ambOn(a.id)}" title="${a.n}">${a.ic}</button>`);
+        if (LOFI.has("shuffle")) chips.push(`<button type="button" class="r-chip" data-r="shuf" aria-pressed="${LOFI.shuffle}" title="Lecture aléatoire">🔀</button>`);
+        if (LOFI.has("pomodoro")) chips.push(`<button type="button" class="r-chip r-pomo" data-r="pomo" aria-pressed="${pomo.on}" title="Minuteur Pomodoro : 25 min de révision, 5 min de pause">🍅 <span>25:00</span></button>`);
+        if (chips.length) h += `<div class="r-chips">${chips.join("")}</div>`;
+        if (!h) h = `<p class="r-hint">Albums, ambiances et minuteur : dans la boutique 🛒</p>`;
+        return h;
+      };
+      const drawExtras = () => { if (panel) panel.querySelector(".r-more").innerHTML = extras(); gold(); updPomo(); };
+      const updPomo = () => {
+        const c = panel && panel.querySelector(".r-pomo span"); if (!c) return;
+        c.textContent = pomo.on ? `${pomo.brk ? "☕ " : ""}${mmss(pomo.left)}` : "25:00";
+      };
       const upd = () => {
-        const s = Lofi.state(); if (!s || !panel) return;
+        const s = LOFI.state(); if (!s || !panel) return;
         panel.querySelector(".r-n").textContent = s.name;
-        panel.querySelector(".r-i").textContent = `Piste ${s.i + 1} / ${Lofi.n}`;
-        panel.querySelector(".r-t").textContent = `${mmss(s.elapsed)} / ${mmss(Lofi.total)}`;
-        panel.querySelector(".r-bar i").style.width = (s.elapsed / Lofi.total * 100).toFixed(2) + "%";
+        panel.querySelector(".r-st").textContent = s.station;
+        panel.querySelector(".r-i").textContent = `Piste ${s.i + 1} / ${s.n}`;
+        panel.querySelector(".r-t").textContent = `${mmss(s.elapsed)} / ${mmss(s.total)}`;
+        panel.querySelector(".r-bar i").style.width = (s.elapsed / s.total * 100).toFixed(2) + "%";
         const pp = panel.querySelector("[data-r=pp]"); pp.textContent = s.paused ? "▶" : "❚❚"; pp.setAttribute("aria-label", s.paused ? "Lecture" : "Pause");
         panel.classList.toggle("paused", s.paused); el.gadget.classList.toggle("paused", s.paused);
+        /* Pomodoro : ne compte que pendant la lecture */
+        const now = Date.now(), dt = (now - last) / 1000; last = now;
+        if (pomo.on && !s.paused) {
+          pomo.left -= dt;
+          if (pomo.left <= 0) {
+            pomo.brk = !pomo.brk; pomo.left = (pomo.brk ? 5 : 25) * 60; LOFI.chime(); LOFI.duck(pomo.brk);
+            ctx.say(pomo.brk ? "Pause de 5 minutes ☕ Lève-toi, bois de l'eau." : "On reprend : 25 minutes de révision 📚");
+          }
+        }
+        updPomo();
       };
       const stopAll = () => {
-        on = false; Lofi.stop(); clearInterval(ft); clearInterval(ut);
+        on = false; LOFI.stop(); LOFI.duck(false); clearInterval(ft); clearInterval(ut);
         if (panel) { panel.remove(); panel = null; }
         el.gadget.classList.remove("play", "paused"); ctx.root.dataset.cozy = "jour";
       };
       const startAll = () => {
-        if (!Lofi.start(stopAll)) return;
+        pomo.on = false; pomo.brk = false; pomo.left = 25 * 60;
+        if (!LOFI.start()) return;
         on = true; el.gadget.classList.add("play"); ctx.root.dataset.cozy = "soir";
         panel = document.createElement("section"); panel.className = "radio"; panel.setAttribute("aria-label", "Lecteur de musique lofi");
-        panel.innerHTML = `<div class="r-top"><span class="live">EN DIRECT</span><span class="r-st">Radio RéviMed · lofi pour réviser</span>${eq}</div>
+        panel.innerHTML = `<div class="r-top"><span class="live">EN DIRECT</span><span class="r-st"></span>${eq}</div>
           <div class="r-tr"><b class="r-n"></b><span class="r-i"></span></div><div class="r-bar"><i></i></div>
           <div class="r-row"><span class="r-t"></span><span class="r-btns"><button type="button" data-r="prev" aria-label="Piste précédente">⏮</button><button type="button" data-r="pp" aria-label="Pause">❚❚</button><button type="button" data-r="next" aria-label="Piste suivante">⏭</button><button type="button" data-r="x" aria-label="Arrêter la radio">✕</button></span></div>
-          <label class="r-vol"><span class="r-vi" aria-hidden="true">🔉</span><input type="range" min="0" max="100" step="1" aria-label="Volume de la musique"><span class="r-vp"></span></label>`;
-        const vin = panel.querySelector(".r-vol input"), showVol = () => { const v = Math.round(Lofi.vol * 100); vin.value = v; vin.style.setProperty("--v", v + "%");
+          <label class="r-vol"><span class="r-vi" aria-hidden="true">🔉</span><input type="range" min="0" max="100" step="1" aria-label="Volume de la musique"><span class="r-vp"></span></label>
+          <div class="r-more"></div>`;
+        const vin = panel.querySelector(".r-vol input"), showVol = () => { const v = Math.round(LOFI.vol * 100); vin.value = v; vin.style.setProperty("--v", v + "%");
           panel.querySelector(".r-vp").textContent = v + " %"; panel.querySelector(".r-vi").textContent = v === 0 ? "🔇" : v < 50 ? "🔉" : "🔊"; };
-        vin.addEventListener("input", () => { Lofi.setVol(vin.value / 100); showVol(); });
-        panel.querySelector(".r-vi").addEventListener("click", (e) => { e.preventDefault(); Lofi.setVol(Lofi.vol > 0 ? 0 : 0.8); showVol(); });
-        showVol();
-        panel.addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; const r = b.dataset.r;
-          if (r === "pp") Lofi.toggle(); else if (r === "next") Lofi.next(); else if (r === "prev") Lofi.prev(); else if (r === "x") return stopAll(); setTimeout(upd, 60); });
-        document.body.appendChild(panel); upd(); ut = setInterval(upd, 500);
-        ft = setInterval(() => { const s = Lofi.state(); if (s && !s.paused) ctx.float(pick(["♪", "♫", "♩"]), el.gadget); }, 1100);
+        vin.addEventListener("input", () => { LOFI.setVol(vin.value / 100); showVol(); });
+        panel.querySelector(".r-vi").addEventListener("click", (e) => { e.preventDefault(); LOFI.setVol(LOFI.vol > 0 ? 0 : 0.8); showVol(); });
+        panel.addEventListener("change", (e) => { if (e.target.classList.contains("r-sel")) { LOFI.setStation(e.target.value); setTimeout(upd, 60); } });
+        panel.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return;
+          if (b.dataset.amb) { const v = !LOFI.ambOn(b.dataset.amb); LOFI.setAmb(b.dataset.amb, v); b.setAttribute("aria-pressed", v); return; }
+          const r = b.dataset.r; if (!r) return;
+          if (r === "pp") LOFI.toggle(); else if (r === "next") LOFI.next(); else if (r === "prev") LOFI.prev(); else if (r === "x") return stopAll();
+          else if (r === "shuf") { LOFI.setShuffle(!LOFI.shuffle); b.setAttribute("aria-pressed", LOFI.shuffle); }
+          else if (r === "pomo") { pomo.on = !pomo.on; pomo.brk = false; pomo.left = 25 * 60; LOFI.duck(false); b.setAttribute("aria-pressed", pomo.on);
+            if (pomo.on) { LOFI.chime(); ctx.say("Pomodoro lancé : 25 minutes de révision 🍅"); } }
+          setTimeout(upd, 60); });
+        document.body.appendChild(panel); showVol(); drawExtras(); last = Date.now(); upd(); ut = setInterval(upd, 500);
+        ft = setInterval(() => { const s = LOFI.state(); if (s && !s.paused) ctx.float(pick(["♪", "♫", "♩"]), el.gadget); }, 1100);
       };
       el.gadget.onclick = () => (on ? stopAll() : startAll());
+      this._owned = drawExtras; window.addEventListener("lofi-owned", drawExtras);
       this._stop = stopAll;
-    }, off(ctx) { if (this._stop) this._stop(); delete ctx.root.dataset.cozy; } },
+    }, off(ctx) { if (this._stop) this._stop(); if (this._owned) window.removeEventListener("lofi-owned", this._owned); delete ctx.root.dataset.cozy; } },
 
   /* ============ 9. CHEWING-GUM ============ */
   { id: "gum", n: "Chewing-gum", d: "Rose bonbon, menthe et distributeur de boules.", sp: "Clique sur la bulle : elle gonfle, gonfle... et éclate au 4ᵉ clic.", p: 300, sw: ["#bff3e6", "#ff5fa8"], sym: "●", burst: "●",
