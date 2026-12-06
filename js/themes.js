@@ -47,7 +47,7 @@ const THEMES = (() => {
     "TON EXAMEN EST DÉJÀ EN POCHE, DOCTEUR !!!!!!!" /* 100 et plus */
   ];
 
-  /* Radio RéviMed : musique lofi hip-hop originale, générée en direct par le navigateur (10 pistes × 3 min = 30 min) */
+  /* Radio RéviMed : musique lofi hip-hop originale, générée en direct par le navigateur (20 pistes × 3 min = 1 h) */
   const Lofi = (() => {
     const TR = [
       { n: "Pluie sur l'internat", bpm: 74, k: 50, min: 1, p: [[0, "m9"], [5, "m9"], [10, "M7"], [3, "M9"]], d: 0 },
@@ -59,11 +59,23 @@ const THEMES = (() => {
       { n: "Dernier tram", bpm: 80, k: 52, min: 0, p: [[0, "M7"], [9, "m9"], [5, "M7"], [4, "m7"]], d: 0 },
       { n: "Tension 120/80", bpm: 76, k: 49, min: 1, p: [[0, "m7"], [5, "m9"], [7, "m7"], [3, "M9"]], d: 1 },
       { n: "Le thé qui refroidit", bpm: 68, k: 54, min: 0, p: [[2, "m7"], [7, "9"], [4, "m7"], [9, "m9"]], d: 2 },
-      { n: "Aube avant l'examen", bpm: 84, k: 50, min: 0, p: [[5, "M9"], [7, "9"], [4, "m7"], [9, "m9"]], d: 0 }
+      { n: "Aube avant l'examen", bpm: 84, k: 50, min: 0, p: [[5, "M9"], [7, "9"], [4, "m7"], [9, "m9"]], d: 0 },
+      { n: "Couloirs de l'hôpital à minuit", bpm: 71, k: 52, min: 1, p: [[0, "m11"], [10, "69"], [8, "M7"], [7, "m7"]], d: 3 },
+      { n: "Atlas d'anatomie ouvert", bpm: 79, k: 55, min: 0, p: [[0, "69"], [4, "m7"], [9, "m9"], [5, "M7s11"]], d: 4 },
+      { n: "Neige sur Bucarest", bpm: 66, k: 50, min: 1, p: [[0, "m9"], [8, "M7s11"], [3, "69"], [5, "m11"]], d: 3 },
+      { n: "Lame et lamelle", bpm: 83, k: 49, min: 0, p: [[0, "M9"], [2, "m11"], [4, "m7"], [5, "69"]], d: 4 },
+      { n: "Pause de midi à la fac", bpm: 77, k: 53, min: 0, p: [[5, "M7s11"], [4, "m9"], [2, "m11"], [7, "9"]], d: 0 },
+      { n: "Grile jusqu'à l'aube", bpm: 74, k: 56, min: 1, p: [[0, "m11"], [5, "m9"], [3, "M9"], [8, "69"]], d: 2 },
+      { n: "Le microscope ronronne", bpm: 69, k: 51, min: 1, p: [[0, "m9"], [3, "69"], [10, "9"], [5, "m11"]], d: 3 },
+      { n: "Bibliothèque presque vide", bpm: 81, k: 48, min: 0, p: [[0, "69"], [9, "m11"], [2, "m9"], [7, "9"]], d: 4 },
+      { n: "Carnet de garde", bpm: 75, k: 54, min: 1, p: [[0, "m7"], [8, "M9"], [10, "69"], [7, "m9"]], d: 1 },
+      { n: "Lumière du matin sur les fiches", bpm: 86, k: 52, min: 0, p: [[0, "M7s11"], [9, "m9"], [4, "m11"], [5, "69"]], d: 4 }
     ];
     const TD = 179, GAP = 1, SLOT = TD + GAP;
-    const IV = { m7: [0, 3, 7, 10], m9: [0, 3, 7, 10, 14], M7: [0, 4, 7, 11], M9: [0, 4, 7, 11, 14], "9": [0, 4, 10, 14] };
-    const KICK = [[0, 10], [0, 7, 10], [0, 3, 10]];
+    const IV = { m7: [0, 3, 7, 10], m9: [0, 3, 7, 10, 14], M7: [0, 4, 7, 11], M9: [0, 4, 7, 11, 14], "9": [0, 4, 10, 14],
+      m11: [0, 3, 10, 14, 17], "69": [0, 4, 9, 14], M7s11: [0, 4, 11, 14, 18] };
+    /* motifs de grosse caisse : 0-2 d'origine, 3 = lent et lourd, 4 = sautillant */
+    const KICK = [[0, 10], [0, 7, 10], [0, 3, 10], [0, 11], [0, 6, 9]];
     const f = (m) => 440 * Math.pow(2, (m - 69) / 12);
     let ac = null, bus, keys, lead, mg, wow, noise, timer = 0, ti = 0, tStart = 0, next = 0, step = 0, onEnd = null;
 
@@ -104,7 +116,8 @@ const THEMES = (() => {
       if (drums) {
         if (KICK[tr.d].includes(s)) kick(t);
         if (s === 4 || s === 12) snare(t, .32);
-        if (tr.d === 2 && s === 15) snare(t, .07);
+        if ((tr.d === 2 || tr.d === 4) && s === 15) snare(t, .07);
+        if (tr.d === 3 && s === 7 && b % 2) snare(t, .05);
         if (s % 2 === 0) nz(t + (s % 4 === 2 ? sp * .33 : 0), s === 14 && b % 2 ? .2 : .05, "highpass", 7500, s % 4 === 0 ? .06 : .04);
         if (b >= 4 && s % 2 === 0 && Math.random() < .22) {
           const sc = tr.min ? [0, 3, 5, 7, 10] : [0, 2, 4, 7, 9];
