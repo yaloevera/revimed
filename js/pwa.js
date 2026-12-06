@@ -21,7 +21,7 @@ const PWA = (() => {
   }
   function offer() {
     if (!supported || standalone() || hidden()) return bar(null);
-    if (promptEvt) bar(`<span>📲 Installe RéviMed sur ton téléphone : il marche même sans connexion.</span>
+    if (promptEvt) bar(`<span>📲 Installe RéviMed sur ton téléphone ou ton ordinateur (icône sur le bureau, recherche Windows) : il marche même sans connexion.</span>
       <button type="button" class="btn" id="pwaInstall">Installer l'appli</button><button type="button" class="x" id="pwaHide" aria-label="Masquer">✕</button>`);
     else if (ios) bar(`<span>📲 Pour installer RéviMed sur ton iPhone : touche <b>Partager</b> <span aria-hidden="true">⎋</span> dans Safari, puis <b>Sur l'écran d'accueil</b>.</span>
       <button type="button" class="x" id="pwaHide" aria-label="Masquer">✕</button>`);
