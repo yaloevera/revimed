@@ -212,10 +212,11 @@ const THEMES = (() => {
       let on = false, ft = 0, ut = 0, panel = null, last = 0;
       const pomo = { on: false, brk: false, left: 25 * 60 };
       const eq = "<span class='eq' aria-hidden='true'><i></i><i></i><i></i><i></i></span>";
-      const gold = () => el.gadget.classList.toggle("gold", LOFI.has("or"));
+      const gold = () => el.gadget.classList.toggle("gold", LOFI.has("or") && PROG.S.skin === "cozy");
       gold();
       /* contrôles qui dépendent des achats : station, ambiances, aléatoire, Pomodoro */
       const extras = () => {
+        if (!(PROG.S.skin === "cozy" && PROG.S.owned.includes("cozy"))) return "";   // aperçu du thème : radio de base seulement
         const sts = LOFI.stations(), ambs = LOFI.AMB.filter((a) => LOFI.has(a.id));
         let h = "";
         if (sts.length > 1) h += `<select class="r-sel" aria-label="Station">${sts.map((s) => `<option value="${s.id}"${s.id === LOFI.station ? " selected" : ""}>${s.ic} ${s.n}</option>`).join("")}</select>`;
@@ -226,7 +227,7 @@ const THEMES = (() => {
         if (!h) h = `<p class="r-hint">Albums, ambiances et minuteur : dans la boutique 🛒</p>`;
         return h;
       };
-      const drawExtras = () => { if (panel) panel.querySelector(".r-more").innerHTML = extras(); gold(); updPomo(); };
+      const drawExtras = () => { if (panel) { const m = panel.querySelector(".r-more"); m.innerHTML = extras(); m.hidden = !m.innerHTML; } gold(); updPomo(); };
       const updPomo = () => {
         const c = panel && panel.querySelector(".r-pomo span"); if (!c) return;
         c.textContent = pomo.on ? `${pomo.brk ? "☕ " : ""}${mmss(pomo.left)}` : "25:00";

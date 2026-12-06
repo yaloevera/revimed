@@ -124,7 +124,9 @@ const LOFI = (() => {
     ...UPG.map((u) => ({ id: u.id, k: "up", n: u.n, ic: u.ic, p: u.p, d: u.d }))
   ];
   const owned = () => { try { return (PROG.S && PROG.S.lofi) || []; } catch (e) { return []; } };
-  const has = (id) => id === "radio" || owned().includes(id);
+  /* les achats ne servent que dans le thème Cozy lofi acheté et actif (pas pendant l'aperçu du thème) */
+  const cozy = () => { try { return PROG.S.skin === "cozy" && PROG.S.owned.includes("cozy"); } catch (e) { return false; } };
+  const has = (id) => id === "radio" || (cozy() && owned().includes(id));
 
   /* ---------------- moteur ---------------- */
   let ac = null, N = {}, noise, crkBuf, PW, ks = {}, timer = 0;
