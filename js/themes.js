@@ -77,7 +77,7 @@ const THEMES = (() => {
     /* motifs de grosse caisse : 0-2 d'origine, 3 = lent et lourd, 4 = sautillant */
     const KICK = [[0, 10], [0, 7, 10], [0, 3, 10], [0, 11], [0, 6, 9]];
     const f = (m) => 440 * Math.pow(2, (m - 69) / 12);
-    let ac = null, bus, keys, lead, mg, wow, noise, timer = 0, ti = 0, tStart = 0, next = 0, step = 0, onEnd = null;
+    let ac = null, bus, keys, lead, mg, vg, wow, vol = store.get("revimed.lofiVol", 0.8), noise, timer = 0, ti = 0, tStart = 0, next = 0, step = 0, onEnd = null;
 
     function env(g, t, a, peak, end) {
       g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t + a);
@@ -144,7 +144,7 @@ const THEMES = (() => {
       const sh = ac.createWaveShaper(), cv = new Float32Array(1024); for (let i = 0; i < 1024; i++) { const x = i / 511.5 - 1; cv[i] = Math.tanh(1.6 * x); } sh.curve = cv;
       const lp = ac.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 3200;
       const comp = ac.createDynamicsCompressor(); mg = ac.createGain(); mg.gain.setValueAtTime(0.0001, ac.currentTime); mg.gain.exponentialRampToValueAtTime(.75, ac.currentTime + 2.5);
-      bus.connect(sh); sh.connect(lp); lp.connect(comp); comp.connect(mg); mg.connect(ac.destination);
+      bus.connect(sh); sh.connect(lp); lp.connect(comp); comp.connect(mg); vg = ac.createGain(); vg.gain.value = vol * vol; mg.connect(vg); vg.connect(ac.destination);
       keys = ac.createBiquadFilter(); keys.type = "lowpass"; keys.frequency.value = 1500; keys.connect(bus);
       lead = ac.createBiquadFilter(); lead.type = "lowpass"; lead.frequency.value = 2300; lead.connect(bus);
       const lfo = ac.createOscillator(); lfo.frequency.value = .45; wow = ac.createGain(); wow.gain.value = 7; lfo.connect(wow); lfo.start();
@@ -163,6 +163,8 @@ const THEMES = (() => {
     function jump(i) { if (!ac) return; ti = Math.max(0, Math.min(TR.length - 1, i)); tStart = ac.currentTime + .25; next = tStart; step = 0; }
     return {
       start, stop, n: TR.length, total: TR.length * SLOT,
+      get vol() { return vol; },
+      setVol(v) { vol = Math.max(0, Math.min(1, v)); store.set("revimed.lofiVol", vol); if (ac && vg) vg.gain.setTargetAtTime(vol * vol, ac.currentTime, .03); },
       toggle() { if (!ac) return; if (ac.state === "running") ac.suspend(); else ac.resume(); },
       next() { if (ti + 1 < TR.length) jump(ti + 1); },
       prev() { if (!ac) return; jump(ac.currentTime - tStart > 5 ? ti : ti - 1); },
@@ -352,7 +354,13 @@ const THEMES = (() => {
         panel = document.createElement("section"); panel.className = "radio"; panel.setAttribute("aria-label", "Lecteur de musique lofi");
         panel.innerHTML = `<div class="r-top"><span class="live">EN DIRECT</span><span class="r-st">Radio RéviMed · lofi pour réviser</span>${eq}</div>
           <div class="r-tr"><b class="r-n"></b><span class="r-i"></span></div><div class="r-bar"><i></i></div>
-          <div class="r-row"><span class="r-t"></span><span class="r-btns"><button type="button" data-r="prev" aria-label="Piste précédente">⏮</button><button type="button" data-r="pp" aria-label="Pause">❚❚</button><button type="button" data-r="next" aria-label="Piste suivante">⏭</button><button type="button" data-r="x" aria-label="Arrêter la radio">✕</button></span></div>`;
+          <div class="r-row"><span class="r-t"></span><span class="r-btns"><button type="button" data-r="prev" aria-label="Piste précédente">⏮</button><button type="button" data-r="pp" aria-label="Pause">❚❚</button><button type="button" data-r="next" aria-label="Piste suivante">⏭</button><button type="button" data-r="x" aria-label="Arrêter la radio">✕</button></span></div>
+          <label class="r-vol"><span class="r-vi" aria-hidden="true">🔉</span><input type="range" min="0" max="100" step="1" aria-label="Volume de la musique"><span class="r-vp"></span></label>`;
+        const vin = panel.querySelector(".r-vol input"), showVol = () => { const v = Math.round(Lofi.vol * 100); vin.value = v; vin.style.setProperty("--v", v + "%");
+          panel.querySelector(".r-vp").textContent = v + " %"; panel.querySelector(".r-vi").textContent = v === 0 ? "🔇" : v < 50 ? "🔉" : "🔊"; };
+        vin.addEventListener("input", () => { Lofi.setVol(vin.value / 100); showVol(); });
+        panel.querySelector(".r-vi").addEventListener("click", (e) => { e.preventDefault(); Lofi.setVol(Lofi.vol > 0 ? 0 : 0.8); showVol(); });
+        showVol();
         panel.addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; const r = b.dataset.r;
           if (r === "pp") Lofi.toggle(); else if (r === "next") Lofi.next(); else if (r === "prev") Lofi.prev(); else if (r === "x") return stopAll(); setTimeout(upd, 60); });
         document.body.appendChild(panel); upd(); ut = setInterval(upd, 500);
