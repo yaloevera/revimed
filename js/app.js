@@ -575,10 +575,10 @@
   }
   /* Radio lofi : albums, ambiances et options achetés avec les RéviCoins (js/lofi.js) */
   function lofiHTML() {
-    if (typeof LOFI === "undefined") return "";
+    /* seulement quand le thème Cozy lofi est acheté ET actif (pas pendant un aperçu) */
+    if (typeof LOFI === "undefined" || previewId || S.skin !== "cozy" || !S.owned.includes("cozy")) return "";
     const own = (id) => (S.lofi || []).includes(id), n = LOFI.SHOP.filter((x) => own(x.id)).length;
-    const where = S.owned.includes("cozy") ? "S'écoute dans le thème Cozy lofi : clique sur la platine." : "S'écoute dans le thème Cozy lofi (à débloquer plus bas).";
-    return `<div class="sec"><h3>Radio lofi · ${n} sur ${LOFI.SHOP.length}</h3><p class="lofi-note">${where} Bouton « Extrait » : 20 secondes pour écouter avant d'acheter.</p><div class="items">
+    return `<div class="sec"><h3>Radio lofi · ${n} sur ${LOFI.SHOP.length}</h3><p class="lofi-note">Clique sur la platine pour lancer la radio. Bouton « Extrait » : 20 secondes pour écouter avant d'acheter.</p><div class="items">
       ${LOFI.SHOP.map((it) => { const o = own(it.id), pv = LOFI.previewing === it.id;
         return `<div class="item"><span class="ic">${it.ic}</span><div><div class="nm">${it.n}</div><div class="ds">${it.d}</div></div>
           <div class="acts2">${o ? `<button type="button" class="buy own" disabled>Acquis</button>` : `<button type="button" class="buy" data-buylofi="${it.id}" ${S.coins < it.p ? `disabled title="Il te manque ${it.p - S.coins} RéviCoins"` : ""}>${coinHTML}${it.p}</button>`}${it.k !== "up" ? `<button type="button" class="try" data-lofipre="${it.id}">${pv ? "■ Stop" : "▶ Extrait"}</button>` : ""}</div></div>`; }).join("")}
@@ -694,7 +694,7 @@
       const it = LOFI.SHOP.find((x) => x.id === t.dataset.buylofi);
       if (!it || S.coins < it.p || (S.lofi || []).includes(it.id)) return;
       S.coins -= it.p; S.lofi = [...(S.lofi || []), it.id]; save();
-      note(`« ${it.n} » ajouté à ta radio lofi.${S.owned.includes("cozy") ? "" : " Débloque le thème Cozy lofi pour l'écouter."}`); window.dispatchEvent(new Event("lofi-owned")); drawShop(); celebrate(10);
+      note(`« ${it.n} » ajouté à ta radio lofi.`); window.dispatchEvent(new Event("lofi-owned")); drawShop(); celebrate(10);
     } else if (t.dataset.lofipre) {
       if (LOFI.preview(t.dataset.lofipre, () => { if (shop.open) drawShop(); }) === false) note("Arrête d'abord la radio pour écouter un extrait.");
       drawShop();
