@@ -6,7 +6,7 @@
    - polices Google : copie en cache, rafraîchie en arrière-plan.
    À l'installation, tout le site et TOUS les chapitres listés dans data/index.json sont mis en cache.
    Augmenter VERSION seulement si la liste SHELL change (les contenus, eux, se mettent à jour seuls). */
-const VERSION = "revimed-v2";
+const VERSION = "revimed-v3";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest",
   "css/style.css", "css/themes.css",

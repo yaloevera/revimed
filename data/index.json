@@ -1,10 +1,28 @@
 {
  "schema": 1,
  "app": "revimed",
+ "domains": [
+  {
+   "id": "med",
+   "name": "Médecine",
+   "ic": "🩺"
+  },
+  {
+   "id": "info",
+   "name": "Informatique",
+   "ic": "💻"
+  },
+  {
+   "id": "eco",
+   "name": "Économie",
+   "ic": "📈"
+  }
+ ],
  "years": [
   {
    "id": "a2",
    "name": "2e année",
+   "domain": "med",
    "subjects": [
     {
      "id": "hab",

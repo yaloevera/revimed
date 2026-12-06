@@ -71,7 +71,7 @@ const IMPORTER = (() => {
       <p><button type="button" class="link" id="impBack">← Retour</button></p>`;
   }
   function destHTML(tree) {
-    const y = tree.years, sel = (id, list, cur, neu) => `<select id="${id}" class="inp">${list.map(([v, n]) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(n)}</option>`).join("")}<option value="__new"${cur === "__new" ? " selected" : ""}>${neu}</option></select>`;
+    const y = DATA.years(ctx.domain || "med"), sel = (id, list, cur, neu) => `<select id="${id}" class="inp">${list.map(([v, n]) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(n)}</option>`).join("")}<option value="__new"${cur === "__new" ? " selected" : ""}>${neu}</option></select>`;
     const st = destState();
     const ys = y.map((x) => [x.id, x.name]), year = y.find((x) => x.id === st.year);
     const ss = year ? year.subjects.map((x) => [x.id, x.name]) : [], subj = year && year.subjects.find((x) => x.id === st.subject);
@@ -91,7 +91,7 @@ const IMPORTER = (() => {
   function destState() {
     if (!DS) {
       const e = ctx.current && DATA.entry(ctx.current);
-      DS = e ? { year: e.year, subject: e.subject, chap: e.id } : { year: (DATA.tree.years[0] || {}).id || "__new", subject: "__new", chap: "__new" };
+      DS = e ? { year: e.year, subject: e.subject, chap: e.id } : { year: (DATA.years(ctx.domain || "med")[0] || {}).id || "__new", subject: "__new", chap: "__new" };
     }
     return DS;
   }
@@ -142,7 +142,8 @@ const IMPORTER = (() => {
     const yearName = d.year === "__new" ? d.yearN.trim() : (DATA.tree.years.find((y) => y.id === d.year) || {}).name;
     const yr = DATA.tree.years.find((y) => y.id === d.year);
     const subjName = d.subject === "__new" ? d.subjN.trim() : ((yr && yr.subjects.find((s) => s.id === d.subject)) || {}).name;
-    const meta = { year: d.year === "__new" ? DATA.slug(yearName) : d.year, yearName, subject: d.subject === "__new" ? DATA.slug(subjName) : d.subject, subjectName: subjName };
+    const dom = (yr && yr.domain) || ctx.domain || "med";
+    const meta = { year: d.year === "__new" ? (dom === "med" ? "" : dom + "_") + DATA.slug(yearName) : d.year, yearName, subject: d.subject === "__new" ? DATA.slug(subjName) : d.subject, subjectName: subjName, domain: dom };
     // documents : un par cours ; texte saisi à la main ajouté à sa diapo
     let k = (chapter.docs || []).length;
     const courses = ok.map((f) => {

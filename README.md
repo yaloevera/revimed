@@ -64,6 +64,17 @@ tools/validate.js    vérification des données (Node, sans dépendance)
 ```
 `counts`, `v` et `title` sont recopiés depuis le chapitre par `node tools/validate.js --fix`.
 
+### Domaines (page d'accueil)
+L'accueil propose un bouton par domaine, listés dans `domains` de `index.json` :
+```json
+"domains": [ { "id": "med", "name": "Médecine", "ic": "🩺" },
+             { "id": "info", "name": "Informatique", "ic": "💻" },
+             { "id": "eco", "name": "Économie", "ic": "📈" } ]
+```
+Chaque année porte son domaine (`"domain": "med"`, valeur par défaut si absent). Un domaine sans chapitre s'affiche « Bientôt ».
+Pour ajouter de l'informatique ou de l'économie : une année avec `"domain": "info"` (ou `"eco"`), un id d'année unique (ex. `info-a1`),
+et des fichiers rangés dans `data/info/…` ou `data/eco/…`. Les cours importés dans le site vont dans le domaine ouvert à ce moment-là.
+
 ### Un chapitre
 ```json
 { "schema": 1, "id": "reins", "v": 2, "title": "Reins", "h1": "…", "lead": "…", "source": "…",

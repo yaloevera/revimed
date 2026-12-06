@@ -16,8 +16,11 @@ try { index = JSON.parse(fs.readFileSync(path.join(DATA, "index.json"), "utf8"))
 if (index.schema !== S.VERSION) out("E", `index.json : schema doit valoir ${S.VERSION}`);
 const ids = new Set(), chapIds = new Set(), seenY = new Set();
 let nQ = 0, nO = 0, nF = 0;
+const domIds = new Set((index.domains || []).map((d) => d.id));
+if (index.domains && !index.domains.every((d) => d.id && d.name)) out("E", "index.json : chaque domaine doit avoir un id et un name");
 for (const y of index.years || []) {
   if (!y.id || seenY.has(y.id)) out("E", `année « ${y.id} » : id manquant ou en double`); seenY.add(y.id);
+  if (y.domain && domIds.size && !domIds.has(y.domain)) out("E", `année « ${y.id} » : domaine « ${y.domain} » absent de la liste domains`);
   const seenS = new Set();
   for (const s of y.subjects || []) {
     if (!s.id || seenS.has(s.id)) out("E", `${y.id} : matière « ${s.id} » id manquant ou en double`); seenS.add(s.id);
