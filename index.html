@@ -32,6 +32,9 @@
       <span class="coin" aria-hidden="true"></span><span id="coinCount">0</span>
       <span class="shop-l">Boutique</span>
     </button>
+    <button class="shop-btn lofi-btn" id="lofiBtn" type="button" aria-haspopup="dialog" hidden>
+      <span aria-hidden="true">📻</span><span class="shop-l">Boutique lofi</span>
+    </button>
   </div>
 </header>
 <div id="netState" class="net-state" role="status" hidden>📴 Hors connexion : tes cours restent disponibles (correction par Claude et import en pause).</div>
@@ -50,6 +53,15 @@
   <div class="shop-foot">
     <button class="link" id="resetBtn" type="button">Réinitialiser ma progression</button>
   </div>
+</dialog>
+<dialog id="lofiShop" aria-labelledby="lofiTitle">
+  <div class="shop-head">
+    <h2 id="lofiTitle">📻 Boutique lofi</h2>
+    <span class="pill big"><span class="coin" aria-hidden="true"></span><span id="lofiCoins">0</span> RéviCoins</span>
+    <button class="x" id="lofiClose" type="button" aria-label="Fermer la boutique lofi">✕</button>
+  </div>
+  <p class="shop-msg" id="lofiMsg" hidden></p>
+  <div id="lofiBody"></div>
 </dialog>
 <dialog id="ficheDlg" aria-label="Passage de la fiche">
   <div class="shop-head"><h2>Dans la fiche</h2><button class="x" id="ficheClose" type="button" aria-label="Fermer la fiche">✕</button></div>
