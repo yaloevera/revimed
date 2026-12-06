@@ -474,7 +474,7 @@
    "q": "Quelle est la fonction du hile rénal ?",
    "o": [
     "Passage du sang et de l'urine ; point d'attache des tissus qui fixent le rein",
-    "Filtration du sang, grâce aux glomérules regroupés autour du hile rénal",
+    "Filtration du sang ; regroupement des glomérules autour du hile rénal",
     "Production d'érythropoïétine par les cellules situées au niveau du hile",
     "Stockage de l'urine avant son passage dans l'uretère et la vessie"
    ],
@@ -537,9 +537,9 @@
    "q": "Que présente le bord latéral du rein ?",
    "o": [
     "Un sillon longitudinal (sulcus longitudinalis)",
-    "Le hile rénal, où passent les vaisseaux",
+    "Le hile rénal (porte du rein), où passent les vaisseaux",
     "L'empreinte de la glande surrénale",
-    "Les papilles rénales, ouvertes en dehors"
+    "Les papilles rénales (sommet des pyramides), ouvertes en dehors"
    ],
    "h": "Un sillon.",
    "e": "Le bord latéral présente un sillon longitudinal ; le bord médial présente le hile.",
@@ -936,8 +936,8 @@
    "q": "Qu'est-ce qui se trouve entre la fascia rénale et le rein ?",
    "o": [
     "La capsule adipeuse (graisse périrénale)",
-    "Le péritoine pariétal postérieur",
-    "Le sinus rénal et ses calices mineurs",
+    "Le péritoine pariétal (feuillet postérieur)",
+    "Le sinus rénal (cavité du hile) et ses calices mineurs",
     "La glande surrénale, et elle seule"
    ],
    "h": "De la graisse.",
@@ -1020,9 +1020,9 @@
    "q": "Où peut s'ouvrir un phlegmon périnéphritique ?",
    "o": [
     "Péritoine (péritonite), côlon ou duodénum",
-    "Vessie uniquement, par l'uretère pelvien",
+    "Vessie uniquement (cystite), par l'uretère pelvien",
     "Canal rachidien, à travers le psoas",
-    "Plèvre uniquement, à travers le diaphragme"
+    "Plèvre uniquement (pleurésie), à travers le diaphragme"
    ],
    "h": "Péritoine ou organes creux voisins.",
    "e": "Ces phlegmons peuvent descendre jusqu'à la fosse iliaque et s'ouvrir dans le péritoine (péritonite) ou dans le côlon ou le duodénum.",
@@ -1461,8 +1461,8 @@
    "q": "À quoi appartiennent les proéminences interpapillaires du sinus ?",
    "o": [
     "Aux colonnes rénales du cortex (Bertin)",
-    "À la médulla, entre deux pyramides",
-    "Aux petits calices, autour des papilles",
+    "À la médulla (pyramides de Malpighi), entre deux pyramides",
+    "Aux petits calices (calices mineurs), autour des papilles",
     "À la capsule fibreuse qui tapisse le sinus"
    ],
    "h": "Entre les papilles, du cortex.",

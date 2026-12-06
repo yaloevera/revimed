@@ -594,9 +594,9 @@
    "q": "Quelle enzyme surenroule le chromosome bactérien ?",
    "o": [
     "L'ADN gyrase (topo-isomérase)",
-    "L'ARN polymérase bactérienne",
+    "L'ARN polymérase (transcription)",
     "Le lysozyme de la paroi",
-    "La β-lactamase plasmidique"
+    "La β-lactamase (plasmidique)"
    ],
    "h": "Une topo-isomérase.",
    "e": "Chromosome : ADN bicaténaire circulaire sans membrane, surenroulé par des topo-isomérases dont l'ADN gyrase.",
@@ -657,9 +657,9 @@
    "q": "Comment met-on en évidence une capsule ?",
    "o": [
     "À l'encre de Chine : halo clair",
-    "À la coloration de Ziehl-Neelsen",
+    "À la coloration de Ziehl-Neelsen : capsule rouge",
     "Par la réaction à la catalase",
-    "Par la coloration de Gram seule"
+    "Par la coloration de Gram seule : halo violet"
    ],
    "h": "Une encre noire.",
    "e": "Capsule : inconstante, polysaccharides acides ; encre de Chine = halo clair ; sert au typage et aux vaccins.",
@@ -930,8 +930,8 @@
    "q": "Pourquoi la spore résiste-t-elle aux antibiotiques ?",
    "o": [
     "Elle est inactive (pas de métabolisme)",
-    "Elle produit des β-lactamases",
-    "Elle est entourée d'une capsule épaisse",
+    "Elle produit des β-lactamases (résistance)",
+    "Elle est entourée d'une capsule (épaisse)",
     "Elle possède des porines sélectives"
    ],
    "h": "Forme dormante.",
@@ -2379,9 +2379,9 @@
    "q": "Quelle est la fonction majeure des IgA sécrétoires ?",
    "o": [
     "La neutralisation : empêcher l'adhésion des germes",
-    "L'activation du complément par la voie classique",
+    "L'activation du complément : par la voie classique",
     "Le passage transplacentaire",
-    "La dégranulation des mastocytes"
+    "La dégranulation des mastocytes : libérer l'histamine"
    ],
    "h": "Elle ne fixe pas le complément.",
    "e": "S-IgA (larmes, salive, lait, muqueuses) : neutralisation = empêche l'adhésion (fonction majeure).",
@@ -3072,8 +3072,8 @@
    "q": "Quel est le traitement de S. pyogenes ?",
    "o": [
     "Pénicilline G ou V (aucune résistance signalée), érythromycine",
-    "Vancomycine obligatoire, résistance fréquente à la pénicilline",
-    "Aminosides seuls, en traitement court de 2 jours",
+    "Vancomycine obligatoire (résistance fréquente à la pénicilline)",
+    "Aminosides seuls (sans association), en traitement court de 2 jours",
     "Pas de traitement : guérison spontanée sans complication"
    ],
    "h": "Aucune résistance à la pénicilline.",
@@ -3324,9 +3324,9 @@
    "q": "Quel traitement pour une méningite à pneumocoque ?",
    "o": [
     "C3G à doses augmentées (céfotaxime, ceftriaxone)",
-    "Pénicilline V orale, aux doses habituelles de l'angine",
+    "Pénicilline V orale (doses habituelles de l'angine)",
     "Vancomycine seule, à faible dose, en traitement court",
-    "Rifampicine seule pendant 2 jours, comme en prophylaxie"
+    "Rifampicine seule pendant 2 jours (comme en prophylaxie)"
    ],
    "h": "Résistances par modification des PLP.",
    "e": "Résistances (PLP modifiées) → antibiogramme ; méningite → C3G à doses augmentées (céfotaxime, ceftriaxone).",
@@ -3366,9 +3366,9 @@
    "q": "Quel aspect ont les Neisseria au Gram ?",
    "o": [
     "Diplocoques G− accolés par une face plane (grain de café)",
-    "Cocci G+ en amas irréguliers, disposés en grappes de raisin",
+    "Cocci G+ en amas irréguliers (grappes de raisin)",
     "Cocci G+ disposés en chaînettes plus ou moins longues, immobiles",
-    "Bacilles G− incurvés, isolés ou groupés en forme de virgule"
+    "Bacilles G− incurvés, isolés ou groupés (en virgule)"
    ],
    "h": "Grain de café.",
    "e": "Neisseria : cocci G− en diplocoques accolés par une face plane (« grain de café »), immobiles, aérobies stricts, oxydase +.",
@@ -3471,8 +3471,8 @@
    "q": "Qu'est-ce que le syndrome de Waterhouse-Friderichsen ?",
    "o": [
     "Méningococcémie fulminante : choc + purpura fulminans",
-    "Urétrite gonococcique compliquée d'épididymite et d'orchite",
-    "Méningite à pneumocoque compliquant une otite moyenne aiguë",
+    "Urétrite gonococcique : épididymite et orchite",
+    "Méningite à pneumocoque : complication d'une otite moyenne aiguë",
     "Endocardite à staphylocoque à coagulase négative sur prothèse"
    ],
    "h": "10-20 % des septicémies.",
@@ -3555,9 +3555,9 @@
    "q": "Quels antibiotiques sont les plus utilisés dans la méningite à méningocoque ?",
    "o": [
     "Aminopénicillines et C3G (céfotaxime, ceftriaxone)",
-    "Pénicilline G, traitement de choix pour tous",
+    "Pénicilline G (traitement de choix pour tous)",
     "Vancomycine seule, en première intention",
-    "Aminosides seuls, en traitement court"
+    "Aminosides seuls (sans association), en traitement court"
    ],
    "h": "La péni G est active mais n'est plus le choix.",
    "e": "Péni G active mais plus le traitement de choix → aminopénicillines les plus utilisées, C3G en probabiliste.",

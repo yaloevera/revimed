@@ -133,7 +133,7 @@
    "o": [
     "Perception, à travers la peau, des battements des artères périphériques ; permet de mesurer la FC",
     "Nombre d'impulsions électriques du cœur enregistrées par un moniteur ou un ECG en une minute",
-    "Pression exercée par le sang sur la paroi des artères à chaque contraction ventriculaire",
+    "Pression exercée par le sang sur la paroi des artères ; mesurée au brassard",
     "Bruit entendu au stéthoscope à l'apex lors de la fermeture des valves auriculo-ventriculaires"
    ],
    "h": "C'est une perception sensorielle, au toucher.",
@@ -195,8 +195,8 @@
    "q": "La fréquence cardiaque peut être déterminée de deux façons. Lesquelles ?",
    "o": [
     "Mécanique (prise du pouls) et électrique (moniteur ou ECG)",
-    "Visuelle et auditive",
-    "Par la pression artérielle et par l'oxymétrie",
+    "Visuelle (inspection) et auditive (stéthoscope)",
+    "Par la pression artérielle (brassard) et par l'oxymétrie",
     "Par la fréquence respiratoire et par la température"
    ],
    "h": "Une mesure « au toucher », une mesure « par le courant ».",
@@ -426,8 +426,8 @@
    "q": "Avec quels doigts palpe-t-on le pouls radial ?",
    "o": [
     "La pulpe de l'index et du majeur (± annulaire)",
-    "La pulpe du pouce, appuyée fermement sur l'artère",
-    "Le dos de l'index et du majeur, légère pression",
+    "La pulpe du pouce (± index), appuyée fermement sur l'artère",
+    "Le dos de l'index et du majeur (± annulaire), légère pression",
     "La paume entière posée à plat sur le poignet"
    ],
    "h": "La pulpe de deux doigts, éventuellement trois.",
@@ -531,9 +531,9 @@
    "q": "Le pouls est très difficile à palper. Quel appareil peut t'aider ?",
    "o": [
     "Un Doppler (ultrasonographie)",
-    "Un thermomètre tympanique",
+    "Un thermomètre tympanique (infrarouge)",
     "Un oxymètre d'oreille",
-    "Un brassard plus large"
+    "Un brassard plus large (adapté au bras)"
    ],
    "h": "Il amplifie le flux sanguin par ultrasons.",
    "e": "Si le pouls est difficile à palper, on utilise un appareil d'ultrasonographie comme le Doppler.",
@@ -699,8 +699,8 @@
    "q": "Quel effet ont les opioïdes sur la fréquence respiratoire ?",
    "o": [
     "Ils la diminuent (dépression respiratoire)",
-    "Ils l'augmentent",
-    "Aucun effet",
+    "Ils l'augmentent (stimulation respiratoire)",
+    "Aucun effet (FR inchangée)",
     "Ils la rendent irrégulière uniquement chez l'enfant"
    ],
    "h": "Ce sont des dépresseurs du système nerveux central.",
@@ -888,8 +888,8 @@
    "q": "Un adulte au repos respire 26 fois par minute. C'est…",
    "o": [
     "Au-dessus de la normale (12–20)",
-    "Normal",
-    "En dessous de la normale",
+    "Normal (12–20)",
+    "En dessous de la normale (bradypnée)",
     "Normal pour un adulte sportif seulement"
    ],
    "h": "Compare à 12–20.",
@@ -972,8 +972,8 @@
    "q": "Que regardes-tu pour compter la fréquence respiratoire ?",
    "o": [
     "Les mouvements de la poitrine (soulèvement et abaissement)",
-    "Les battements de l'artère radiale sous la pulpe des doigts",
-    "La couleur des ongles et des lèvres pendant une minute",
+    "Les battements de l'artère radiale (pouls) sous la pulpe des doigts",
+    "La couleur des ongles et des lèvres (cyanose) pendant une minute",
     "La courbe et la valeur affichées sur l'écran de l'oxymètre"
    ],
    "h": "C'est une mesure par observation.",
@@ -1056,8 +1056,8 @@
    "q": "Que mesure exactement l'oxymètre de pouls ?",
    "o": [
     "La saturation fonctionnelle : HbO₂ / (HbO₂ + Hb réduite)",
-    "La saturation totale, carboxyhémoglobine comprise",
-    "La PaO₂, c'est-à-dire l'O₂ dissous, en mmHg",
+    "La saturation totale : HbO₂ / (Hb totale, carboxyhémoglobine comprise)",
+    "La PaO₂ : l'O₂ dissous (en mmHg)",
     "L'oxygène dissous dans le plasma, en pourcentage"
    ],
    "h": "Avec deux longueurs d'onde, il ne distingue que deux substances.",
@@ -1161,9 +1161,9 @@
    "q": "Pourquoi l'oxymètre de pouls ne tient-il pas compte de la carboxyhémoglobine ?",
    "o": [
     "Il n'utilise que deux longueurs d'onde : il ne distingue que deux substances",
-    "La carboxyhémoglobine bloque totalement la lumière infrarouge de la sonde",
+    "La carboxyhémoglobine bloque la lumière infrarouge : la sonde ne lit plus rien",
     "La carboxyhémoglobine n'existe pas dans le sang artériel pulsatile",
-    "Le capteur est trop petit pour capter plus d'une forme d'hémoglobine"
+    "Le capteur est trop petit : il ne capte qu'une forme d'hémoglobine"
    ],
    "h": "Deux longueurs d'onde = deux substances seulement.",
    "e": "L'oxymètre ne distingue que deux substances : le dénominateur ne comprend pas la carboxyhémoglobine ni la méthémoglobine.",
@@ -1287,8 +1287,8 @@
    "q": "Un patient a une saturation de 93 %. Comment l'interprètes-tu ?",
    "o": [
     "Sous 95 % : une hypoxémie peut être présente",
-    "Saturation normale, aucune hypoxémie possible",
-    "Hypoxémie importante, car sous 90 %",
+    "Saturation normale : aucune hypoxémie possible",
+    "Hypoxémie importante : on est sous 90 %",
     "Impossible à interpréter sans PaO₂ associée"
    ],
    "h": "Entre 90 et 95.",
@@ -1665,9 +1665,9 @@
    "q": "Un patient a 37,2 °C à l'aisselle. C'est…",
    "o": [
     "Normal (36–37,5 °C)",
-    "Une fièvre",
+    "Une fièvre (température élevée)",
     "Une hyperthermie",
-    "Une hypothermie"
+    "Une hypothermie (température basse)"
    ],
    "h": "Compare à 36–37,5.",
    "e": "37,2 °C est dans la fourchette normale de 36 à 37,5 °C.",
@@ -2148,9 +2148,9 @@
    "q": "Le patient a bu un café il y a 10 minutes. Que fais-tu ?",
    "o": [
     "J'attends : ni caféine, tabac, repas ni exercice dans les 30 min avant",
-    "Je mesure tout de suite, la caféine n'agit pas sur la PA au repos",
+    "Je mesure tout de suite : la caféine n'agit pas sur la PA au repos",
     "Je mesure tout de suite et je retire 10 mmHg à la valeur obtenue",
-    "J'attends 3 minutes au repos assis, puis je mesure normalement"
+    "J'attends : 3 minutes au repos assis suffisent, puis je mesure"
    ],
    "h": "Le délai est d'une demi-heure.",
    "e": "Ne pas fumer, ne pas prendre de caféine, ne pas manger et ne pas faire d'exercice pendant les 30 minutes précédant la mesure.",
@@ -2421,9 +2421,9 @@
    "q": "Combien de mesures prends-tu au cabinet, et laquelle retiens-tu ?",
    "o": [
     "3 mesures à 1 min d'intervalle (2 si normales), moyenne des 2 dernières",
-    "1 seule mesure, à condition que le patient soit resté assis 5 minutes",
+    "1 seule mesure (2 si élevée), après 5 minutes assis",
     "2 mesures à 5 min d'intervalle, on garde la plus basse des deux",
-    "5 mesures à 1 min d'intervalle, on garde uniquement la première"
+    "5 mesures à 1 min d'intervalle (3 si normales), on garde la première"
    ],
    "h": "On écarte la première.",
    "e": "Prendre 3 mesures (2 si elles sont normales) à 1 minute d'intervalle, et utiliser la moyenne des 2 dernières.",
@@ -2589,9 +2589,9 @@
    "q": "Quels appareils de mesure de la PA doit-on utiliser ?",
    "o": [
     "Uniquement des appareils validés (protocole AAMI/ESH/ISO)",
-    "N'importe quel tensiomètre, s'il est récent et étalonné",
+    "N'importe quel tensiomètre (manuel ou électronique), s'il est récent et étalonné",
     "Uniquement des appareils à mercure, dans tous les cas",
-    "Les montres connectées, validées pour l'automesure"
+    "Les montres connectées (bracelets), validées pour l'automesure"
    ],
    "h": "Une norme universelle.",
    "e": "Seuls les appareils validés à l'aide d'un protocole établi doivent être utilisés (norme AAMI/ESH/ISO).",
