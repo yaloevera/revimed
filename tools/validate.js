@@ -31,6 +31,13 @@ for (const y of index.years || []) {
       const r = S.checkChapter(ch, { ids, strict });
       r.errors.forEach((m) => out("E", `${c.file} : ${m}`)); r.warnings.forEach((m) => out("W", `${c.file} : ${m}`));
       if (!Array.isArray(ch.cards)) continue;
+      /* indice visuel : une parenthèse ou un « : » présent seulement dans la ou les bonnes réponses */
+      for (const cd of ch.cards) {
+        if (cd.type !== "qcm" || !Array.isArray(cd.o)) continue;
+        const n = cd.n || 1, good = cd.o.slice(0, n), bad = cd.o.slice(n);
+        for (const [nom, re] of [["parenthèse", /\(/], ["deux-points", /:/]])
+          if (good.some((x) => re.test(x)) && !bad.some((x) => re.test(x))) out("W", `${c.file} : ${cd.id} : seule la bonne réponse contient une ${nom} (donne la réponse) ; en mettre aussi dans un distracteur`);
+      }
       const k = S.counts(ch); nQ += k.qcm; nO += k.open; nF += k.fiche;
       const same = c.counts && c.counts.qcm === k.qcm && (c.counts.cm || 0) === k.cm && c.counts.open === k.open && c.counts.fiche === k.fiche;
       if (!same || c.v !== ch.v || c.title !== ch.title) {

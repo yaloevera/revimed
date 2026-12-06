@@ -365,9 +365,9 @@
    "q": "Contre quoi est notamment dirigée la phagocytose des éosinophiles ?",
    "o": [
     "Les complexes antigène-anticorps (réagines allergiques)",
-    "Les globules rouges vieillis séquestrés dans la rate",
+    "Les globules rouges vieillis (hématies sénescentes) séquestrés dans la rate",
     "Les bactéries encapsulées, en particulier les cocci",
-    "Les corps étrangers « indigestes » des tissus"
+    "Les corps étrangers « indigestes » des tissus (débris)"
    ],
    "h": "Pense aux processus allergiques.",
    "e": "phagocytose (notamment dirigée contre les complexes antigène-anticorps et plus particulièrement les réagines impliquées dans les processus allergiques)",
@@ -694,8 +694,8 @@
    "q": "Comment l'appareil de Golgi du plasmocyte apparaît-il en MO ?",
    "o": [
     "Un croissant clair juxta-nucléaire (arcoplasme)",
-    "Un cristal distinct dans des granulations",
-    "Un manchon pellucide autour de la cellule",
+    "Un cristal distinct dans des granulations (cristalloïde)",
+    "Un manchon pellucide (halo clair) autour de la cellule",
     "Des colonnettes parallèles au grand axe"
    ],
    "h": "Une zone claire contre le noyau.",
@@ -952,8 +952,8 @@
    "q": "Où trouve-t-on des faisceaux de cellules musculaires lisses, selon l'exemple du cours ?",
    "o": [
     "Dans la tunique musculaire des organes creux (jéjunum)",
-    "Dans les muscles squelettiques des membres inférieurs",
-    "Dans le myocarde des ventricules et des oreillettes",
+    "Dans les muscles squelettiques des membres inférieurs (quadriceps)",
+    "Dans le myocarde (paroi des ventricules et des oreillettes)",
     "Dans le tissu conjonctif sous-endocardique du cœur"
    ],
    "h": "Le cours parle des organes creux.",
@@ -1604,8 +1604,8 @@
    "o": [
     "Une barrière (barrière hémato-encéphalique)",
     "Le passage des macromolécules",
-    "Le maintien de la pression artérielle",
-    "L'amortissement des pointes systoliques"
+    "Le maintien de la pression artérielle (vasoconstriction)",
+    "L'amortissement des pointes systoliques (élasticité)"
    ],
    "h": "Pense à leurs jonctions serrées.",
    "e": "ils assurent une fonction de barrière, notamment dans le système nerveux central (barrière hémato-encéphalique)",
@@ -1624,9 +1624,9 @@
    "q": "Qu'est-ce qui caractérise les cellules endothéliales des capillaires fenêtrés ?",
    "o": [
     "Des orifices trans-cytoplasmiques (pores)",
-    "Des jonctions gap très nombreuses",
+    "Des jonctions communicantes (gap) très nombreuses",
     "L'absence de membrane basale",
-    "Des noyaux faisant hernie dans la lumière"
+    "Des noyaux saillants (faisant hernie dans la lumière)"
    ],
    "h": "Le nom du capillaire donne la réponse.",
    "e": "présentent des orifices trans-cytoplasmiques (pores ou fenestrations)",
@@ -1949,7 +1949,7 @@
     "Les artères élastiques",
     "Les artères musculaires",
     "Les artérioles (artères pré-capillaires)",
-    "Les artères fenêtrées",
+    "Les artères fenêtrées (à pores)",
     "Les artères propulsives"
    ],
    "h": "Du plus gros au plus petit calibre.",
@@ -2125,9 +2125,9 @@
    "q": "Quel est l'aspect des noyaux de l'intima veineuse ?",
    "o": [
     "Aplatis (lisses)",
-    "Faisant hernie dans la lumière",
+    "Saillants (faisant hernie dans la lumière)",
     "En bâtonnet plicaturé",
-    "Arrondis et excentrés"
+    "Arrondis (excentrés)"
    ],
    "h": "Ils ne bombent pas dans la lumière.",
    "e": "Intima : montre des noyaux aplatis (lisses)",
