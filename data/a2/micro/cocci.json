@@ -1,0 +1,2047 @@
+{
+ "schema": 1,
+ "id": "cocci",
+ "v": 1,
+ "title": "Cocci (mes notes)",
+ "h1": "Cocci gram − et gram +",
+ "lead": "Neisseria, staphylocoque, streptocoques, entérocoques et pneumocoque, uniquement à partir de tes notes manuscrites.",
+ "source": "Notes manuscrites « Cocci gram négatif » et « Cocci gram positif »",
+ "sections": [
+  "Neisseria meningitidis",
+  "Neisseria gonorrhoeae",
+  "Staphylococcus aureus",
+  "Streptococcus pyogenes (A)",
+  "Streptococcus agalactiae (B)",
+  "Streptocoque du groupe D",
+  "Entérocoques",
+  "Streptocoques non groupables",
+  "Streptococcus pneumoniae"
+ ],
+ "axes": [
+  "Caractères",
+  "Pathologies",
+  "Virulence et transmission",
+  "Comparaison"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "cocci-d1",
+   "name": "Notes manuscrites — Neisseria meningitidis",
+   "file": "IMG_1888.jpeg",
+   "kind": "image",
+   "sec": 1,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Neisseria meningitidis",
+     "text": "Cocci gram négatif\nNeisseria meningitidis\n• gram −\n• oxydase +\n• catalase +\n• immobile et non sporulé\n• grain de café\nTransmission par voie aérienne sur une distance courte (< 1 m) avec sévère fragilité en milieu extérieur → transmission directe uniquement.\n→ pathologies : méningites, septicémie\n→ virulence : fimbriae, polysaccharide capsulaire, protéase IgA, endotoxine, homme, portage rhinopharyngé asymptomatique"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d2",
+   "name": "Notes manuscrites — Neisseria gonorrhoeae",
+   "file": "IMG_1888.jpeg",
+   "kind": "image",
+   "sec": 2,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Neisseria gonorrhoeae",
+     "text": "Neisseria gonorrhoeae\n• gram −\n• oxydase +\n• catalase +\n• muqueuses génitales ou extragénital (pharynx, œil et rectum)\n• culture difficile car germe fragile en milieu extérieur\n→ pathologies : métrite, épididymite, salpingite, conjonctivite\n→ virulence : fimbriae, protéine II, protéase IgA, endotoxine"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d3",
+   "name": "Notes manuscrites — Staphylococcus aureus",
+   "file": "IMG_1889.jpeg",
+   "kind": "image",
+   "sec": 3,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Staphylococcus aureus",
+     "text": "Cocci gram positif\nStaphylococcus aureus\n• gram +\n• catalase + (≠ avec streptocoque)\n• coagulase + (seul staphylocoque +)\n• hémolyse β complète\n• grappe de raisin\n→ pathologies : impétigo, abcès cutanés, endocardite aiguë, bactériémie, syndrome du choc toxique, intoxication alimentaire, syndrome de peau échaudée\n→ virulence : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d4",
+   "name": "Notes manuscrites — Streptococcus pyogenes (A)",
+   "file": "IMG_1889.jpeg",
+   "kind": "image",
+   "sec": 4,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Streptococcus pyogenes (A)",
+     "text": "Streptococcus pyogène - groupe A\n• gram +\n• catalase −\n• β-hémolyse complète\n• aérobie facultative\n• chaînes\n• encapsulé\n• non sporulé, immobile\n→ pathologies : pharyngite streptococcique, impétigo, fasciite nécrosante, rhumatisme articulaire aigu"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d5",
+   "name": "Notes manuscrites — Streptococcus agalactiae (B)",
+   "file": "IMG_1889.jpeg",
+   "kind": "image",
+   "sec": 5,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Streptococcus agalactiae (B)",
+     "text": "Streptococcus agalactiae - groupe B\n• gram +\n• catalase −\n• aérobie facultatif\n• colonise 30 % des femmes enceintes (vagin)\n• chaînes\n• encapsulé\n• β-hémolyse complète\n→ pathologies : nouveau-né (septicémie, méningite, pneumonie), femme enceinte (infection périnatale), personne âgée et immunodéprimée (infections urinaires)"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d6",
+   "name": "Notes manuscrites — Streptocoque du groupe D",
+   "file": "IMG_1890.jpeg",
+   "kind": "image",
+   "sec": 6,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Streptocoque du groupe D",
+     "text": "Streptococcus - groupe D\n• gram +\n• catalase −\n• hydrolyse esculine\n• pas de croissance dans NaCl 6,5 %\n• chaînes\n→ pathologies : endocardite subaiguë, bactériémie, cancer colorectal (dépistage)"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d7",
+   "name": "Notes manuscrites — Entérocoques",
+   "file": "IMG_1890.jpeg",
+   "kind": "image",
+   "sec": 7,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Entérocoques",
+     "text": "Entérocoques\n• gram +\n• catalase −\n• γ-hémolyse absente\n• résistants\n• très présents dans flore digestive\n→ pathologies : infections urinaires, endocardites, péritonite, infections nosocomiales sur cathéter"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d8",
+   "name": "Notes manuscrites — Streptocoques non groupables",
+   "file": "IMG_1890.jpeg",
+   "kind": "image",
+   "sec": 8,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Streptocoques non groupables",
+     "text": "Streptocoques non groupables\n• α-hémolyse partielle\n• pas d'antigène de Lancefield\n• flore buccale majoritaire\n→ pathologies : endocardite subaiguë, caries dentaires, abcès cérébraux"
+    }
+   ]
+  },
+  {
+   "id": "cocci-d9",
+   "name": "Notes manuscrites — Streptococcus pneumoniae",
+   "file": "IMG_1891.jpeg",
+   "kind": "image",
+   "sec": 9,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Streptococcus pneumoniae",
+     "text": "Streptococcus pneumoniae\n• gram +\n• diplocoques ovoïdes\n• encapsulé (+++)\n• α-hémolyse partielle\n• sensible à optochine\n• soluble dans la bile\n→ pathologies : pneumonie lobaire aiguë, méningite, otite moyenne, sinusite, bactériémie"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cocci-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quel est l'aspect de Neisseria meningitidis dans tes notes ?",
+   "o": [
+    "Grain de café",
+    "Grappe de raisin",
+    "Chaînes",
+    "Diplocoques ovoïdes"
+   ],
+   "h": "Pense à un petit fruit torréfié.",
+   "e": "N. meningitidis : cocci en grain de café.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "grain de café"
+   }
+  },
+  {
+   "id": "cocci-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quel profil gram / oxydase correspond à N. meningitidis ?",
+   "o": [
+    "Gram −, oxydase +",
+    "Gram +, oxydase +",
+    "Gram −, oxydase −",
+    "Gram +, oxydase −"
+   ],
+   "h": "C'est un cocci gram négatif.",
+   "e": "N. meningitidis : gram −, oxydase +.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "oxydase +"
+   }
+  },
+  {
+   "id": "cocci-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quel couple catalase / mobilité correspond à N. meningitidis ?",
+   "o": [
+    "Catalase +, immobile",
+    "Catalase −, immobile",
+    "Catalase +, mobile",
+    "Catalase −, mobile"
+   ],
+   "h": "Il ne se déplace pas.",
+   "e": "N. meningitidis : catalase +, immobile et non sporulé.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "immobile et non sporulé"
+   }
+  },
+  {
+   "id": "cocci-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Comment se transmet N. meningitidis selon tes notes ?",
+   "o": [
+    "Par voie aérienne, à courte distance (< 1 m)",
+    "Par voie aérienne, à grande distance (> 5 m)",
+    "Par voie sexuelle (muqueuses génitales)",
+    "Par voie digestive (eau, aliments)"
+   ],
+   "h": "Le germe ne survit pas longtemps hors de l'hôte.",
+   "e": "Transmission par voie aérienne sur une distance courte (< 1 m).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "Transmission par voie aérienne sur une distance courte (< 1 m)"
+   }
+  },
+  {
+   "id": "cocci-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Pourquoi la transmission de N. meningitidis est-elle uniquement directe ?",
+   "o": [
+    "Le germe est très fragile en milieu extérieur",
+    "Le germe est sporulé et reste dormant",
+    "Le germe est mobile et quitte vite l'hôte",
+    "Le germe ne colonise jamais le rhinopharynx"
+   ],
+   "h": "Pense à sa survie hors de l'organisme.",
+   "e": "Sévère fragilité en milieu extérieur → transmission directe uniquement.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "sévère fragilité en milieu extérieur"
+   }
+  },
+  {
+   "id": "cocci-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles à N. meningitidis ?",
+   "o": [
+    "Méningites, septicémie",
+    "Métrite, épididymite, salpingite",
+    "Pneumonie lobaire aiguë, otite moyenne",
+    "Impétigo, abcès cutanés"
+   ],
+   "h": "Son nom donne une partie de la réponse.",
+   "e": "N. meningitidis : méningites, septicémie.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "pathologies : méningites, septicémie"
+   }
+  },
+  {
+   "id": "cocci-q007",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel est le réservoir de N. meningitidis noté dans tes cours ?",
+   "o": [
+    "L'homme, avec un portage rhinopharyngé asymptomatique",
+    "Le sol, avec des spores très résistantes",
+    "La flore digestive, où il est très présent",
+    "La flore buccale, où il est majoritaire"
+   ],
+   "h": "On peut le porter sans être malade.",
+   "e": "Virulence : … homme, portage rhinopharyngé asymptomatique.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "portage rhinopharyngé asymptomatique"
+   }
+  },
+  {
+   "id": "cocci-q008",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel facteur de virulence figure pour le méningocoque mais pas pour le gonocoque ?",
+   "o": [
+    "Polysaccharide capsulaire",
+    "Protéase IgA",
+    "Endotoxine",
+    "Fimbriae"
+   ],
+   "h": "Pense à l'enveloppe la plus externe.",
+   "e": "Méningocoque : fimbriae, polysaccharide capsulaire, protéase IgA, endotoxine. Gonocoque : fimbriae, protéine II, protéase IgA, endotoxine.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "polysaccharide capsulaire"
+   }
+  },
+  {
+   "id": "cocci-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel profil correspond à N. gonorrhoeae ?",
+   "o": [
+    "Gram −, oxydase +, catalase +",
+    "Gram +, oxydase +, catalase −",
+    "Gram −, oxydase −, catalase +",
+    "Gram +, catalase +, coagulase +"
+   ],
+   "h": "Même profil que le méningocoque.",
+   "e": "N. gonorrhoeae : gram −, oxydase +, catalase +.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "catalase +"
+   }
+  },
+  {
+   "id": "cocci-q010",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Où se trouve N. gonorrhoeae selon tes notes ?",
+   "o": [
+    "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
+    "Flore buccale majoritaire (dents, gencives)",
+    "Vagin de 30 % des femmes enceintes (colonisation)",
+    "Peau et glandes cutanées (abcès, impétigo)"
+   ],
+   "h": "Pense à sa transmission.",
+   "e": "Muqueuses génitales ou extragénital (pharynx, œil et rectum).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "muqueuses génitales ou extragénital (pharynx, œil et rectum)"
+   }
+  },
+  {
+   "id": "cocci-q011",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quelle particularité de culture est notée pour N. gonorrhoeae ?",
+   "o": [
+    "Culture difficile, germe fragile en milieu extérieur",
+    "Culture facile, germe résistant en milieu extérieur",
+    "Culture facile, germe sporulé et dormant",
+    "Culture facile, croissance dans NaCl 6,5 %"
+   ],
+   "h": "Il survit mal hors de l'organisme.",
+   "e": "Culture difficile car germe fragile en milieu extérieur.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "culture difficile car germe fragile en milieu extérieur"
+   }
+  },
+  {
+   "id": "cocci-q012",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles à N. gonorrhoeae ?",
+   "o": [
+    "Métrite, épididymite, salpingite, conjonctivite",
+    "Méningites, septicémie, portage rhinopharyngé",
+    "Infections urinaires, péritonite, endocardites",
+    "Pharyngite, impétigo, fasciite nécrosante"
+   ],
+   "h": "Surtout l'appareil génital, et l'œil.",
+   "e": "N. gonorrhoeae : métrite, épididymite, salpingite, conjonctivite.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "épididymite, salpingite, conjonctivite"
+   }
+  },
+  {
+   "id": "cocci-q013",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quel facteur de virulence est propre au gonocoque dans tes notes ?",
+   "o": [
+    "Protéine II",
+    "Protéase IgA",
+    "Endotoxine",
+    "Fimbriae"
+   ],
+   "h": "Les trois autres sont partagés avec le méningocoque.",
+   "e": "Gonocoque : fimbriae, protéine II, protéase IgA, endotoxine.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "protéine II"
+   }
+  },
+  {
+   "id": "cocci-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelle enzyme distingue S. aureus des streptocoques dans tes notes ?",
+   "o": [
+    "La catalase (positive chez S. aureus)",
+    "L'oxydase (positive chez S. aureus)",
+    "L'optochine (S. aureus y est sensible)",
+    "L'esculine (hydrolysée par S. aureus)"
+   ],
+   "h": "Tous les streptocoques de tes notes sont négatifs pour ce test.",
+   "e": "Catalase + (≠ avec streptocoque).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "catalase + (≠ avec streptocoque)"
+   }
+  },
+  {
+   "id": "cocci-q015",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Que note-t-on pour la coagulase de S. aureus ?",
+   "o": [
+    "Positive : seul staphylocoque coagulase +",
+    "Négative : comme tous les staphylocoques",
+    "Positive : comme tous les staphylocoques",
+    "Négative : seul staphylocoque coagulase −"
+   ],
+   "h": "Il fait exception parmi les staphylocoques.",
+   "e": "Coagulase + (seul staphylocoque +).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "coagulase + (seul staphylocoque +)"
+   }
+  },
+  {
+   "id": "cocci-q016",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quel couple hémolyse / groupement correspond à S. aureus ?",
+   "o": [
+    "Hémolyse β complète, grappe de raisin",
+    "Hémolyse α partielle, grappe de raisin",
+    "Hémolyse β complète, chaînes",
+    "Hémolyse γ absente, diplocoques"
+   ],
+   "h": "Pense aux grappes.",
+   "e": "S. aureus : hémolyse β complète, grappe de raisin.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "grappe de raisin"
+   }
+  },
+  {
+   "id": "cocci-q017",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Laquelle de ces pathologies est due à S. aureus selon tes notes ?",
+   "o": [
+    "Syndrome de peau échaudée",
+    "Rhumatisme articulaire aigu",
+    "Pneumonie lobaire aiguë",
+    "Salpingite"
+   ],
+   "h": "Une atteinte de la peau due à une toxine.",
+   "e": "S. aureus : … syndrome de peau échaudée.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "syndrome de peau échaudée"
+   }
+  },
+  {
+   "id": "cocci-q018",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle endocardite tes notes attribuent-elles à S. aureus ?",
+   "o": [
+    "Endocardite aiguë",
+    "Endocardite subaiguë",
+    "Endocardite chronique",
+    "Endocardite néonatale"
+   ],
+   "h": "Pas la même que les streptocoques D et non groupables.",
+   "e": "S. aureus : endocardite aiguë (les streptocoques D et non groupables : subaiguë).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "endocardite aiguë"
+   }
+  },
+  {
+   "id": "cocci-q019",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quels facteurs de virulence sont notés pour S. aureus ?",
+   "o": [
+    "TSST-1, entérotoxines, exfoliatines",
+    "Fimbriae, protéine II, protéase IgA",
+    "Polysaccharide capsulaire, endotoxine",
+    "Optochine, bile, esculine"
+   ],
+   "h": "Surtout des toxines.",
+   "e": "S. aureus : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "TSST-1, entérotoxines, exfoliatines"
+   }
+  },
+  {
+   "id": "cocci-q020",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quelle protéine figure parmi les facteurs de virulence de S. aureus ?",
+   "o": [
+    "Protéine A",
+    "Protéine II",
+    "Protéine M",
+    "Protéine C"
+   ],
+   "h": "Première lettre de l'alphabet.",
+   "e": "S. aureus : … protéine A, enzymes destructrices.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "protéine A"
+   }
+  },
+  {
+   "id": "cocci-q021",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quel profil correspond à S. pyogenes ?",
+   "o": [
+    "Gram +, catalase −, β-hémolyse complète",
+    "Gram +, catalase +, β-hémolyse complète",
+    "Gram +, catalase −, α-hémolyse partielle",
+    "Gram −, catalase −, γ-hémolyse absente"
+   ],
+   "h": "Catalase négative comme tous les streptocoques de tes notes.",
+   "e": "S. pyogenes : gram +, catalase −, β-hémolyse complète.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "β-hémolyse complète"
+   }
+  },
+  {
+   "id": "cocci-q022",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "À quel groupe appartient S. pyogenes ?",
+   "o": [
+    "Groupe A",
+    "Groupe B",
+    "Groupe D",
+    "Non groupable"
+   ],
+   "h": "Le premier groupe.",
+   "e": "Streptococcus pyogène - groupe A.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "groupe A"
+   }
+  },
+  {
+   "id": "cocci-q023",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quel type respiratoire est noté pour S. pyogenes ?",
+   "o": [
+    "Aérobie facultative",
+    "Aérobie stricte",
+    "Anaérobie stricte",
+    "Microaérophile stricte"
+   ],
+   "h": "Il vit avec ou sans oxygène.",
+   "e": "S. pyogenes : aérobie facultative.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "aérobie facultative"
+   }
+  },
+  {
+   "id": "cocci-q024",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Lequel de ces ensembles correspond à S. pyogenes ?",
+   "o": [
+    "Encapsulé, non sporulé, immobile",
+    "Non encapsulé, sporulé, mobile",
+    "Encapsulé, sporulé, immobile",
+    "Non encapsulé, non sporulé, mobile"
+   ],
+   "h": "Il a une capsule mais ne bouge pas.",
+   "e": "S. pyogenes : encapsulé ; non sporulé, immobile.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "non sporulé, immobile"
+   }
+  },
+  {
+   "id": "cocci-q025",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles à S. pyogenes ?",
+   "o": [
+    "Pharyngite streptococcique, fasciite nécrosante",
+    "Endocardite subaiguë, caries dentaires",
+    "Pneumonie lobaire aiguë, otite moyenne",
+    "Métrite, salpingite"
+   ],
+   "h": "La gorge et une infection grave des tissus mous.",
+   "e": "S. pyogenes : pharyngite streptococcique, impétigo, fasciite nécrosante, rhumatisme articulaire aigu.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "pharyngite streptococcique"
+   }
+  },
+  {
+   "id": "cocci-q026",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelle complication de S. pyogenes figure dans tes notes ?",
+   "o": [
+    "Rhumatisme articulaire aigu",
+    "Cancer colorectal",
+    "Syndrome de peau échaudée",
+    "Abcès cérébraux"
+   ],
+   "h": "Elle touche les articulations.",
+   "e": "S. pyogenes : … rhumatisme articulaire aigu.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "rhumatisme articulaire aigu"
+   }
+  },
+  {
+   "id": "cocci-q027",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quel streptocoque colonise 30 % des femmes enceintes ?",
+   "o": [
+    "S. agalactiae (groupe B)",
+    "S. pyogenes (groupe A)",
+    "Streptocoque du groupe D (esculine)",
+    "S. pneumoniae (optochine)"
+   ],
+   "h": "Celui qui menace le nouveau-né.",
+   "e": "S. agalactiae - groupe B : colonise 30 % des femmes enceintes (vagin).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "colonise 30 % des femmes enceintes (vagin)"
+   }
+  },
+  {
+   "id": "cocci-q028",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quelle proportion de femmes enceintes S. agalactiae colonise-t-il ?",
+   "o": [
+    "30 %",
+    "3 %",
+    "60 %",
+    "90 %"
+   ],
+   "h": "Environ une sur trois.",
+   "e": "Colonise 30 % des femmes enceintes (vagin).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "30 % des femmes enceintes"
+   }
+  },
+  {
+   "id": "cocci-q029",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quel couple hémolyse / capsule correspond à S. agalactiae ?",
+   "o": [
+    "β-hémolyse complète, encapsulé",
+    "α-hémolyse partielle, encapsulé",
+    "γ-hémolyse absente, non encapsulé",
+    "β-hémolyse complète, non encapsulé"
+   ],
+   "h": "Même hémolyse que le groupe A.",
+   "e": "S. agalactiae : encapsulé, β-hémolyse complète.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "encapsulé"
+   }
+  },
+  {
+   "id": "cocci-q030",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelles infections du nouveau-né sont notées pour S. agalactiae ?",
+   "o": [
+    "Septicémie, méningite, pneumonie",
+    "Conjonctivite, métrite, salpingite",
+    "Impétigo, peau échaudée, abcès",
+    "Caries, endocardite, abcès cérébraux"
+   ],
+   "h": "Des infections graves et généralisées.",
+   "e": "Nouveau-né (septicémie, méningite, pneumonie).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "nouveau-né (septicémie, méningite, pneumonie)"
+   }
+  },
+  {
+   "id": "cocci-q031",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Chez la personne âgée et immunodéprimée, S. agalactiae donne surtout…",
+   "o": [
+    "Des infections urinaires",
+    "Des caries dentaires",
+    "Un cancer colorectal",
+    "Une fasciite nécrosante"
+   ],
+   "h": "Pense à l'appareil urinaire.",
+   "e": "Personne âgée et immunodéprimée (infections urinaires).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "personne âgée et immunodéprimée (infections urinaires)"
+   }
+  },
+  {
+   "id": "cocci-q032",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle infection S. agalactiae donne-t-il chez la femme enceinte ?",
+   "o": [
+    "Une infection périnatale",
+    "Un syndrome du choc toxique",
+    "Un rhumatisme articulaire aigu",
+    "Une otite moyenne"
+   ],
+   "h": "Autour de la naissance.",
+   "e": "Femme enceinte (infection périnatale).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "femme enceinte (infection périnatale)"
+   }
+  },
+  {
+   "id": "cocci-q033",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Quel test caractérise le streptocoque du groupe D ?",
+   "o": [
+    "Hydrolyse de l'esculine",
+    "Sensibilité à l'optochine",
+    "Solubilité dans la bile",
+    "Coagulase positive"
+   ],
+   "h": "Les deux autres tests vont au pneumocoque.",
+   "e": "Groupe D : hydrolyse esculine.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "hydrolyse esculine"
+   }
+  },
+  {
+   "id": "cocci-q034",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Comment pousse le streptocoque du groupe D dans NaCl 6,5 % ?",
+   "o": [
+    "Pas de croissance",
+    "Croissance abondante",
+    "Croissance seulement à 42 °C",
+    "Croissance seulement sans oxygène"
+   ],
+   "h": "Le sel l'empêche de pousser.",
+   "e": "Groupe D : pas de croissance dans NaCl 6,5 %.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "pas de croissance dans NaCl 6,5 %"
+   }
+  },
+  {
+   "id": "cocci-q035",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelle pathologie associée au streptocoque D impose un dépistage ?",
+   "o": [
+    "Le cancer colorectal",
+    "La fasciite nécrosante",
+    "Le rhumatisme articulaire aigu",
+    "Le syndrome du choc toxique"
+   ],
+   "h": "Pense au tube digestif.",
+   "e": "Cancer colorectal (dépistage).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "cancer colorectal (dépistage)"
+   }
+  },
+  {
+   "id": "cocci-q036",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles au streptocoque D ?",
+   "o": [
+    "Endocardite subaiguë, bactériémie",
+    "Méningites, septicémie",
+    "Impétigo, abcès cutanés",
+    "Pharyngite, rhumatisme articulaire aigu"
+   ],
+   "h": "Une atteinte du cœur et du sang.",
+   "e": "Groupe D : endocardite subaiguë, bactériémie, cancer colorectal (dépistage).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "endocardite subaiguë, bactériémie"
+   }
+  },
+  {
+   "id": "cocci-q037",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Quelle hémolyse est notée pour les entérocoques ?",
+   "o": [
+    "γ : hémolyse absente",
+    "β : hémolyse complète",
+    "α : hémolyse partielle",
+    "δ : hémolyse inversée"
+   ],
+   "h": "Pas d'hémolyse du tout.",
+   "e": "Entérocoques : γ-hémolyse absente.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "γ-hémolyse absente"
+   }
+  },
+  {
+   "id": "cocci-q038",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Où les entérocoques sont-ils très présents ?",
+   "o": [
+    "Dans la flore digestive",
+    "Dans la flore buccale",
+    "Sur les muqueuses génitales",
+    "Dans le vagin des femmes enceintes"
+   ],
+   "h": "Leur nom contient un indice.",
+   "e": "Entérocoques : très présents dans flore digestive.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "très présents dans flore digestive"
+   }
+  },
+  {
+   "id": "cocci-q039",
+   "type": "qcm",
+   "c": 7,
+   "t": 1,
+   "q": "Quel caractère des entérocoques est souligné dans tes notes ?",
+   "o": [
+    "Ils sont résistants",
+    "Ils sont sensibles à l'optochine",
+    "Ils sont solubles dans la bile",
+    "Ils sont coagulase +"
+   ],
+   "h": "C'est ce qui rend leurs infections difficiles à traiter.",
+   "e": "Entérocoques : résistants.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "résistants"
+   }
+  },
+  {
+   "id": "cocci-q040",
+   "type": "qcm",
+   "c": 7,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles aux entérocoques ?",
+   "o": [
+    "Infections urinaires, péritonite",
+    "Méningites, septicémie",
+    "Caries dentaires, abcès cérébraux",
+    "Pharyngite, rhumatisme articulaire aigu"
+   ],
+   "h": "Voies urinaires et abdomen.",
+   "e": "Entérocoques : infections urinaires, endocardites, péritonite, infections nosocomiales sur cathéter.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "infections urinaires, endocardites, péritonite"
+   }
+  },
+  {
+   "id": "cocci-q041",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Quelle particularité définit les streptocoques non groupables ?",
+   "o": [
+    "Pas d'antigène de Lancefield",
+    "Antigène de Lancefield du groupe A",
+    "Antigène de Lancefield du groupe D",
+    "Antigène de Lancefield du groupe B"
+   ],
+   "h": "Leur nom donne la réponse.",
+   "e": "Non groupables : pas d'antigène de Lancefield.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "pas d'antigène de Lancefield"
+   }
+  },
+  {
+   "id": "cocci-q042",
+   "type": "qcm",
+   "c": 8,
+   "t": 1,
+   "q": "Quel couple hémolyse / habitat correspond aux streptocoques non groupables ?",
+   "o": [
+    "α-hémolyse partielle, flore buccale",
+    "β-hémolyse complète, flore buccale",
+    "α-hémolyse partielle, flore digestive",
+    "γ-hémolyse absente, flore digestive"
+   ],
+   "h": "Ils vivent dans la bouche.",
+   "e": "Non groupables : α-hémolyse partielle ; flore buccale majoritaire.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "flore buccale majoritaire"
+   }
+  },
+  {
+   "id": "cocci-q043",
+   "type": "qcm",
+   "c": 8,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles aux non groupables ?",
+   "o": [
+    "Endocardite subaiguë, caries dentaires, abcès cérébraux",
+    "Pneumonie lobaire aiguë, otite moyenne, sinusite",
+    "Impétigo, abcès cutanés, peau échaudée",
+    "Infections urinaires, péritonite, cathéter"
+   ],
+   "h": "Bouche, cœur et cerveau.",
+   "e": "Non groupables : endocardite subaiguë, caries dentaires, abcès cérébraux.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "endocardite subaiguë, caries dentaires, abcès cérébraux"
+   }
+  },
+  {
+   "id": "cocci-q044",
+   "type": "qcm",
+   "c": 8,
+   "t": 4,
+   "q": "Quelle pathologie est notée pour les non groupables mais pas pour le groupe D ?",
+   "o": [
+    "Caries dentaires",
+    "Endocardite subaiguë",
+    "Bactériémie",
+    "Cancer colorectal"
+   ],
+   "h": "Pense à leur habitat.",
+   "e": "Non groupables : endocardite subaiguë, caries dentaires, abcès cérébraux. Groupe D : endocardite subaiguë, bactériémie, cancer colorectal.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "caries dentaires"
+   }
+  },
+  {
+   "id": "cocci-q045",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Quel est l'aspect de S. pneumoniae dans tes notes ?",
+   "o": [
+    "Diplocoques ovoïdes",
+    "Grain de café",
+    "Grappe de raisin",
+    "Chaînes"
+   ],
+   "h": "Par deux, en forme d'œuf.",
+   "e": "S. pneumoniae : diplocoques ovoïdes.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "diplocoques ovoïdes"
+   }
+  },
+  {
+   "id": "cocci-q046",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Quels tests identifient S. pneumoniae dans tes notes ?",
+   "o": [
+    "Sensible à l'optochine, soluble dans la bile",
+    "Résistant à l'optochine, insoluble dans la bile",
+    "Hydrolyse l'esculine, ne pousse pas dans NaCl 6,5 %",
+    "Coagulase +, catalase +"
+   ],
+   "h": "Deux tests qui le détruisent.",
+   "e": "S. pneumoniae : sensible à optochine, soluble dans la bile.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "sensible à optochine"
+   }
+  },
+  {
+   "id": "cocci-q047",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Comment est notée la capsule de S. pneumoniae ?",
+   "o": [
+    "Encapsulé (+++)",
+    "Non encapsulé (−)",
+    "Capsule variable (±)",
+    "Capsule discrète (+)"
+   ],
+   "h": "C'est le plus encapsulé de tes notes.",
+   "e": "S. pneumoniae : encapsulé (+++).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "encapsulé (+++)"
+   }
+  },
+  {
+   "id": "cocci-q048",
+   "type": "qcm",
+   "c": 9,
+   "t": 1,
+   "q": "Quelle hémolyse est notée pour S. pneumoniae ?",
+   "o": [
+    "α-hémolyse partielle",
+    "β-hémolyse complète",
+    "γ-hémolyse absente",
+    "β-hémolyse partielle"
+   ],
+   "h": "La même que les non groupables.",
+   "e": "S. pneumoniae : α-hémolyse partielle.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "α-hémolyse partielle"
+   }
+  },
+  {
+   "id": "cocci-q049",
+   "type": "qcm",
+   "c": 9,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles à S. pneumoniae ?",
+   "o": [
+    "Pneumonie lobaire aiguë, otite moyenne, sinusite",
+    "Métrite, épididymite, salpingite",
+    "Endocardite subaiguë, caries, abcès cérébraux",
+    "Impétigo, fasciite nécrosante, rhumatisme"
+   ],
+   "h": "Les poumons et la sphère ORL.",
+   "e": "S. pneumoniae : pneumonie lobaire aiguë, méningite, otite moyenne, sinusite, bactériémie.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "pneumonie lobaire aiguë"
+   }
+  },
+  {
+   "id": "cocci-m001",
+   "type": "qcm",
+   "n": 3,
+   "c": 1,
+   "t": 4,
+   "q": "Quels caractères sont communs à N. meningitidis et N. gonorrhoeae ?",
+   "o": [
+    "Gram −",
+    "Oxydase +",
+    "Catalase +",
+    "Protéine II",
+    "Polysaccharide capsulaire"
+   ],
+   "h": "Les deux Neisseria ont le même profil biochimique.",
+   "e": "Les deux : gram −, oxydase +, catalase +. Protéine II = gonocoque ; polysaccharide capsulaire = méningocoque.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "oxydase +"
+   }
+  },
+  {
+   "id": "cocci-m002",
+   "type": "qcm",
+   "n": 3,
+   "c": 2,
+   "t": 4,
+   "q": "Quels facteurs de virulence partagent les deux Neisseria ?",
+   "o": [
+    "Fimbriae",
+    "Protéase IgA",
+    "Endotoxine",
+    "Protéine II",
+    "TSST-1"
+   ],
+   "h": "Un seul facteur est propre au gonocoque ici.",
+   "e": "Méningocoque : fimbriae, polysaccharide capsulaire, protéase IgA, endotoxine. Gonocoque : fimbriae, protéine II, protéase IgA, endotoxine.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "fimbriae, protéine II, protéase IgA, endotoxine"
+   }
+  },
+  {
+   "id": "cocci-m003",
+   "type": "qcm",
+   "n": 3,
+   "c": 3,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles à S. aureus ?",
+   "o": [
+    "Impétigo",
+    "Intoxication alimentaire",
+    "Syndrome du choc toxique",
+    "Fasciite nécrosante",
+    "Cancer colorectal"
+   ],
+   "h": "Des infections et des toxi-infections.",
+   "e": "S. aureus : impétigo, abcès cutanés, endocardite aiguë, bactériémie, syndrome du choc toxique, intoxication alimentaire, syndrome de peau échaudée.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "intoxication alimentaire"
+   }
+  },
+  {
+   "id": "cocci-m004",
+   "type": "qcm",
+   "n": 3,
+   "c": 4,
+   "t": 4,
+   "q": "Quelles bactéries de tes notes sont catalase − ?",
+   "o": [
+    "S. pyogenes",
+    "S. agalactiae",
+    "Entérocoques",
+    "S. aureus",
+    "N. meningitidis"
+   ],
+   "h": "Les staphylocoques et les Neisseria sont catalase +.",
+   "e": "Catalase − : S. pyogenes, S. agalactiae, groupe D, entérocoques. Catalase + : S. aureus, Neisseria.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "catalase −"
+   }
+  },
+  {
+   "id": "cocci-m005",
+   "type": "qcm",
+   "n": 3,
+   "c": 5,
+   "t": 4,
+   "q": "Quelles bactéries font une β-hémolyse complète ?",
+   "o": [
+    "S. aureus",
+    "S. pyogenes",
+    "S. agalactiae",
+    "S. pneumoniae",
+    "Entérocoques"
+   ],
+   "h": "Pneumocoque = α, entérocoques = γ.",
+   "e": "β complète : S. aureus, S. pyogenes, S. agalactiae. α partielle : pneumocoque, non groupables. γ absente : entérocoques.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "β-hémolyse complète"
+   }
+  },
+  {
+   "id": "cocci-m006",
+   "type": "qcm",
+   "n": 3,
+   "c": 8,
+   "t": 2,
+   "q": "Quelles pathologies tes notes attribuent-elles aux streptocoques non groupables ?",
+   "o": [
+    "Endocardite subaiguë",
+    "Caries dentaires",
+    "Abcès cérébraux",
+    "Péritonite",
+    "Sinusite"
+   ],
+   "h": "Bouche, cœur, cerveau.",
+   "e": "Non groupables : endocardite subaiguë, caries dentaires, abcès cérébraux.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "abcès cérébraux"
+   }
+  },
+  {
+   "id": "cocci-m007",
+   "type": "qcm",
+   "n": 2,
+   "c": 6,
+   "t": 4,
+   "q": "Quelles bactéries donnent une endocardite subaiguë dans tes notes ?",
+   "o": [
+    "Streptocoque du groupe D",
+    "Streptocoques non groupables",
+    "S. aureus",
+    "N. gonorrhoeae"
+   ],
+   "h": "S. aureus donne une endocardite aiguë.",
+   "e": "Endocardite subaiguë : groupe D et non groupables ; S. aureus : endocardite aiguë.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "endocardite subaiguë"
+   }
+  },
+  {
+   "id": "cocci-m008",
+   "type": "qcm",
+   "n": 3,
+   "c": 9,
+   "t": 4,
+   "q": "Quelles bactéries de tes notes donnent des méningites ?",
+   "o": [
+    "N. meningitidis",
+    "S. agalactiae",
+    "S. pneumoniae",
+    "Streptocoque du groupe D",
+    "Entérocoques"
+   ],
+   "h": "Le groupe B chez le nouveau-né.",
+   "e": "Méningites : N. meningitidis ; S. agalactiae (nouveau-né) ; S. pneumoniae.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "méningite"
+   }
+  },
+  {
+   "id": "cocci-m009",
+   "type": "qcm",
+   "n": 3,
+   "c": 7,
+   "t": 2,
+   "q": "Quelles infections tes notes attribuent-elles aux entérocoques ?",
+   "o": [
+    "Infections urinaires",
+    "Péritonite",
+    "Infections nosocomiales sur cathéter",
+    "Caries dentaires",
+    "Conjonctivite"
+   ],
+   "h": "Pense à l'hôpital et à l'abdomen.",
+   "e": "Entérocoques : infections urinaires, endocardites, péritonite, infections nosocomiales sur cathéter.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "infections nosocomiales sur cathéter"
+   }
+  },
+  {
+   "id": "cocci-m010",
+   "type": "qcm",
+   "n": 3,
+   "c": 9,
+   "t": 1,
+   "q": "Quels caractères correspondent à S. pneumoniae ?",
+   "o": [
+    "Diplocoques ovoïdes",
+    "Sensible à l'optochine",
+    "Soluble dans la bile",
+    "Hydrolyse de l'esculine",
+    "Catalase +"
+   ],
+   "h": "L'esculine, c'est le groupe D.",
+   "e": "S. pneumoniae : gram +, diplocoques ovoïdes, encapsulé (+++), α-hémolyse partielle, sensible à optochine, soluble dans la bile.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "soluble dans la bile"
+   }
+  },
+  {
+   "id": "cocci-m011",
+   "type": "qcm",
+   "n": 3,
+   "c": 6,
+   "t": 1,
+   "q": "Quels caractères correspondent au streptocoque du groupe D ?",
+   "o": [
+    "Catalase −",
+    "Hydrolyse de l'esculine",
+    "Pas de croissance dans NaCl 6,5 %",
+    "Coagulase +",
+    "Soluble dans la bile"
+   ],
+   "h": "La bile, c'est le pneumocoque.",
+   "e": "Groupe D : gram +, catalase −, hydrolyse esculine, pas de croissance dans NaCl 6,5 %, chaînes.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "hydrolyse esculine"
+   }
+  },
+  {
+   "id": "cocci-m012",
+   "type": "qcm",
+   "n": 3,
+   "c": 5,
+   "t": 2,
+   "q": "Quelles populations S. agalactiae touche-t-il selon tes notes ?",
+   "o": [
+    "Nouveau-né",
+    "Femme enceinte",
+    "Personne âgée et immunodéprimée",
+    "Porteur rhinopharyngé asymptomatique",
+    "Patient atteint de cancer colorectal"
+   ],
+   "h": "Trois âges de la vie.",
+   "e": "S. agalactiae : nouveau-né, femme enceinte, personne âgée et immunodéprimée.",
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "personne âgée et immunodéprimée"
+   }
+  },
+  {
+   "id": "cocci-o001",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Décris N. meningitidis : caractères, transmission, pathologies et virulence.",
+   "a": [
+    "Gram −, oxydase +, catalase +",
+    "Immobile, non sporulé, en grain de café",
+    "Transmission aérienne directe à courte distance (< 1 m), germe très fragile en milieu extérieur",
+    "Méningites, septicémie",
+    "Virulence : fimbriae, polysaccharide capsulaire, protéase IgA, endotoxine ; homme, portage rhinopharyngé asymptomatique"
+   ],
+   "h": "Caractères, transmission, maladies, virulence.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d1",
+    "slide": 1,
+    "quote": "transmission directe uniquement"
+   }
+  },
+  {
+   "id": "cocci-o002",
+   "type": "open",
+   "c": 2,
+   "t": 1,
+   "q": "Décris N. gonorrhoeae : caractères, sites, culture, pathologies et virulence.",
+   "a": [
+    "Gram −, oxydase +, catalase +",
+    "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
+    "Culture difficile : germe fragile en milieu extérieur",
+    "Métrite, épididymite, salpingite, conjonctivite",
+    "Virulence : fimbriae, protéine II, protéase IgA, endotoxine"
+   ],
+   "h": "Même plan que le méningocoque.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d2",
+    "slide": 1,
+    "quote": "Neisseria gonorrhoeae"
+   }
+  },
+  {
+   "id": "cocci-o003",
+   "type": "open",
+   "c": 3,
+   "t": 1,
+   "q": "Décris S. aureus : caractères, pathologies et virulence.",
+   "a": [
+    "Gram +, catalase + (≠ streptocoques), coagulase + (seul staphylocoque +)",
+    "Hémolyse β complète, grappe de raisin",
+    "Impétigo, abcès cutanés, endocardite aiguë, bactériémie",
+    "Choc toxique, intoxication alimentaire, peau échaudée",
+    "Virulence : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices"
+   ],
+   "h": "Trois tests, l'aspect, puis maladies et toxines.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "Staphylococcus aureus"
+   }
+  },
+  {
+   "id": "cocci-o004",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Décris S. pyogenes : caractères et pathologies.",
+   "a": [
+    "Groupe A, gram +, catalase −",
+    "β-hémolyse complète, aérobie facultative",
+    "Chaînes, encapsulé, non sporulé, immobile",
+    "Pharyngite streptococcique, impétigo, fasciite nécrosante, rhumatisme articulaire aigu"
+   ],
+   "h": "Groupe, tests, aspect, maladies.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d4",
+    "slide": 1,
+    "quote": "fasciite nécrosante"
+   }
+  },
+  {
+   "id": "cocci-o005",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Décris S. agalactiae et les populations qu'il touche.",
+   "a": [
+    "Groupe B, gram +, catalase −, aérobie facultatif",
+    "Chaînes, encapsulé, β-hémolyse complète",
+    "Colonise 30 % des femmes enceintes (vagin)",
+    "Nouveau-né : septicémie, méningite, pneumonie",
+    "Femme enceinte : infection périnatale ; personne âgée et immunodéprimée : infections urinaires"
+   ],
+   "h": "Trois populations à risque.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d5",
+    "slide": 1,
+    "quote": "infection périnatale"
+   }
+  },
+  {
+   "id": "cocci-o006",
+   "type": "open",
+   "c": 6,
+   "t": 1,
+   "q": "Décris le streptocoque du groupe D et ses pathologies.",
+   "a": [
+    "Gram +, catalase −, chaînes",
+    "Hydrolyse l'esculine",
+    "Pas de croissance dans NaCl 6,5 %",
+    "Endocardite subaiguë, bactériémie",
+    "Cancer colorectal : dépistage"
+   ],
+   "h": "Deux tests de laboratoire et un piège clinique.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d6",
+    "slide": 1,
+    "quote": "cancer colorectal"
+   }
+  },
+  {
+   "id": "cocci-o007",
+   "type": "open",
+   "c": 7,
+   "t": 2,
+   "q": "Décris les entérocoques et leurs pathologies.",
+   "a": [
+    "Gram +, catalase −",
+    "γ-hémolyse absente",
+    "Résistants ; très présents dans la flore digestive",
+    "Infections urinaires, endocardites, péritonite, infections nosocomiales sur cathéter"
+   ],
+   "h": "Caractères, habitat, maladies.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d7",
+    "slide": 1,
+    "quote": "Entérocoques"
+   }
+  },
+  {
+   "id": "cocci-o008",
+   "type": "open",
+   "c": 8,
+   "t": 2,
+   "q": "Décris les streptocoques non groupables.",
+   "a": [
+    "α-hémolyse partielle",
+    "Pas d'antigène de Lancefield",
+    "Flore buccale majoritaire",
+    "Endocardite subaiguë, caries dentaires, abcès cérébraux"
+   ],
+   "h": "Hémolyse, groupe, habitat, maladies.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d8",
+    "slide": 1,
+    "quote": "Streptocoques non groupables"
+   }
+  },
+  {
+   "id": "cocci-o009",
+   "type": "open",
+   "c": 9,
+   "t": 1,
+   "q": "Décris S. pneumoniae : caractères, tests et pathologies.",
+   "a": [
+    "Gram +, diplocoques ovoïdes, encapsulé (+++)",
+    "α-hémolyse partielle",
+    "Sensible à l'optochine, soluble dans la bile",
+    "Pneumonie lobaire aiguë, méningite, otite moyenne, sinusite, bactériémie"
+   ],
+   "h": "Aspect, deux tests, maladies.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d9",
+    "slide": 1,
+    "quote": "soluble dans la bile"
+   }
+  },
+  {
+   "id": "cocci-o010",
+   "type": "open",
+   "c": 3,
+   "t": 4,
+   "q": "Compare S. aureus et S. pyogenes.",
+   "a": [
+    "Les deux : gram +, β-hémolyse complète",
+    "S. aureus : catalase +, coagulase +, grappe de raisin",
+    "S. pyogenes : catalase −, chaînes, groupe A, encapsulé",
+    "S. aureus : endocardite aiguë, choc toxique, peau échaudée ; S. pyogenes : pharyngite, fasciite, rhumatisme articulaire aigu"
+   ],
+   "h": "Points communs, puis tests et maladies.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "catalase + (≠ avec streptocoque)"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Cocci gram négatif et gram positif",
+   "date": "2026-12-07",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "1. Neisseria meningitidis",
+     "sec": 1,
+     "id": "b1"
+    },
+    {
+     "k": "def",
+     "t": "**Neisseria meningitidis**",
+     "items": [
+      "Gram **−**, oxydase **+**, catalase **+**",
+      "Immobile, non sporulé, **grain de café**",
+      "Transmission **aérienne** à courte distance (**< 1 m**) ; sévère fragilité en milieu extérieur → transmission **directe uniquement**"
+     ],
+     "sec": 1,
+     "id": "b2"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : méningites, septicémie",
+      "**Virulence** : fimbriae, **polysaccharide capsulaire**, protéase IgA, endotoxine ; homme, **portage rhinopharyngé asymptomatique**"
+     ],
+     "cat": "clin",
+     "sec": 1,
+     "id": "b3"
+    },
+    {
+     "k": "h2",
+     "t": "2. Neisseria gonorrhoeae",
+     "sec": 2,
+     "id": "b4"
+    },
+    {
+     "k": "def",
+     "t": "**Neisseria gonorrhoeae**",
+     "items": [
+      "Gram **−**, oxydase **+**, catalase **+**",
+      "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
+      "**Culture difficile** : germe fragile en milieu extérieur"
+     ],
+     "sec": 2,
+     "id": "b5"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : métrite, épididymite, salpingite, conjonctivite",
+      "**Virulence** : fimbriae, **protéine II**, protéase IgA, endotoxine"
+     ],
+     "cat": "clin",
+     "sec": 2,
+     "id": "b6"
+    },
+    {
+     "k": "piege",
+     "t": "Les deux Neisseria : même profil (gram −, oxydase +, catalase +). Polysaccharide capsulaire = méningocoque ; protéine II = gonocoque",
+     "sec": 2,
+     "id": "b7"
+    },
+    {
+     "k": "h2",
+     "t": "3. Staphylococcus aureus",
+     "sec": 3,
+     "id": "b8"
+    },
+    {
+     "k": "def",
+     "t": "**Staphylococcus aureus**",
+     "items": [
+      "Gram **+**",
+      "Catalase **+** (≠ streptocoque)",
+      "Coagulase **+** (seul staphylocoque +)",
+      "Hémolyse **β complète**, **grappe de raisin**"
+     ],
+     "sec": 3,
+     "id": "b9"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : impétigo, abcès cutanés, endocardite **aiguë**, bactériémie, syndrome du choc toxique, intoxication alimentaire, syndrome de peau échaudée",
+      "**Virulence** : TSST-1, entérotoxines, exfoliatines, **protéine A**, enzymes destructrices"
+     ],
+     "cat": "clin",
+     "sec": 3,
+     "id": "b10"
+    },
+    {
+     "k": "h2",
+     "t": "4. Streptococcus pyogenes (groupe A)",
+     "sec": 4,
+     "id": "b11"
+    },
+    {
+     "k": "def",
+     "t": "**Streptococcus pyogenes (groupe A)**",
+     "items": [
+      "Gram **+**, catalase **−**",
+      "**β-hémolyse complète**, aérobie facultative",
+      "Chaînes, **encapsulé**, non sporulé, immobile"
+     ],
+     "sec": 4,
+     "id": "b12"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : pharyngite streptococcique, impétigo, fasciite nécrosante, rhumatisme articulaire aigu"
+     ],
+     "cat": "clin",
+     "sec": 4,
+     "id": "b13"
+    },
+    {
+     "k": "h2",
+     "t": "5. Streptococcus agalactiae (groupe B)",
+     "sec": 5,
+     "id": "b14"
+    },
+    {
+     "k": "def",
+     "t": "**Streptococcus agalactiae (groupe B)**",
+     "items": [
+      "Gram **+**, catalase **−**, aérobie facultatif",
+      "Colonise **30 %** des femmes enceintes (vagin)",
+      "Chaînes, encapsulé, **β-hémolyse complète**"
+     ],
+     "sec": 5,
+     "id": "b15"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Nouveau-né** : septicémie, méningite, pneumonie",
+      "**Femme enceinte** : infection périnatale",
+      "**Personne âgée et immunodéprimée** : infections urinaires"
+     ],
+     "cat": "clin",
+     "sec": 5,
+     "id": "b16"
+    },
+    {
+     "k": "h2",
+     "t": "6. Streptocoque du groupe D",
+     "sec": 6,
+     "id": "b17"
+    },
+    {
+     "k": "def",
+     "t": "**Streptocoque du groupe D**",
+     "items": [
+      "Gram **+**, catalase **−**, chaînes",
+      "Hydrolyse **esculine**",
+      "**Pas de croissance** dans NaCl 6,5 %"
+     ],
+     "sec": 6,
+     "id": "b18"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : endocardite **subaiguë**, bactériémie, **cancer colorectal** (dépistage)"
+     ],
+     "cat": "clin",
+     "sec": 6,
+     "id": "b19"
+    },
+    {
+     "k": "h2",
+     "t": "7. Entérocoques",
+     "sec": 7,
+     "id": "b20"
+    },
+    {
+     "k": "def",
+     "t": "**Entérocoques**",
+     "items": [
+      "Gram **+**, catalase **−**",
+      "**γ-hémolyse** absente",
+      "**Résistants** ; très présents dans la flore digestive"
+     ],
+     "sec": 7,
+     "id": "b21"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : infections urinaires, endocardites, péritonite, infections nosocomiales sur cathéter"
+     ],
+     "cat": "clin",
+     "sec": 7,
+     "id": "b22"
+    },
+    {
+     "k": "h2",
+     "t": "8. Streptocoques non groupables",
+     "sec": 8,
+     "id": "b23"
+    },
+    {
+     "k": "def",
+     "t": "**Streptocoques non groupables**",
+     "items": [
+      "**α-hémolyse** partielle",
+      "**Pas d'antigène de Lancefield**",
+      "Flore **buccale** majoritaire"
+     ],
+     "sec": 8,
+     "id": "b24"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : endocardite **subaiguë**, caries dentaires, abcès cérébraux"
+     ],
+     "cat": "clin",
+     "sec": 8,
+     "id": "b25"
+    },
+    {
+     "k": "piege",
+     "t": "Endocardite subaiguë = groupe D et non groupables ; endocardite aiguë = S. aureus",
+     "sec": 8,
+     "id": "b26"
+    },
+    {
+     "k": "h2",
+     "t": "9. Streptococcus pneumoniae",
+     "sec": 9,
+     "id": "b27"
+    },
+    {
+     "k": "def",
+     "t": "**Streptococcus pneumoniae**",
+     "items": [
+      "Gram **+**, **diplocoques ovoïdes**",
+      "Encapsulé (**+++**)",
+      "**α-hémolyse** partielle",
+      "**Sensible à l'optochine**, **soluble dans la bile**"
+     ],
+     "sec": 9,
+     "id": "b28"
+    },
+    {
+     "k": "list",
+     "t": null,
+     "items": [
+      "**Pathologies** : pneumonie lobaire aiguë, méningite, otite moyenne, sinusite, bactériémie"
+     ],
+     "cat": "clin",
+     "sec": 9,
+     "id": "b29"
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Cocci : l'essentiel en un tableau",
+   "date": "2026-12-07",
+   "blocks": [
+    {
+     "k": "table",
+     "cap": "Cocci gram négatif",
+     "head": [
+      "",
+      "Caractères",
+      "Pathologies"
+     ],
+     "rows": [
+      [
+       "**N. meningitidis**",
+       "Gram −, oxydase +, catalase + · **grain de café** · transmission aérienne directe (< 1 m)",
+       "Méningites, septicémie"
+      ],
+      [
+       "**N. gonorrhoeae**",
+       "Gram −, oxydase +, catalase + · muqueuses génitales ou extragénitales · culture difficile",
+       "Métrite, épididymite, salpingite, conjonctivite"
+      ]
+     ],
+     "id": "b1"
+    },
+    {
+     "k": "table",
+     "cap": "Cocci gram positif",
+     "head": [
+      "",
+      "Caractères",
+      "Pathologies"
+     ],
+     "rows": [
+      [
+       "**S. aureus**",
+       "Catalase **+**, coagulase **+** · β complète · **grappe de raisin**",
+       "Impétigo, abcès, endocardite **aiguë**, bactériémie, choc toxique, intoxication alimentaire, peau échaudée"
+      ],
+      [
+       "**S. pyogenes (A)**",
+       "Catalase − · β complète · chaînes · encapsulé",
+       "Pharyngite, impétigo, fasciite nécrosante, **RAA**"
+      ],
+      [
+       "**S. agalactiae (B)**",
+       "Catalase − · β complète · encapsulé · **30 %** des femmes enceintes",
+       "Nouveau-né, femme enceinte, personne âgée (urinaires)"
+      ],
+      [
+       "**Groupe D**",
+       "Catalase − · **esculine** · pas de croissance NaCl 6,5 %",
+       "Endocardite **subaiguë**, bactériémie, **cancer colorectal**"
+      ],
+      [
+       "**Entérocoques**",
+       "Catalase − · γ (absente) · **résistants** · flore digestive",
+       "Urinaires, endocardites, péritonite, cathéter"
+      ],
+      [
+       "**Non groupables**",
+       "α partielle · **pas d'antigène de Lancefield** · flore buccale",
+       "Endocardite **subaiguë**, caries, abcès cérébraux"
+      ],
+      [
+       "**S. pneumoniae**",
+       "**Diplocoques ovoïdes** · encapsulé +++ · α partielle · **optochine** S · **bile** soluble",
+       "Pneumonie lobaire, méningite, otite, sinusite, bactériémie"
+      ]
+     ],
+     "id": "b2"
+    },
+    {
+     "k": "piege",
+     "t": "Catalase : **+** chez S. aureus et les Neisseria, **−** chez les streptocoques et entérocoques · Endocardite **aiguë** = S. aureus ; **subaiguë** = groupe D et non groupables",
+     "id": "b3"
+    },
+    {
+     "k": "piege",
+     "t": "Esculine = **groupe D** · Optochine + bile = **pneumocoque** · Protéine II = **gonocoque** · Polysaccharide capsulaire = **méningocoque**",
+     "id": "b4"
+    }
+   ]
+  }
+ }
+}
