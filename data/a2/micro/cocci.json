@@ -49,7 +49,7 @@
     {
      "n": 1,
      "title": "Neisseria gonorrhoeae",
-     "text": "Neisseria gonorrhoeae\n• gram −\n• oxydase +\n• catalase +\n• muqueuses génitales ou extragénital (pharynx, œil et rectum)\n• culture difficile car germe fragile en milieu extérieur\n→ pathologies : métrite, épididymite, salpingite, conjonctivite\n→ virulence : fimbriae, protéine II, protéase IgA, endotoxine"
+     "text": "Neisseria gonorrhoeae\n• gram −\n• oxydase +\n• catalase +\n• muqueuses génitales ou extragénital (pharynx, œil et rectum)\n• culture difficile car germe fragile en milieu extérieur\n→ pathologies : urétrite, épididymite, salpingite, conjonctivite\n→ virulence : fimbriae, protéine II, protéase IgA, endotoxine"
     }
    ]
   },
@@ -266,7 +266,7 @@
    "q": "Quelles pathologies tes notes attribuent-elles à N. meningitidis ?",
    "o": [
     "Méningites, septicémie",
-    "Métrite, épididymite, salpingite",
+    "Urétrite, épididymite, salpingite",
     "Pneumonie lobaire aiguë, otite moyenne",
     "Impétigo, abcès cutanés"
    ],
@@ -391,13 +391,13 @@
    "t": 2,
    "q": "Quelles pathologies tes notes attribuent-elles à N. gonorrhoeae ?",
    "o": [
-    "Métrite, épididymite, salpingite, conjonctivite",
+    "Urétrite, épididymite, salpingite, conjonctivite",
     "Méningites, septicémie, portage rhinopharyngé",
     "Infections urinaires, péritonite, endocardites",
     "Pharyngite, impétigo, fasciite nécrosante"
    ],
    "h": "Surtout l'appareil génital, et l'œil.",
-   "e": "N. gonorrhoeae : métrite, épididymite, salpingite, conjonctivite.",
+   "e": "N. gonorrhoeae : urétrite, épididymite, salpingite, conjonctivite.",
    "tags": [],
    "source": {
     "doc": "cocci-d2",
@@ -667,7 +667,7 @@
     "Pharyngite streptococcique, fasciite nécrosante",
     "Endocardite subaiguë, caries dentaires",
     "Pneumonie lobaire aiguë, otite moyenne",
-    "Métrite, salpingite"
+    "Urétrite, salpingite"
    ],
    "h": "La gorge et une infection grave des tissus mous.",
    "e": "S. pyogenes : pharyngite streptococcique, impétigo, fasciite nécrosante, rhumatisme articulaire aigu.",
@@ -770,7 +770,7 @@
    "q": "Quelles infections du nouveau-né sont notées pour S. agalactiae ?",
    "o": [
     "Septicémie, méningite, pneumonie",
-    "Conjonctivite, métrite, salpingite",
+    "Conjonctivite, urétrite, salpingite",
     "Impétigo, peau échaudée, abcès",
     "Caries, endocardite, abcès cérébraux"
    ],
@@ -1169,7 +1169,7 @@
    "q": "Quelles pathologies tes notes attribuent-elles à S. pneumoniae ?",
    "o": [
     "Pneumonie lobaire aiguë, otite moyenne, sinusite",
-    "Métrite, épididymite, salpingite",
+    "Urétrite, épididymite, salpingite",
     "Endocardite subaiguë, caries, abcès cérébraux",
     "Impétigo, fasciite nécrosante, rhumatisme"
    ],
@@ -1512,7 +1512,7 @@
     "Gram −, oxydase +, catalase +",
     "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
     "Culture difficile : germe fragile en milieu extérieur",
-    "Métrite, épididymite, salpingite, conjonctivite",
+    "Urétrite, épididymite, salpingite, conjonctivite",
     "Virulence : fimbriae, protéine II, protéase IgA, endotoxine"
    ],
    "h": "Même plan que le méningocoque.",
@@ -1742,7 +1742,7 @@
      "k": "list",
      "t": null,
      "items": [
-      "**Pathologies** : métrite, épididymite, salpingite, conjonctivite",
+      "**Pathologies** : urétrite, épididymite, salpingite, conjonctivite",
       "**Virulence** : fimbriae, **protéine II**, protéase IgA, endotoxine"
      ],
      "cat": "clin",
@@ -1979,7 +1979,7 @@
       [
        "**N. gonorrhoeae**",
        "Gram −, oxydase +, catalase + · muqueuses génitales ou extragénitales · culture difficile",
-       "Métrite, épididymite, salpingite, conjonctivite"
+       "Urétrite, épididymite, salpingite, conjonctivite"
       ]
      ],
      "id": "b1"
