@@ -78,6 +78,19 @@
         "cm": 4,
         "fiche": 2
        }
+      },
+      {
+       "id": "cocci",
+       "title": "Cocci (mes notes)",
+       "file": "a2/micro/cocci.json",
+       "v": 1,
+       "source": "Notes manuscrites « Cocci gram négatif » et « Cocci gram positif »",
+       "counts": {
+        "qcm": 61,
+        "open": 10,
+        "cm": 12,
+        "fiche": 2
+       }
       }
      ]
     },
