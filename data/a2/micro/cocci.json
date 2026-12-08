@@ -63,7 +63,7 @@
     {
      "n": 1,
      "title": "Staphylococcus aureus",
-     "text": "Cocci gram positif\nStaphylococcus aureus\n• gram +\n• catalase + (≠ avec streptocoque)\n• coagulase + (seul staphylocoque +)\n• hémolyse β complète\n• grappe de raisin\n→ pathologies : impétigo, abcès cutanés, endocardite aiguë, bactériémie, syndrome du choc toxique, intoxication alimentaire, syndrome de peau échaudée\n→ virulence : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices"
+     "text": "Cocci gram positif\nStaphylococcus aureus\n• gram +\n• catalase + (≠ avec streptocoque)\n• coagulase + (seul staphylocoque +)\n• hémolyse β complète\n• grappe de raisin\n• aéro-anaérobie facultatif (pas anaérobie strict)\n• non sporulé, immobile\n→ pathologies : impétigo, abcès cutanés, endocardite aiguë, bactériémie, syndrome du choc toxique, intoxication alimentaire, syndrome de peau échaudée\n→ virulence : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices"
     }
    ]
   },
@@ -1183,6 +1183,48 @@
    }
   },
   {
+   "id": "cocci-q050",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "S. aureus est-il anaérobie strict selon tes notes ?",
+   "o": [
+    "Non : aéro-anaérobie facultatif",
+    "Oui : anaérobie strict",
+    "Non : aérobie strict",
+    "Oui : anaérobie strict et sporulé"
+   ],
+   "h": "Il pousse avec ou sans oxygène.",
+   "e": "S. aureus : aéro-anaérobie facultatif (pas anaérobie strict).",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "aéro-anaérobie facultatif (pas anaérobie strict)"
+   }
+  },
+  {
+   "id": "cocci-q051",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quel couple sporulation / mobilité correspond à S. aureus ?",
+   "o": [
+    "Non sporulé, immobile",
+    "Sporulé, immobile",
+    "Non sporulé, mobile",
+    "Sporulé, mobile"
+   ],
+   "h": "Ni spore, ni déplacement.",
+   "e": "S. aureus : non sporulé, immobile.",
+   "tags": [],
+   "source": {
+    "doc": "cocci-d3",
+    "slide": 1,
+    "quote": "non sporulé, immobile"
+   }
+  },
+  {
    "id": "cocci-m001",
    "type": "qcm",
    "n": 3,
@@ -1532,6 +1574,7 @@
    "a": [
     "Gram +, catalase + (≠ streptocoques), coagulase + (seul staphylocoque +)",
     "Hémolyse β complète, grappe de raisin",
+    "Aéro-anaérobie facultatif ; non sporulé, immobile",
     "Impétigo, abcès cutanés, endocardite aiguë, bactériémie",
     "Choc toxique, intoxication alimentaire, peau échaudée",
     "Virulence : TSST-1, entérotoxines, exfoliatines, protéine A, enzymes destructrices"
@@ -1768,7 +1811,9 @@
       "Gram **+**",
       "Catalase **+** (≠ streptocoque)",
       "Coagulase **+** (seul staphylocoque +)",
-      "Hémolyse **β complète**, **grappe de raisin**"
+      "Hémolyse **β complète**, **grappe de raisin**",
+      "**Aéro-anaérobie facultatif** (pas anaérobie strict)",
+      "**Non sporulé, immobile**"
      ],
      "sec": 3,
      "id": "b9"
@@ -1995,7 +2040,7 @@
      "rows": [
       [
        "**S. aureus**",
-       "Catalase **+**, coagulase **+** · β complète · **grappe de raisin**",
+       "Catalase **+**, coagulase **+** · β complète · **grappe de raisin** · aéro-anaérobie facultatif · non sporulé, immobile",
        "Impétigo, abcès, endocardite **aiguë**, bactériémie, choc toxique, intoxication alimentaire, peau échaudée"
       ],
       [
