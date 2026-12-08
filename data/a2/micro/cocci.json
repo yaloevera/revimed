@@ -1531,7 +1531,7 @@
    "q": "Décris N. meningitidis : caractères, transmission, pathologies et virulence.",
    "a": [
     "Gram −, oxydase +, catalase +",
-    "Immobile, non sporulé, en grain de café",
+    "Immobile, non sporulé, en grain de café ; aérobie strict",
     "Transmission aérienne directe à courte distance (< 1 m), germe très fragile en milieu extérieur",
     "Méningites, septicémie",
     "Virulence : fimbriae, polysaccharide capsulaire, protéase IgA, endotoxine ; homme, portage rhinopharyngé asymptomatique"
@@ -1551,7 +1551,7 @@
    "t": 1,
    "q": "Décris N. gonorrhoeae : caractères, sites, culture, pathologies et virulence.",
    "a": [
-    "Gram −, oxydase +, catalase +",
+    "Gram −, oxydase +, catalase +, aérobie strict",
     "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
     "Culture difficile : germe fragile en milieu extérieur",
     "Urétrite, épididymite, salpingite, conjonctivite",
@@ -1748,6 +1748,7 @@
      "items": [
       "Gram **−**, oxydase **+**, catalase **+**",
       "Immobile, non sporulé, **grain de café**",
+      "**Aérobie strict**",
       "Transmission **aérienne** à courte distance (**< 1 m**) ; sévère fragilité en milieu extérieur → transmission **directe uniquement**"
      ],
      "sec": 1,
@@ -1776,6 +1777,7 @@
      "items": [
       "Gram **−**, oxydase **+**, catalase **+**",
       "Muqueuses génitales ou extragénitales (pharynx, œil, rectum)",
+      "**Aérobie strict**",
       "**Culture difficile** : germe fragile en milieu extérieur"
      ],
      "sec": 2,
@@ -2018,12 +2020,12 @@
      "rows": [
       [
        "**N. meningitidis**",
-       "Gram −, oxydase +, catalase + · **grain de café** · transmission aérienne directe (< 1 m)",
+       "Gram −, oxydase +, catalase + · **aérobie strict** · **grain de café** · transmission aérienne directe (< 1 m)",
        "Méningites, septicémie"
       ],
       [
        "**N. gonorrhoeae**",
-       "Gram −, oxydase +, catalase + · muqueuses génitales ou extragénitales · culture difficile",
+       "Gram −, oxydase +, catalase + · **aérobie strict** · muqueuses génitales ou extragénitales · culture difficile",
        "Urétrite, épididymite, salpingite, conjonctivite"
       ]
      ],
