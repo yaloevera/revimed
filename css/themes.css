@@ -163,10 +163,10 @@
 #decor .illu.click:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .mach{transform-origin:75px 218px}
 .knob{transform-origin:57px 179px}
-.drop{opacity:0;transform-box:fill-box;transform-origin:center}
+#decor .drop{opacity:0;transform-box:fill-box;transform-origin:center}
 .crank .mach{animation:shake .5s ease-in-out}
 .crank .knob{animation:crank .6s cubic-bezier(.3,.7,.3,1)}
-.crank .drop{animation:drop 1.3s .5s cubic-bezier(.3,0,.5,1) both}
+#decor .crank .drop{animation:drop 1.3s .5s cubic-bezier(.3,0,.5,1) both}
 @keyframes shake{20%{transform:rotate(-3deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(1.5deg)}}
 @keyframes crank{to{transform:rotate(360deg)}}
 @keyframes drop{0%{opacity:0;transform:translate(0,-6px) scale(.3)}15%{opacity:1;transform:translate(0,0) scale(1)}45%{transform:translate(18px,24px)}60%{transform:translate(28px,14px)}75%{transform:translate(38px,24px)}88%{opacity:1;transform:translate(46px,20px)}100%{opacity:0;transform:translate(52px,24px) scale(.6)}}

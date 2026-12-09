@@ -43,7 +43,7 @@ const IMPORTER = (() => {
         <label class="sr" for="pasteTxt">Texte</label><textarea id="pasteTxt" rows="6" class="inp" placeholder="Colle le texte du cours ici"></textarea>
         <button type="button" class="try" id="pasteAdd">Ajouter ce texte</button></details>
       ${files.length ? `<h2 class="h">Cours (${files.length})</h2><ol class="flist">${files.map((f, i) => `<li class="${f.ok ? "" : "ko"}">
-          <b>${esc(f.name)}</b> ${f.ok ? `<span class="mut">· ${f.c.slides.length} ${GEN.unitOf(f.c).toLowerCase()}s${f.c.slides.some((s) => s.notes) ? " · notes de l'orateur lues" : ""}${f.c.slides.some((s) => s.pics && !s.imgOnly) ? ` · ${f.c.slides.filter((s) => s.pics && !s.imgOnly).length} avec images en plus du texte` : ""}</span>` : `<span class="err">${esc(f.err)}</span>`}
+          <b>${esc(f.name)}</b> ${f.ok ? `<span class="mut">· ${f.c.slides.length} ${GEN.unitOf(f.c).toLowerCase()}${f.c.slides.length > 1 ? "s" : ""}${f.c.slides.some((s) => s.notes) ? " · notes de l'orateur lues" : ""}${f.c.slides.some((s) => s.pics && !s.imgOnly) ? ` · ${f.c.slides.filter((s) => s.pics && !s.imgOnly).length} avec images en plus du texte` : ""}</span>` : `<span class="err">${esc(f.err)}</span>`}
           <button type="button" class="link" data-rm="${i}">Retirer</button></li>`).join("")}</ol>` : ""}
       ${imgs.length ? `<h2 class="h">⚠ Diapos surtout faites d'images (${imgs.length})</h2>
         <p class="mut">Leur contenu n'est pas lisible comme du texte. Choisis pour chacune : lecture visuelle par Claude, saisie à la main, ou ignorer (décision explicite).</p>
