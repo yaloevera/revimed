@@ -12,6 +12,8 @@
     CH[ch.id] = ch; BY[ch.id] = { qcm: [], open: [] };
     ch.cards.forEach((c) => { if (!c || !c.id || CARD.has(c.id) || !BY[ch.id][c.type]) return; tag(c, "chap", ch.id); CARD.set(c.id, c); BY[ch.id][c.type].push(c.id); });
     if (PROG.syncVersion(ch.id, ch.v)) S = PROG.S;
+    let gone = false; Object.keys(S.err).forEach((id) => { if (id.startsWith(ch.id + "-") && !CARD.has(id)) { delete S.err[id]; gone = true; } });   // cartes disparues du chapitre
+    if (gone) PROG.save();
   }
   async function ensure(id) { if (CH[id] && DATA.cached(id) === CH[id]) return CH[id]; const ch = await DATA.load(id); register(ch); return ch; }
   const chOf = (c) => CH[c.chap];
@@ -553,7 +555,7 @@
       ${ok ? `<div class="stars3" aria-label="${r.stars} étoile${r.stars > 1 ? "s" : ""} sur 3">${[1, 2, 3].map((n) => `<span class="${n <= r.stars ? "f" : ""}">★</span>`).join("")}</div>` : ""}
       ${ok ? `<div class="gain"><span class="pill"><span class="star">★</span>+${r.stars}</span><span class="pill">${coinHTML}+${r.coins} RéviCoins${G.x2 ? " ✨" : ""}</span>${G.streak > 1 && !r.isRetry ? `<span class="pill">🔥 série de ${G.streak}</span>` : ""}</div>`
            : `<p class="expl" style="color:var(--mut)">${r.isRetry ? "Cette carte reviendra dans une prochaine série." : "Cette carte reviendra à la fin de la série pour un rattrapage."}${r.shield ? ` <b>🛡️ Bouclier utilisé : ta série de ${G.streak} est préservée.</b>` : ""}</p>`}
-      <button type="button" class="btn wide" id="next">${G.i + 1 >= G.queue.length ? "Voir le bilan" : "Carte suivante"}</button>${flagHTML(G.queue[G.i])}`;
+      <button type="button" class="btn wide" id="next">${G.i + 1 >= G.queue.length ? "Voir le bilan" : "Carte suivante"}</button>${ok ? "" : ficheLinkHTML(cardOf(G.queue[G.i]))}${flagHTML(G.queue[G.i])}`;
   /* Signaler une carte douteuse (note gardée dans la progression, liste exportable depuis la bibliothèque) */
   const flagHTML = (id) => `<div class="flag-zone" id="flagZone">${S.flags[id] ? `<p class="flag-done">🚩 Carte signalée${S.flags[id].n ? ` : « ${esc(S.flags[id].n)} »` : ""} · <button type="button" class="link" id="flagUndo">Annuler</button></p>`
       : `<button type="button" class="link flag-btn" id="flagOpen">🚩 Signaler une erreur dans cette carte</button>`}</div>`;
@@ -598,7 +600,7 @@
       <div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Sans faute !" : right >= tot - 1 ? "Presque : une proposition mal jugée" : "Pas tout à fait"}</div>
       <p class="mnote">Note partielle : <b>${right} / ${tot}</b> propositions bien jugées · ${SCHEMA.goods(c)} réponses justes</p>
       <ul class="mlist">${G.opts.map(line).join("")}</ul>
-      <p class="expl">${esc(c.e)}</p>${resultHTML(ok, r)}${ok ? "" : ficheLinkHTML(c)}`;
+      <p class="expl">${esc(c.e)}</p>${resultHTML(ok, r)}`;
     turn();
     after(ok, r);
   }
@@ -612,7 +614,7 @@
       <div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Bonne réponse !" : "Pas tout à fait"}</div>
       ${ok ? "" : `<div class="ans ko"><small>Ta réponse</small>${esc(G.opts[k].t)}</div>`}
       <div class="ans ok"><small>La bonne réponse</small>${esc(c.o[0])}</div>
-      <p class="expl">${esc(c.e)}</p>${resultHTML(ok, r)}${ok ? "" : ficheLinkHTML(c)}`;
+      <p class="expl">${esc(c.e)}</p>${resultHTML(ok, r)}`;
     turn();
     after(ok, r);
   }
@@ -672,7 +674,7 @@
     $("#corrZone").innerHTML = corrHTML(c, res.points)
       + (res.erreurs.length ? `<div class="errs"><small>Contredit le cours</small><ul>${res.erreurs.map((e) => `<li>${e.dit ? `Tu as écrit « ${esc(e.dit)} ». ` : ""}Le cours dit : « ${esc(e.cours)} »</li>`).join("")}</ul></div>` : "");
     $("#gradeZone").innerHTML = `<div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Bien joué !" : "Pas encore"} <span class="pts">${n} / ${c.a.length} points${half ? ` · ${half} incomplet${half > 1 ? "s" : ""}` : ""}</span></div>${resultHTML(ok, r)}
-      <p style="text-align:center;margin:10px 0 0"><button type="button" class="link" id="aiUndo">Pas d'accord avec Claude ? Me noter moi-même</button></p>${ok ? "" : ficheLinkHTML(c)}`;
+      <p style="text-align:center;margin:10px 0 0"><button type="button" class="link" id="aiUndo">Pas d'accord avec Claude ? Me noter moi-même</button></p>`;
     after(ok, r);
   }
   /* Annule la note donnée par Claude et rend la main */
@@ -688,7 +690,7 @@
     if (!G || !G.sent || G.done) return;
     G.done = true;
     const r = score(G.queue[G.i], ok);
-    $("#gradeZone").innerHTML = `<div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Bien joué !" : "Ce sera pour la prochaine fois"}</div>${resultHTML(ok, r)}${ok ? "" : ficheLinkHTML(cardOf(G.queue[G.i]))}`;
+    $("#gradeZone").innerHTML = `<div class="verdict ${ok ? "ok" : "ko"}">${ok ? "Bien joué !" : "Ce sera pour la prochaine fois"}</div>${resultHTML(ok, r)}`;
     after(ok, r);
   }
 
@@ -737,7 +739,7 @@
       </div></div>
       <div class="sec"><h3>Affichage</h3><div class="items"><div class="item"><span class="ic">🌙</span><div><div class="nm">Mode sombre</div>
           <div class="ds">« Auto » suit le réglage de ton téléphone ou de ton ordinateur. S'applique aux thèmes Clinique et Cozy lofi, et à l'accueil.</div></div>
-          <div class="acts2">${[["auto", "Auto"], ["off", "Clair"], ["on", "Sombre"]].map(([v, t]) => `<button type="button" class="${S.dark === v ? "buy own" : "try"}" data-dark="${v}" aria-pressed="${S.dark === v}">${t}</button>`).join("")}</div></div></div></div>
+          <div class="axes dark-sw" role="group" aria-label="Mode sombre">${[["auto", "Auto"], ["off", "Clair"], ["on", "Sombre"]].map(([v, t]) => `<button type="button" class="axe${S.dark === v ? " on" : ""}" data-dark="${v}" aria-pressed="${S.dark === v}">${t}</button>`).join("")}</div></div></div></div>
       ${aiHTML()}
       <div class="sec"><h3>Thèmes · ${S.owned.length} sur ${THEMES.length}</h3><div class="items">
         ${THEMES.map((k) => { const own = S.owned.includes(k.id), cur = S.skin === k.id;

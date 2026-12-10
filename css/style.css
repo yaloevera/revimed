@@ -346,3 +346,5 @@ button.dom:hover{border-color:var(--accent);background:var(--soft);transform:tra
 @keyframes micp{50%{box-shadow:0 0 0 6px rgb(194 59 59 / .18)}}
 .mic-live{margin:6px 0 0;font-size:.9rem;color:var(--mut);font-style:italic}
 @media (max-width:620px){.mix-bar{top:58px;padding:8px 10px;gap:6px}.mix-bar p{display:none}.mix-bar .btn{padding:9px 12px;font-size:.95rem}}
+.dark-sw{margin:0;flex-wrap:nowrap}.dark-sw .axe{padding:5px 10px;font-size:.85rem}
+@media (max-width:560px){.item:has(.dark-sw){grid-template-columns:auto 1fr}.item .dark-sw{grid-column:1/-1}}
