@@ -36,7 +36,7 @@
   if (!THEMES.some((t) => t.id === S.skin)) S.skin = "clinique";
   if (S.mode !== "open" && S.mode !== "fiche") S.mode = "qcm";
   const R = () => CH[S.chap];
-  const fixSel = () => { if (S.cat > R().sections.length) S.cat = 0; if (S.axe > R().axes.length) S.axe = 0; };
+  const fixSel = () => { if (S.cat > R().sections.length) S.cat = 0; S.cats = (S.cats || []).filter((k) => k <= R().sections.length); if (S.axe > R().axes.length) S.axe = 0; };
 
   /* ---------- Outils ---------- */
   const $ = (s) => document.querySelector(s);
@@ -50,6 +50,8 @@
   const fmtOk = (id) => !S.qf || (SCHEMA.isMulti(CARD.get(id)) ? S.qf === 2 : S.qf === 1);
   const hasMulti = (chap = S.chap) => !!BY[chap] && BY[chap].qcm.some((id) => SCHEMA.isMulti(CARD.get(id)));
   const pool = (cat) => (S.mode === "open" ? list("open", cat, S.axe) : list("qcm", cat, S.axe).filter((id) => !hasMulti() || fmtOk(id)));
+  /* parties choisies (plusieurs possibles ; aucune = tout le chapitre) */
+  const poolSel = () => (S.cats && S.cats.length ? [...new Set(S.cats.flatMap((k) => pool(k)))] : pool(0));
   const goodTxt = (c) => c.o.slice(0, SCHEMA.goods(c)).join(" · ");
   const starsOf = (list) => list.reduce((n, i) => n + (S.best[i] || 0), 0);
   const coinHTML = '<span class="coin" aria-hidden="true"></span>';
@@ -108,6 +110,15 @@
     if (G && t.on) t.on("streak", { streak: G.streak });
     if (VIEW === "home") homeSkin(true);
   }
+  /* Mode sombre : automatique (réglage du téléphone ou de l'ordinateur), ou forcé dans la boutique */
+  const darkMQ = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function applyDark() {
+    const on = S.dark === "on" || (S.dark !== "off" && !!darkMQ && darkMQ.matches);
+    root.dataset.dark = on ? "1" : "0";
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", on ? "#0f1a1f" : "#0e7c86");
+  }
+  if (darkMQ) { const f = () => applyDark(); if (darkMQ.addEventListener) darkMQ.addEventListener("change", f); else if (darkMQ.addListener) darkMQ.addListener(f); }
+  applyDark();
   const emit = (evt, d) => { if (live && live.on) live.on(evt, d || {}); };
   function preview(id) {
     if (VIEW === "home") library();   // l'aperçu d'un thème ne se voit pas sur l'accueil
@@ -133,6 +144,7 @@
 
   let VIEW = "lib";
   function home() {
+    micStop();
     VIEW = "chap"; homeSkin(false);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
@@ -160,6 +172,7 @@
   /* ---------- Page d'accueil : choix du domaine (Médecine, puis Informatique, Économie…) ---------- */
   const dom = () => DATA.domains.find((d) => d.id === S.dom) || DATA.domains[0];
   function welcome() {
+    micStop();
     VIEW = "home"; homeSkin(true);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
@@ -178,10 +191,11 @@
   }
 
   /* ---------- Bibliothèque : années > matières > chapitres, recherche, progression ---------- */
-  const LIB = { q: "", all: null, loading: false, t: 0 };
+  const LIB = { q: "", all: null, loading: false, t: 0, pick: false, sel: new Set(), mode: "qcm" };
   const maxStars = (c) => ((c.counts && c.counts.qcm) || 0) * 3 + ((c.counts && c.counts.open) || 0) * 3;
   const pct = (a, b) => (b ? Math.min(100, a / b * 100) : 0).toFixed(1);
   function library() {
+    micStop();
     VIEW = "lib"; homeSkin(false);
     if (IMPORTER.active) IMPORTER.close();
     if (G && G.ctl) G.ctl.abort();
@@ -191,12 +205,88 @@
       <nav class="crumbs" aria-label="Fil d'Ariane"><button type="button" class="link" data-welcome="1">← Accueil</button></nav>
       <div class="chap-head"><h1>${esc(dm.ic || "")} ${esc(dm.name)}</h1><button type="button" class="buy own" id="impOpen">＋ Importer des cours</button></div>
       ${last && (last.domain || "med") === S.dom ? `<p class="lead">Reprendre : <button type="button" class="link" data-chap="${esc(last.id)}">${esc(last.subjectName)} › ${esc(last.title)}</button></p>` : ""}
+      ${toolsBarHTML()}
       <div class="search"><label class="sr" for="libQ">Rechercher</label><input id="libQ" type="search" class="inp" placeholder="Rechercher un chapitre, une notion, une question…" value="${esc(LIB.q)}" autocomplete="off"></div>
       <div id="libRes" aria-live="polite"></div>
       <div id="libTree">${treeHTML()}</div></section>`;
     hud();
     if (LIB.q) runSearch();
   }
+  /* ---------- Carnet d'erreurs, révision mélangée, cartes signalées ---------- */
+  const chapOfId = (id) => String(id).split("-")[0];
+  const inDom = (id) => { const e = DATA.entry(chapOfId(id)); return !!e && (e.domain || "med") === S.dom; };
+  const errIds = () => Object.keys(S.err).filter(inDom);
+  const flagIds = () => Object.keys(S.flags).filter((id) => DATA.has(chapOfId(id)));
+  function toolsBarHTML() {
+    const ne = errIds().length, nf = flagIds().length;
+    const sel = [...LIB.sel].filter((id) => DATA.has(id)), k = (c, m) => (c.counts && c.counts[m]) || 0;
+    const n = sel.reduce((s, id) => s + k(DATA.entry(id), LIB.mode === "open" ? "open" : "qcm"), 0);
+    return `<div class="lib-tools">
+        <button type="button" class="ltool" id="carnet">📕 Carnet d'erreurs <b>${ne}</b></button>
+        <button type="button" class="ltool${LIB.pick ? " on" : ""}" data-libsel="1" aria-pressed="${LIB.pick}">🔀 ${LIB.pick ? "Terminer la sélection" : "Révision mélangée"}</button>
+        ${nf ? `<button type="button" class="ltool" id="flags">🚩 Cartes signalées <b>${nf}</b></button>` : ""}
+      </div>
+      ${LIB.pick ? `<div class="mix-bar" role="region" aria-label="Révision mélangée">
+        <p>Coche les chapitres à mélanger ci-dessous (${sel.length} choisi${sel.length > 1 ? "s" : ""}).</p>
+        <div class="axes" role="group" aria-label="Type de questions">${[["qcm", "QCM"], ["open", "Questions ouvertes"]].map(([m, t]) => `<button type="button" class="axe${LIB.mode === m ? " on" : ""}" data-mixmode="${m}" aria-pressed="${LIB.mode === m}">${t}</button>`).join("")}</div>
+        <button type="button" class="btn wide" id="mixGo"${n ? "" : " disabled"}>${n ? `Lancer une série de ${Math.min(SERIE, n)} cartes mélangées (${n} disponibles)` : "Choisis au moins un chapitre"}</button></div>` : ""}`;
+  }
+  async function loadAll(ids) {
+    for (const id of new Set(ids)) { if (!DATA.has(id)) continue; try { await ensure(id); } catch (e) { say("Chapitre impossible à charger : " + (e.message || e), 4000); } }
+  }
+  async function mixStart() {
+    const chaps = [...LIB.sel].filter((id) => DATA.has(id)), mode = LIB.mode; if (!chaps.length) return;
+    await loadAll(chaps);
+    const ids = chaps.flatMap((id) => (BY[id] ? BY[id][mode] : []));
+    const titles = chaps.map((id) => DATA.entry(id).title).join(", ");
+    run(ids, mode, { label: "Retour à la bibliothèque", back: library, again: () => { LIB.sel = new Set(chaps); LIB.mode = mode; mixStart(); } });
+    if (G) say(`Série mélangée : ${titles}.`, 3500);
+  }
+  async function carnet() {
+    VIEW = "lib"; homeSkin(false);
+    if (G && G.ctl) G.ctl.abort(); G = null;
+    await loadAll(errIds().map(chapOfId));
+    const ids = errIds().filter((id) => CARD.has(id)), q = ids.filter((id) => cardOf(id).type === "qcm"), o = ids.filter((id) => cardOf(id).type === "open");
+    const per = {}; ids.forEach((id) => { const c = chapOfId(id); per[c] = (per[c] || 0) + 1; });
+    app.innerHTML = `<section class="panel lib">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><button type="button" class="link" data-lib="1">← Bibliothèque</button></nav>
+      <h1>📕 Carnet d'erreurs</h1>
+      <p class="lead">Les cartes que tu as ratées, tous chapitres confondus. Une carte sort du carnet quand tu la réussis du premier coup.</p>
+      ${ids.length ? `<div class="stats"><div class="stat"><b>${q.length}</b><span>QCM ratés</span></div><div class="stat"><b>${o.length}</b><span>questions ouvertes ratées</span></div></div>
+        <div class="acts" style="display:grid;gap:8px">
+          <button type="button" class="btn wide" data-cmode="qcm"${q.length ? "" : " disabled"}>Revoir mes QCM ratés</button>
+          <button type="button" class="btn ghost wide" data-cmode="open"${o.length ? "" : " disabled"}>Revoir mes questions ouvertes ratées</button></div>
+        <h2 class="h">Par chapitre</h2><ul class="rules">${Object.entries(per).map(([c, n]) => `<li>${esc(DATA.entry(c).subjectName)} › ${esc(DATA.entry(c).title)} : <b>${n}</b></li>`).join("")}</ul>`
+      : `<p class="lead"><b>Ton carnet est vide.</b> Les cartes ratées s'y ajouteront toutes seules.</p>`}</section>`;
+    hud();
+  }
+  function carnetRun(mode) {
+    const ids = errIds().filter((id) => CARD.has(id) && cardOf(id).type === mode);
+    run(ids, mode, { label: "Retour au carnet", back: carnet, again: () => carnetRun(mode) });
+  }
+  async function flagsView() {
+    VIEW = "lib"; homeSkin(false);
+    if (G && G.ctl) G.ctl.abort(); G = null;
+    await loadAll(flagIds().map(chapOfId));
+    const ids = flagIds();
+    app.innerHTML = `<section class="panel lib">
+      <nav class="crumbs" aria-label="Fil d'Ariane"><button type="button" class="link" data-lib="1">← Bibliothèque</button></nav>
+      <h1>🚩 Cartes signalées</h1>
+      <p class="lead">Copie la liste et envoie-la à Claude : il vérifiera chaque carte avec ton cours.</p>
+      ${ids.length ? `<div class="acts2" style="margin:12px 0"><button type="button" class="buy own" id="flagsCopy">Copier la liste</button><button type="button" class="try" id="flagsClear">Tout effacer</button></div>
+        <ul class="hits">${ids.map((id) => { const c = CARD.get(id), e = DATA.entry(chapOfId(id)), f = S.flags[id];
+          return `<li><div class="hit-b"><span class="mut">${esc(e.title)} · ${esc(id)} · ${esc(f.d)}</span><b>${esc(c ? c.q : "(carte introuvable)")}</b>${f.n ? `<span>🚩 ${esc(f.n)}</span>` : ""}<button type="button" class="link" data-unflag="${esc(id)}" style="justify-self:start">Retirer</button></div></li>`; }).join("")}</ul>`
+      : `<p class="lead">Aucune carte signalée.</p>`}</section>`;
+    hud();
+  }
+  function flagsCopy() {
+    const txt = "Cartes signalées sur RéviMed :\n\n" + flagIds().map((id) => { const c = CARD.get(id), f = S.flags[id];
+      return `- ${id} (${DATA.entry(chapOfId(id)).title})\n  Question : ${c ? c.q : "?"}\n  Réponse du site : ${c ? (c.o ? goodTxt(c) : (c.a || []).join(" ; ")) : "?"}\n  Remarque : ${f.n || "(aucune)"}`; }).join("\n\n");
+    const ok = () => say("Liste copiée : colle-la dans ta discussion avec Claude.");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(ok, () => download("cartes-signalees.txt", txt, "text/plain"));
+    else download("cartes-signalees.txt", txt, "text/plain");
+  }
+
   function treeHTML() {
     const q = SCHEMA.flat(LIB.q);
     const match = (y, sb, c) => !q || SCHEMA.flat([y.name, sb.name, c.title, c.source].join(" ")).includes(q);
@@ -209,7 +299,8 @@
           return `<div class="subj"><div class="subj-h"><h2>${esc(sb.name)}</h2><span class="mut">★ ${g}/${m}</span></div>
             <span class="meter" role="img" aria-label="Progression ${esc(sb.name)} : ${Math.round(pct(g, m))} %"><i style="width:${pct(g, m)}%"></i></span>
             <div class="chaps">${chapters.map((c) => { const st = PROG.starsOfChap(c.id), mc = maxStars(c), k = c.counts || {};
-              return `<button type="button" class="cat chap" data-chap="${esc(c.id)}"><span class="n">${esc(c.title)}${c.user ? ' <span class="tagu">perso</span>' : c.override ? ' <span class="tagu">modifié</span>' : ""}</span>
+              const picked = LIB.pick && LIB.sel.has(c.id);
+              return `<button type="button" class="cat chap${picked ? " on" : ""}" data-chap="${esc(c.id)}"${LIB.pick ? ` aria-pressed="${picked}"` : ""}><span class="n">${LIB.pick ? `<span class="tick" aria-hidden="true">${picked ? "☑" : "☐"}</span> ` : ""}${esc(c.title)}${c.user ? ' <span class="tagu">perso</span>' : c.override ? ' <span class="tagu">modifié</span>' : ""}</span>
                 <span class="s">${k.qcm || 0} QCM${k.cm ? ` (dont ${k.cm} multiples)` : ""} · ${k.open || 0} ouvertes · ${k.fiche ? k.fiche + " fiche" + (k.fiche > 1 ? "s" : "") : "pas de fiche"} · ★ ${st}/${mc}</span>
                 <span class="meter"><i style="width:${pct(st, mc)}%"></i></span></button>`; }).join("")}</div></div>`; }).join("")}</details>`;
     }).join("");
@@ -252,14 +343,14 @@
         <div class="axes" role="group" aria-label="Type de question">
           ${["Tous", ...R().axes].map((n, k) => `<button type="button" class="axe${S.axe === k ? " on" : ""}" data-axe="${k}" aria-pressed="${S.axe === k}">${esc(n)}</button>`).join("")}
         </div>
-        <h2 style="font-size:1rem">Choisis une partie</h2>
+        <h2 style="font-size:1rem">Choisis une ou plusieurs parties</h2>
         <div class="cats" role="group" aria-label="Partie du chapitre">
-          ${["Tout", ...R().sections].map((n, k) => { const l = pool(k), s = starsOf(l), m = l.length * 3;
-            return `<button type="button" class="cat${S.cat === k ? " on" : ""}" data-cat="${k}" aria-pressed="${S.cat === k}">
-              <span class="n">${esc(n)}</span><span class="s">${l.length} cartes · ★ ${s}/${m}</span>
+          ${["Tout", ...R().sections].map((n, k) => { const l = pool(k), s = starsOf(l), m = l.length * 3, on = k ? S.cats.includes(k) : !S.cats.length;
+            return `<button type="button" class="cat${on ? " on" : ""}" data-cat="${k}" aria-pressed="${on}">
+              <span class="n">${k ? `<span class="tick" aria-hidden="true">${on ? "☑" : "☐"}</span>` : ""}${esc(n)}</span><span class="s">${l.length} cartes · ★ ${s}/${m}</span>
               <span class="meter"><i style="width:${m ? (s / m * 100).toFixed(1) : 0}%"></i></span></button>`; }).join("")}
         </div>
-        <button type="button" class="btn wide" id="go"${pool(S.cat).length ? "" : " disabled"}>Lancer une série de ${Math.min(SERIE, pool(S.cat).length)} cartes</button>
+        <button type="button" class="btn wide" id="go"${poolSel().length ? "" : " disabled"}>Lancer une série de ${Math.min(SERIE, poolSel().length)} cartes${S.cats.length > 1 ? ` (${S.cats.length} parties mélangées)` : ""}</button>
         <ul class="rules">
           <li><b>★★★</b> bonne réponse du premier coup · <b>★★</b> avec un indice · <b>★</b> au rattrapage</li>
           ${open ? (AI.active() ? "<li>Écris ta réponse et envoie-la : Claude la compare point par point à la correction, avec ton cours comme seule source.</li>" : `<li>Écris ta réponse, envoie-la, puis compare-la à la correction et dis honnêtement si tu avais juste.${AI.usable() ? "" : " Pour une correction automatique : Boutique, « Correction par IA »."}</li>`) : ""}
@@ -339,9 +430,14 @@
   const closeFicheDlg = () => { if (typeof ficheDlg.close === "function") ficheDlg.close(); else ficheDlg.removeAttribute("open"); const b = $("#toFiche"); if (b) b.focus(); };
   ficheDlg.addEventListener("click", (e) => { if (e.target === ficheDlg || e.target.closest("#ficheClose")) closeFicheDlg(); });
 
-  function start() {
-    const p = shuffle(pool(S.cat)).sort((a, b) => (S.best[a] || 0) - (S.best[b] || 0)).slice(0, SERIE);
-    G = { mode: S.mode, queue: shuffle(p), i: 0, n: p.length, streak: 0, first: 0, coins: 0, stars: 0, retry: new Set(), hint: false, done: false, sent: false, opts: null, pick: null, multiN: 0, multiSum: 0, text: "", x2: false, snap: null, ctl: null };
+  function start() { run(poolSel(), S.mode, null); }
+  /* Série sur une liste de cartes (un chapitre, plusieurs chapitres, ou le carnet d'erreurs).
+     mix = { again(), back(), label } pour une série hors chapitre */
+  function run(ids, mode, mix) {
+    const p = shuffle(ids).sort((a, b) => (S.best[a] || 0) - (S.best[b] || 0)).slice(0, SERIE);
+    if (!p.length) return;
+    if (mix) VIEW = "mix";
+    G = { mix, mode, queue: shuffle(p), i: 0, n: p.length, streak: 0, first: 0, coins: 0, stars: 0, retry: new Set(), hint: false, done: false, sent: false, opts: null, pick: null, multiN: 0, multiSum: 0, text: "", x2: false, snap: null, ctl: null };
     if (S.boost > 0) { S.boost--; G.x2 = true; save(); say("✨ Doubleur activé : RéviCoins ×2 sur cette série."); }
     emit("streak", { streak: 0 });
     card();
@@ -363,16 +459,41 @@
             <span class="best">Meilleur score : ${"★".repeat(S.best[id] || 0) || "aucun"}</span>
           </div>`;
 
+  /* ---------- Réponse ouverte à l'oral (reconnaissance vocale du navigateur, en français) ---------- */
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  let rec = null;
+  function micStop() { if (rec) { const r = rec; rec = null; try { r.stop(); } catch (e) {} } const b = $("#micBtn"); if (b) { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); b.textContent = "🎤 Répondre à l'oral"; } const l = $("#micLive"); if (l) l.hidden = true; }
+  function mic() {
+    if (rec) return micStop();
+    if (!SR || !G || G.sent) return;
+    const ta = $("#ansText"), b = $("#micBtn"), live = $("#micLive"); if (!ta) return;
+    const r = new SR(); rec = r;
+    r.lang = "fr-FR"; r.continuous = true; r.interimResults = true;
+    const base = () => (ta.value && !/\s$/.test(ta.value) ? ta.value + " " : ta.value);
+    r.onresult = (e) => {
+      let fin = "", tmp = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) { const t = e.results[i][0].transcript; if (e.results[i].isFinal) fin += t; else tmp += t; }
+      if (fin) ta.value = base() + fin.trim();
+      live.hidden = !tmp; live.textContent = tmp ? "… " + tmp : "";
+    };
+    r.onerror = (e) => { const m = { "not-allowed": "Micro refusé : autorise-le dans le navigateur.", "no-speech": "Je n'ai rien entendu.", "network": "La dictée a besoin d'une connexion internet." }[e.error]; if (m) say(m, 4000); };
+    r.onend = () => { if (rec === r) micStop(); };
+    try { r.start(); } catch (e) { rec = null; say("Dictée impossible sur ce navigateur.", 4000); return; }
+    b.classList.add("on"); b.setAttribute("aria-pressed", "true"); b.textContent = "⏹ Arrêter la dictée"; live.hidden = false; live.textContent = "Parle, je t'écoute…";
+  }
+
   function card() {
+    micStop();
     const id = G.queue[G.i], c = cardOf(id), isRetry = G.retry.has(id);
     G.hint = false; G.done = false; G.sent = false; G.text = "";
     const multi = SCHEMA.isMulti(c); G.pick = multi ? new Set() : null;
-    const head = `<span class="tag">${esc(secName(c))}</span> <span class="tag axe-t">${esc(axeName(c))}</span>${isOpen(id) ? '<span class="tag retry">Réponse ouverte</span>' : ""}${multi ? '<span class="tag multi">Complément multiple</span>' : ""}${isRetry ? '<span class="tag retry">Rattrapage</span>' : ""}<h2 class="q">${esc(c.q)}</h2>`;
+    const head = `${G.mix && DATA.entry(c.chap) ? `<span class="tag">${esc(DATA.entry(c.chap).title)}</span> ` : ""}<span class="tag">${esc(secName(c))}</span> <span class="tag axe-t">${esc(axeName(c))}</span>${isOpen(id) ? '<span class="tag retry">Réponse ouverte</span>' : ""}${multi ? '<span class="tag multi">Complément multiple</span>' : ""}${isRetry ? '<span class="tag retry">Rattrapage</span>' : ""}<h2 class="q">${esc(c.q)}</h2>`;
     let body;
     if (isOpen(id)) {
       body = `<label class="sr" for="ansText">Ta réponse</label>
           <div class="bubble-in"><textarea id="ansText" rows="6" placeholder="Écris ta réponse ici, avec tes mots…"></textarea></div>
-          <div class="send-row"><button type="button" class="btn" id="send">Envoyer ma réponse</button><button type="button" class="link" id="idk">Je ne sais pas</button><span class="kbd">Ctrl + Entrée pour envoyer</span></div>`;
+          <div class="send-row"><button type="button" class="btn" id="send">Envoyer ma réponse</button>${SR ? `<button type="button" class="try mic" id="micBtn" aria-pressed="false">🎤 Répondre à l'oral</button>` : ""}<button type="button" class="link" id="idk">Je ne sais pas</button><span class="kbd">Ctrl + Entrée pour envoyer</span></div>
+          <p class="mic-live" id="micLive" aria-live="polite" hidden></p>`;
     } else {
       const n = SCHEMA.goods(c);
       G.opts = shuffle(c.o.map((t, k) => ({ t, ok: k < n })));
@@ -388,6 +509,7 @@
         <section class="face back" id="back"></section>
       </div></div>`;
     hud();
+    if (app.getBoundingClientRect().top < 0) window.scrollTo(0, 0);   // la carte commence en haut de l'écran
     if (isOpen(id)) setTimeout(() => { const t = $("#ansText"); if (t) t.focus({ preventScroll: true }); }, 60);
   }
 
@@ -416,10 +538,11 @@
     if (ok) {
       stars = isRetry ? 1 : G.hint ? 2 : 3;
       coins = (isRetry ? GAIN.retry : G.hint ? GAIN.hint : base + GAIN.streakStep * Math.min(G.streak, GAIN.streakMax)) * (G.x2 ? 2 : 1);
-      if (!isRetry) { G.streak++; G.first++; }
+      if (!isRetry) { G.streak++; G.first++; delete S.err[id]; }   // réussie du premier coup : sort du carnet d'erreurs
       S.best[id] = Math.max(S.best[id] || 0, stars);
       S.coins += coins; G.coins += coins; G.stars += stars;
     } else {
+      S.err[id] = Date.now();
       if (G.streak >= 2 && S.shields > 0) { S.shields--; shield = true; } else G.streak = 0;
       if (!isRetry) { G.retry.add(id); G.queue.push(id); }
     }
@@ -430,7 +553,22 @@
       ${ok ? `<div class="stars3" aria-label="${r.stars} étoile${r.stars > 1 ? "s" : ""} sur 3">${[1, 2, 3].map((n) => `<span class="${n <= r.stars ? "f" : ""}">★</span>`).join("")}</div>` : ""}
       ${ok ? `<div class="gain"><span class="pill"><span class="star">★</span>+${r.stars}</span><span class="pill">${coinHTML}+${r.coins} RéviCoins${G.x2 ? " ✨" : ""}</span>${G.streak > 1 && !r.isRetry ? `<span class="pill">🔥 série de ${G.streak}</span>` : ""}</div>`
            : `<p class="expl" style="color:var(--mut)">${r.isRetry ? "Cette carte reviendra dans une prochaine série." : "Cette carte reviendra à la fin de la série pour un rattrapage."}${r.shield ? ` <b>🛡️ Bouclier utilisé : ta série de ${G.streak} est préservée.</b>` : ""}</p>`}
-      <button type="button" class="btn wide" id="next">${G.i + 1 >= G.queue.length ? "Voir le bilan" : "Carte suivante"}</button>`;
+      <button type="button" class="btn wide" id="next">${G.i + 1 >= G.queue.length ? "Voir le bilan" : "Carte suivante"}</button>${flagHTML(G.queue[G.i])}`;
+  /* Signaler une carte douteuse (note gardée dans la progression, liste exportable depuis la bibliothèque) */
+  const flagHTML = (id) => `<div class="flag-zone" id="flagZone">${S.flags[id] ? `<p class="flag-done">🚩 Carte signalée${S.flags[id].n ? ` : « ${esc(S.flags[id].n)} »` : ""} · <button type="button" class="link" id="flagUndo">Annuler</button></p>`
+      : `<button type="button" class="link flag-btn" id="flagOpen">🚩 Signaler une erreur dans cette carte</button>`}</div>`;
+  function flagForm() {
+    const z = $("#flagZone"); if (!z) return;
+    z.innerHTML = `<label class="sr" for="flagNote">Ce qui ne va pas</label><textarea id="flagNote" class="inp" rows="2" maxlength="500" placeholder="Ce qui ne va pas (facultatif) : réponse fausse, question ambiguë…"></textarea>
+      <div class="send-row"><button type="button" class="try" id="flagSend">Signaler</button><button type="button" class="link" id="flagCancel">Annuler</button></div>`;
+    $("#flagNote").focus();
+  }
+  function flagSet(on) {
+    const id = G && G.queue[G.i]; if (!id) return;
+    if (on) { S.flags[id] = { n: ($("#flagNote") ? $("#flagNote").value.trim() : "").slice(0, 500), d: new Date().toISOString().slice(0, 10) }; say("Carte signalée. La liste est dans la bibliothèque, « Cartes signalées »."); }
+    else delete S.flags[id];
+    save(); const z = $("#flagZone"); if (z) z.outerHTML = flagHTML(id);
+  }
   function after(ok, r) {
     if (ok) { celebrate(r.stars * 6); hud("#coinCount"); emit("correct", { stars: r.stars, streak: G.streak }); } else { hud(); emit("wrong"); }
     emit("streak", { streak: G.streak }); streakHud();
@@ -498,6 +636,7 @@
     if (!G || G.sent || G.mode !== "open") return;
     const ta = $("#ansText"), txt = skip ? "" : (ta ? ta.value.trim() : "");
     if (!skip && !txt) { ta.focus(); ta.classList.remove("shake"); void ta.offsetWidth; ta.classList.add("shake"); return; }
+    micStop();
     G.sent = true; G.text = txt; G.snap = null;
     const c = cardOf(G.queue[G.i]), ai = !!txt && AI.active();
     $("#back").innerHTML = `
@@ -562,6 +701,7 @@
   function end() {
     const pct = Math.round(G.first / G.n * 100), bonus = pct >= 80 ? GAIN.bonus * (G.x2 ? 2 : 1) : 0;
     if (bonus) { S.coins += bonus; G.coins += bonus; save(); celebrate(14); }
+    const mix = G.mix;
     const msg = pct === 100 ? "Sans faute. Tu es prêt." : pct >= 80 ? "Très solide." : pct >= 50 ? "Ça rentre. Refais une série." : "Les cartes ratées reviendront en priorité.";
     app.innerHTML = `
       <section class="panel end">
@@ -575,13 +715,14 @@
           ${G.multiN ? `<span class="pill big" title="Moyenne des propositions bien jugées, au premier passage">Note des QCM multiples : ${Math.round(G.multiSum / G.multiN * 100)} %</span>` : ""}
         </div>
         <div class="acts">
-          <button type="button" class="btn wide" id="go">Nouvelle série</button>
-          <button type="button" class="btn ghost wide" id="toHome">Retour au chapitre</button>
+          <button type="button" class="btn wide" id="${mix ? "mixAgain" : "go"}">Nouvelle série</button>
+          <button type="button" class="btn ghost wide" id="${mix ? "mixBack" : "toHome"}">${mix ? esc(mix.label) : "Retour au chapitre"}</button>
         </div>
       </section>`;
-    G = null;
+    G = null; LASTMIX = mix;
     hud("#coinCount");
   }
+  let LASTMIX = null;
 
   /* ---------- Boutique ---------- */
   const shop = $("#shop");
@@ -594,6 +735,9 @@
         ${ITEMS.map((it) => `<div class="item"><span class="ic">${it.ic}</span><div><div class="nm">${it.n}</div><div class="ds">${it.d}</div></div>
           <button type="button" class="buy" data-buy="${it.id}" ${S.coins < it.p ? "disabled" : ""}>${coinHTML}${it.p}</button></div>`).join("")}
       </div></div>
+      <div class="sec"><h3>Affichage</h3><div class="items"><div class="item"><span class="ic">🌙</span><div><div class="nm">Mode sombre</div>
+          <div class="ds">« Auto » suit le réglage de ton téléphone ou de ton ordinateur. S'applique aux thèmes Clinique et Cozy lofi, et à l'accueil.</div></div>
+          <div class="acts2">${[["auto", "Auto"], ["off", "Clair"], ["on", "Sombre"]].map(([v, t]) => `<button type="button" class="${S.dark === v ? "buy own" : "try"}" data-dark="${v}" aria-pressed="${S.dark === v}">${t}</button>`).join("")}</div></div></div></div>
       ${aiHTML()}
       <div class="sec"><h3>Thèmes · ${S.owned.length} sur ${THEMES.length}</h3><div class="items">
         ${THEMES.map((k) => { const own = S.owned.includes(k.id), cur = S.skin === k.id;
@@ -691,7 +835,7 @@
     if (typeof shop.close === "function") shop.close(); else shop.removeAttribute("open");
     const hb = $("#hintBtn"); if (hb && G && !G.hint && !G.done) hb.textContent = `💡 Utiliser un indice (${S.hints})`;
     streakHud();
-    if (!G && !$("#toHome") && !IMPORTER.active && R()) { if (VIEW === "lib") library(); else if (VIEW === "home") welcome(); else home(); }
+    if (!G && !$(".end") && !IMPORTER.active && R()) { if (VIEW === "lib") library(); else if (VIEW === "home") welcome(); else home(); }
   }
   function disarm() { clearTimeout(armed); armed = 0; const r = $("#resetBtn"); r.classList.remove("arm"); r.textContent = "Réinitialiser ma progression"; }
 
@@ -702,6 +846,7 @@
       if (!armed) { t.classList.add("arm"); t.textContent = "Tout effacer ? Clique encore pour confirmer"; armed = setTimeout(disarm, 4000); return; }
       disarm(); stopPreview(); const cur = S.chap; PROG.reset(); S = PROG.S; S.chap = cur; Object.values(CH).forEach((ch) => PROG.syncVersion(ch.id, ch.v)); S = PROG.S; fixSel(); save(); applySkin(); note("Progression remise à zéro."); drawShop(); if (!G && R()) home(); return;
     }
+    if (t.dataset.dark) { S.dark = t.dataset.dark; save(); applyDark(); drawShop(); return; }
     if (t.dataset.buy) {
       const it = ITEMS.find((x) => x.id === t.dataset.buy);
       if (S.coins < it.p) return;
@@ -776,11 +921,27 @@
     if (t.dataset.lib) return library();
     if (t.dataset.welcome) return welcome();
     if (t.dataset.dom) { S.dom = t.dataset.dom; LIB.q = ""; save(); return library(); }
+    if (t.dataset.chap && LIB.pick && t.classList.contains("chap") && VIEW === "lib") { const id = t.dataset.chap; if (LIB.sel.has(id)) LIB.sel.delete(id); else LIB.sel.add(id); return library(); }
     if (t.dataset.chap) { if (t.dataset.ff) { const [f, i] = t.dataset.ff.split(":"); S.mode = "fiche"; FE.fmt = f; FE.focus = +i; FE.edit = false; } else if (t.dataset.fq && S.mode === "fiche") S.mode = "qcm"; openChap(t.dataset.chap); }
-    else if (t.dataset.cat !== undefined) { S.cat = +t.dataset.cat; save(); home(); }
+    else if (t.dataset.cat !== undefined) { const k = +t.dataset.cat; S.cat = 0; S.cats = !k ? [] : S.cats.includes(k) ? S.cats.filter((x) => x !== k) : [...S.cats, k].sort((a, b) => a - b); save(); home(); }
     else if (t.dataset.axe !== undefined) { S.axe = +t.dataset.axe; save(); home(); }
     else if (t.dataset.qf !== undefined) { S.qf = +t.dataset.qf; save(); home(); }
     else if (t.id === "go") start();
+    else if (t.id === "mixAgain") { if (LASTMIX) LASTMIX.again(); }
+    else if (t.id === "mixBack") { if (LASTMIX) LASTMIX.back(); else library(); }
+    else if (t.id === "flagOpen") flagForm();
+    else if (t.id === "flagSend") flagSet(true);
+    else if (t.id === "flagCancel" || t.id === "flagUndo") { if (t.id === "flagUndo") flagSet(false); else { const z = $("#flagZone"); if (z) z.outerHTML = flagHTML(G.queue[G.i]); } }
+    else if (t.id === "micBtn") mic();
+    else if (t.dataset.libsel !== undefined) { LIB.pick = !LIB.pick; if (!LIB.pick) LIB.sel.clear(); library(); }
+    else if (t.dataset.mixmode) { LIB.mode = t.dataset.mixmode; library(); }
+    else if (t.id === "mixGo") mixStart();
+    else if (t.id === "carnet") carnet();
+    else if (t.id === "flags") flagsView();
+    else if (t.dataset.cmode) { carnetRun(t.dataset.cmode); }
+    else if (t.id === "flagsCopy") flagsCopy();
+    else if (t.dataset.unflag) { delete S.flags[t.dataset.unflag]; save(); flagsView(); }
+    else if (t.id === "flagsClear") { if (confirmDel(t)) { S.flags = {}; save(); flagsView(); } }
     else if (t.id === "toHome") home();
     else if (t.id === "hintBtn") useHint();
     else if (t.id === "next") next();
@@ -807,6 +968,7 @@
   });
   document.addEventListener("keydown", (e) => {
     if (shop.open || ficheDlg.open || lofiShop.open || !G) return;
+    if (e.target && e.target.id === "flagNote") return;
     if (G.mode === "open") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey) && !G.sent) { e.preventDefault(); send(false); } return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (G.pick && e.key === "Enter" && !G.done && e.target.id !== "checkMulti") { e.preventDefault(); checkMulti(); return; }
@@ -819,7 +981,7 @@
   async function openChap(id) {
     if (!DATA.has(id)) return;
     try { await ensure(id); } catch (e) { say("Chapitre impossible à charger : " + (e.message || e), 5000); return; }
-    if (S.chap !== id) { S.chap = id; S.cat = 0; S.axe = 0; }
+    if (S.chap !== id) { S.chap = id; S.cat = 0; S.cats = []; S.axe = 0; }
     S.dom = DATA.entry(id).domain || "med";
     fixSel(); save(); home();
   }

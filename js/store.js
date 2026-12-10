@@ -6,7 +6,7 @@ const PROG = (() => {
   "use strict";
   const KEY = "apflash.v2", OLD = "apflash.v1";
   const RUB2CHAP = { ap: "pv", reins: "reins", micro: "bact" };
-  const fresh = () => ({ schema: 2, coins: 0, hints: 2, shields: 0, boost: 0, best: {}, ver: {}, owned: ["clinique"], skin: "clinique", lofi: [], dom: "med",
+  const fresh = () => ({ schema: 2, coins: 0, hints: 2, shields: 0, boost: 0, best: {}, ver: {}, owned: ["clinique"], skin: "clinique", lofi: [], dom: "med", err: {}, flags: {}, cats: [], dark: "auto",
     chap: "pv", cat: 0, axe: 0, qf: 0, mode: "qcm", migrated: null });
   const num = (v, d) => (Number.isFinite(+v) && +v >= 0 ? Math.floor(+v) : d);
 
@@ -21,6 +21,11 @@ const PROG = (() => {
     if (Array.isArray(r.owned)) S.owned = [...new Set(["clinique", ...r.owned.filter((x) => typeof x === "string")])];
     if (Array.isArray(r.lofi)) S.lofi = [...new Set(r.lofi.filter((x) => typeof x === "string"))];
     if (S.qf > 2) S.qf = 0;
+    /* carnet d'erreurs : id → date du dernier échec ; cartes signalées : id → { n: note, d: date } */
+    if (r.err && typeof r.err === "object" && !Array.isArray(r.err)) for (const [k, v] of Object.entries(r.err)) if (Number.isFinite(+v)) S.err[String(k)] = +v;
+    if (r.flags && typeof r.flags === "object" && !Array.isArray(r.flags)) for (const [k, v] of Object.entries(r.flags)) if (v && typeof v === "object") S.flags[String(k)] = { n: String(v.n || "").slice(0, 500), d: String(v.d || "").slice(0, 10) };
+    if (Array.isArray(r.cats)) S.cats = [...new Set(r.cats.map((x) => num(x, 0)).filter((x) => x > 0))].sort((a, b) => a - b);
+    if (r.dark === "on" || r.dark === "off") S.dark = r.dark;
     if (typeof r.skin === "string") S.skin = r.skin;
     if (typeof r.chap === "string") S.chap = r.chap;
     if (typeof r.dom === "string") S.dom = r.dom;

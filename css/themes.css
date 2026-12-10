@@ -264,3 +264,10 @@
 .gold .vinyl{filter:drop-shadow(0 0 5px rgb(224 177 58 / .6))}
 @media (max-width:1239px){.radio{top:auto;bottom:8px;left:8px;width:calc(100vw - 124px);max-width:340px;padding:9px 11px}.r-i,.r-bar,.r-st{display:none}.r-tr{margin:6px 0 2px}.r-n{font-size:1.15rem}.r-row{margin-top:4px}.r-btns button{width:28px;height:28px}.r-vol{margin-top:4px}.r-vp{display:none}.r-more{margin-top:5px;gap:4px}.r-hint{display:none}.r-chip{height:26px;min-width:26px}}
 [data-skin="home"] .w-title{font-size:clamp(3rem,8vw,4.4rem);line-height:1}
+
+/* ============ MODE SOMBRE (automatique ou forcé : data-dark="1" sur <html>) ============ */
+[data-dark="1"][data-skin="clinique"]{--bg:#0f1a1f;--card:#16252c;--ink:#e4eef1;--mut:#9db1b9;--line:#2a3d45;--on-bg:#e4eef1;--accent:#3cb8c2;--on-accent:#062226;--soft:#1d3239;
+  --good:#5fd39a;--good-bg:#163a2a;--bad:#ff8a8a;--bad-bg:#45201f;--shadow:0 8px 26px rgb(0 0 0 / .45);color-scheme:dark;
+  --pattern:linear-gradient(#17262c 1px,transparent 1px),linear-gradient(90deg,#17262c 1px,transparent 1px)}
+[data-dark="1"][data-skin="cozy"],[data-dark="1"][data-skin="home"]{--bg:#2b2536;--card:#3a3248;--ink:#f6e9dc;--mut:#c2b1bd;--line:#55496a;--soft:#473d59;--accent:#f0a57f;--on-accent:#2b2536;--on-bg:#f6e9dc;--good:#a7d6a0;--good-bg:#33473a;--bad:#f2a199;--bad-bg:#553440;
+  --pattern:radial-gradient(ellipse 55% 45% at 85% 100%,rgb(255 190 120 / .25),transparent),radial-gradient(ellipse 60% 50% at 10% 0,#3d3560,transparent);--shadow:0 14px 40px rgb(0 0 0 / .45);color-scheme:dark}
