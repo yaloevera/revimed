@@ -329,3 +329,20 @@ button.dom:hover{border-color:var(--accent);background:var(--soft);transform:tra
 .dom-more{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:22px}
 .dom-more .dom{width:min(170px,calc(50% - 6px))}
 .dom-soon{opacity:.55;border-style:dashed}
+
+/* ---- carnet d'erreurs, révision mélangée, signalement, dictée ---- */
+.lib-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.ltool{display:inline-flex;align-items:center;gap:4px;padding:7px 12px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:.9rem}
+.ltool:hover{border-color:var(--accent)}
+.lib-tools .ltool b{margin-left:4px;font-variant-numeric:tabular-nums}
+.lib-tools .ltool.on{border-color:var(--accent);background:var(--soft)}
+.mix-bar{position:sticky;top:62px;z-index:3;box-shadow:var(--shadow);margin:10px 0;padding:12px 14px;border:2px solid var(--accent);border-radius:var(--rb);background:var(--soft);display:grid;gap:10px}
+.mix-bar p{margin:0}
+.tick{font-size:1.05em;margin-right:4px;color:var(--accent)}
+.flag-zone{margin:12px 0 0;text-align:center;display:grid;gap:8px}
+.flag-btn{font-size:.85rem;color:var(--mut)}
+.flag-done{margin:0;font-size:.88rem;color:var(--mut)}
+.mic.on{border-color:var(--bad);color:var(--bad);animation:micp 1.4s ease-in-out infinite}
+@keyframes micp{50%{box-shadow:0 0 0 6px rgb(194 59 59 / .18)}}
+.mic-live{margin:6px 0 0;font-size:.9rem;color:var(--mut);font-style:italic}
+@media (max-width:620px){.mix-bar{top:58px;padding:8px 10px;gap:6px}.mix-bar p{display:none}.mix-bar .btn{padding:9px 12px;font-size:.95rem}}
