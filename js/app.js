@@ -622,6 +622,7 @@
   }
   function openLofi() {
     if (!lofiOK()) return;
+    if (G && G.snap) { G.snap = null; const u = $("#aiUndo"); if (u) u.remove(); }   // un achat fige la note
     lofiNote(""); drawLofi();
     if (typeof lofiShop.showModal === "function") { if (!lofiShop.open) lofiShop.showModal(); } else lofiShop.setAttribute("open", "");
   }
@@ -730,7 +731,7 @@
     } else if (t.id === "progImp") {
       const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
       inp.onchange = () => { const f = inp.files[0]; if (!f) return; f.text().then((txt) => {
-        try { PROG.importJSON(txt); (PROG.pendingV1 ? legacy().then((l) => PROG.finishV1(l)) : Promise.resolve()).then(() => { S = PROG.S; Object.values(CH).forEach((ch) => { PROG.syncVersion(ch.id, ch.v); }); S = PROG.S; applySkin(); note("Progression importée."); drawShop(); if (!G) home(); }); }
+        const cur = S.chap; try { PROG.importJSON(txt); (PROG.pendingV1 ? legacy().then((l) => PROG.finishV1(l)) : Promise.resolve()).then(() => { S = PROG.S; Object.values(CH).forEach((ch) => { PROG.syncVersion(ch.id, ch.v); }); S = PROG.S; if (!CH[S.chap]) S.chap = cur; fixSel(); save(); applySkin(); note("Progression importée."); drawShop(); if (!G) home(); }); }
         catch (e) { note("Fichier non reconnu : ce n'est pas une sauvegarde de progression."); } }); };
       inp.click();
     } else if (t.id === "aiDel") {
@@ -805,7 +806,7 @@
     clearTimeout(LIB.t); LIB.t = setTimeout(runSearch, 250);
   });
   document.addEventListener("keydown", (e) => {
-    if (shop.open || ficheDlg.open || !G) return;
+    if (shop.open || ficheDlg.open || lofiShop.open || !G) return;
     if (G.mode === "open") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey) && !G.sent) { e.preventDefault(); send(false); } return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (G.pick && e.key === "Enter" && !G.done && e.target.id !== "checkMulti") { e.preventDefault(); checkMulti(); return; }

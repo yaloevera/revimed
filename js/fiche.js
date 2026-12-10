@@ -60,6 +60,7 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
  .fiche table.ftab td:last-child{border-bottom:0}
  .fiche table.ftab td[data-l]::before{content:attr(data-l) " : ";font-weight:700;color:var(--f-mut)}
  .fiche table.ftab tbody th{background:#eef2f6}
+ .fiche table.ftab caption{display:block;width:100%}
 }
 @media print{
  @page{margin:12mm 11mm}

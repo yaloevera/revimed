@@ -383,7 +383,7 @@ const LOFI = (() => {
     }
   }
   function advance(t0) { let i = oi + 1; if (i >= list.length) { i = 0; if (shuffle) mkOrder(); } setTrack(i, t0); }
-  function tick() { if (!ac) return; const now = ac.currentTime; schedule(now + .2); ambTick(now); }
+  function tick() { if (!ac) return; const now = ac.currentTime; schedule(now + (document.hidden ? 1.5 : .2)); ambTick(now); }
   function mkOrder(keepFirst) {
     order = list.map((_, i) => i);
     if (shuffle) { for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
