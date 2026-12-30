@@ -46,6 +46,10 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
 .fiche thead{display:table-header-group}
 .ftw.kk table{border-left:4px solid var(--c)}
 .refs{font-size:.82rem;margin:4px 0 0;padding-left:18px}
+.fimg{display:inline-block;box-sizing:border-box;vertical-align:top;width:calc(50% - 8px);margin:4px 2px;padding:6px;border:1px solid var(--f-line);border-radius:8px;background:#fff;color:#000;text-align:center;break-inside:avoid;page-break-inside:avoid}
+.fimg.wide{width:calc(100% - 4px)}
+.fimg figcaption{font-weight:700;font-size:.9rem;margin:0 0 4px}
+.fimg img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;margin:0 auto}
 .legend{display:flex;flex-wrap:wrap;gap:5px 10px;margin:0 0 12px;padding:8px 10px;border:1px solid var(--f-line);border-radius:10px;font-size:.78rem}
 .legend span{display:inline-flex;align-items:center}
 .f-src{font-size:.75rem;color:var(--f-mut);margin-top:16px;border-top:1px solid var(--f-line);padding-top:6px}
@@ -53,6 +57,7 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
 @keyframes fhit{0%{background:#fff3c4}100%{}}
 @media (max-width:560px){
  .fiche{padding:14px 10px 22px;font-size:14.5px}
+ .fimg{width:100%;margin:4px 0}
  .fiche table.ftab thead{display:none}
  .fiche table.ftab,.fiche table.ftab tbody,.fiche table.ftab tr,.fiche table.ftab td,.fiche table.ftab th{display:block;width:100%}
  .fiche table.ftab tr{border:1px solid var(--f-line);border-radius:8px;margin:0 0 8px;padding:4px 0;background:#fff}
@@ -93,6 +98,10 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
       case "h3": return `<h3 id="${id}" data-i="${i}">${inl(b.t)}${tools}</h3>`;
       case "list": return `<div id="${id}" data-i="${i}">${tools}<ul class="fli${b.cat ? " kk k-" + esc(b.cat) : ""}">${b.t ? `<li><b>${inl(b.t)}</b></li>` : ""}${(b.items || []).map((x) => `<li>${inl(x)}</li>`).join("")}</ul></div>`;
       case "table": return `<div id="${id}" data-i="${i}">${tools}${table(b)}</div>`;
+      case "image": {
+        const im = (opt && opt.ch && opt.ch.images || {})[b.img], ok = typeof im === "string" && /^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(im);
+        return `<figure class="fimg${b.wide ? " wide" : ""}" id="${id}" data-i="${i}">${tools}<figcaption>${inl(b.t)}</figcaption>${ok ? `<img src="${im}" alt="${esc(b.t)}">` : ""}</figure>`;
+      }
       default: return `<div class="fb k-${esc(b.k)}" id="${id}" data-i="${i}">${tools}${tagHTML(b.k, b.hc)}${b.t ? inl(b.t) : ""}${b.items && b.items.length ? items(b.items) : ""}${b.refs && b.refs.length ? `<ul class="refs">${b.refs.map((r) => `<li>${esc(docName(opt, r.doc))}${r.slide != null ? ", diapo " + esc(r.slide) : ""} : « ${esc(r.quote)} »</li>`).join("")}</ul>` : ""}</div>`;
     }
   }
@@ -157,7 +166,7 @@ ul.fli.kk{border-left:4px solid var(--c);padding:3px 0 3px 8px;background:var(--
       return clean(Object.assign({ k, t, items: lines.map((l) => l.replace(/^[-•▸]\s*/, "")) }, keep));
     }
     const text = lines.filter((l) => !/^[-•▸]\s/.test(l)).join("\n"), its = lines.filter((l) => /^[-•▸]\s/.test(l)).map((l) => l.replace(/^[-•▸]\s*/, ""));
-    const o = clean(Object.assign({ k, t: text }, keep)); if (its.length) o.items = its; return o;
+    const o = clean(Object.assign({ k, t: text }, keep)); if (k === "image" && old) { o.img = old.img; if (old.wide) o.wide = true; } if (its.length) o.items = its; return o;
   }
 
   /* ---------- Enregistrer sous ---------- */

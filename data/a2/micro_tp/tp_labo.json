@@ -1,0 +1,854 @@
+{
+ "schema": 1,
+ "id": "tp_labo",
+ "v": 1,
+ "title": "Laboratoire et stérilisation",
+ "h1": "Travail au laboratoire et stérilisation",
+ "lead": "TP 1.1, 1.2 et 2.1, l'essentiel pour l'examen de TP.",
+ "source": "TP 1.1 « Conduite au laboratoire », TP 1.2 « La stérilisation » et TP 2.1 « Diagnostic de laboratoire »",
+ "sections": [
+  "1. Règles du laboratoire",
+  "2. Étapes du diagnostic",
+  "3. Stérilisation par la chaleur",
+  "4. Autres stérilisations",
+  "5. Désinfectants et antiseptiques"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "tp_labo-t11",
+   "name": "TP 1.1 Conduite au laboratoire",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "MICROBIOLOGIE – Travaux pratiques",
+     "text": "MICROBIOLOGIE – Travaux pratiques"
+    },
+    {
+     "n": 2,
+     "title": "PRINCIPES DE CONDUITE AU LABORATOIRE DE MICROBIOLOGIE",
+     "text": "PRINCIPES DE CONDUITE AU LABORATOIRE DE MICROBIOLOGIE\nLe laboratoire travaille avec des produits pathologiques contaminés par des germes microbiens, mais aussi avec des produits stériles.\nDans la salle de travaux pratiques de microbiologie, il est interdit de manger, de fumer, de poser des sacs sur la table de travail.\nDans le laboratoire de microbiologie, le personnel doit porter des peignoirs médical, parfois aussi des gants, des bonnets, des lunettes de protection, des masques.\nLes personnes qui manipulent/travaillent avec des produits pathologiques ou des cultures microbiennes se laveront les mains à l'eau et au savon après avoir terminé leur travail."
+    },
+    {
+     "n": 3,
+     "title": "LE RÔLE DE LA MICROBIOLOGIE (MÉDICALE) ET DU LABORATOIRE DE MICROBIOLOGIE MÉDICALE",
+     "text": "MICROBIOLOGIE (MÉDICALE) étudie les microorganismes pathogènes ou commensaux (BACTÉRIES, VIRUS, PARASITES, CHAMPIGNONS) dans les échantillons biologiques/produits pathologiques, impliqués dans les maladies infectieuses humaines et les interactions entre le macroorganisme et ces microorganismes.\nMB - critères de classement :\n- selon le type de microbe analysé : - bactérie (laboratoire de bactériologie) → bactériose\n- virus (laboratoire de virologie) → virose\n- parasites (laboratoire de parasitologie) → parasitose\n- champignons (laboratoire de mycologie) → mycoses\n- selon le domaine d'investigation : - aérien\n- le sol\n- l'eau\n- épicerie\n- industriel"
+    },
+    {
+     "n": 4,
+     "title": "Phases d'investigation microbiologique (algorithme) = 7",
+     "text": "Phases d'investigation microbiologique (algorithme) = 7\nhypothèse clinique\ndemande d'analyse\ncollecte des PB/PP, étiquetage, conservation, transport au laboratoire)\nenregistrement et examen des PB/PP (examen direct : macroscopique, microscopique, autres méthodes rapides)\nrésultat préliminaire - si possible\nculture pour isolement en culture pure : milieux adaptés, atmosphère, température, temps\nrésultat préliminaire\nplus/moins sous-culture\nidentification complète\nantibiogramme\nrédaction du bulletin d'analyse\ninterprétation des résultats par le médecin\nleur effet sur la décision clinique"
+    }
+   ]
+  },
+  {
+   "id": "tp_labo-t12",
+   "name": "TP 1.2 La stérilisation",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "La stérilisation",
+     "text": "La stérilisation\nLa notion de stérile signifie le manque total d’aucune forme de vie sur la surface et intérieur des objets, substances liquides et/ou solides. La stérilisation représente donc, la totalité des moyens qu’influencent la destruction ou enlèvement complet des microorganismes (bactéries en forme végétative ou spores, protozoaires, fungs, virus).\nLes méthodes de stérilisation sont:\n-   par des agents physiques:\n1. la chaleur sèche et la chaleur humide ;\n2. les radiations;\n3. la filtration;\n4. les ultrasons\n-   agents chimiques:\n1. oxyde d’éthylène\n2. β-propilolactone\n3. glutaraldéhyde\n4. formaldéhyde\nLes agents physiques dans la stérilisation\nI.  La chaleur\nLes bactéries dans leur forme végétative, et aussi les spores et les virus sont détruites par chaleur, par la carbonisation et coagulation des protéines. La durée de la stérilisation dépend de la température, pression, humidité de l’environnement, et aussi de la performance de l’appareil utilisé.\nLa stérilisation par chaleur sèche.\n1. Le flambage assume le passage des objets directement sur la flamme ; c’est une méthode de stérilisation, spécifique pour le laboratoire de microbiologie, utilisée pour :"
+    },
+    {
+     "n": 2,
+     "title": "-   l’anse de platine (bactériologique), qui se chauffe jusqu’à l’incandescence, lorsque on arrive à la température de 3",
+     "text": "-   l’anse de platine (bactériologique), qui se chauffe jusqu’à l’incandescence, lorsque on arrive à la température de 3200 ⁰ C; l’opération se fait avant et après chaque exécution faite avec l’anse; la manouvre doit se faire avec attention, parce que le matériel infectieux chargé sur l’anse bactériologique, sous l’influence du chaleur peut commencer à bouillir et ainsi il peut répandre des particules dans l’environnement, en périclitant le personnel de laboratoire et les milieu de culture qui se peuvent contaminer. Ce risque se peut réduire beaucoup, si le flambage se réalise dans l’intérieur d’un cylindre métallique chauffé électrique.\n-   le goulot des ballons et éprouvettes avant d’ouvrir et après fermer ;\n-   la surface externe des bouts des pipettes Pasteur;\n-   les fioles avec produits lyophilisâtes, après l’ouverture et avant la solvatation du contenue ;\nL’éclaboussure avec alcool et l’allumage du quelques instruments de chirurgie petite, aiguilles de seringue, etc. c’est une méthode incorrecte, qui ne se recommande pas même pas dans les situations d’émergence.\n2. La stérilisation par chaleur sèche dans le four Poupinel se réalise au 180⁰ C et dure une heure."
+    },
+    {
+     "n": 3,
+     "title": "Par cette procédure on stérilise : la verrerie de laboratoire, instrumentes chirurgicale métalliques, seringues de type ",
+     "text": "Par cette procédure on stérilise : la verrerie de laboratoire, instrumentes chirurgicale métalliques, seringues de type Luer, instruments de stomatologie comme: des miroirs dentaires, sondes, penses, exclamatoires, aiguilles (de nerve, Kerr, Hedstrom, Lentullo), la matrice et la port-matrice, pierres de classement, fraiseuses dentaires, cuillères métalliques pour prendre les empreintes, des oppressants de langue, l’instrumentaire pour l’extraction, séparateurs, etc.\n-   avant de s’introduire dans le four Poupinel, l’instrumentaire entier se lave avec eau e détergents, se relise un bon rinçage, se sèche et s’emballage; la verrerie de laboratoire va s’empaqueter en papier blanche, individuel ou groupé. Les éprouvettes, les ballons, les cylindres se bondent avec des bouchons et se couvrent avec des capuchons de papier bandés avec corde ; avant l’action d’emballer, les pipetes se bouchent avec des bouchons d’ouate sur l’orifice d’aspiration, pour prévenir l’aspiration du produit et aussi sa contamination avec la flore buccale de la personne qui travaille. L’instrumentaire dentaire se stérilise en boites métalliques spéciales, fermées ;\n-   dans le four Poupinel on ne peut pas stériliser: seringues avec armature métallique, filtres bactériologiques, des objets de caoutchouc, cuir, fourrure et matériaux plastiques."
+    },
+    {
+     "n": 4,
+     "title": "Le contrôle de la stérilisation : le papier d’emballage initial blanc, doit être de couleur jaune à la fin de la stérili",
+     "text": "Le contrôle de la stérilisation : le papier d’emballage initial blanc, doit être de couleur jaune à la fin de la stérilisation. Si la couleur est blanche, il signifie qu’on n’a pas arrivé à la température de 180⁰C, et si le papier est carbonisé elle va se casser pendant la manipulation des objets qu’ont été emballés, en compromettant ainsi la stérilisation. Un autre test représente l’introduction dans le four du quelques sucres avec point de caramélisation connue, environ 180⁰C.\n3. L’incinération est utilisée pour la stérilisation du matériel infectieux du laboratoire, avant le lancement, par exemple des tampons d’ouate, des éponges, produits pathologiques, les cages d’animaux de laboratoire infectés.\nLa stérilisation par chaleur humide.\n1. Le bouillonnement dans l’eau au 100⁰ C, pendant 30 minutes, détruit les formes végétatives des bactéries et virus, mais pas les spores, qui nécessitent plus de 4-5 heures.\n-   par bouillonnement se peuvent stériliser : la lingerie et la vaisselle des malades, et prophylactique, dans les épidémies, on bouillit l’eau, les fruits, les légumes, le lait. Parce que par bouillonnement les spores ne se peuvent pas détruire, cette méthode est impropre et n’est pas recommandée pour la stérilisation de l’instrumentaire chirurgical et/ou dentaire."
+    },
+    {
+     "n": 5,
+     "title": "2.   L’autoclavage utilise des vapeurs d’eau sous pression, au 120⁰C, pendant 30 minutes, et est considérée la plus prat",
+     "text": "2.   L’autoclavage utilise des vapeurs d’eau sous pression, au 120⁰C, pendant 30 minutes, et est considérée la plus pratique méthode de stérilisation par chaleur humide.\nL’autoclave est une chaudière métallique, cylindrique, avec murs doubles, résistants à la pression haute, avec un system de fermeture qu’assure la fermeture étanche, le manomètre, robinet d’élimination de l’air et une soupape de sécurité. Dans l’intérieur, l’autoclave présente un support pour les objets à stériliser et un tube de niveau qu’indique le niveau de l’eau.\nChez l’autoclave se peuvent stériliser: l’entier instrumentaire métallique et dentaire, milieux de culture, seringues de verre avec armature métallique, des objets de caoutchouc (sondes), le matériel infectieux qui provient des malades et leur produits pathologiques, récoltés pour les analyses de laboratoire, cassolettes d’ouate, pansements, les robes du personnel.\n-   on ne stérilise pas : des milieux de culture qui sont albumineuses et sucrés, objets en plastique, cuir, fourrure.\nLe control de la stérilisation:\n- tests chimiques basés sur l’utilisation du quelques substances chimiques avec point de fusion connue, qui se mettent en fioles avec un colorant et s’introduisent dans l’autoclave avec le matériel pour stériliser."
+    },
+    {
+     "n": 6,
+     "title": "- tests bactériologiques: s’introduisent dans des éprouvettes fermées avec bouchon, des fils de coton ou rayonne, trempé",
+     "text": "- tests bactériologiques: s’introduisent dans des éprouvettes fermées avec bouchon, des fils de coton ou rayonne, trempés avec une culture sporulée (b. subtilis) et se stérilise dans l’autoclave. Après la stérilisation, on insémine le bouillon et on observe s’il reste stérile.\n1.  La pasteurisation est une méthode de stérilisation pas préfète, parce qu’elle détruit seulement les formes végétatives des bactéries, mais elle a l’avantage de garder les vitamines dans les produits alimentaires. Elle s’utilise pour les liquides comme le lait, bière, vin, les jus de fruits, et se réalise aux températures diverses, sous 100⁰ C, avec durée variable. En fonction de ces deux facteurs (température et durée), on peut observer les suivantes types de pasteurisation :\n-   basse au 60⁰ - 65⁰ C, une heure;\n-   moyenne au 70⁰- 75 ⁰ C, 20 minutes;\n-   haute au 85⁰⁻ 90⁰C, quelques secondes;\nL’ultra pasteurisation comporte l’injection de vapeurs surchauffés direct dans le liquide à stériliser, maintenue sous pression et soumis à un flux turbulent au 150⁰C, pour quelques secondes.\n2.  La tyndallisation comporte le chauffage répété, 1-2 heures chaque jour, pendant 3 jours, à la température de 56⁰- 90⁰C, du quelques milieux albumineuses ou vaccines, qui ne supportent pas un autre traitement thermique pour la stérilisation.\nII. La stérilisation par des radiations."
+    },
+    {
+     "n": 7,
+     "title": "1.  Les radiations ultraviolettes (non ionisantes) sont émises par des lampes bactéricides avec longueur d’onde de 3537A",
+     "text": "1.  Les radiations ultraviolettes (non ionisantes) sont émises par des lampes bactéricides avec longueur d’onde de 3537A. Par cette méthode on détruit les bactéries, virus, champignons pendant quelques minutes et les spores bactériens pendant quelques heures. Ces radiations stérilisent l’air et les surfaces lisses et nettoyées ;\n-   sont utilisées pour la stérilisation de l’air dans les laboratoires de microbiologie, dans des instituts de recherche, boxes pour les nouveau-nées, des salles chirurgicales.\n1.  Les radiations ionisantes gamma et le rayons X ont l’avantage de la pénétration, en étant ainsi utilisables pour la stérilisation du quelques produits pré-emballés. Les radiations gamma sont émises spontanément par le Co radioactif et coutent moins que les rayons X; réalisent une stérilisation complète, sans altérer le matériel stérilisé. Elles sont utilisées pour la stérilisation des produits alimentaires pré-emballées et du quelques équipements médicales.\nIII. La stérilisation par filtration."
+    },
+    {
+     "n": 8,
+     "title": "La filtration représente le passage du liquide pour stériliser par une substance poreuse qui retient les bactéries, quan",
+     "text": "La filtration représente le passage du liquide pour stériliser par une substance poreuse qui retient les bactéries, quand les pores sont de l’ordre des microns, ou même les virus. Dans le cas des membranes de collodion, d’unique usance, avec des pores de l’ordre 0,01μm. La filtration stérilisante s’utilise pour les liquides altérables sous l’action de la chaleur. En fonction de la nature de la substance poreuse, les filtres peuvent être :\n-   filtres Seitz d’asbeste et des fibres de cellulose avec pores de dimensions différentes ; la filtration se peut effectuer avec pression positive ou avec pression négative, par recordage a une pompe de vide, et ce sont les plus utilisées fibres dans le laboratoire de microbiologie.\n-   filtres de verre Jena;\n-   filtres de porcelaine Chamberland- Pasteur, rarement utilisés aujourd’hui.\nLa stérilisation chimique\nLa stérilisation par des agents chimiques est très utile pour les équipements médicaux sensibles à la chaleur, comme les sets de transfusion de sang, seringues en plastique, les instruments pour la cathétérisation; on s’utilise aussi pour la stérilisation des chambres aseptiques."
+    },
+    {
+     "n": 9,
+     "title": "L’oxyde d’éthylène liquide aux températures sous 10,8⁰C, devient gazeux aux températures de plus de cette valeur, et est",
+     "text": "L’oxyde d’éthylène liquide aux températures sous 10,8⁰C, devient gazeux aux températures de plus de cette valeur, et est très inflammable, même aux concentrations réduites ; à cause de ça, on l’utilise dans des mélanges avec CO₂ ou Freon, qui sont gazes non inflammables. Dans ces combinassions le pouvoir bactéricide de l’oxyde d’éthylène est conservée, en détruisant les formes végétatives et les endospores.\nL’utilisation effective de l’oxyde d’éthylène nécessite le control précise de la concentration, température et humidité de l’air ; aujourd’hui il y a des autoclaves modernes qu’offrent les conditions optime pour utiliser ce gaz pour la stérilisation de rutine des équipements médicaux et de laboratoire ; il a un très bon pouvoir de pénétration, et se peut appliquer dans le cas de matériaux pré-emballés. Il se utilise aussi dans les programmes spatiales, pour la stérilisation du quelques components des vaisseaux spatiales.\nLa β- propilolactone est bactéricide, sporicide, fongicide et virocide, mais elle n’a pas le pouvoir de pénétrer comme l’oxyde d’éthylène, même si la substance est active aussi dans les concentrations plus réduites. Elle a une aire d’utilisation réduite à cause de la propriété cancérigène et de la pénétrabilité réduite."
+    },
+    {
+     "n": 10,
+     "title": "La glutaraldéhyde en solution liquide 2% détruit les bactéries, spores fungs et les virus et est utilisée pour la stéril",
+     "text": "La glutaraldéhyde en solution liquide 2% détruit les bactéries, spores fungs et les virus et est utilisée pour la stérilisation des équipements urologiques, instruments avec lentilles, etc.\nLe formaldéhyde à la température de la chambre est un gaz fortement irritant et toxique, qui polymérise et passe dans para-formaldéhyde solide. Par chauffage il passe du nouveau dans l’état gazeux de formaldéhyde. Dans l’état gazeux, le formaldéhyde est utilisé pour la stérilisation du quelques espaces fermés, mais il a un pouvoir limitée de pénétration.\nLES AGENTS CHIMIQUES ANTIMICROBIENS.\nDÉSINFECTANTS ET ANTISEPTIQUES\nLes désinfectants sont des substances chimiques capables à détruire les formes végétatives des bactéries pathogènes, mais pas les spores aussi ; s’utilise parfois le terme de germicide, presque synonyme avec le désinfectant, avec la différence qu’il se réfère aux microorganismes pathogènes et aussi à ceux non pathogènes.\nLes antiseptiques sont des substances chimiques qui s’appliquent normalement sur les téguments et stoppent la multiplication des bactéries, soit par leur destruction, soit par l’inhibition de la croissance et activité métabolique des microorganismes respectives.\nLes conditions nécessaires pour un agent chimique « idéal »:\n-   activité antimicrobienne avec spectre large, à la concentration le plus basses possibles:\n-   solubilité en eau et / ou alcool;"
+    },
+    {
+     "n": 11,
+     "title": "-   stabilité en temps;",
+     "text": "-   stabilité en temps;\n-   ne pas être toxique;\n-   homogénéité;\n-   ne pas être inactivées en contact avec les substances organiques des téguments ;\n-   être actives à la température de la chambre;\n-   pénétrabilité;\n-   ne pas être corrosives;\n-   ne pas avoir de propretés désodorisantes;\n-   prix bas;\nBien sûr, qu’aucun désinfectant ou antiseptique connu ne possède pas toutes ces qualités, mais du grand numéro, trouvé aujourd’hui on peut choisir le plus applicable.\nLes principaux groupes de désinfectants et antiseptiques :\nLe phénol et les composés apparentés c’est un des premiers agents chimiques utilisés, introduit par J. Lister (1827-1912) comme antiseptique appliqué préopératoire sur les téguments. Aujourd’hui on utilise plusieurs composés apparentés, moins toxiques, comme le lysol (planchers, murs, mobilier d’hôpital, thermomètres, etc.) et l’hexachlorophène, incluse dans les savons, champoings, déodorants.\nLes composés d’alcool. L’alcool éthylique 70-90⁰ est bactéricide et virocide, mais il ne détruit pas les spores bactériennes; il est utilisé spécialement comme antiseptique tégumentaire."
+    },
+    {
+     "n": 12,
+     "title": "Les halogènes. L’iode et les composés iodés, surtout sous forme de teinture de iode, sont antiseptiques tégumentaires ef",
+     "text": "Les halogènes. L’iode et les composés iodés, surtout sous forme de teinture de iode, sont antiseptiques tégumentaires efficientes, avec un spectre antimicrobien très ample, auquel on ajoute aussi l’action sporicide ; l’iodoforme a des propriétés similaires, en plus il ne tache et n’irrite pas la peau. Le chlore et les composés apparentés (hypochlorite, chloramine) sont utilisés aujourd’hui pour la désinfection de l’eau potable, des piscines.\nLes métaux lourds et les composés affiliés (mercure, argent, zinc, cuivre) ils sont utilisés comme des antiseptiques, dans des différentes poudres, des onguents prophylactiques et dans le traitement du quelques lésions tégumentaires minores.\nLes détergents sous la forme des savons et détergents anioniques sont amplement utilisés dans la désinfection. Les plus utilisés sont les composés d’ammonium quaternaire, du groupe des détergents cationiques, avec action bactéricide sur les germes Gram- positifs et Gram- négatifs, dans des concentrations relatif réduites.\nLes moyens spécifiques de stérilisations dans la stomatologie\nOn considère que dans la stomatologie il y a quatre moyens de base, efficientes de stérilisation :\n- l’autoclavage- considérée la plus efficiente méthode de stérilisation, avec un prix bas ; aujourd’hui il y a des autoclaves modernes, type casette, qui réalise la stérilisation dans seulement 6 minutes."
+    },
+    {
+     "n": 13,
+     "title": "-   la chaleur sèche, en courent rapide (« rapid flow »), au 190⁰C, pendant 6 minutes pour les instrumentes qui ne sont ",
+     "text": "-   la chaleur sèche, en courent rapide (« rapid flow »), au 190⁰C, pendant 6 minutes pour les instrumentes qui ne sont pas emballés, et 12 minutes pour l’instrumentaire empaqueté.\n-   Les vapeurs chimiques, dans des appareils de type « chemiclave », pour les fraises et instruments de main de carbone.\n-   L’oxyde d’éthylène, pour les chambres, pendant 8-10 heures.\nDes moyens spécifiques de désinfection dans stomatologie\nLes instruments qui vont être stérilisés par désinfection, nécessitent l’introduction dans un bain d’ultrasons avant d’être nettoyés avec la brosse care, à main. Le nettoyage avec des ultrasons semble 16 fois plus efficient que le nettoyage fait à main. Aujourd’hui il y a 6 groupes majores de désinfectants reconnues par de ADA (American Dental Association).\n-   l’hypochlorite de sodium, en différentes dilutions, du 1/5–1/ 100, avec durée d’application entre 10 et 30 minutes. (les cônes de gutta percha se tiennent dans la solution non diluée pour 1 minute).\n-   Les iodoformes, avec durée d’application de 10 minutes, ont aussi une action résiduelle ; le principe actif est l’iode 1%.\n-   Des sprays avec phénol-alcool;\n-   Les composés synthétiques à base de phénol, en dilution de 1:32, avec durée d’application de 10 minutes.\n-   Des sprays liquides phénolates, 10 minutes."
+    },
+    {
+     "n": 14,
+     "title": "-   La glutaraldéhyde ou glutaraldéhyde en combinaison avec autres composés, la durée d’application entre 10-30 minutes.",
+     "text": "-   La glutaraldéhyde ou glutaraldéhyde en combinaison avec autres composés, la durée d’application entre 10-30 minutes."
+    }
+   ]
+  },
+  {
+   "id": "tp_labo-t21",
+   "name": "TP 2.1 Diagnostic de laboratoire",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Le laboratoire de Microbiologie médicale a le rôle de préciser:",
+     "text": "Le laboratoire de Microbiologie médicale a le rôle de préciser:\n- Le diagnostic étiologique d’une infection,\n- La sensibilité des bactéries identifiées face aux antimicrobiens,\n- L’évolution des espèces et leur résistance face aux antimicrobiens dans un hôpital ou une région.\nIl est important de noter que :\n- La récolte du produit biologique doit se faire avant l’administration d’antibiotiques.\n- L’examen macroscopique permet d’orienter le diagnostic.\n- Le diagnostic sérologique vise l’identification de la réponse immunitaire humorale, représentée par le titre d’anticorps spécifiques dans le sérum du patient, par réaction d’agglutination, fixation du complément, ELISA, RIA, etc.\nLes étapes du diagnostic de laboratoire peuvent être représentées par le schéma suivant:"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "tp_labo-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Que faut-il faire après avoir manipulé des produits pathologiques ?",
+   "o": [
+    "Se laver les mains à l'eau et au savon",
+    "Garder les gants jusqu'au soir",
+    "Se rincer les mains à l'eau froide",
+    "Attendre dix minutes sans rien toucher"
+   ],
+   "h": "Geste simple et obligatoire.",
+   "e": "Lavage des mains à la fin du travail.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t11",
+    "slide": 2,
+    "quote": "se laveront les mains à l'eau et au savon"
+   }
+  },
+  {
+   "id": "tp_labo-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quand faut-il prélever le produit biologique ?",
+   "o": [
+    "Avant les antibiotiques",
+    "Après deux jours d'antibiotiques",
+    "À la fin du traitement",
+    "Seulement après la fièvre"
+   ],
+   "h": "Le médicament tuerait les germes.",
+   "e": "Toujours avant l'antibiotique.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t21",
+    "slide": 1,
+    "quote": "avant l’administration d’antibiotiques"
+   }
+  },
+  {
+   "id": "tp_labo-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Que recherche le diagnostic sérologique ?",
+   "o": [
+    "Les anticorps du patient",
+    "La bactérie vivante",
+    "L'ADN de la bactérie",
+    "La forme des colonies"
+   ],
+   "h": "Il se fait dans le sérum.",
+   "e": "La réponse immunitaire humorale.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t21",
+    "slide": 1,
+    "quote": "le titre d’anticorps spécifiques dans le sérum du patient"
+   }
+  },
+  {
+   "id": "tp_labo-q004",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Que veut dire « stérile » ?",
+   "o": [
+    "Sans aucune forme de vie",
+    "Sans bactérie pathogène seulement",
+    "Sans poussière visible à l'œil",
+    "Sans spore mais avec des virus"
+   ],
+   "h": "C'est total.",
+   "e": "Les spores aussi doivent être détruites.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 1,
+    "quote": "le manque total d’aucune forme de vie"
+   }
+  },
+  {
+   "id": "tp_labo-q005",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels sont les réglages du four Poupinel ?",
+   "o": [
+    "180 °C pendant 1 heure",
+    "120 °C pendant 30 minutes",
+    "100 °C pendant 30 minutes",
+    "60 °C pendant 1 heure"
+   ],
+   "h": "C'est de la chaleur sèche.",
+   "e": "Chaleur sèche, 180 °C, 1 h.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 2,
+    "quote": "au 180⁰ C et dure une heure"
+   }
+  },
+  {
+   "id": "tp_labo-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels sont les réglages de l'autoclave dans le cours de TP ?",
+   "o": [
+    "120 °C pendant 30 minutes",
+    "180 °C pendant 60 minutes",
+    "100 °C pendant 10 minutes",
+    "85 °C pendant 30 secondes"
+   ],
+   "h": "C'est de la vapeur sous pression.",
+   "e": "Chaleur humide, 120 °C, 30 min.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 5,
+    "quote": "au 120⁰C, pendant 30 minutes"
+   }
+  },
+  {
+   "id": "tp_labo-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Comment stérilise-t-on l'anse de platine ?",
+   "o": [
+    "Par flambage",
+    "Par autoclavage",
+    "Par filtration",
+    "Par pasteurisation"
+   ],
+   "h": "On la passe dans la flamme.",
+   "e": "Jusqu'à l'incandescence, avant et après usage.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 2,
+    "quote": "se chauffe jusqu’à l’incandescence"
+   }
+  },
+  {
+   "id": "tp_labo-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Que ne détruit pas l'ébullition pendant 30 minutes ?",
+   "o": [
+    "Les spores",
+    "Les virus",
+    "Les bactéries végétatives",
+    "Les cocci Gram positif"
+   ],
+   "h": "La forme la plus résistante.",
+   "e": "Il faudrait plus de 4-5 heures.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 4,
+    "quote": "mais pas les spores, qui nécessitent plus de 4-5 heures"
+   }
+  },
+  {
+   "id": "tp_labo-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels sont les réglages de la pasteurisation basse ?",
+   "o": [
+    "60-65 °C pendant 1 heure",
+    "70-75 °C pendant 20 minutes",
+    "85-90 °C pendant quelques secondes",
+    "150 °C pendant quelques secondes"
+   ],
+   "h": "La plus douce et la plus longue.",
+   "e": "Basse 60-65 °C 1 h ; moyenne 70-75 °C 20 min ; haute 85-90 °C quelques secondes.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 6,
+    "quote": "basse au 60⁰ - 65⁰ C, une heure"
+   }
+  },
+  {
+   "id": "tp_labo-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "En quoi consiste la tyndallisation ?",
+   "o": [
+    "Chauffer 1-2 h par jour pendant 3 jours",
+    "Chauffer une fois à 180 °C pendant 1 h",
+    "Passer un liquide dans un filtre",
+    "Exposer un objet aux rayons gamma"
+   ],
+   "h": "Le chauffage est répété.",
+   "e": "Pour les milieux albumineux ou les vaccins, à 56-90 °C.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 6,
+    "quote": "La tyndallisation comporte le chauffage répété"
+   }
+  },
+  {
+   "id": "tp_labo-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "À quoi servent surtout les rayons ultraviolets ?",
+   "o": [
+    "À stériliser l'air",
+    "À stériliser les aliments",
+    "À stériliser l'intérieur du métal",
+    "À stériliser le sang"
+   ],
+   "h": "Salles d'opération, laboratoires.",
+   "e": "Lampes bactéricides, non ionisantes.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 7,
+    "quote": "sont utilisées pour la stérilisation de l’air"
+   }
+  },
+  {
+   "id": "tp_labo-q012",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Où s'utilise un antiseptique ?",
+   "o": [
+    "Sur la peau",
+    "Dans le sang",
+    "Sur les sols",
+    "Dans l'autoclave"
+   ],
+   "h": "Un tissu vivant.",
+   "e": "Désinfectant : tue les formes végétatives ; antiseptique : sur les téguments.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 10,
+    "quote": "s’appliquent normalement sur les téguments"
+   }
+  },
+  {
+   "id": "tp_labo-q013",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Que ne détruit pas l'alcool éthylique ?",
+   "o": [
+    "Les spores",
+    "Les bactéries végétatives",
+    "Les virus",
+    "Les staphylocoques"
+   ],
+   "h": "Toujours la même forme résistante.",
+   "e": "Alcool 70-90° : bactéricide et virocide, pas sporicide.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 11,
+    "quote": "il ne détruit pas les spores bactériennes"
+   }
+  },
+  {
+   "id": "tp_labo-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Qu'est-il interdit de faire dans la salle de TP de microbiologie ?",
+   "o": [
+    "Manger",
+    "Fumer",
+    "Poser son sac sur la table",
+    "Porter une blouse",
+    "Porter des gants"
+   ],
+   "h": "Trois interdictions dans le cours.",
+   "e": "Manger, fumer, poser des sacs sur la table.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_labo-t11",
+    "slide": 2,
+    "quote": "il est interdit de manger, de fumer"
+   }
+  },
+  {
+   "id": "tp_labo-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Que stérilise-t-on dans le four Poupinel ?",
+   "o": [
+    "La verrerie",
+    "Les instruments métalliques",
+    "Le caoutchouc",
+    "Le plastique"
+   ],
+   "h": "Certains matériaux fondraient ou brûleraient.",
+   "e": "Verre et métal ; jamais caoutchouc, cuir, plastique.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 3,
+    "quote": "la verrerie de laboratoire"
+   }
+  },
+  {
+   "id": "tp_labo-m003",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quels sont des agents chimiques de stérilisation ?",
+   "o": [
+    "L'oxyde d'éthylène",
+    "Le glutaraldéhyde",
+    "Le formaldéhyde",
+    "Le bleu de méthylène",
+    "Le cristal violet"
+   ],
+   "h": "Les deux autres sont des colorants.",
+   "e": "Aussi la β-propiolactone.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 1,
+    "quote": "oxyde d’éthylène"
+   }
+  },
+  {
+   "id": "tp_labo-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Compare four Poupinel et autoclave.",
+   "a": [
+    "Poupinel : chaleur sèche, 180 °C, 1 heure, verre et métal",
+    "Autoclave : vapeur sous pression, 120 °C, 30 minutes, métal, caoutchouc, milieux de culture",
+    "Aucun des deux pour le plastique"
+   ],
+   "h": "Chaleur, température, durée, objets.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t12",
+    "slide": 5,
+    "quote": "des vapeurs d’eau sous pression"
+   }
+  },
+  {
+   "id": "tp_labo-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Donne les grandes étapes d'un examen microbiologique.",
+   "a": [
+    "Hypothèse clinique et demande d'analyse",
+    "Prélèvement et transport",
+    "Examen direct",
+    "Culture",
+    "Identification",
+    "Antibiogramme",
+    "Résultat et interprétation"
+   ],
+   "h": "De la question du médecin à sa décision.",
+   "tags": [],
+   "source": {
+    "doc": "tp_labo-t11",
+    "slide": 4,
+    "quote": "Phases d'investigation microbiologique"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Travail au laboratoire et stérilisation",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Règles du laboratoire",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "piege",
+     "t": "Interdit : **manger, fumer, poser son sac** sur la table. Obligatoire : **blouse**, et **lavage des mains** après le travail."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Étapes du diagnostic",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "piege",
+     "t": "Toujours prélever **avant** les **antibiotiques**."
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "Diagnostic sur 3 jours",
+     "rows": [
+      [
+       "**J1**",
+       "Prélèvement, examen à l'œil puis au microscope, **mise en culture**"
+      ],
+      [
+       "**J2**",
+       "**Identification** (Gram, biochimie) et **antibiogramme**"
+      ],
+      [
+       "**J3**",
+       "Fin de l'identification, lecture de l'antibiogramme, résultat"
+      ]
+     ],
+     "head": [
+      "Jour",
+      "Ce qu'on fait"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Bactériologique** = chercher le **germe**. **Sérologique** = chercher les **anticorps** dans le sérum."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Stérilisation par la chaleur",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "**Stérile** = **aucune** forme de vie, spores comprises."
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Températures à connaître",
+     "rows": [
+      [
+       "**Flambage**",
+       "Flamme",
+       "**Anse**, goulots"
+      ],
+      [
+       "**Poupinel** (sec)",
+       "**180 °C, 1 h**",
+       "**Verre, métal**"
+      ],
+      [
+       "**Autoclave** (humide)",
+       "**120 °C, 30 min**",
+       "Métal, caoutchouc, milieux de culture"
+      ],
+      [
+       "**Ébullition**",
+       "100 °C, 30 min",
+       "Linge, vaisselle ; **ne tue pas les spores**"
+      ],
+      [
+       "**Pasteurisation**",
+       "60-65 °C 1 h ; 70-75 °C 20 min ; 85-90 °C quelques secondes",
+       "Aliments ; **ne tue pas les spores**"
+      ],
+      [
+       "**Tyndallisation**",
+       "56-90 °C, 1-2 h par jour, **3 jours**",
+       "Vaccins, milieux albumineux"
+      ]
+     ],
+     "head": [
+      "Méthode",
+      "Réglage",
+      "Pour quoi ?"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "piege",
+     "t": "Le **plastique** ne va ni au Poupinel ni à l'autoclave."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "4. Autres stérilisations",
+     "sec": 4
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**UV** : air. **Rayons gamma** : produits déjà emballés. **Filtration** : liquides."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Chimiques : **oxyde d'éthylène** (seringues en plastique), glutaraldéhyde 2 %, formaldéhyde, β-propiolactone."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "5. Désinfectants et antiseptiques",
+     "sec": 5
+    },
+    {
+     "id": "b15",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "Tue les formes végétatives, pas les spores",
+       "S'applique sur la **peau**"
+      ]
+     ],
+     "head": [
+      "Désinfectant",
+      "Antiseptique"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Alcool 70-90°** : bactéries et virus, **pas les spores**. **Iode** : antiseptique de la peau, agit aussi sur les spores."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Travail au laboratoire et stérilisation : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Règles du laboratoire",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "piege",
+     "t": "Interdit : **manger, fumer, poser son sac** sur la table. Obligatoire : **blouse**, et **lavage des mains** après le travail."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Étapes du diagnostic",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "piege",
+     "t": "Toujours prélever **avant** les **antibiotiques**."
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "Diagnostic sur 3 jours",
+     "rows": [
+      [
+       "**J1**",
+       "Prélèvement, examen à l'œil puis au microscope, **mise en culture**"
+      ],
+      [
+       "**J2**",
+       "**Identification** (Gram, biochimie) et **antibiogramme**"
+      ],
+      [
+       "**J3**",
+       "Fin de l'identification, lecture de l'antibiogramme, résultat"
+      ]
+     ],
+     "head": [
+      "Jour",
+      "Ce qu'on fait"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Bactériologique** = chercher le **germe**. **Sérologique** = chercher les **anticorps** dans le sérum."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Stérilisation par la chaleur",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "**Stérile** = **aucune** forme de vie, spores comprises."
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Températures à connaître",
+     "rows": [
+      [
+       "**Flambage**",
+       "Flamme",
+       "**Anse**, goulots"
+      ],
+      [
+       "**Poupinel** (sec)",
+       "**180 °C, 1 h**",
+       "**Verre, métal**"
+      ],
+      [
+       "**Autoclave** (humide)",
+       "**120 °C, 30 min**",
+       "Métal, caoutchouc, milieux de culture"
+      ],
+      [
+       "**Ébullition**",
+       "100 °C, 30 min",
+       "Linge, vaisselle ; **ne tue pas les spores**"
+      ],
+      [
+       "**Pasteurisation**",
+       "60-65 °C 1 h ; 70-75 °C 20 min ; 85-90 °C quelques secondes",
+       "Aliments ; **ne tue pas les spores**"
+      ],
+      [
+       "**Tyndallisation**",
+       "56-90 °C, 1-2 h par jour, **3 jours**",
+       "Vaccins, milieux albumineux"
+      ]
+     ],
+     "head": [
+      "Méthode",
+      "Réglage",
+      "Pour quoi ?"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "piege",
+     "t": "Le **plastique** ne va ni au Poupinel ni à l'autoclave."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "4. Autres stérilisations",
+     "sec": 4
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**UV** : air. **Rayons gamma** : produits déjà emballés. **Filtration** : liquides."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Chimiques : **oxyde d'éthylène** (seringues en plastique), glutaraldéhyde 2 %, formaldéhyde, β-propiolactone."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "5. Désinfectants et antiseptiques",
+     "sec": 5
+    },
+    {
+     "id": "b15",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "Tue les formes végétatives, pas les spores",
+       "S'applique sur la **peau**"
+      ]
+     ],
+     "head": [
+      "Désinfectant",
+      "Antiseptique"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Alcool 70-90°** : bactéries et virus, **pas les spores**. **Iode** : antiseptique de la peau, agit aussi sur les spores."
+    }
+   ]
+  }
+ }
+}

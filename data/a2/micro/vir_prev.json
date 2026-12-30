@@ -1,0 +1,1164 @@
+{
+ "schema": 1,
+ "id": "vir_prev",
+ "v": 1,
+ "title": "Test 2 · Vaccins et antiviraux",
+ "h1": "Prévention et traitement des infections virales",
+ "lead": "Cours 9.4, l'essentiel pour le test 2 et l'examen final.",
+ "source": "Cours 9.4 « Prophylaxie active et passive des infections virales »",
+ "sections": [
+  "1. Immunisation passive et active",
+  "2. Les types de vaccins",
+  "3. Les vaccins à connaître",
+  "4. Les antiviraux",
+  "5. Limites des antiviraux"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "vir_prev-v94",
+   "name": "Cours 9.4 Prophylaxie et chimiothérapie antivirale",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Prophylaxie active. Prophylaxie passive des infections virales.",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "A l’inverse des infections bactériennes on ne dispose de traitements antiviraux efficaces que pour quelques infections v",
+     "text": "A l’inverse des infections bactériennes on ne dispose de traitements antiviraux efficaces que pour quelques infections virales, comme la grippe, l’hépatite C, l’hépatite B, l’infection par le VIH.\nLa prise en charge des infections virales repose essentiellement sur la prévention, avec la sérothérapie (immunothérapie passive), et la vaccination (immunothérapie active)."
+    },
+    {
+     "n": 3,
+     "title": "Immunothérapie passive",
+     "text": "Immunothérapie passive\nC’est l’administration à titre préventif d’immunoglobulines humaines préparées à partir du plasma de donneurs, et injectées généralement par voie intra-musculaire\nDonneurs de sang tout-venants pour la préparation d’immunoglobulines ordinaires efficaces dans la prévention de la rougeole et de l’hépatite A."
+    },
+    {
+     "n": 4,
+     "title": "Des donneurs sélectionnés fournissent des immunoglobulines spéciales visant tel ou tel virus.",
+     "text": "Des donneurs sélectionnés fournissent des immunoglobulines spéciales visant tel ou tel virus.\nTrois exemples: les immunoglobulines varicelle-zona obtenues grâce à des donneurs convalescents de zona (non disponible en France); les immunoglobulines antirabiques provenant de sujets vaccinés contre la rage; les immunoglobulines anti-HBs contre le virus de l’hépatite B, obtenues à partir de plasmas riches en anticorps contre ce virus."
+    },
+    {
+     "n": 5,
+     "title": "Immunothérapie active: la vaccination",
+     "text": "Immunothérapie active: la vaccination\nLa vaccination est l’un des moyens les plus rentables d’améliorer la santé en évitant chaque année des millions de décès et en réduisant le nombre d’handicaps dus aux infections.\nPour l’histoire il faut savoir que 100 ans sont écoulés entre JENNER qui en 1798 par voie intradermique injecte le virus de la vaccine qui protège contre la variole et PASTEUR qui en 1885 applique pour la première fois avec succès en France un traitement contre la rage en post-exposition à l’aide d’un vaccin cultivé sur moelle de lapin et inactivé."
+    },
+    {
+     "n": 6,
+     "title": "La variole a été éradiquée en 1979 grâce à un vaccin vivant d’excellente qualité, la vaccine.",
+     "text": "La variole a été éradiquée en 1979 grâce à un vaccin vivant d’excellente qualité, la vaccine.\nLa poliomyélite est sur le point d’être éradiquée et 2/3 des pays en voie de développement ont éliminé le tétanos néonatal."
+    },
+    {
+     "n": 7,
+     "title": "A. Vaccins vivants atténués",
+     "text": "A. Vaccins vivants atténués\nCes virus se multiplient chez l’hôte, donc assurent une immunité cellulaire + + + et humorale de longue durée proche de celle naturelle après une dose unique le plus souvent.\n1) VACCIN ANTIVARIOLIQUE:\nNon commercialisée du fait de l’éradication de la maladie en 1980. Il est à base de virus de la vaccine, virus apparenté à celui de la variole pathogène chez les bovidés.\nL’administration se fait par scarification"
+    },
+    {
+     "n": 8,
+     "title": "2) VACCIN ANTIPOLIOMYELITIQUE ORAL :",
+     "text": "2) VACCIN ANTIPOLIOMYELITIQUE ORAL :\nIl existe un vaccin vivant atténué administré per os (VPO = SABIN): comporte les 2 sérotypes: 1 et 3, et un vaccin tué injectable (VPI= SALK): un seul sérotype 2.\n- Le VPO: multiplication du virus atténué dans l’intestin donc il empêche l’infection intestinale par le virus sauvage et bloque sa diffusion.\n- Les anticorps maternels peuvent diminuer son efficacité.\n- La primo vaccination (calendrier Algérien): 1ère prise à la naissance. Rappel à 2, 4, 12 mois, puis 6, 11-13 ans.\n- Le vaccin atténué est contrindiqué chez: l’immunodéprimé, la femme enceinte et les maladies malignes.\n- L’inconvénient principal du VPO: les souches peuvent redevenir virulentes et entrainer une poliomyélite vaccinale chez les sujets contacts des vaccinés."
+    },
+    {
+     "n": 9,
+     "title": "3) VACCIN CONTRE LA ROUGEOLE",
+     "text": "3) VACCIN CONTRE LA ROUGEOLE\n*La rougeole est une maladie qui peut entrainer des complications très graves.\n*Le vaccin est de type vivant atténué et il existe sous 2 formes:\n- Forme simple (ROUVAX): souche Schwartz\n- Forme combinée (ROR): même souche ou souche Edmonston\n*Les populations cibles: sont les enfants de 9 mois et 18 mois (rattrapage), et les adultes non vaccinés ou n’ayant pas faits de rougeole\n*vaccin fragile, des échecs dus aux non répondeurs ou à des Acs maternels, en fait 5 % des sujets vaccinés n’élaborent pas d’AC (interférence avec les AC maternel ou mauvaise conservation du vaccin). Ce qui nécessite un rappel (pour rattraper les non vaccinés et mieux protéger les vaccinés).\n* Effets indésirables: encéphalite, convulsions, thrombopénie…etc.\n* Contres indications: Allergie aux protéines de l’œuf et à la néomycine."
+    },
+    {
+     "n": 10,
+     "title": "4) VACCIN CONTRE LA RUBEOLE :",
+     "text": "4) VACCIN CONTRE LA RUBEOLE :\n-Vaccin associé à celui de la rougeole, oreillons: ROR (rubéole Oreillon Rougeole)\n-Vaccin associé à la rougeole.\n-Vaccin monovalent: Rudivax.\n- population cible:\n*les enfants des deux sexes: 2 injections à l’âge de 11 et 18 mois.\n* les femmes en âge de procréer séronégative: (contraception 2 mois avant et 2 mois après la vaccination)\n- Contre-indiqué chez la femme enceinte, l’immunodéprimé, en cas d’allergie à la néomycine.\n- Effets indésirables: Fièvre, thrombopénie, adénopathies et exanthème."
+    },
+    {
+     "n": 11,
+     "title": "5) VACCIN CONTRE LES OREILLONS :",
+     "text": "5) VACCIN CONTRE LES OREILLONS :\n- Administré en S/C ou IM.\n- Application comme le ROR.\n- Contres indications: Immunodépression, grossesse, allergie aux protéines de l’œuf et la Néomycine.\n- Effets indésirables: Fièvre, parotidite, méningite post vaccinale, érythème.\n6) VACCIN ANTI-VARICELLE :\n- Administré en S/C ou IM.\n- Souche OKA.\n- 2 injections à 3 mois d’intervalle.\n- Contres indications : femme enceinte, il ne faut pas avoir de contact avec les sujets ayant reçus le vaccin dans les 20j précédents."
+    },
+    {
+     "n": 12,
+     "title": "7) FIEVRE JAUNE :",
+     "text": "7) FIEVRE JAUNE :\n- Vaccination systématique des populations exposées à l’aide du vaccin 17D Rockfeller en une seule injection, vaccin vivant atténué préparé sur œufs de poule embryonés, très bien toléré (peut être administré dès l’âge de 9 mois)\n- Protection qui dure 10 ans et même bien plus, il n’est contre indiqué chez la femme enceinte et les immunodéprimés.\n- Toute personne se rendant en zone d’endémie (Afrique ou Amérique du Sud) doit être vaccinée"
+    },
+    {
+     "n": 13,
+     "title": "B. VACCINS INACTIVES OU TUÉS",
+     "text": "B. VACCINS INACTIVES OU TUÉS\n1) VACCIN POLIO INACTIVÉ (VPI = VACCIN SALK):\n- Le VPI est inoffensif (nécessité des rappels) mais pas d’immunité intestinale donc ne bloque pas la circulation du virus sauvage.\n- Administré en S/C ou IM\n- Nécessite plusieurs rappels.\n- N’empêche pas l’implantation d’un virus sauvage dans l’intestin\n- En Algérie : 1 dose à 3 mois"
+    },
+    {
+     "n": 14,
+     "title": "2) VACCIN ANTIGRIPPAL :",
+     "text": "2) VACCIN ANTIGRIPPAL :\n-Vaccin trivalent: Contient 3 souches A/H3N2, A/H1N1 et B et sa composition est réévaluée chaque année en fonction des souches ayant circulées l’année précédente.\n-Administré par voie S/C ou IM: en 1 injection pour l’adulte et 2 injections à 1 mois d’intervalle pour l’enfant < 10 ans.\n-Recommandé pour les sujets âgés, femmes enceintes, drépanocytaires, personnels de santé.\n-Assure une protection d’1 année\n-Efficacité entre 60 et 90%.\n-CI : Allergie aux protéines de l’œuf."
+    },
+    {
+     "n": 15,
+     "title": "3) VACCIN ANTIRABIQUE :",
+     "text": "3) VACCIN ANTIRABIQUE :\na)Vaccin après exposition: 02 types de vaccins sont commercialisés en Algérie:\n-Vaccin produit par l’IPA, sur cerveaux de souriceaux nouveau-nés:\nSchéma vaccinal: 7 injections en sous cutané de j1- j7 puis 2 injections de rappel à j11 et à j15 et 2 injections de rappel à j30 et à j90\n-Vaccin produit sur culture cellulaire : avec un schéma: J0, j3, j7, et j28 ou j0, j7, j21\nSérothérapie: Recommandée pour le traitement des contaminations dites de 3ème catégorie, c’est à dire des morsures, griffures, léchages sur peau excoriée ou sur muqueuse et également des morsures graves délabrantes et/ou au niveau des régions richement innervées: Ig humaines et hétérologues.\nb)Vaccin préventif: pour les populations à risque; 2 inj à 1mois d’intervalle, rappel après 1ans puis tous les 3ans par voie S/C ou IM."
+    },
+    {
+     "n": 16,
+     "title": "C) vaccins sous-unitaires:",
+     "text": "C) vaccins sous-unitaires:\nCe sont des fractions antigéniques ou sous unités vaccinantes. Ils sont stables et inoffensifs.\n- Vaccin contre l’hépatite B.\n- Vaccin contre l’hépatite A."
+    },
+    {
+     "n": 17,
+     "title": "1) VACCIN ANTI HEPATITE B:",
+     "text": "1) VACCIN ANTI HEPATITE B:\nL’hépatite B constitue un problème de santé publique avec 350 millions de porteurs chroniques et 2 millions de morts par an dans le monde. La vaccination prévient les complications graves comme le cancer et réduit le portage d’Ag HBs. 60 à 75% des carcinomes hépatocellulaires sont ainsi évités.\nPopulation cible :\n- Nouveau-nés : naissance, 2mois, 4 mois, 12mois\n- Entourage des porteurs de virus.\n- Patients susceptibles de recevoir des transfusions. Hémophiles, dialysés, insuffisants rénaux.\n- Obligatoire pour le personnel de santé.\n- Le vaccin protège durant 5 ans (voir plus)."
+    },
+    {
+     "n": 18,
+     "title": "Nature du vaccin: A base d’Ag HBS recombinant : il comprend l’Ag HBs purifié obtenu par clonage et expression du gène vi",
+     "text": "Nature du vaccin: A base d’Ag HBS recombinant : il comprend l’Ag HBs purifié obtenu par clonage et expression du gène viral dans des cellules comme CHO (cellules ovariennes de hamster chinois) ou Saccharomyces (levure de bière). Le vaccin contient les protéines S et pré S.\n- Vaccin administré par voie IM / SC\n- Effets indésirables: des atteintes neurologiques de type sclérose en plaque ont été signalées dans les semaines suivant la vaccination sans qu’aucun lien de causalité n’ait pu être établi.\n- Echecs vaccinaux:\nMauvais répondeurs 15% : Insuffisants rénaux, alcooliques ou facteurs génétiques.\nVirus mutants: (mutation dans le déterminant a du gène S). Les sujets s’infectent malgré la présence d’AC anti HBs ce qui poserait un problème de couverture vaccinale."
+    },
+    {
+     "n": 19,
+     "title": "2) VACCIN CONTRE L’HEPATITE A (Havrix) :",
+     "text": "2) VACCIN CONTRE L’HEPATITE A (Havrix) :\n- 2 injections à 6 ou 12 mois d’intervalle (adulte), confère une protection de 20 ans.\n- 2 injections à l’âge d’un an à 1 mois d’intervalle (enfant), rappel après 6 à 12 mois.\n- Indiqué à partir de l’âge de 1 an (voyage en zone d’endémie, institutions, hémophiles, handicapés, professionnels exposés (crèches, internat, égoutiers) et hépathopathies chroniques)\n- Contres indications: allergie à l’albumine."
+    },
+    {
+     "n": 20,
+     "title": "Chimiothérapie antivirale",
+     "text": "Chimiothérapie antivirale"
+    },
+    {
+     "n": 21,
+     "title": "Les antiviraux sont des molécules synthétisées chimiquement, capables d’interférer avec le métabolisme du virus pour inh",
+     "text": "Les antiviraux sont des molécules synthétisées chimiquement, capables d’interférer avec le métabolisme du virus pour inhiber son cycle de multiplication.\nL’action est virostatique contrairement aux désinfectants et aux antiseptiques qui sont virucides par définition.\nLa connaissance du cycle de multiplication virale et la caractérisation des éléments structuraux des virus a permis la création des premières molécules antivirales puis multiplication des molécules et des cibles."
+    },
+    {
+     "n": 22,
+     "title": "Modes d’action et cibles des antiviraux",
+     "text": "Modes d’action et cibles des antiviraux\nL'action des antiviraux repose sur deux grands principes pharmacologiques\n1. Immunomodulation: stimulation de l’immunité innée et acquise antivirale via l’administration d’interférons humains de type I recombinants (IFN-α2A ou IFN-α2b). Les formes pegylées des interférons permettent de maintenir des concentrations élevées d’IFN en retardant leur élimination, ce qui entraîne un accroissement de leur efficacité. Utilisées dans la prise en charge des hépatites virales chroniques\n2. Inhibition de la réplication virale en bloquant une ou plusieurs étapes du cycle de la réplication virale."
+    },
+    {
+     "n": 23,
+     "title": "Le cycle de multiplication intracellulaire des virus se décompose en six étapes : (1) Attachement du virus sur des récep",
+     "text": "Le cycle de multiplication intracellulaire des virus se décompose en six étapes : (1) Attachement du virus sur des récepteurs de la membrane cellulaire. (2) Pénétration (endocytose ou fusion), (3) Décapsidation et libération du génome viral, (4) Réplication, (5) Assemblage et maturation des nouveaux virus et enfin (6) libération des virions néo-formés. Ces six étapes sont des cibles potentielles des antiviraux, la majorité de ces derniers n’agissent actuellement que pendant la phase de réplication."
+    },
+    {
+     "n": 24,
+     "title": "Classification et mécanismes d’action des antiviraux",
+     "text": "Classification et mécanismes d’action des antiviraux\n1. Inhibiteurs de l’attachement: On y trouve:\n*CD4 recombinant soluble se fixe sur la gp 120 de l’HIV 1 bloquant l’interaction avec les récepteurs cellulaires.\n*oligopeptide T : inhibe la fixation de la gp 120 sur les lymphocytes T CD4.\n*les inhibiteurs du co‐récepteur CCR5 dans le cadre du VIH : est le maraviroc (Celsentri®)"
+    },
+    {
+     "n": 25,
+     "title": "2. Inhibiteurs de la fusion : L’Enfuvirtide ou T20 (Fuzeon®)",
+     "text": "2. Inhibiteurs de la fusion : L’Enfuvirtide ou T20 (Fuzeon®)\nLe T20 Est un peptide synthétique qui, en se liant à gp 41du VIH, empêche le changement de conformation requis pour la fusion de l'enveloppe avec la membrane de la cellule. Il inhibe ainsi l'entrée du HIV dans les cellules hôtes\n3. Inhibiteurs de la décapsidation: Amantadine et la Rimantadine\nLes deux molécules sont actives sur le virus influenza de type A en bloquant le canal ionique de la protéine virale M2; L'absence d'acidification qui en résulte bloque la décapsidation des virions endocytés.\nElles ont été utilisées dans la prévention et le traitement de la grippe A."
+    },
+    {
+     "n": 26,
+     "title": "4. Inhibiteurs de la réplication :",
+     "text": "4. Inhibiteurs de la réplication :\nA) Les analogues du substrat de l’enzyme.\n► les analogues des nucléosides :\nUn nucléoside correspond à un sucre + une base.\nIl est phosphorylé en nucléotide par des kinases au niveau du cytoplasme des cellules.\nLes désoxyribonucléotides triphosphates des quatre bases sont des substrats des ADN polymérases\nTous les inhibiteurs nucléosidiques sont des pro-médicaments: ils subissent une triphosphorylation intracellulaire conduisant au dérivé actif (une triple phosphorylation est nécessaire pour qu’ils entrent en compétition avec les métabolites « normaux »).\nLes nucléosides sont modifiés au niveau du sucre ou, rarement, au niveau de la base."
+    },
+    {
+     "n": 27,
+     "title": "Mode d’action des analogues nucléosidiques:",
+     "text": "Mode d’action des analogues nucléosidiques:\nLes analogues nucléosidiques inhibent les polymérases par différentes actions :\n- compétition avec le substrat naturel.\n- encombrement stérique du site actif de l’enzyme.\n- incorporation de l’antiviral dans la chaîne d’ADN et blocage de son élongation.\nAnalogues nucléosidiques par substitution du sucre:\nSont les plus fréquents\nIl s’agit de nucléoside artificiel, inhibant la multiplication des virus à ADN ou à ARN.\nCe sont des promédicaments inactifs rendu actifs après triphosphorylations successives assurées par des kinases d’origine virale ou cellulaire"
+    },
+    {
+     "n": 28,
+     "title": "Cycloguanosine (acyclovir, Zovirax):",
+     "text": "Cycloguanosine (acyclovir, Zovirax):\nL'acyclovir est un analogue de la 2’-désoxyguanosine, pour être active, elle doit d’abord être monophosphorylée puis di et triphosphorylée aboutissant ainsi à l’Acycloguanosine-triphosphate\n(l’ACG-TP).\nL’ACG-TP va inhiber la synthèse de l’ADN viral en entrant en compétition avec la 2’- désoxyguanosine-triphosphate pour l’accès à l’ADN polymérase."
+    },
+    {
+     "n": 29,
+     "title": "L'acyclovir est un inhibiteur nucléosidique ne présentant pratiquement pas de cytotoxicité parce que:",
+     "text": "L'acyclovir est un inhibiteur nucléosidique ne présentant pratiquement pas de cytotoxicité parce que:\n1. La première phosphorylation de l'ACV en ACV-MP n'est réalisée que par la thymidine-kinase virale. Les deux suivantes sont assurées par des kinases cellulaires. Ainsi le produit actif, l'ACVTP n'est présent que dans les cellules infectées.\n2. L'affinité de l'ADN polymérase virale pour l'ACV-TP est plus élevée que celle de l'ADN polymérase cellulaire.\nEnfin son spectre d’action est étroit : HSV-1, HSV-2 et VZV."
+    },
+    {
+     "n": 30,
+     "title": "Gancyclovir",
+     "text": "Gancyclovir\nLe ganciclovir est phosphorylé par une phosphotransférase codée par le CMV dans la cellule infectée; le ganciclovir est donc un traitement de choix de l’infection à CMV.\nC'est un antiviral toxique (toxicité médullaire), qui n'est utilisé que dans le traitement des infections sévères chez les immunodéprimés, au cours du sida ou après une greffe.\nValacyclovir et Famcyclovir sont des dérivés à biodisponibilité orale améliorée par rapport aux gancyclovir et son dérivé pencyclovir."
+    },
+    {
+     "n": 31,
+     "title": "Les inhibiteurs nucléosidiques de la transcriptase inverse:",
+     "text": "Les inhibiteurs nucléosidiques de la transcriptase inverse:\nLes inhibiteurs nucléosidiques aussi appelés les analogues de nucléosides sont incorporés dans la chaîne d’ADN par la transcriptase inverse et qui vont bloquer l’élongation de cette chaîne.\n1 - zidovudine (AZT) : Azidothymidine\n2 - lamivudine (3TC) Déoxythiacidine\n3 - abacavir (ABC) Analogue de la guanosine\n4 -didanosine (ddI) Didéoxyinosine\n5 - stavudine (d4T) Didéhydrodidéoxythymidine\n6 - zalcitabine (ddC) Didéoxycytidine\nCombivir = zidovudine + lamivudine.\nTrizivir = zidovudine + lamivudine + abacavir.\nLe HIV ne codant aucune kinase, les analogues sont phosphorylés par les kinases cellulaires."
+    },
+    {
+     "n": 32,
+     "title": "Analogue nucléosidique par substitution de la base:",
+     "text": "Analogue nucléosidique par substitution de la base:\nLa RIBAVIRINE est un analogue de ribonucléoside : la base dérive de la guanine, mais le sucre reste le ribose. Cet analogue doit être triphosphorylé\n- Elle a été largement utilisée dans le traitement de l’hépatite C en association avec l’intérferon pégylé avant le développement du nouveau traitement\n- Actuellement utilisé pour le traitement de l’hépatite E chez l’immunodéprimé\n- Parfois utilisé pour le traitement des fièvres hémorragiques (fièvre de Lassa, FHCC, hantavirus), VRS"
+    },
+    {
+     "n": 33,
+     "title": "► les analogues nucléotidiques:",
+     "text": "► les analogues nucléotidiques:\nSont des molécules monophosphatées qui nécessitent deux phosphorylations successives par des kinases cellulaires. Ceci fait, leur mécanisme d’action est similaire à celui des analogues nucléosidiques.\n*Adéfovir (analogue de l’adénosine):\nBien qu’étudié initialement pour la lutte contre le VIH, sa néphrotoxicité est un handicap pour cette utilisation (traitement à long terme). Il est cependant approuvé officiellement pour le traitement de l’hépatite B chronique."
+    },
+    {
+     "n": 34,
+     "title": "*Ténofovir (analogue de l’adénosine):",
+     "text": "*Ténofovir (analogue de l’adénosine):\nLe Ténofovir, analogue nucléotidique utilisé (sous forme de pro drogue) comme inhibiteur de la rétro transcriptase du VIH, est également actif contre l’hépatite B.\n*Cidofovir (analogue de la cytosine): anti CMV"
+    },
+    {
+     "n": 35,
+     "title": "B) Inhibiteurs non nucléosidiques (INNRT) :",
+     "text": "B) Inhibiteurs non nucléosidiques (INNRT) :\nNevirapine, Delavirdine, Efavirenz, Etravirine\nInhibiteurs de le reverse transcriptase du VIH, agissent directement sur l’enzyme sans phosphorylation préalable, et empêchent son activité.\n• La fixation sur le site catalytique de le reverse transcriptase est directe non compétitive contrairement aux inhibiteurs nucléosidiques de la RT.\n• Les INNRT sont spécifiques du VIH1 et non du VIH2.\n• Utilisés en association avec d’autres antirétroviraux dans le traitement du VIH\n• Administration par voie orale"
+    },
+    {
+     "n": 36,
+     "title": "Analogue du pyrophosphate inorganique: Foscarnet (Foscavir ®) (phosphonoformate trisodique) :",
+     "text": "Analogue du pyrophosphate inorganique: Foscarnet (Foscavir ®) (phosphonoformate trisodique) :\n- Analogue de pyrophosphate\n- Action directe sur l’ADN polymérase sans étape de phosphorylation\n- Il agit sur la DNA-polymérase des virus herpétiques et sur la rétrotranscriptase du HIV en formant un complexe avec l’ADN polymérase au site de fixation du pyrophosphate empêchant ainsi la séparation entre pyrophosphate et nucléoside triphosphate et inhibant l’extension.\n- A spectre large, il agit sur les virus d’herpès déficients en kinase (HSV,CMV), et certains rétrovirus y compris le VIH .\n- Utilisé en perfusions, dans les infections à CMV, et à HSV et VZV devenus résistants à l'acyclovir chez les patients immunodéprimés."
+    },
+    {
+     "n": 37,
+     "title": "5. Inhibiteurs de l’intégrase du VIH:",
+     "text": "5. Inhibiteurs de l’intégrase du VIH:\nRaltégravir, Elvitégravir, Dolutégravir\n- Inhibition de l’insertion de l’ADN proviral du VIH dans le génome de l’hôte prévient ainsi la réplication du VIH\n- Indiqué dans le traitement du VIH 1 en association chez les patients prétraités et naïfs de traitements\n- Administrés par voie orale"
+    },
+    {
+     "n": 38,
+     "title": "6. Inhibiteurs de maturation:",
+     "text": "6. Inhibiteurs de maturation:\nA. Inhibiteurs de la protéase du VIH:\nSaquinavir, Ritonavir, Indinavir, Nelfinavir, Saquinavir, Amprenavir, Lopinavir/r, FosAmprenavir, Atazanavir, Tipranavir, Darunavir,\nLa protéase du HIV a pour rôle de cliver des précurseurs protéiques pour générer des protéines actives; sans ce clivage les particules virales produites ne sont pas infectieuses.\nLes inhibiteurs de la protéase du VIH (les IP) sont des peptidomimétiques de synthèse qui se logent dans le site actif de l’enzyme et bloque son activité."
+    },
+    {
+     "n": 39,
+     "title": "B. Inhibiteurs de la protéase du VHC:",
+     "text": "B. Inhibiteurs de la protéase du VHC:\nCe sont des inhibiteurs de NS3 du VHC: Boceprevir, Télaprévir\nUtilisés en association dans le traitement de l’CHC due au VHC."
+    },
+    {
+     "n": 40,
+     "title": "7. Inhibiteurs de libération:",
+     "text": "7. Inhibiteurs de libération:\nInhibiteurs de la neuraminidase: Oseltamivir (Tamiflu ®), Zanamivir (Relanza ®)\nLes virus grippaux s’accrochent par des spécules d’hémagglutinines (HA) aux extrémités des molécules d’acide sialiques sur la membrane cellulaire.\nLorsque les nouveaux virions bourgeonnent, ils restent collés à la cellule hôte rompue par la neuraminidase. L’inhibition de la neuraminidase empêcherait donc la libération des virions.\nPrincipale indication: traitement préventif et curatif de la grippe A et B."
+    },
+    {
+     "n": 41,
+     "title": "8) Interférons:",
+     "text": "8) Interférons:\nInterferon α: Obtenu par recombinaison génétique.\nIl reconnaît un récepteur membranaire spécifique, cette interaction aboutissant à la production par la cellule de la 2-5 oligoadénylate synthétase qui active une ARNase cellulaire dégradant les ARNm viraux. Il a aussi une activité immunomodulatrice.\nAnciennement utilisé dans le traitement des hépatites chroniques B et C."
+    },
+    {
+     "n": 42,
+     "title": "Limites de la chimiothérapie antivirale",
+     "text": "Limites de la chimiothérapie antivirale\nLa cytotoxicité\nDue à l’action antivirale intra cellulaire obligatoire, rencontrée fréquemment chez les immunodéprimés. Pour un antiviral toxique, la diminution des doses ou l’arrêt du traitement devient obligatoire.\nLa résistance et échappement thérapeutique\nL’émergence in vivo de mutants résistants est rare chez l’immunocompétent, fréquente au cours des chimiothérapies de longue durée, et chez les immunodéprimés."
+    },
+    {
+     "n": 43,
+     "title": "Absence de réplication et latence",
+     "text": "Absence de réplication et latence\nLes antiviraux sont virostatiques, n’agissent que sur des virus en cours de multiplication. Leur indication est limitée à la phase aigüe de l’infection.\nLe passage d’une infection virale aigue non traitée à une infection latente rend difficile l’éradication du virus.\nLa thérapie génique qui vise à éliminer les gènes de latence est une nouvelle approche thérapeutique en cours d’évaluation.\nSpectre d’activité\nÉtroit, il n’existe pas encore de molécules efficaces à large spectre.\nLe coût économique"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "vir_prev-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "En quoi consiste l'immunothérapie passive ?",
+   "o": [
+    "Donner des anticorps tout faits",
+    "Injecter un virus vivant atténué",
+    "Donner un antibiotique préventif",
+    "Isoler le malade pendant l'incubation"
+   ],
+   "h": "Le malade ne fabrique rien lui-même.",
+   "e": "Ce sont des immunoglobulines humaines.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 3,
+    "quote": "l’administration à titre préventif d’immunoglobulines"
+   }
+  },
+  {
+   "id": "vir_prev-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "En quoi consiste l'immunothérapie active ?",
+   "o": [
+    "La vaccination",
+    "L'injection d'immunoglobulines",
+    "La prise d'un antiviral",
+    "La transfusion de plasma"
+   ],
+   "h": "L'organisme fabrique sa propre immunité.",
+   "e": "Active = vaccination.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 5,
+    "quote": "Immunothérapie active: la vaccination"
+   }
+  },
+  {
+   "id": "vir_prev-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quel est l'avantage d'un vaccin vivant atténué ?",
+   "o": [
+    "Une immunité longue, proche de la naturelle",
+    "Une absence totale de contre-indication",
+    "Une conservation facile à température ambiante",
+    "Une efficacité contre plusieurs familles de virus"
+   ],
+   "h": "Le virus se multiplie chez l'hôte.",
+   "e": "Immunité cellulaire et humorale durable, souvent après une dose.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 7,
+    "quote": "assurent une immunité cellulaire"
+   }
+  },
+  {
+   "id": "vir_prev-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel vaccin est sous-unitaire ?",
+   "o": [
+    "L'hépatite B",
+    "La rougeole",
+    "La varicelle",
+    "La fièvre jaune"
+   ],
+   "h": "Il contient un seul antigène du virus.",
+   "e": "Hépatites A et B selon le cours.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 16,
+    "quote": "Vaccin contre l’hépatite B"
+   }
+  },
+  {
+   "id": "vir_prev-q005",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Comment s'administre le vaccin polio Sabin ?",
+   "o": [
+    "Par la bouche",
+    "En intramusculaire",
+    "Par voie nasale",
+    "Par scarification"
+   ],
+   "h": "C'est le VPO, « O » comme oral.",
+   "e": "VPO = Sabin, oral ; VPI = Salk, injectable.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 8,
+    "quote": "vaccin vivant atténué administré per os"
+   }
+  },
+  {
+   "id": "vir_prev-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Pourquoi le vaccin polio oral bloque-t-il la diffusion du virus ?",
+   "o": [
+    "Il donne une immunité intestinale",
+    "Il détruit le virus dans l'eau",
+    "Il rend le virus sauvage atténué",
+    "Il empêche la contagion respiratoire"
+   ],
+   "h": "Le virus atténué se multiplie dans l'intestin.",
+   "e": "Le vaccin injectable, lui, ne donne pas d'immunité intestinale.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 8,
+    "quote": "il empêche l’infection intestinale par le virus sauvage"
+   }
+  },
+  {
+   "id": "vir_prev-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "À quoi correspond le ROR ?",
+   "o": [
+    "Rougeole, oreillons, rubéole",
+    "Rage, oreillons, rougeole",
+    "Rubéole, oreillons, rotavirus",
+    "Rougeole, orthopox, rage"
+   ],
+   "h": "Trois maladies de l'enfant.",
+   "e": "Vaccin vivant atténué combiné.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 10,
+    "quote": "ROR (rubéole Oreillon Rougeole)"
+   }
+  },
+  {
+   "id": "vir_prev-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle allergie contre-indique le vaccin antigrippal ?",
+   "o": [
+    "Aux protéines de l'œuf",
+    "Au lait de vache",
+    "À la pénicilline",
+    "À l'aspirine"
+   ],
+   "h": "Le vaccin est cultivé dessus.",
+   "e": "Allergie aux protéines de l'œuf.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 14,
+    "quote": "CI : Allergie aux protéines de l’œuf"
+   }
+  },
+  {
+   "id": "vir_prev-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Pourquoi faut-il refaire le vaccin de la grippe chaque année ?",
+   "o": [
+    "Les souches changent",
+    "Le vaccin est toxique",
+    "Le virus devient latent",
+    "Les anticorps attaquent le vaccin"
+   ],
+   "h": "Sa composition est réévaluée.",
+   "e": "La composition suit les souches qui circulent.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 14,
+    "quote": "sa composition est réévaluée chaque année"
+   }
+  },
+  {
+   "id": "vir_prev-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que contient le vaccin de l'hépatite B ?",
+   "o": [
+    "L'antigène HBs recombinant",
+    "Le virus entier atténué",
+    "Le virus entier inactivé",
+    "Des anticorps anti-HBs"
+   ],
+   "h": "Il est produit par des levures ou des cellules.",
+   "e": "Ag HBs obtenu par clonage.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 18,
+    "quote": "A base d’Ag HBS recombinant"
+   }
+  },
+  {
+   "id": "vir_prev-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Comment agissent les antiviraux ?",
+   "o": [
+    "Ils bloquent la multiplication du virus",
+    "Ils détruisent le virus hors des cellules",
+    "Ils agissent aussi sur les bactéries",
+    "Ils remplacent les anticorps"
+   ],
+   "h": "On dit qu'ils sont virostatiques.",
+   "e": "Virostatiques ; les désinfectants sont virucides.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 21,
+    "quote": "L’action est virostatique"
+   }
+  },
+  {
+   "id": "vir_prev-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel antiviral traite l'herpès et la varicelle-zona ?",
+   "o": [
+    "L'acyclovir",
+    "L'oséltamivir",
+    "Le raltégravir",
+    "L'amantadine"
+   ],
+   "h": "Il agit sur l'ADN polymérase virale.",
+   "e": "Acyclovir : HSV-1, HSV-2, VZV.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 29,
+    "quote": "HSV-1, HSV-2 et VZV"
+   }
+  },
+  {
+   "id": "vir_prev-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Pourquoi l'acyclovir est-il peu toxique pour nos cellules ?",
+   "o": [
+    "Il est activé par une enzyme du virus",
+    "Il ne pénètre dans aucune cellule",
+    "Il est détruit dans l'estomac",
+    "Il est donné à très faible dose"
+   ],
+   "h": "Il lui faut la thymidine-kinase virale.",
+   "e": "Le produit actif n'existe que dans les cellules infectées.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 29,
+    "quote": "n'est réalisée que par la thymidine-kinase virale"
+   }
+  },
+  {
+   "id": "vir_prev-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel est le traitement de choix de l'infection à CMV ?",
+   "o": [
+    "Le ganciclovir",
+    "L'acyclovir",
+    "La ribavirine",
+    "Le zanamivir"
+   ],
+   "h": "Il est toxique pour la moelle osseuse.",
+   "e": "Ganciclovir, réservé aux infections sévères.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 30,
+    "quote": "traitement de choix de l’infection à CMV"
+   }
+  },
+  {
+   "id": "vir_prev-q015",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Comment agit l'oséltamivir (Tamiflu) ?",
+   "o": [
+    "Il inhibe la neuraminidase",
+    "Il bloque la protéine M2",
+    "Il inhibe l'intégrase",
+    "Il bloque la gp41"
+   ],
+   "h": "Le virus reste collé à la cellule.",
+   "e": "Il empêche la libération des virus grippaux A et B.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 40,
+    "quote": "Inhibiteurs de la neuraminidase"
+   }
+  },
+  {
+   "id": "vir_prev-q016",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quelle étape bloque l'amantadine ?",
+   "o": [
+    "La décapsidation",
+    "L'attachement",
+    "L'assemblage",
+    "La libération"
+   ],
+   "h": "Elle bloque le canal M2 de la grippe A.",
+   "e": "Amantadine et rimantadine : décapsidation, grippe A.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 25,
+    "quote": "Inhibiteurs de la décapsidation"
+   }
+  },
+  {
+   "id": "vir_prev-q017",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Pourquoi les antiviraux n'éliminent-ils pas un virus latent ?",
+   "o": [
+    "Un virus latent ne se multiplie pas",
+    "Un virus latent n'a plus de génome",
+    "Un virus latent vit hors des cellules",
+    "Un virus latent détruit le médicament"
+   ],
+   "h": "Ils n'agissent que sur la multiplication.",
+   "e": "Virostatiques : actifs seulement sur un virus en cours de multiplication.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 43,
+    "quote": "n’agissent que sur des virus en cours de multiplication"
+   }
+  },
+  {
+   "id": "vir_prev-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Contre quels virus existe-t-il des immunoglobulines spéciales ?",
+   "o": [
+    "La rage",
+    "L'hépatite B",
+    "La varicelle-zona",
+    "La grippe",
+    "La dengue"
+   ],
+   "h": "Le cours donne trois exemples.",
+   "e": "Varicelle-zona, rage, hépatite B (anti-HBs).",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 4,
+    "quote": "immunoglobulines spéciales visant tel ou tel virus"
+   }
+  },
+  {
+   "id": "vir_prev-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Chez qui le vaccin polio oral atténué est-il contre-indiqué ?",
+   "o": [
+    "L'immunodéprimé",
+    "La femme enceinte",
+    "Le nouveau-né en bonne santé",
+    "Le sujet déjà vacciné"
+   ],
+   "h": "Le virus du vaccin est vivant.",
+   "e": "Immunodéprimé, femme enceinte, maladies malignes.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 8,
+    "quote": "Le vaccin atténué est contrindiqué chez"
+   }
+  },
+  {
+   "id": "vir_prev-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels vaccins sont vivants atténués ?",
+   "o": [
+    "La rougeole",
+    "La rubéole",
+    "Les oreillons",
+    "L'hépatite B",
+    "La rage"
+   ],
+   "h": "Pense au ROR.",
+   "e": "ROR, varicelle, fièvre jaune, polio oral.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 10,
+    "quote": "ROR (rubéole Oreillon Rougeole)"
+   }
+  },
+  {
+   "id": "vir_prev-m004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels vaccins sont inactivés (tués) ?",
+   "o": [
+    "Le vaccin antigrippal",
+    "Le vaccin antirabique",
+    "Le vaccin contre la rubéole",
+    "Le vaccin contre les oreillons"
+   ],
+   "h": "Le troisième est le vaccin Salk.",
+   "e": "Polio injectable (Salk), grippe, rage.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 13,
+    "quote": "VACCINS INACTIVES OU TUÉS"
+   }
+  },
+  {
+   "id": "vir_prev-m005",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quels médicaments sont utilisés contre le VIH ?",
+   "o": [
+    "La zidovudine",
+    "Le raltégravir",
+    "Le ritonavir",
+    "L'oséltamivir",
+    "L'acyclovir"
+   ],
+   "h": "Transcriptase inverse, intégrase, protéase.",
+   "e": "AZT : transcriptase inverse ; raltégravir : intégrase ; ritonavir : protéase.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 37,
+    "quote": "Inhibiteurs de l’intégrase du VIH"
+   }
+  },
+  {
+   "id": "vir_prev-o001",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Compare vaccin vivant atténué, inactivé et sous-unitaire, avec un exemple.",
+   "a": [
+    "Vivant atténué : immunité longue, contre-indiqué chez l'immunodéprimé et la femme enceinte, comme le ROR",
+    "Inactivé : inoffensif, demande des rappels, comme la grippe ou la rage",
+    "Sous-unitaire : une fraction du virus, stable, comme l'hépatite B"
+   ],
+   "h": "Vivant, tué, morceau.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 16,
+    "quote": "Ce sont des fractions antigéniques"
+   }
+  },
+  {
+   "id": "vir_prev-o002",
+   "type": "open",
+   "c": 5,
+   "t": 1,
+   "q": "Cite les limites des antiviraux.",
+   "a": [
+    "Toxicité pour les cellules",
+    "Résistance",
+    "Inactifs sur un virus latent",
+    "Spectre étroit",
+    "Coût"
+   ],
+   "h": "Cinq limites dans le cours.",
+   "tags": [],
+   "source": {
+    "doc": "vir_prev-v94",
+    "slide": 42,
+    "quote": "Limites de la chimiothérapie antivirale"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Prévention et traitement des infections virales",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Passive ou active ?",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "Deux préventions",
+     "rows": [
+      [
+       "**On donne**",
+       "Des **anticorps** tout faits",
+       "Un **antigène**"
+      ],
+      [
+       "**Exemples**",
+       "Ig rage, hépatite B, varicelle-zona",
+       "ROR, grippe, hépatite B"
+      ]
+     ],
+     "head": [
+      "",
+      "Passive (**sérothérapie**)",
+      "Active (**vaccination**)"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Immunoglobulines ordinaires : rougeole et hépatite A."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Les 3 types de vaccins",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "À connaître par cœur",
+     "rows": [
+      [
+       "**Vivant atténué**",
+       "**ROR**, varicelle, fièvre jaune, polio **oral** (Sabin)",
+       "Immunité **longue** ; interdit en général à l'**immunodéprimé** et à la **femme enceinte**"
+      ],
+      [
+       "**Inactivé (tué)**",
+       "**Grippe**, **rage**, polio **injectable** (Salk)",
+       "Inoffensif mais **rappels**"
+      ],
+      [
+       "**Sous-unitaire**",
+       "**Hépatites B et A**",
+       "Un morceau du virus, stable"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Exemples",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "3. Les vaccins à connaître",
+     "sec": 3
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "L'essentiel",
+     "rows": [
+      [
+       "**Polio oral** (VPO, Sabin)",
+       "Immunité **intestinale**, bloque la diffusion ; risque de redevenir virulent"
+      ],
+      [
+       "**Polio injectable** (VPI, Salk)",
+       "Pas d'immunité intestinale"
+      ],
+      [
+       "**Grippe**",
+       "3 souches (A/H3N2, A/H1N1, B), **chaque année** ; allergie à l'**œuf** = non"
+      ],
+      [
+       "**Rage**",
+       "Possible **après** la morsure, avec immunoglobulines si grave"
+      ],
+      [
+       "**Hépatite B**",
+       "**Ag HBs** recombinant ; obligatoire pour le personnel de santé"
+      ],
+      [
+       "**Fièvre jaune**",
+       "Souche 17D, 1 injection, protège 10 ans et plus"
+      ]
+     ],
+     "head": [
+      "Vaccin",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Jenner 1798 : vaccine contre la variole. Pasteur 1885 : rage."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "4. Les antiviraux",
+     "sec": 4
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "Ils sont **virostatiques** : ils bloquent la multiplication, ils ne détruisent pas le virus."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Quel médicament pour quel virus ?",
+     "rows": [
+      [
+       "**Acyclovir**",
+       "ADN polymérase",
+       "**HSV, VZV**"
+      ],
+      [
+       "**Ganciclovir**",
+       "ADN polymérase",
+       "**CMV**"
+      ],
+      [
+       "**Oséltamivir** (Tamiflu)",
+       "**Neuraminidase**",
+       "**Grippe A et B**"
+      ],
+      [
+       "**Amantadine**",
+       "M2, décapsidation",
+       "Grippe **A**"
+      ],
+      [
+       "**Zidovudine** (AZT)",
+       "Transcriptase inverse",
+       "**VIH**"
+      ],
+      [
+       "**Raltégravir**",
+       "Intégrase",
+       "**VIH**"
+      ],
+      [
+       "**Ritonavir**",
+       "Protéase",
+       "**VIH**"
+      ],
+      [
+       "**Enfuvirtide**",
+       "gp41, fusion",
+       "**VIH**"
+      ]
+     ],
+     "head": [
+      "Médicament",
+      "Cible",
+      "Virus"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Autres : ribavirine (hépatite E, fièvres hémorragiques), foscarnet (herpès résistants), interféron α."
+    },
+    {
+     "id": "b13",
+     "k": "meca",
+     "t": "L'**acyclovir** est activé par une enzyme **du virus** : il agit seulement dans les cellules infectées."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "5. Limites",
+     "sec": 5
+    },
+    {
+     "id": "b15",
+     "k": "piege",
+     "t": "**Toxicité, résistance, inactifs sur un virus latent, spectre étroit, coût.**"
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Prévention et traitement des infections virales : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Passive ou active ?",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "Deux préventions",
+     "rows": [
+      [
+       "**On donne**",
+       "Des **anticorps** tout faits",
+       "Un **antigène**"
+      ],
+      [
+       "**Exemples**",
+       "Ig rage, hépatite B, varicelle-zona",
+       "ROR, grippe, hépatite B"
+      ]
+     ],
+     "head": [
+      "",
+      "Passive (**sérothérapie**)",
+      "Active (**vaccination**)"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Les 3 types de vaccins",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "À connaître par cœur",
+     "rows": [
+      [
+       "**Vivant atténué**",
+       "**ROR**, varicelle, fièvre jaune, polio **oral** (Sabin)",
+       "Immunité **longue** ; interdit en général à l'**immunodéprimé** et à la **femme enceinte**"
+      ],
+      [
+       "**Inactivé (tué)**",
+       "**Grippe**, **rage**, polio **injectable** (Salk)",
+       "Inoffensif mais **rappels**"
+      ],
+      [
+       "**Sous-unitaire**",
+       "**Hépatites B et A**",
+       "Un morceau du virus, stable"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Exemples",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "3. Les vaccins à connaître",
+     "sec": 3
+    },
+    {
+     "id": "b6",
+     "k": "table",
+     "cap": "L'essentiel",
+     "rows": [
+      [
+       "**Polio oral** (VPO, Sabin)",
+       "Immunité **intestinale**, bloque la diffusion ; risque de redevenir virulent"
+      ],
+      [
+       "**Polio injectable** (VPI, Salk)",
+       "Pas d'immunité intestinale"
+      ],
+      [
+       "**Grippe**",
+       "3 souches (A/H3N2, A/H1N1, B), **chaque année** ; allergie à l'**œuf** = non"
+      ],
+      [
+       "**Rage**",
+       "Possible **après** la morsure, avec immunoglobulines si grave"
+      ],
+      [
+       "**Hépatite B**",
+       "**Ag HBs** recombinant ; obligatoire pour le personnel de santé"
+      ],
+      [
+       "**Fièvre jaune**",
+       "Souche 17D, 1 injection, protège 10 ans et plus"
+      ]
+     ],
+     "head": [
+      "Vaccin",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "4. Les antiviraux",
+     "sec": 4
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Ils sont **virostatiques** : ils bloquent la multiplication, ils ne détruisent pas le virus."
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Quel médicament pour quel virus ?",
+     "rows": [
+      [
+       "**Acyclovir**",
+       "ADN polymérase",
+       "**HSV, VZV**"
+      ],
+      [
+       "**Ganciclovir**",
+       "ADN polymérase",
+       "**CMV**"
+      ],
+      [
+       "**Oséltamivir** (Tamiflu)",
+       "**Neuraminidase**",
+       "**Grippe A et B**"
+      ],
+      [
+       "**Amantadine**",
+       "M2, décapsidation",
+       "Grippe **A**"
+      ],
+      [
+       "**Zidovudine** (AZT)",
+       "Transcriptase inverse",
+       "**VIH**"
+      ],
+      [
+       "**Raltégravir**",
+       "Intégrase",
+       "**VIH**"
+      ],
+      [
+       "**Ritonavir**",
+       "Protéase",
+       "**VIH**"
+      ],
+      [
+       "**Enfuvirtide**",
+       "gp41, fusion",
+       "**VIH**"
+      ]
+     ],
+     "head": [
+      "Médicament",
+      "Cible",
+      "Virus"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "meca",
+     "t": "L'**acyclovir** est activé par une enzyme **du virus** : il agit seulement dans les cellules infectées."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "5. Limites",
+     "sec": 5
+    },
+    {
+     "id": "b12",
+     "k": "piege",
+     "t": "**Toxicité, résistance, inactifs sur un virus latent, spectre étroit, coût.**"
+    }
+   ]
+  }
+ }
+}

@@ -232,8 +232,73 @@
     },
     {
      "id": "micro",
-     "name": "Microbiologie",
+     "name": "Microbiologie (cours)",
      "chapters": [
+      {
+       "id": "vir_gen",
+       "title": "Test 2 · Le virus",
+       "file": "a2/micro/vir_gen.json",
+       "v": 1,
+       "source": "Cours 8.1 « Virologie clinique »",
+       "counts": {
+        "qcm": 21,
+        "open": 3,
+        "cm": 6,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "vir_mult",
+       "title": "Test 2 · Multiplication et variation",
+       "file": "a2/micro/vir_mult.json",
+       "v": 1,
+       "source": "Cours 8.2 « La multiplication virale » et 8.3 « Variation génétique des virus »",
+       "counts": {
+        "qcm": 21,
+        "open": 3,
+        "cm": 2,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "vir_inf",
+       "title": "Test 2 · Infection, immunité, transmission",
+       "file": "a2/micro/vir_inf.json",
+       "v": 1,
+       "source": "Cours 9.1 « Physiopathologie », 9.2 « L'immunité naturelle » et 9.3 « La transmission des virus »",
+       "counts": {
+        "qcm": 23,
+        "open": 4,
+        "cm": 6,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "vir_prev",
+       "title": "Test 2 · Vaccins et antiviraux",
+       "file": "a2/micro/vir_prev.json",
+       "v": 1,
+       "source": "Cours 9.4 « Prophylaxie active et passive des infections virales »",
+       "counts": {
+        "qcm": 22,
+        "open": 2,
+        "cm": 5,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "vir_fam",
+       "title": "Test 2 · Grippe, paramyxovirus, poxvirus",
+       "file": "a2/micro/vir_fam.json",
+       "v": 1,
+       "source": "Cours 10.1 « Orthomyxoviridae », 10.2 « Paramyxoviridae » et 10.3 « Poxviridae »",
+       "counts": {
+        "qcm": 22,
+        "open": 3,
+        "cm": 5,
+        "fiche": 2
+       }
+      },
       {
        "id": "bact",
        "title": "Bactériologie, immunité, cocci",
@@ -257,6 +322,129 @@
         "qcm": 63,
         "open": 10,
         "cm": 12,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "entero",
+       "title": "Examen final · Entérobactéries",
+       "file": "a2/micro/entero.json",
+       "v": 1,
+       "source": "Cours 4.1 « Entérobactéries »",
+       "counts": {
+        "qcm": 20,
+        "open": 3,
+        "cm": 4,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "pseudo",
+       "title": "Examen final · Pseudomonas et Acinetobacter",
+       "file": "a2/micro/pseudo.json",
+       "v": 1,
+       "source": "Cours 4.2 « Bacilles à Gram négatif non-fermentatifs »",
+       "counts": {
+        "qcm": 14,
+        "open": 2,
+        "cm": 3,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "courbes",
+       "title": "Examen final · Bactéries courbes et spirochètes",
+       "file": "a2/micro/courbes.json",
+       "v": 1,
+       "source": "Cours 5.1 « Helicobacter, Campylobacter, Vibrio » et cours 6",
+       "counts": {
+        "qcm": 19,
+        "open": 3,
+        "cm": 2,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "bgpos",
+       "title": "Examen final · Bacillus, Corynebacterium, Listeria",
+       "file": "a2/micro/bgpos.json",
+       "v": 1,
+       "source": "Cours 5.2 « Bacilles à Gram positif aérobies »",
+       "counts": {
+        "qcm": 15,
+        "open": 3,
+        "cm": 3,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "micro_tp",
+     "name": "Microbiologie (TP)",
+     "chapters": [
+      {
+       "id": "tp_labo",
+       "title": "Laboratoire et stérilisation",
+       "file": "a2/micro_tp/tp_labo.json",
+       "v": 1,
+       "source": "TP 1.1 « Conduite au laboratoire », TP 1.2 « La stérilisation » et TP 2.1 « Diagnostic de laboratoire »",
+       "counts": {
+        "qcm": 16,
+        "open": 2,
+        "cm": 3,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "tp_prel",
+       "title": "Récolte et transport des prélèvements",
+       "file": "a2/micro_tp/tp_prel.json",
+       "v": 1,
+       "source": "TP 2.2 « La récolte et transport des produits pathologiques » et TP 10.1 « Prélèvement virologique »",
+       "counts": {
+        "qcm": 16,
+        "open": 2,
+        "cm": 2,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "tp_ident",
+       "title": "Identification, réactions Ag-Ac et PCR",
+       "file": "a2/micro_tp/tp_ident.json",
+       "v": 1,
+       "source": "TP 5.1 « Les méthodes d'identification », TP 11.2 « Réaction antigène-anticorps » et TP 11.3 « Acides nucléiques »",
+       "counts": {
+        "qcm": 18,
+        "open": 2,
+        "cm": 2,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "tp_cocci",
+       "title": "Cocci : staphylocoques, streptocoques, entérocoques",
+       "file": "a2/micro_tp/tp_cocci.json",
+       "v": 1,
+       "source": "TP 6.1 « Staphylococcus », TP 6.2 « Enterococcus » et TP 6.3 « Streptococcaceae »",
+       "counts": {
+        "qcm": 18,
+        "open": 2,
+        "cm": 3,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "tp_bac",
+       "title": "Pseudomonas, syphilis, tuberculose, germes atypiques, grippe",
+       "file": "a2/micro_tp/tp_bac.json",
+       "v": 1,
+       "source": "TP 8.1, 9.2, 9.3 et 12.1",
+       "counts": {
+        "qcm": 18,
+        "open": 3,
+        "cm": 4,
         "fiche": 2
        }
       }

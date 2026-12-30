@@ -7,7 +7,7 @@
 (function (root) {
   "use strict";
   const VERSION = 1;
-  const KINDS = ["h2", "h3", "def", "val", "meca", "clin", "piege", "mnemo", "note", "list", "table", "conflict"];
+  const KINDS = ["h2", "h3", "def", "val", "meca", "clin", "piege", "mnemo", "note", "list", "table", "conflict", "image"];
   const CATS = {
     def:    { n: "Définition", ic: "≡" },
     val:    { n: "Valeur chiffrée", ic: "#" },
@@ -113,6 +113,11 @@
         if (!Array.isArray(b.head) || !b.head.every((x) => typeof x === "string")) E.push(`${bt} : head invalide`);
         if (!Array.isArray(b.rows) || !b.rows.every((r) => Array.isArray(r) && r.every((x) => typeof x === "string"))) E.push(`${bt} : rows invalide`);
         else if (Array.isArray(b.head) && b.rows.some((r) => r.length !== b.head.length)) E.push(`${bt} : lignes de longueurs différentes de l'en-tête`);
+      } else if (b.k === "image") {
+        const im = ch.images && ch.images[b.img];
+        if (!str(b.img) || !str(im)) E.push(`${bt} : image « ${b.img} » absente de ch.images`);
+        else if (!/^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(im)) E.push(`${bt} : image « ${b.img} » : format non accepté`);
+        if (!str(b.t)) E.push(`${bt} : légende (t) obligatoire`);
       } else if (!str(b.t) && !(Array.isArray(b.items) && b.items.length)) E.push(`${bt} : texte vide`);
       if (b.sec !== undefined && b.sec !== null && (!Number.isInteger(b.sec) || b.sec < 1 || b.sec > (ch.sections || []).length)) E.push(`${bt} : sec hors des sections`);
       if (b.src && str(b.src.quote)) { const ok = quoteFound(ch, b.src); if (!ok) E.push(`${bt} : extrait introuvable dans le cours`); }

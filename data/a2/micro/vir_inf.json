@@ -1,0 +1,1537 @@
+{
+ "schema": 1,
+ "id": "vir_inf",
+ "v": 1,
+ "title": "Test 2 · Infection, immunité, transmission",
+ "h1": "Infection virale, immunité naturelle et transmission",
+ "lead": "Cours 9.1, 9.2 et 9.3, l'essentiel pour le test 2 et l'examen final.",
+ "source": "Cours 9.1 « Physiopathologie », 9.2 « L'immunité naturelle » et 9.3 « La transmission des virus »",
+ "sections": [
+  "1. Trajet du virus",
+  "2. Types d'infections et cancers",
+  "3. Immunité naturelle",
+  "4. Phagocytose et inflammation",
+  "5. Transmission",
+  "6. Épidémiologie"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "vir_inf-v91",
+   "name": "Cours 9.1 Physiopathologie des infections virales",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LA PHYSIOPATHOLOGIE DES INFECTIONS VIRALES",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "LA PHYSIOPATHOLOGIE DES INFECTIONS VIRALES",
+     "text": "Il y a plusieurs niveaux d’interaction entre les virus et les hôtes qu’ils infectent. Ces interactions complexes ont pour conséquence différents types de pathologies selon les virus, le type d’organes atteints et selon la réponse immunitaire de l’hôte. Nombreuses infections virales sont éradiquées par l’organisme, tandis que d’autres persistent et peuvent induire des maladies chroniques, voire des cancers.\nQuelques définition :\n- Un virus pathogène est un virus capable d’induire des signes cliniques donc une maladie avec des symptômes.\n- Une infection virale peut être asymptomatique. Un organisme infecté peut produire abondamment des virus sans développer une maladie clinique.\n- Un virus cytolytique est un virus dont la réplication virale induit la destruction de la cellule qu’il a infectée.\n- La virulence est l’aptitude d’un virus à provoquer des troubles graves. Elle peut être liée à la souche de virus : la maladie virale peut être plus ou moins sévère selon les souches virales."
+    },
+    {
+     "n": 3,
+     "title": "1. La propagation des virus dans l’organisme",
+     "text": ""
+    },
+    {
+     "n": 4,
+     "title": "Les voies de la penetration du virus",
+     "text": "La peau constitue à priori une barrière du fait de cellules mortes qui ne peuvent être le support de la réplication virale, cependant les virus peuvent pénétrer par voie cutanée en cas :\nd’abrasions ou de lésions (ex : variole, molluscum contagiosum),\nde piqûres d’insectes (ex : arbovirus, flavivirus : virus de la fièvre jaune)\nde morsure d’animal (ex : rage)\nde piqûres par aiguilles ou tatouages (ex : HBV, fièvres hémorragiques)\nLa voie sanguine :\npar transfusion de globules ou plasma (ex : HBV, HCV, VIH)\npar toxicomanie intraveineuse (ex HBV, HCV, VIH)\nLa conjonctive :\n•Piscines, contacts accidentels, mains souillées (ex : HSV, VZV, adénovirus, entérovirus)."
+    },
+    {
+     "n": 5,
+     "title": "1-2. Les voies de dissémination",
+     "text": "La voie respiratoire :\nLes virus qui sont excrétés dans l’air ambiant sont inhalés par aérosols. Le tractus respiratoire est à priori constitué d’une barrière : le mucus, qui s’oppose à l’implantation d’agents pathogènes ; il est secrété par les cellules caliciformes, il peut contenir des IgA spécifiques. Le bon état général de l’épithélium nasal est un des facteurs de protection contre les infections des voies respiratoires. Les macrophages de l’arbre respiratoire ont pour rôle la destruction des virus, notamment les macrophages des alvéoles pulmonaires. Certains virus induisent des infections respiratoires hautes qui restent localisées (ex : les rhinovirus responsables de rhumes). D’autre virus peuvent diffuser à tout l’arbre respiratoire : larynx, trachées, bronches, poumons (ex : virus de la grippe, para-influenzae, virus respiratoire syncytial ou VRS). Enfin, certains virus pénètrent par voie respiratoire ou ils peuvent établir une infection localisée. Ils diffusent ensuite à tout l’organisme (ex : virus de la rougeole)."
+    },
+    {
+     "n": 6,
+     "title": "Les voies…",
+     "text": "La voie génitale\nDe nombreuses infections virales sont des infections sexuellement transmises (IST). Certains virus sont présents dans les lésions (lésions génitales dues à HSV-1 ou HSV-2).\nD’autres virus peuvent être présents dans les sécrétions génitales (sperme, sécrétions vaginales) sous forme de particules virales libres (VIH, VHB, VHC) ou sous forme intégrée dans des lymphocytes et des monocytes circulants (VIH, CMV)."
+    },
+    {
+     "n": 7,
+     "title": "Les voies…",
+     "text": "1-2. Les voies de dissémination\nLa diffusion des virus dans l’organisme se fait par voie lymphatique : ce sont les macrophages qui véhiculent les virus jusqu’aux tissus, organes lymphoïdes périphériques proches de la porte d’entrée (ganglions, amygdales, plaques de Peyer…). La diffusion aux ganglions est essentielle puisqu’ils vont être le site d’une réplication virale permettant une amplification du nombre de virus qui vont pouvoir diffuser par voie sanguine.\nLa virémie définit la présence de virus dans le sang, soit sous forme de particules virales libres dans le plasma (poliovirus, flavivirus, VHB, VHC, VIH), soit sous forme associée aux leucocytes (rougeole) aux macrophages (VIH), aux lymphocytes (EBV, VIH) aux érythrocytes (virus de la vallée du Rift).\nLa virémie est maintenue par la réplication dans d’autres organes qui ont été infectés. De nombreux virus peuvent se multiplier dans le foie, la rate, la moelle, les endothéliums des vaisseaux. La virémie peut aussi être entretenue par une réplication virale au sein des leucocytes eux-mêmes (CMV, EBV, VIH)."
+    },
+    {
+     "n": 8,
+     "title": "Diffusion epidemique des infections virales",
+     "text": ""
+    },
+    {
+     "n": 9,
+     "title": "1-3. L’atteinte de l’organe-cible",
+     "text": "Les voies sanguine et lymphatique vont permettre l’acheminement des virus vers l’organe-cible qui peut être :\nLa peau\nMacules, papules, vésicules sont dues à des infiltrats cellulaires et/ou à la réplication virale locale (ex : varicelle). Dans le cas de la rougeole, la physiopathologie de l’infection est différente, le rash est dû à la réponse immunitaire inflammatoire (présence de complexes Antigènes/Anticorps).\nLe système nerveux central\nCertains virus peuvent diffuser par voie nerveuse (ex : la rage, VZV, HSV) et atteindre le cerveau. Les virus polio, les flavivirus, et les HSV peuvent induire des lésions cérébrales du fait de réplication virale locale et d’un effet lytique de l’infection virale : nécrose cellulaire, phagocytose par les cellules gliales et infiltration péri-vasculaire peuvent être associées. La réplication virale n’est pas toujours présente, dans certains cas l’effet délétère est lié à un mécanisme auto-immun (présence d’une réaction inflammatoire locale très forte et absence d’isolement de virus à partir du LCR ; ex : encéphalite post rougeoleuse)."
+    },
+    {
+     "n": 10,
+     "title": "La diffusion des virus",
+     "text": "Le schéma présentant les mécanismes de diffusion des virus dans l’organisme fait apparaître plusieurs étapes de diffusion avec pour chacune une phase de réplication indispensable pour amplifier un stock viral. Plus le nombre d’étapes est élevé et l’atteinte de l’organe cible tardive, plus l’incubation de la maladie sera longue.\nA l’inverse, la grippe qui implique une réplication virale au niveau de la porte d’entrée, aura un temps d’incubation très court. Le foie peut constituer l’organe-cible, il peut aussi constituer un site de réplication intermédiaire, avec une réplication virale qui sera transitoire\nDes sites secondaires de réplications virales sont souvent établis : il s’agit notamment des reins, des glandes salivaires et du poumon qui sont à l’origine d’excrétions virales."
+    },
+    {
+     "n": 11,
+     "title": "Mecanismes de diffusion des virus dans l`organisme",
+     "text": ""
+    },
+    {
+     "n": 12,
+     "title": "Les voies d'excrétion",
+     "text": "L'excrétion de virus par l'organisme infecté constitue la dernière étape du cheminement des virus dans l’organisme. Les objectifs sont la contamination d’autres sujets : pour le maintien de la survie des virus dans la population (maintien de la chaîne épidémiologique). Le sujet infecté doit éliminer du virus (dans le cas de la rage, l’homme n’excrète pas de virus, c’est un hôte accidentel, la chaîne est rompue)."
+    },
+    {
+     "n": 13,
+     "title": "Les voies d'excrétion…",
+     "text": "Différents territoires de l’organisme peuvent être porteurs de virus et donc à l’origine de transmissions virales :\nLa salive\nLes glandes salivaires peuvent être un site de réplication virale supplémentaire et diffèrent de l’organe-cible. La salive conduit à des transmissions virales lors de contacts proches (ex : les baisers : EBV, CMV).\nL’arbre respiratoire\nTousser, se moucher, parler diffusent très facilement des virus présents dans la gorge et le tractus respiratoire (ex : virus respiratoires, rhinovirus, virus grippaux, VRS, autres virus : rougeole, EBV, HSV).\nLa peau\nLésions (ex : HSV, Varicelle VZV, rougeole)."
+    },
+    {
+     "n": 14,
+     "title": "Les porteurs de virus",
+     "text": "Le tube digestif\nTrès nombreux virus sont présents dans les selles (adénovirus, rotavirus, coxsakievirus, poliovirus, coronavirus, entérovirus).\nLe tractus urinaire\nPrésence de virus dans les urines (ex : oreillons CMV, rougeole).\nLe lait maternel\nEx :VIH, HLTV.\nLe sang\nEt le don d’organe (ex : VIH, VHB, VHC, CMV, HTLV).\nLes sécrétions génitales\nLes virus sont présents dans les leucocytes, le liquide séminal, le liquide vaginal, mais aussi dans les cellules muqueuses et le col utérin (ex ; HSV 1 et HSV 2, CMV, VHB, VIH)."
+    },
+    {
+     "n": 15,
+     "title": "2. Le rôle de la réponse immunitaire dans la pathogénèse des infections virales",
+     "text": "Les virus ont la particularité de se développer exclusivement dans des cellules-hôte. Les défenses que l’organisme mets en œuvre pour lutter contre l’infection sont dirigées non seulement vers les particules virales (pour les éliminer) mais aussi vers les cellules infectées, particulièrement vers les cellules productrices exprimant des antigènes viraux sur leur membrane externe (pour les tuer)."
+    },
+    {
+     "n": 16,
+     "title": "2. Le rôle de la réponse immunitaire dans la pathogénèse des infections virales …",
+     "text": "Dans les premières phases de l’infection virale, l’immunité non spécifique (ou immunité naturelle) participe aux systèmes de défense (la peau, l’acidité gastrique, la réaction inflammatoire, les interférons…). Les macrophages, associés au système réticulo-endothélial, sont capables de phagocyter et de détruire les particules virales grâce aux enzymes du lysosome."
+    },
+    {
+     "n": 17,
+     "title": "2-1. Les effecteurs de la réponse immunitaire",
+     "text": "Les effecteurs spécifiques de la réponse immunitaire incluent toutes les classes de lymphocytes.\nLes lymphocytes T CD4, les lymphocytes T CD8 et les lymphocytes B sont responsables de réponses immunes spécifiques incluant les réponses cytotoxiques et la production d’anticorps.\nPour effectuer leur action cytolytique sur les cellules infectées, les cellules cytotoxiques reconnaissent les antigènes viraux exprimés à la surface en association avec les antigènes du complexe majeur d’histocompatibilité."
+    },
+    {
+     "n": 18,
+     "title": "Les lymphocytes B",
+     "text": "Les lymphocytes B activés par les lymphocytes T sont responsables de la production des anticorps de classes IgM et IgG dirigés contre les antigènes viraux. Les fonctions des anticorps produits sont multiples certains anticorps sont dits neutralisants. Ils sont capables de bloquer l’infection de nouvelles cellules et donc de limiter la propagation de l’infection virale. Les mécanismes intervenant dans la neutralisation sont complexes : les anticorps qui réagissent avec une particule virale peuvent neutraliser l’infectivité de plusieurs façons :\n• En inhibant l’attachement du virus à la cellule\n• En inhibant la pénétration\n• En inhibant la décapsidation\n• En inhibant des fonctions plus tardives"
+    },
+    {
+     "n": 19,
+     "title": "Les anticorps, les cytokines …",
+     "text": "Les anticorps peuvent aussi avoir d’autres fonctions en association avec le système du complément ou par une activité cytolytique en association avec les macrophages et les cellules tueuses (NK : Natural Killer), c’est l’ADCC (activité cytolytique dépendante des anticorps). Certains anticorps dits facilitants peuvent favoriser l’infection de cellules notamment celles pourvues de récepteurs Fc des immunoglobulines.\nLes cytokines : un grand nombre de cytokines (ou chimiokines) peuvent intervenir au cours des infections virales : interleukines, interférons, TNF, etc. Leurs activités sont multiples et une production accrue de cytokines au cours d’infection virales prolongées peut être responsable de certains symptômes."
+    },
+    {
+     "n": 20,
+     "title": "2-2. Les conséquences",
+     "text": "En association avec ses effets bénéfiques, la réponse immunitaire induit le plus souvent des manifestations cliniques notables. On citera, à ce titre, l’effet des complexes immuns (associant antigènes viraux et anticorps) qui peuvent être responsables d’éruptions (ex : rubéole, parvovirus B19) des arthrites, des arthralgies, des glomérulonéphrites, des vascularites (ex : VHB, VHC).\nDe même, la réponse cytotoxique peut avoir des réponses néfastes. Dans le cas des hépatites virales la lyse des hépatocytes résulte non pas d’un effet cytopathogène viral mais de l’action des lymphocytes cytotoxiques sur les hépatocytes infectés. Une réponse cytotoxique trop importante peut conduire à une hépatite fulminante. A l’inverse, une réponse cytotoxique trop faible ne pourra éliminer le virus et conduira à une hépatite chronique avec réplication virale"
+    },
+    {
+     "n": 21,
+     "title": "2-2. Les conséquences…",
+     "text": "Les maladies virales et l’expression des signes cliniques ont donc deux origines possibles : l’effet lytique du virus qui peut conduire à la destruction d’un tissu associé ou non à l’effet de la réponse immunitaire qui peut être délétère.\nCes conflits hôte/virus sont très variables selon les infections virales, mais aussi selon les sujets infectés. Il faut souligner que des facteurs génétiques sont responsables de nombreuses variations dans l’expression clinique des maladies virales."
+    },
+    {
+     "n": 22,
+     "title": "2-3. Infections virales et immunodépression",
+     "text": "Les sujets présentant des déficits immunitaires, qu’ils soient d’origine thérapeutique (greffe d’organes) ou d’origine virale (Sida) ou liées à des chimiothérapies (hémopathies malignes) présentent fréquemment des infections virales. D’une part, le déficit de l’immunité cellulaire favorise les infections à herpesviridae (CMV, EBV, HSV, VZV) les déficits en anticorps favorisent surtout les infections sensibles aux anticorps neutralisants (ex : entérovirus, parvovirus B 19)."
+    },
+    {
+     "n": 23,
+     "title": "2-3. Infections virales et immunodépression…",
+     "text": "Les virus eux-mêmes peuvent être inducteurs de déficits immunitaires en exerçant un effet immunosuppresseur (ex : CMV, virus de la rougeole) ; Certaines protéines virales sont immunosuppressives, elles favorisent la réplication virale diminuent les réponses cytotoxiques y compris en augmentant la sensibilité aux infections bactériennes."
+    },
+    {
+     "n": 24,
+     "title": "3. Manifestations cliniques liées aux infections virales",
+     "text": "3-1. Les infections virales aiguës\nLa majorité des infections virales sont aiguës. L’exemple type est celui de la grippe, des gastro-entérites qui aboutissent après plusieurs jours de manifestations cliniques (liées à la fois à la réplication virale et à la réponse immunitaire) à l’éradication de l’infection avec une immunité protectrice définitivement établie contre le type de virus en cause. L’évolution des maladies virales aiguës dépend de la virulence du virus et de l’hôte. Les réactions de défense sont différentes d’un sujet à l’autre qu’elles soient spécifiques ou non spécifiques. Nombreuses infections virales aiguës sont asymptomatiques : la réplication virale peut passer totalement inaperçue. Seule la présence d’anticorps révèle la trace de l’infection (ex : la rubéole : 50% des femmes immunisées n’ont pas développé de symptômes cliniques ; autres exemples CMV, EBV)."
+    },
+    {
+     "n": 25,
+     "title": "3-2. Les infections virales persistantes",
+     "text": "La persistance de virus dans l’organisme est due au fait que la réponse immunitaire est insuffisante pour éliminer les cellules infectées et bloquer définitivement la réplication virale. Il existe deux modes de persistance virales : les infections latentes et les infections chroniques."
+    },
+    {
+     "n": 26,
+     "title": "Les infections latentes ,les infections chroniques",
+     "text": "Les infections latentes sont observées pour les virus capables d’intégrer leur génome viral dans le génome cellulaire (ex : virus du groupe Herpès : HSV, CMV, EBV, VZV et le VIH : la reverse transcription du génome ARN en ADN double brin permet cette intégration au génome cellulaire). Plusieurs mécanismes de réactivation des génomes viraux induisent une nouvelle réplication virale dans l’organisme à l’origine d’infections récurrentes différentes selon les virus en cause.\nAu cours des infections chroniques, le virus persiste et la réplication virale se poursuit malgré la réponse immunitaire qui s’avère insuffisante (ex : hépatite B chronique). La balance avec la réponse immunitaire est en faveur du virus ; cependant, même après plusieurs années le phénomène peut basculer et la réplication virale s’arrêter."
+    },
+    {
+     "n": 27,
+     "title": "3-3. Virus et cancers",
+     "text": "Certains virus ont un pouvoir oncogène et sont capables d’induire, chez l’homme et chez l’animal, la formation de tumeurs caractérisées par la transformation cellulaire. Les cellules infectées sont immortalisées : elles présentent des caractéristiques particulières. Elles sont capables de transmettre et de produire des cellules malignes si elles sont inoculées à des animaux immunodéprimés.\nElles ont un potentiel de culture supérieur à celui de cellules normales.\nElles se divisent indéfiniment, perdent tout contact d’inhibition, ont une haute efficacité de clonage et ont des besoins nutritifs réduits. Elles présentent des anomalies morphologiques et chromosomiques."
+    },
+    {
+     "n": 28,
+     "title": "L`Oncogénèse virale",
+     "text": "Plusieurs exemples de mécanismes d’oncogénèse sont présentés dans la figure « Virus et cancers ».\n• oncogène viral : le virus exprime une ou plusieurs protéines perturbant la division cellulaire.\n•La mutagénèse insertionnelle : l’insertion du génome viral dans le génome cellulaire est susceptible d’entraîner une prolifération incontrôlée des cellules ;\nLes cycles de nécrose/régénération : il s’agit de mécanismes indirects de l’oncogénèse viro-induite. Ce mécanisme est évoqué pour les hépato-carcimones liés aux virus des hépatites B et C.\nQuelques exemples de cancers associés aux virus peuvent être cités qu’il s’agisse de virus à ADN : EBV (lymphome de Burkitt, carcinome du naso-pharynx), HBV (carcinome hépatocellulaire) ou de virus à ARN : HTLV1 (leucémie T, lymphomes) HCV (carcinome hépatocellulaire)."
+    },
+    {
+     "n": 29,
+     "title": "L`Oncogénèse virale",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "vir_inf-v92",
+   "name": "Cours 9.2 L'immunité naturelle",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "L'immunité naturelle",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "La RESISTANCE",
+     "text": "La RESISTANCE\nANTI-INFECTIEUSE\nCést la somme de toutes de la mecanisme qui protégé l’organisme “contra les infections:\nLa resistence innee: assure la resistance naturale, nespecifique, contre les microorganismes, c’est commune pour les individes d’une espece, non-conditione par un contact anterieur avec le germe.\nLa resistance acquise, ou l’imunnite anti-infectieuse: se develop pendant la vie, resultat de la contamination continue avec des agents infectieuse different, dependent de l’éxperience imunologique de chaque personne."
+    },
+    {
+     "n": 3,
+     "title": "La RESISTANCE ANTI-INFECTIEUSE NATURELLE",
+     "text": "Les facteurs genetiques\nLes barrieres anatomique\nLes facteurs humorales\nLes facteurs celulares nespecifiques\nLa phagocitose\nLimfocites NK"
+    },
+    {
+     "n": 4,
+     "title": "Les facteurs genetiques",
+     "text": "La resistance d’ espece\nincompatibilité entre les facteurs pathogènes du microbe et ses recepteurs-cibles sur les cellules, les enzymes et les autres molécules du macroorganisme.\nAinsi, le virus de la peste canine ne peut pas utiliser les systèmes enzymatiques et l’appareil de la translation d’une cellule des autres animaux pour sa multiplcation.\nLa resistance individuale: variations individuale et de la race;\nDes porteurs sain/des formes graves"
+    },
+    {
+     "n": 5,
+     "title": "Les barrieres anatomique/Facteurs tissulaires",
+     "text": "Les bactéries pathogènes infestent un hôte par les cavités naturelles (“porte d'entrée“) et parviennent donc au contact des muqueuses digestives, respiratoires ou génitales, qu'elles colonisent secondairement.\nLa peau constitue une barrière difficilement franchissable par les bactéries à moins qu'elle ne soit blésée par un traumatisme (plaie, piqűre, brűlure)."
+    },
+    {
+     "n": 6,
+     "title": "Les barrières anatomique/Facteurs tissulaires",
+     "text": "La “barrière cutanéomuqueuse“ joue le rôle protecteur initial contre de nombreuses infections.\nLa barrière physique est, pour la peau, constituée de la couche d'épithélium kératinisé (couche cornée) qui, de plus, desquame et entraîne ainsi les bactéries qui s'y déposent. Pour les muqueuses le mucus joue un rôle équivalent de barrière et d'élimination de la flore exogène.\nLa barrière physico-chimique est constituée, au niveau de la peau, par le film d'acides gras insaturés et de NaCl provenant des glandes sébacées et sudoripares."
+    },
+    {
+     "n": 7,
+     "title": "Les barrieres anatomique/Facteurs tissulaires",
+     "text": "La “barrière “ cutanéomuqueuse\nLes téguments intacts,\npH bas,\nsécheresse de la peau\nAGL-produite par les glandes sébacées\nLe mucus cervical, liquide prostatique, larmes-lyzozim, IgA sécrétoire\nTract respiratoire\nMec. de clearance microbienne, mouvement de cili vibratiles, toux, éternuements\nLe Tube digestif\nSalive, le pH gastrique acide, la trypsine, jus pancréatique\nLe Tract génito-urinaire\nL’urine-pH acide, flux, l’urètre long chez les hommes, pH acide de vagin"
+    },
+    {
+     "n": 8,
+     "title": "La flore normale",
+     "text": "S’oppose à la multiplication de la flore pathogène :\nCompétition sur les même réceptrices cellulaires et même substrat nutritif\nSécrétion de produites secondaire toxiques\nStimulation de système immun\nAdministration abusives d’AB-destruction d’équilibre"
+    },
+    {
+     "n": 9,
+     "title": "Les facteurs humorales",
+     "text": "le système complément\nlysozyme\ncytokines\nla réponse de phase acute\nopsonines\ninterférons\ninflammation"
+    },
+    {
+     "n": 10,
+     "title": "Le complement",
+     "text": "C’est un ensemble sérique de 25 protéine- enzymes qui s’activent en chute sous l’action d’une trigger\nLes principaux components : C1-C9\nLes processus de mise en phase et propagation de cette chute: activation de complément\nLa plaque tournante du système complément c’est le C3\ns`auto-active selon un phénomène du “tout ou rien” dès fixation de sa première sous-unité C1q sur le complexe antigène-anticorps.\nCette fixation-activation ne peut se déclencher que si le C1q se fixe simultanément sur deux molécules d`immunoglobulines présentes sur la surface de l`antigène."
+    },
+    {
+     "n": 11,
+     "title": "Le role de complement",
+     "text": "Le signal pour l’inflammation –par les produites intermédiaire résultat pendant l’activation :\nC5a - facteur chimiotactique et chemokinetic pour PMN apporte dans l’éclosion infectieuse.\nC3a et C5a - anafilatoxines avec un rôle dans la degranulation physiologique de mastocytes avec la libération des médiators chimique vasoactives\nLes cytolyses: les cellules sur laquelle le complément est fixé sont des cellules étrangères (la bactérie) qui sont lyser sous l’action de CAM. Dans la situation de cas pathologique le complément se fixe sur les cellules propre d’organisme, produisant leur destruction;\nopsonization. Les phagocytes ont sur leurs surfaces des receptoires pour C3b. Afin, les microbes cela a été fixé C3b se joindra à des cellules phagocytaires en cours de phagocytose plus efficace."
+    },
+    {
+     "n": 12,
+     "title": "L’edem",
+     "text": "L’edem\nHereditaire angioneurotic\nCarence en C1:\n1.) des episodes recurrent d”oedeme tegumentaire, intestinale, de la tract respiratoire\n2.) douleur abdominal severe"
+    },
+    {
+     "n": 13,
+     "title": "Le lysozyme",
+     "text": "La salive, les larmes, le sang, les macrophages et les neutrophiles contiennent du lysozyme qui détruit les liaisons β (1,4)-glycosydiques dans les glycosaminoglycannes de l’enveloppe bactérienne.\nL’acide hyaluronique, qui est le composant principal de la matrice intercellulaire, bloque la diffusion du microbe."
+    },
+    {
+     "n": 14,
+     "title": "Les cytokines",
+     "text": "Sont des peptides, similaire avec des hormones, avec des propriétés imunomodulatoire, produit par les cellules qui répond a l’invasion microbienne.\nLes cytokines autocrines: qui actionnent sur les cellules productrices\nLes cytokines paracrine: avec un effet sur les cellules voisines\nLes cytokines endocrines : avec un effet sur les cellules à distance\nLes plus importantes cellules producteurs: les macrophages et les lymphocytes (et les autres)\nQuelque symptomatologie générale de l’infection: la fièvre, somnolence, l’état de disconfort, la douleur musculaire etc., sont a cause de ces substances."
+    },
+    {
+     "n": 15,
+     "title": "Les cytokines",
+     "text": "La sécrétion des cytokines est d’éclanche dans le cas de agents microbienne (des bactéries, des toxines) contribuant à la croissance de la résistance antiinfectieuse.\nLes cytokines ont un rôle important dans le déclenchement de l’inflammation:\nIL-1: production de la fièvre, croissance de la perméabilité vasculaire, l’explosion respiratoire dans les macrophages, et PMN\nIL-6: déclanchement de la synthèse des protéines de la phase acute,\nIL-8: secrète par les macrophages pendant leur stimulation avec Il-1 et TNF; c’est un facteur chimiotactique forte pour PMN, contribuant la formation de pus dans la place infectieuse,\nTNFa: favorise des ensimes protéolytique des cellules mezenchimales, l’agrégation et activation de PMN avec libération des ensimes proteolitique de cellules mezenchimale, afin sont producteurs de lésions tissulaires."
+    },
+    {
+     "n": 16,
+     "title": "Les cytokines",
+     "text": "Les lymphokines sont:\ndes substances sécrétées par le lymphocyte T activé.\ndes polypeptides de faible poids moléculaire;\non connaît actuellement plus de cinquante parmi lesquelles:\nl`interleukine 2,\nle MIF “Macrophage Inhibiting Factor”,\nles CSF “Colony Stimulating Factor”, le SRF “Skin Reactiv Factor”,\nle BCGF “B Cell Growth Factor”,\nl`interféron.\nLes lymphokines agissent sur le lymphocyte T, le lymphocyte B, le macrophage, le polynucléaire et la cellule souche médullaire."
+    },
+    {
+     "n": 17,
+     "title": "La réponse de phase acute",
+     "text": "C’est une réaction généralise, non-spécifique, de l’organisme, stimule par l’infection, l’inflammation, lésions tissulaires, et processus prolifératives.\npar l'intermédiaire de cytokines: IL-1, IL-6, TNFa, PGE1 (prostaglandine E1) et interférons.\nLa fièvre – résultat de l’action d’IL-1, TNF et alfa IF –actionne ensemble sur le centre de thermorégulation d’hypothalamus.\nMultiplication de PMN dans le sang périphérique\nDiminution de Fe, Zn en sérum (nécessaire pour la multiplication bactérienne).\nLa protéine C-réactif (PCR), produite par la cellule hépatique, stimule par IL-1 (en 24-48 heure du début de l’inflammation acute la concentration sérique de CRP se multipliez par milliers de fois). CRP peut se connecter de Pz bactérienne et fongique. Par l’activation de complément, sur le chemin alternatif va facilité la bactériolyse et la phagocytose."
+    },
+    {
+     "n": 18,
+     "title": "L`opsonisation et les opsonines",
+     "text": "Cette phase de recouvrement de l`antigène s`appelle l`opsonisation et les immunoglobulines sont alors désignées par le terme d`opsonines."
+    },
+    {
+     "n": 19,
+     "title": "Les opsonines",
+     "text": "Les opsonines sont des substances qui adhèrent à la surface d’un microorganisme, ce qui en fait accessible à la phagocytose.\nLes opsonines non-spécifiques:\nC3b, - produit pendant l’activation de complément se lie covalent ment de microorganismes. Cette complexe microorganisme--C3b, se lie de glycoprotéine-receptoire pour C3b présent sur la membrane de phagocytes (CR1)- Le microorganisme va être phagocyte plus facilement.\nLa fibronectine, une glycoprotéines avec des fonctionnes d’ opsonine pour le Gram -positives. Elle se retrouve sur la surface de muqueuses, empêchant la colonisation des muqueuses avec de la flore bactérienne.\nLes Opsonines spécifique\nQuelque anticorps qui sont implique dans la résistance acquis"
+    },
+    {
+     "n": 20,
+     "title": "Les interferons",
+     "text": "Les virus, certains produits bactériens et quelques substances de l’induction comme l’ARN (acide ribonucléique) provoquent la synthèse de l’interféron dans les cellules humaines et animales.\nLes interférons sont des protéines avec une petite masse moléculaire dont une partie sont les glycoprotéines.\nElles empêchent l’infection d’autres cellules par le virus et peuvent même inhiber la multiplication des bactéries.\nL’interféron a la spécifité seulement vis-à-vis d’une cellule-hôte défendue.\nC’est- à- dire l’interféron humaine défend surtout les cellules humaines mais il est peu spécifique vis-à-vis de l’espèce du virus.\nL’interféron est synthétisée par les leucocytes (α-), les fibroblastes (β-), les T-lymphocytes (γ-interféron)."
+    },
+    {
+     "n": 21,
+     "title": "Les interferons",
+     "text": "Les interférons ont une activité variée. On peut citer l’activité antivirale (α, β-), anti tumorale, antiproliférative, radio protectrice.\nLe γ- interféron représente un immuno- modulateur capable d’influencer l’activité des lymphocytes B et T et macrophages.\nIl modifie la capacité des cellules indiquées de participer dans la synthèse des anticorps ou dans la phagocytose."
+    },
+    {
+     "n": 22,
+     "title": "Les interferons",
+     "text": "Voici quelques mécanismes de l’action moléculaire de certains interférons:\nL’interféron induit dans la cellule la synthèse de la protéine kinase qui catalyse la phosphorisation et inactive un des facteurs d’initiation de la translation-l’IF-2. Ce mécanisme bloque le travail des ribosomes de la cellule infectée et la synthèse des protéines virales s’arrête.\n`L’interféron induit aussi la synthèse de la 2,5-olygoadénylate-synthétase. Les fragments formés de cette enzyme(2,5 olygoA) empêchent (violent) la maturation de l’ARN (le processus du splicing en anglais) ou bien activent la ribonucléase latente. Le résultat est le même: la synthèse des protéines dans la cellule infectée est arrêtée, ce qui inhibe la multiplication du virus ou aboutit à la mort des cellules tumorales (dont la capacité de vivre est étroitement liée à la synthèse intensive des protéines)."
+    },
+    {
+     "n": 23,
+     "title": "L’inflammation",
+     "text": "L'infection locale conduit au déclenchement de la réaction inflammatoire.\nLors de l'agression microbienne, les tissus libèrent des médiateurs chimiques: l'histamine et la bradykinine qui déclenchent des phénomènes vasculaires:\nvasodilatation capillaire,\nstase capillaire,\npassage extra-vasculaire de fibrinogène (qui se transforme en réseau de fibrine)."
+    },
+    {
+     "n": 24,
+     "title": "L’inflammation",
+     "text": "En essence, la pénétration de microorganismes dans les tissues conduit a l’activation de complément, aves les suivantes résultats:\nLa cytolyse des cellules microbiennes et\nDéclanchement de la réponse inflammatoire infectieuse.\nLa chute d’activation de complément va entrainez la libération de la médiateurs chimique (des cytokines, protéines de phase acute, les médiators résultats de la de granulation de mastocytes, etc.) qui participent directement dans le processus inflammatoire et attire les phagocytes dans le place infectieuse. Les phagocytes supprimeront les microorganismes invadatoires par la phagocytose."
+    },
+    {
+     "n": 25,
+     "title": "L’inflammation",
+     "text": "L’inflammation\nL’inflammation acute c’est le résultat de changements passe dans une tissue comme une réponse d’une agression mécanique, chimique ou microbienne.\nC’est un mécanisme de défense anti- infectieuse rapide, qui tend de localise l’infection et prévenir la dissémination.\nLes manifestation locales de l’inflammation sont: l’erytheme (rubor), la chaleur (calor), la douleur (dolor) et l’oedeme (tumor).\nGalen sec.4"
+    },
+    {
+     "n": 27,
+     "title": "L’inflammation",
+     "text": "L’inflammation peut évoluer a guérison avec de la „restitutio ad integrum” des tisues ou avec des suites. Le résultat d’une réaction inflammatoire dépend de:\nL’extension de processus inflammatoire,\nLes microorganismes implique,\nLa réactivité de l’hôte.\nLes trois événements majores de l’inflammation sont:\nLa vasodilatation capillaire locale,\nLes modifications structurales microvasculaires,\nL’accumulation de leucocytes a la place infectieuse"
+    },
+    {
+     "n": 28,
+     "title": "L’inflammation",
+     "text": "Les modifications structurales micro vasculaires et l’accumulation de leucocytes.\nSous l’action de médiators chimique résultats pendant l’activation de complément et secrètent par les macrophages stimule par les toxines bactériennes, l’endothélium capillaire se modifique, et va permettre l’adhésion de PMN sur il.\nLes PMN sont attire par les facteurs chimiotactiques bactérienne. Elle laissera le capillaire par les diapédèses et va redresser sur la place inflammatoire, ou détruira les microorganismes par la phagocytose."
+    },
+    {
+     "n": 29,
+     "title": "Les facteurs celulaires non-specifiques: la phagocitose",
+     "text": "Des phénomènes cellulaires aboutissant à la phagocytose sont par ailleurs déclenchés par l'apparition de produits bactériens et d'autres facteurs de l'organisme (afllux de polynucléaires, apparition locale de macrophages)"
+    },
+    {
+     "n": 30,
+     "title": "Polynucléaires et macrophages reconnaissent les agents pathogènes et les ingèrent au sein d'une vacuole de phagocytose.",
+     "text": "Polynucléaires et macrophages reconnaissent les agents pathogènes et les ingèrent au sein d'une vacuole de phagocytose.\nLa phagocytose est facilitée si des anticorps correspondant aux antigènes bactériens peuvent recouvrir les germes (ce sont les opsonines; le phénomène est l'opsonisation).\nEtapes:\nChemotaxie-atraction des PMN\nOpsonisation-praparation de la bactérie\nInclusion-dans une vacuole coalesce\nDigestion –par des mécanismes bactéricides\nLa vacuole coalesce avec des lysosomes - former le phagolysozome. La sécrétion d'enzymes mais surtout la production locale d'H2O2 et de radicaux super oxyde induisent alors la mort des bactéries phagocytées et leur lyse."
+    },
+    {
+     "n": 31,
+     "title": "La phagocytose",
+     "text": "La phagocytose c’est le facteur principal de la résistance non-spécifique qui est assuré par les macrophages ( les monocytes mobiles du sang ou les cellules immobilisées des plusieurs tissus) et par les leucocytes (les neutrophyles et les éosinophyles).\nLe mécanisme et les étapes de la phagocytose sont les suivants.\nUn phagocyte attrappe une cellule microbienne et la transporte dans le cytosole et ensuite dans phagosomes.\nLe phagocyte est activé.\nCette activation peut être expliquée par les changements dans son métabolisme et par la consommation du glucose et de l’oxygène (« l’explosion respiratoire »).\nLes enzymes qui catalisent la production des formes actives de l’oxygène (O2, H2O2, HO ) sont aussi activées. Ce sont la NADPH-oxydase, la NADH-oxydase, la myélopéroxydase, qui à leur tour augmentent l’oxydation péroxydée des lipides, des protéines, des enzymes ainsi que la destruction des membranes."
+    },
+    {
+     "n": 32,
+     "title": "La phagocytose",
+     "text": "Le rôle très important dans la destruction des microbes est attribué aux peptides riches en arginine, dites défensines excrétées par les structures granulaires des neutrophiles ;\nUn phagosome se combine à un lysosome en formant un phagolysosome à l’intérieur duquel s’active la catabolisme du microbe qui se fait avec la participation des hydrolases lysosomales.\nC’est la phagocytose complète ou parfaite.\nEn outre il existe la phagocytose imparfaite sous laquelle les macrophages ne tuent pas de microbes. Ces derniers peuvent même se multiplier dans les macrophages (le bacille tuberculeux, le gonocoque, SIDA). Un autre facteur de la défense cellulaire est le thrombocyte qui après son activation par complexe immune forme et dégage les substances actives (lysozymes, histamine, β-lysines, prostaglandines et d’autres). Ces substances sont les facteurs de la défense humorale."
+    },
+    {
+     "n": 33,
+     "title": "Facteurs de variations de la phagocytose",
+     "text": "Facteurs de variations de la phagocytose\nLa présence d'une capsule permet aux bactéries de s'opposer à la phagocytose\ntout comme la production de toxines actives sur les polynucléaires (leucocidines).\nCertaines bactéries comme Mycobacterium, Brucella, Pasteurella, Listeria, Salmonella, peuvent persister à l'état vivant dans les phagolysozomes.\nle diabète,\nles carences vitaminiques C et A,\nles grandes carences nutritionnelles,\nl'usage immodéré d'alcool ou de tabac\nou les traitements au glucocorticoďdes diminuent les défenses cellulaires par phagocytose.\nLes neutropénies toxiques ou médicamenteuses modifient aussi le potentiel de phagocytose."
+    },
+    {
+     "n": 34,
+     "title": "Les celules NK",
+     "text": "Les cellules NK sont des lymphocytes naturelles qui existe déjà à la naissance. Elle ne sont pas des phagocytes, mais peut attaquera et détruirai dans une mode non-spécifique les cellules infecté avec des virus ou les cellules tumorales.\nEn contact avec les cellules infecte, les cellules NK secrètent une perforine relie avec le C9 de complément. Elle va polymérise la membrane cellulaire de l’hôte et va former ici des Canales qui va la détruirai"
+    }
+   ]
+  },
+  {
+   "id": "vir_inf-v93",
+   "name": "Cours 9.3 La transmission des virus",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "La transmission des virus",
+     "text": "&\nElements d´épidemiologie virale"
+    },
+    {
+     "n": 2,
+     "title": "Introduction",
+     "text": "Dans ce chapitre, nous allons nous attacher à comprendre comment les virus sont transmis, et comment ils sont capables de persister dans notre environnement ou de développer des épidémies."
+    },
+    {
+     "n": 3,
+     "title": "Les trois types majeurs de transmission",
+     "text": "Trois types majeurs de transmission sont connus : les virus qui se maintiennent dans une seule espèce, avec transmission directe, ceux qui peuvent croiser la barrière d’espèce et ceux qui infectent par l’entremise d’un vecteur (Tableau1.).\n. Types de transmission virale |  | Maladie\n. Types de transmission virale |  |\n. Types de transmission virale |  | Rougeole, hépatite A\n. Types de transmission virale |  | Rage, grippe (certains cas)\n. Types de transmission virale |  | Dengue, fièvre jaune, chikungunya\nTab.1.Types de transmission virale"
+    },
+    {
+     "n": 4,
+     "title": "Chez l’homme, plusieurs moyens de transmission ont clairement été identifiés :",
+     "text": "1.Chez l'homme\nChez l’homme, plusieurs moyens de transmission ont clairement été identifiés :\na).La transmission d'affections respiratoires, via les goutelettes de sécrétions respiratoires, ou sous forme d’aérosols formés lors d’éternuements, qui peuvent projeter des micro-goutelettes capable de persister dans l’atmosphère et de pénétrer profondément dans les voies respiratoires. Heureusement, ces virus ne persistent souvent pas longtemps dans l’environnement…"
+    },
+    {
+     "n": 5,
+     "title": "b) La transmission féco-orale .1.",
+     "text": "b) La transmission féco-orale,\nc’est-à-dire la contamination buccale par un virus excrété via les selles. soit directement via les mains, soit indirectement via certains aliments ou l’eau. Les rotavirus sont un exemple de virus transmis de cette manière. Il s’agit souvent de virus nus, capables de persister longuement dans l’environnement. Ces virus peuvent contaminer des objets usuels, comme un clinche de porte, un verre, une bouteille. Ces objets contaminés et porteurs de virus sont appelés\nTransmission féco-orale"
+    },
+    {
+     "n": 6,
+     "title": "b) La transmission féco-orale. 2.",
+     "text": "Ces objets contaminés et porteurs de virus sont appelés « fomites ». Dans certains cas les virus sont transportés par l’eau et causent des infections à grande distance (des centaines de kilomètres). Les vomissures peuvent s'associer à la contamination fécale. Quand une personne avec une gastro-entérite vomit (par exemple en cas d'infection par Norovirus), ses vomissures s'accompagnent d'aérosols qui peuvent largement contaminer les objets environnants et donner lieu à des infections.\nTransmission féco-orale"
+    },
+    {
+     "n": 7,
+     "title": "c) Les transmissions parentérales",
+     "text": "c) Les transmissions parentérales concernent les transmissions de virus par des voies autres que la voie entérale. En fait, il s’agit essentiellement de transmissions via des injections (aiguilles ou scalpels contaminés) et par extension, via du sang contaminé). Les drogués par voie intraveineuse qui partagent des seringues, sont souvent infectés par des virus présents dans le sang tels que le VIH, le virus de l’hépatite B ou de l’hépatite C.\nTransmission parentérale"
+    },
+    {
+     "n": 8,
+     "title": "d) La transmission sexuelle",
+     "text": "d) La transmission sexuelle, qui implique un contact prolongé de muqueuse à muqueuse, avec la capacité de transmission de virus souvent considérés comme fragiles.\nTransmission sexuelle"
+    },
+    {
+     "n": 9,
+     "title": "e) La transmission mère enfant(verticale)",
+     "text": "e) La transmission mère enfant(verticale) peut survenir avant la naissance (prénatale) au cours de la grossesse et on parle dans ce cas d’une infection congénitale ; elle peut survenir autour de la naissance (périnatale) et être due à la présence de sang, urine et selles de la mère lors du passage de l’enfant ; finalement elle peut survenir plus tard (postnatale) et être dans ce cas généralement liée à l’allaitement maternel.\nTransmission mère enfant"
+    },
+    {
+     "n": 10,
+     "title": "f) La transmission par arthropodes",
+     "text": "f) La transmission par arthropodes (arthropod-borne virus – arbovirus) : moustiques, mouches piqueuses, tiques. Les virus transmis par des arthropodes ne le sont généralement pas de façon passive, comme par des « seringues volantes », mais après un cycle de réplication (et donc d’amplification) dans le vecteur concerné.\nTransmission par arthropode"
+    },
+    {
+     "n": 11,
+     "title": "Zoonoses",
+     "text": "g) On parle de zoonoses dans le cas de virus qui touchent principalement les animaux, mais qui, dans certains cas, peuvent affecter l’homme. Ces viroses constituent principalement une menace pour les hommes qui sont fréquemment en contact avec les animaux, comme des agriculteurs, les aviculteurs, les vétérinaires…\nTransmission par les animaux (zoonose)"
+    },
+    {
+     "n": 12,
+     "title": "Les maladies iatrogènes",
+     "text": "h) On qualifie de maladies iatrogènes les maladies transmises par les médecins et le personnel du corps médical. Si l’on ne peut pas à proprement parler d'un mode de transmission spécifique, il convient néanmoins d’attirer l’attention sur les risques spécifiques liés à l’exercice de l’art de guérir. Le terme « infection nosocomiale » implique qu’elle est transmise à l’hôpital, pas nécessairement dans le cadre d’actes médicaux.\nTransmission iatrogène"
+    },
+    {
+     "n": 13,
+     "title": "ELEMENTS D´EPIDÉMIOLOGIE VIRALE",
+     "text": "L'épidémiologie est l'étude des facteurs qui influencent l’apparition, la distribution, la prévention et le contrôle de maladies, au sein d’une population . Cette discipline joue un rôle majeur dans le cadre de la santé publique. Elle permet entre autres de bien évaluer l’impact de politique de vaccination, de développer et d’éprouver des méthodes de contrôle ou encore elle contribue à l’identification des agents étiologiques inconnus…"
+    },
+    {
+     "n": 14,
+     "title": "L´apparition d´une epidémie",
+     "text": "Dans le cas d’une maladie qui ne survient qu’occasionnellement, et de manière très irrégulière, on parle de maladie sporadique. Quand une maladie se maintient à un niveau régulier, mais avec une incidence faible au sein de la population envisagée, on parle alors de maladie endémique. Par contre, un epidémie est le développement soudain d’une maladie au sein d’une population. L’épidémie est souvent cyclique, avec un cycle annuel ou saisonnier.\nLes Figures suivantes illustrent des cycles viraux…"
+    },
+    {
+     "n": 15,
+     "title": "Les cycles viraux",
+     "text": ""
+    },
+    {
+     "n": 16,
+     "title": "Epidémie ou Pandémie",
+     "text": "Si cette épidémie touche une très large population sur un territoire très important (à l’échelle mondiale généralement), on la qualifie de pandémie (Figure).\nLa maladie du SIDA en est un bon exemple.\nEn ce qui concerne la grippe on parlera d’épidémie tant qu’il s’agit des vagues de transmission saisonnières ou ponctuelles habituelles.\nLorsque le virus se modifie complètement et qu’un nouveau virus de la grippe apparaît, on parle de pandémie, parce qu’une vaste part de la population mondiale est touchée par ce virus contre lequel il n’existe pas encore de réaction immunitaire appropriée."
+    },
+    {
+     "n": 17,
+     "title": "Les manifestations epidémiques",
+     "text": ""
+    },
+    {
+     "n": 18,
+     "title": "Les fréquences epidémiques",
+     "text": "L’épidémiologie s’intéresse à la dispersion spatio-temporelle des maladies, qu’elle étudie à l’aide d’outils statistiques pour déterminer des fréquences\nLes fréquences sont généralement exprimées sous forme de fraction, avec au numérateur, le nombre d’individus qui expriment un caractère ou évènement donné (le fait d’être malade, par exemple) et au dénominateur, le nombre d’individus pour lesquels l’événement aurait pu se produire, c’est-à-dire en virologie, essentiellement une population."
+    },
+    {
+     "n": 19,
+     "title": "L´exprimation statistique",
+     "text": "En statistique des populations, les taux sont souvent exprimés par millier d’individus, même si dans certains cas, il s’avère plus utile de les exprimer par 10.000 ou 100.000 individus pour des maladies peu communes, et à l’inverse, par centaine d’individus pour les maladies les plus fréquentes."
+    },
+    {
+     "n": 20,
+     "title": "L’incidence et La prévalence",
+     "text": "En épidémiologie, on va ainsi définir l’incidence (I), qui est le nombre d’individus atteints (c ou cases en anglais) au cours d’une période donnée, rapporté à la population totale (p ou population).\nLa prévalence (P) est la mesure du nombre total d’individus atteints au sein d’une population à l’instant T, souvent exprimée en pourcent.\nLe taux de morbidité est le rapport entre le nombre d’individus atteints d’une maladie donnée et la population, au cours d’une période donnée (généralement un an)."
+    },
+    {
+     "n": 21,
+     "title": "Le taux de morbidité et le taux de mortalité",
+     "text": "Le taux de morbidité est le rapport entre le nombre d’individus atteints d’une maladie donnée et la population, au cours d’une période donnée (généralement un an).\nLe taux de mortalité est le rapport entre le nombre d’individus décédés suite à une maladie donnée par rapport à la population totale. La létalité est le nombre de décès dans une population d’individus ayant été infectés."
+    },
+    {
+     "n": 22,
+     "title": "Mortalité mondiale liée aux maladies virales en 2012",
+     "text": "Maladie virale |  | Mortalité*\n|  |\nInfections respiratoires aigües |  | 3.963.000*\nSIDA |  | 2.777.000\nDiarrhée |  | 1.798.000*\nRougeole |  | 611.000\nHépatites |  | 157.000\nRage |  | 55.000\nDengue |  | 13.000\n*Parfois provoqués par d’autres agents pathogènes"
+    },
+    {
+     "n": 23,
+     "title": "La représentation graphique de l’incidence",
+     "text": "On peut représenter l’incidence de la manière suivante :\nFacteurs déterminants l’incidence (I= c/p). c : cas détectés, p : population, s : sensibles, i : infections (d’après Fields et al.)"
+    },
+    {
+     "n": 24,
+     "title": "Les paramètres qui peuvent influencer l’incidence.",
+     "text": "Plusieurs paramètres vont influencer l’incidence. Tout d’abord, la proportion de la population qui est sensible à l’infection virale, qui va influencer la dispersion du virus. Cette proportion peut être influencée par le passé de la population et notamment ses expositions antérieures. La proportion d’individus infectés va varier grandement suivant la dynamique de transmissiondu virus, qui est influencée par des facteurs comme la densité d’individus susceptibles, la saison de l’année et la pression infectieuse du virus donnée par le « basic reproduction number » (R0)."
+    },
+    {
+     "n": 25,
+     "title": "Les chiffres statistiques…",
+     "text": "Enfin, le nombre de cas détectés rapportés au nombre d’infections est aussi intéressant – il apparaît maintenant d’une manière très claire que bon nombre d’infections virales sont inapparentes.\nLa rougeole montre un taux cas/infection très élevé (95%) mais par contre un taux de mortalité faible dans les pays industrialisés (inférieur à 1%).\nAu contraire, la polyomyélite a un taux cas/infection faible (environ 1%), mais une létalité élevée (50%).\nLes données relatives à l’incidence des virus d’intérêt sont collectées et rassemblées pour être analysées et valorisées dans le cadre des politiques de santé publique. Ces données sont souvent accessibles directement via le web."
+    },
+    {
+     "n": 26,
+     "title": "Les organisations..",
+     "text": "Ainsi, l’organisation mondiale de la santé (World Health Organization – WHO) dispose d’un système d’alerte.\nCertains virus sont d’ailleurs suivis de manière systématique. C’est le cas pour le virus de la grippe, dont on peut suivre les variations saisonnières européennes en direct, via European Influenza Surveillance Scheme, ou plus directement pour la Belgique, via l’Institut de Santé publique."
+    },
+    {
+     "n": 27,
+     "title": "Les représentations graphiques",
+     "text": "Vous pouvez examiner dans la figure suivante trois graphiques qui illustrent, pour les saisons 2001-2002, 2002-2003 et 2003-2004, d’une part le nombre de consultations pour des « Influenza-like illnesses » (ILI, affections de type grippal) et d’autre part le nombre de spécimens analysés et positifs pour l’influenza de type A et/ou B.\nNotez la variation dans le temps pour l’apparition du pic épidémique, les différences de type viraux et la différence en nombre d’affections répertoriées, d’année en année."
+    },
+    {
+     "n": 28,
+     "title": "Les consultations pour des « Influenza-like illnesses » (ILI, affections de type grippal",
+     "text": ""
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "vir_inf-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce que la virémie ?",
+   "o": [
+    "La présence de virus dans le sang",
+    "La présence de virus dans l'urine",
+    "La multiplication du virus dans la peau",
+    "La production d'anticorps par le malade"
+   ],
+   "h": "Même construction que « bactériémie ».",
+   "e": "Virus dans le sang, libres ou dans des cellules.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 7,
+    "quote": "La virémie définit la présence de virus dans le sang"
+   }
+  },
+  {
+   "id": "vir_inf-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce qu'un virus cytolytique ?",
+   "o": [
+    "Un virus qui détruit la cellule infectée",
+    "Un virus qui reste endormi dans la cellule",
+    "Un virus qui transforme la cellule en tumeur",
+    "Un virus qui n'infecte que les bactéries"
+   ],
+   "h": "« Lyse » veut dire destruction.",
+   "e": "Sa réplication détruit la cellule.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 2,
+    "quote": "la destruction de la cellule qu'il a infectée"
+   }
+  },
+  {
+   "id": "vir_inf-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Pourquoi l'incubation de la grippe est-elle courte ?",
+   "o": [
+    "Le virus se multiplie à la porte d'entrée",
+    "Le virus passe d'abord par le foie",
+    "Le virus reste latent dans les nerfs",
+    "Le virus est détruit dans le sang"
+   ],
+   "h": "Il n'a pas de long trajet à faire.",
+   "e": "Peu d'étapes = incubation courte.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 10,
+    "quote": "aura un temps d'incubation très court"
+   }
+  },
+  {
+   "id": "vir_inf-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce qui caractérise une infection latente ?",
+   "o": [
+    "Le virus dort et peut se réactiver",
+    "Le virus se réplique sans arrêt",
+    "Le virus est éliminé en quelques jours",
+    "Le virus tue toujours l'hôte"
+   ],
+   "h": "Exemple : les virus du groupe herpès.",
+   "e": "Génome gardé dans la cellule, avec des réactivations.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 26,
+    "quote": "Plusieurs mécanismes de réactivation"
+   }
+  },
+  {
+   "id": "vir_inf-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce qui caractérise une infection chronique ?",
+   "o": [
+    "La réplication continue malgré l'immunité",
+    "Le génome dort sans aucune réplication",
+    "La guérison arrive en quelques jours",
+    "Le malade est protégé à vie"
+   ],
+   "h": "Exemple : l'hépatite B.",
+   "e": "Le virus persiste et continue à se répliquer.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 26,
+    "quote": "la réplication virale se poursuit"
+   }
+  },
+  {
+   "id": "vir_inf-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel cancer est associé à l'EBV ?",
+   "o": [
+    "Le lymphome de Burkitt",
+    "Le cancer du foie",
+    "La leucémie T",
+    "Le cancer du poumon"
+   ],
+   "h": "Il est aussi lié au carcinome du nasopharynx.",
+   "e": "EBV : Burkitt et carcinome du nasopharynx.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 28,
+    "quote": "lymphome de Burkitt"
+   }
+  },
+  {
+   "id": "vir_inf-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Comment est la résistance innée ?",
+   "o": [
+    "Non spécifique",
+    "Acquise après une vaccination",
+    "Différente pour chaque microbe",
+    "Absente à la naissance"
+   ],
+   "h": "On l'a sans avoir rencontré le germe.",
+   "e": "Naturelle, non spécifique, sans contact antérieur.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 2,
+    "quote": "La resistence innee"
+   }
+  },
+  {
+   "id": "vir_inf-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la plaque tournante du complément ?",
+   "o": [
+    "C3",
+    "C1",
+    "C5",
+    "C9"
+   ],
+   "h": "Son fragment b est une opsonine.",
+   "e": "C3 est la plaque tournante.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 10,
+    "quote": "La plaque tournante du système complément c'est le C3"
+   }
+  },
+  {
+   "id": "vir_inf-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Que font les interférons contre les virus ?",
+   "o": [
+    "Ils bloquent la synthèse des protéines virales",
+    "Ils perforent la capside du virus",
+    "Ils recouvrent le virus comme les anticorps",
+    "Ils détruisent l'enveloppe lipidique"
+   ],
+   "h": "Ils agissent dans la cellule.",
+   "e": "La synthèse protéique s'arrête, le virus ne se multiplie plus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 22,
+    "quote": "la synthèse des protéines virales s'arrête"
+   }
+  },
+  {
+   "id": "vir_inf-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle cellule produit l'interféron gamma ?",
+   "o": [
+    "Le lymphocyte T",
+    "Le fibroblaste",
+    "Le globule rouge",
+    "La plaquette"
+   ],
+   "h": "Alpha : leucocytes ; bêta : fibroblastes.",
+   "e": "α leucocytes, β fibroblastes, γ lymphocytes T.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 20,
+    "quote": "les T-lymphocytes"
+   }
+  },
+  {
+   "id": "vir_inf-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Que font les opsonines ?",
+   "o": [
+    "Elles facilitent la phagocytose",
+    "Elles bloquent l'inflammation",
+    "Elles font baisser la fièvre",
+    "Elles détruisent les anticorps"
+   ],
+   "h": "Elles recouvrent le microbe.",
+   "e": "C3b, fibronectine, anticorps.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 19,
+    "quote": "ce qui en fait accessible à la phagocytose"
+   }
+  },
+  {
+   "id": "vir_inf-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Que font les cellules NK ?",
+   "o": [
+    "Elles tuent les cellules infectées",
+    "Elles phagocytent les bactéries",
+    "Elles produisent des anticorps",
+    "Elles transportent l'oxygène"
+   ],
+   "h": "Elles sécrètent une perforine.",
+   "e": "NK : non phagocytaires, tuent cellules infectées et tumorales.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 34,
+    "quote": "Elle ne sont pas des phagocytes"
+   }
+  },
+  {
+   "id": "vir_inf-q013",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quels virus se transmettent surtout par voie féco-orale ?",
+   "o": [
+    "Les virus nus et résistants",
+    "Les virus enveloppés et fragiles",
+    "Les virus transmis par les moustiques",
+    "Les virus présents seulement dans le sang"
+   ],
+   "h": "Exemple : le rotavirus.",
+   "e": "Virus nus, qui persistent dans l'environnement.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 5,
+    "quote": "Il s'agit souvent de virus nus"
+   }
+  },
+  {
+   "id": "vir_inf-q014",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Qu'est-ce qu'un arbovirus ?",
+   "o": [
+    "Un virus transmis par un arthropode",
+    "Un virus transmis par les arbres",
+    "Un virus transmis par la salive",
+    "Un virus transmis par le lait"
+   ],
+   "h": "Moustiques, tiques.",
+   "e": "Arthropod-borne virus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 10,
+    "quote": "arthropod-borne virus"
+   }
+  },
+  {
+   "id": "vir_inf-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Qu'est-ce qu'une zoonose ?",
+   "o": [
+    "Une maladie animale qui peut toucher l'homme",
+    "Une maladie transmise par le médecin",
+    "Une maladie transmise de la mère à l'enfant",
+    "Une maladie qui touche le monde entier"
+   ],
+   "h": "« Zoo » vient d'animal.",
+   "e": "Virus des animaux qui peuvent affecter l'homme.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 11,
+    "quote": "virus qui touchent principalement les animaux"
+   }
+  },
+  {
+   "id": "vir_inf-q016",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Qu'est-ce que la prévalence ?",
+   "o": [
+    "Le total des malades à un instant donné",
+    "Les nouveaux malades pendant une période",
+    "Les décès dans la population totale",
+    "Les décès parmi les personnes infectées"
+   ],
+   "h": "L'incidence, elle, compte les nouveaux cas.",
+   "e": "Prévalence : total à l'instant T.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 20,
+    "quote": "à l'instant T"
+   }
+  },
+  {
+   "id": "vir_inf-q017",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Qu'est-ce que la létalité ?",
+   "o": [
+    "Les décès parmi les personnes infectées",
+    "Les décès dans la population totale",
+    "Les nouveaux malades pendant une période",
+    "Le total des malades à un instant donné"
+   ],
+   "h": "À ne pas confondre avec la mortalité.",
+   "e": "Létalité : / infectés ; mortalité : / population totale.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 21,
+    "quote": "ayant été infectés"
+   }
+  },
+  {
+   "id": "vir_inf-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quels virus peuvent se propager par voie nerveuse ?",
+   "o": [
+    "La rage",
+    "L'herpès",
+    "La varicelle-zona",
+    "La grippe",
+    "L'hépatite A"
+   ],
+   "h": "Pense à une morsure et au zona.",
+   "e": "Rage, VZV, HSV.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 9,
+    "quote": "diffuser par voie nerveuse"
+   }
+  },
+  {
+   "id": "vir_inf-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels virus sont associés à un cancer du foie ?",
+   "o": [
+    "L'hépatite B",
+    "L'hépatite C",
+    "L'EBV",
+    "L'HTLV-1"
+   ],
+   "h": "Ce sont des virus d'hépatite.",
+   "e": "HBV et HCV : carcinome hépatocellulaire ; EBV : Burkitt ; HTLV-1 : leucémie T.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 28,
+    "quote": "HCV (carcinome hépatocellulaire)"
+   }
+  },
+  {
+   "id": "vir_inf-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles barrières naturelles protègent l'organisme ?",
+   "o": [
+    "La peau intacte",
+    "Le mucus",
+    "L'acidité gastrique",
+    "Les vaccins",
+    "Les anticorps spécifiques"
+   ],
+   "h": "Ce sont les barrières anatomiques.",
+   "e": "Peau, mucus, larmes, pH gastrique, flore normale.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 7,
+    "quote": "le pH gastrique acide"
+   }
+  },
+  {
+   "id": "vir_inf-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quels sont les rôles du complément ?",
+   "o": [
+    "La lyse des bactéries",
+    "L'opsonisation",
+    "L'inflammation",
+    "La synthèse d'anticorps",
+    "La coagulation du sang"
+   ],
+   "h": "C5a attire, C3b recouvre, le CAM perce.",
+   "e": "Inflammation (C3a, C5a), cytolyse (CAM), opsonisation (C3b).",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 11,
+    "quote": "facteur chimiotactique"
+   }
+  },
+  {
+   "id": "vir_inf-m005",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quels sont les signes locaux de l'inflammation ?",
+   "o": [
+    "La rougeur",
+    "La chaleur",
+    "La douleur",
+    "L'œdème",
+    "La cyanose"
+   ],
+   "h": "Rubor, calor, dolor, tumor.",
+   "e": "Rubor, calor, dolor, tumor.",
+   "n": 4,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 25,
+    "quote": "la chaleur (calor), la douleur (dolor)"
+   }
+  },
+  {
+   "id": "vir_inf-m006",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelles maladies sont transmises par un vecteur ?",
+   "o": [
+    "La dengue",
+    "La fièvre jaune",
+    "Le chikungunya",
+    "La rougeole",
+    "L'hépatite A"
+   ],
+   "h": "Un moustique est en cause.",
+   "e": "Dengue, fièvre jaune, chikungunya.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 3,
+    "quote": "Dengue, fièvre jaune, chikungunya"
+   }
+  },
+  {
+   "id": "vir_inf-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Décris le trajet d'un virus dans l'organisme.",
+   "a": [
+    "Porte d'entrée : peau, voie respiratoire, digestive, génitale, sang, conjonctive",
+    "Multiplication locale puis ganglions",
+    "Virémie",
+    "Organe-cible",
+    "Excrétion : salive, selles, urines, lait, sang, sécrétions génitales"
+   ],
+   "h": "Entrée, sang, cible, sortie.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 9,
+    "quote": "L'atteinte de l'organe-cible"
+   }
+  },
+  {
+   "id": "vir_inf-o002",
+   "type": "open",
+   "c": 2,
+   "t": 1,
+   "q": "Compare infection aiguë, latente et chronique.",
+   "a": [
+    "Aiguë : quelques jours puis élimination, comme la grippe",
+    "Latente : génome gardé, réactivations, comme l'herpès",
+    "Chronique : réplication qui continue, comme l'hépatite B"
+   ],
+   "h": "Partie, endormie ou active.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v91",
+    "slide": 25,
+    "quote": "les infections latentes et les infections chroniques"
+   }
+  },
+  {
+   "id": "vir_inf-o003",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Donne les étapes de la phagocytose.",
+   "a": [
+    "Chemotaxie",
+    "Opsonisation",
+    "Inclusion dans une vacuole",
+    "Digestion dans le phagolysosome"
+   ],
+   "h": "Attirer, préparer, avaler, digérer.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v92",
+    "slide": 30,
+    "quote": "mécanismes bactéricides"
+   }
+  },
+  {
+   "id": "vir_inf-o004",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Cite les modes de transmission des virus chez l'homme.",
+   "a": [
+    "Respiratoire",
+    "Féco-orale",
+    "Parentérale (sang)",
+    "Sexuelle",
+    "Mère-enfant",
+    "Arthropodes",
+    "Animaux (zoonoses) et soins (iatrogène)"
+   ],
+   "h": "De a à h dans le cours.",
+   "tags": [],
+   "source": {
+    "doc": "vir_inf-v93",
+    "slide": 9,
+    "quote": "La transmission mère enfant(verticale)"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Infection virale, immunité naturelle et transmission",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Trajet du virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Entrée** → multiplication locale → **ganglions** → **virémie** (virus dans le sang) → **organe-cible** → **excrétion**."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "Peu d'étapes = incubation **courte** (grippe). Beaucoup d'étapes = incubation **longue**."
+    },
+    {
+     "id": "b4",
+     "k": "clin",
+     "t": "Signes de la maladie : destruction des cellules **par le virus** ou **par l'immunité** (hépatites : lymphocytes cytotoxiques)."
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "**Virulence** = capacité à donner des troubles graves. Une infection peut être **asymptomatique**."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Types d'infections et cancers",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Trois évolutions",
+     "rows": [
+      [
+       "**Aiguë**",
+       "Éliminé en quelques jours",
+       "Grippe, gastro-entérite"
+      ],
+      [
+       "**Latente**",
+       "**Dort**, peut se réactiver",
+       "HSV, VZV, CMV, EBV"
+      ],
+      [
+       "**Chronique**",
+       "**Se réplique** toujours",
+       "Hépatite B"
+      ]
+     ],
+     "head": [
+      "Infection",
+      "Le virus",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "clin",
+     "t": "Cancers : **EBV** → Burkitt, nasopharynx. **HBV, HCV** → foie. **HTLV-1** → leucémie T."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Immunité naturelle",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Innée**, **non spécifique**, présente sans contact antérieur."
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "Barrières : peau, mucus, larmes (**lysozyme**), acidité gastrique, **flore normale**."
+    },
+    {
+     "id": "b12",
+     "k": "table",
+     "cap": "Facteurs dans le sang",
+     "rows": [
+      [
+       "**Complément** (**C3** au centre)",
+       "Inflammation (C3a, C5a), **opsonisation** (C3b), lyse (CAM)"
+      ],
+      [
+       "**Interférons**",
+       "Bloquent les **protéines virales** (α leucocytes, β fibroblastes, γ lymphocytes T)"
+      ],
+      [
+       "**Cytokines**",
+       "IL-1 : fièvre. IL-6 : phase aiguë. IL-8 : attire les neutrophiles"
+      ],
+      [
+       "**CRP**",
+       "Produite par le **foie**, monte en 24-48 h"
+      ]
+     ],
+     "head": [
+      "Facteur",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. Phagocytose et inflammation",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Phagocytose : **chemotaxie → opsonisation → inclusion → digestion**. Cellules : neutrophiles, macrophages."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Inflammation : **rougeur, chaleur, douleur, œdème**."
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**NK** : tuent les cellules infectées ou tumorales avec une **perforine**. Elles ne phagocytent pas."
+    },
+    {
+     "id": "b17",
+     "k": "piege",
+     "t": "Phagocytose imparfaite : le microbe survit dans le macrophage (bacille tuberculeux, gonocoque)."
+    },
+    {
+     "id": "b18",
+     "k": "h2",
+     "t": "5. Transmission",
+     "sec": 5
+    },
+    {
+     "id": "b19",
+     "k": "table",
+     "cap": "Les modes",
+     "rows": [
+      [
+       "**Respiratoire**",
+       "Grippe, rougeole"
+      ],
+      [
+       "**Féco-orale** (virus **nus**)",
+       "Rotavirus, hépatite A"
+      ],
+      [
+       "**Sang**",
+       "VIH, hépatites B et C"
+      ],
+      [
+       "**Sexuelle**",
+       "VIH, HSV"
+      ],
+      [
+       "**Mère-enfant**",
+       "Avant, pendant ou après la naissance"
+      ],
+      [
+       "**Arthropodes**",
+       "Dengue, fièvre jaune, chikungunya"
+      ],
+      [
+       "**Animaux** (zoonose)",
+       "Rage"
+      ]
+     ],
+     "head": [
+      "Mode",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "**Iatrogène** : due aux soins. **Nosocomiale** : attrapée à l'hôpital."
+    },
+    {
+     "id": "b21",
+     "k": "h2",
+     "t": "6. Épidémiologie",
+     "sec": 6
+    },
+    {
+     "id": "b22",
+     "k": "table",
+     "cap": "Quatre chiffres",
+     "rows": [
+      [
+       "**Incidence**",
+       "**Nouveaux** cas sur une période"
+      ],
+      [
+       "**Prévalence**",
+       "**Tous** les cas à un instant"
+      ],
+      [
+       "**Mortalité**",
+       "Décès / population totale"
+      ],
+      [
+       "**Létalité**",
+       "Décès / **infectés**"
+      ]
+     ],
+     "head": [
+      "Mot",
+      "Sens"
+     ]
+    },
+    {
+     "id": "b23",
+     "k": "def",
+     "t": "**Sporadique** : cas isolés. **Endémique** : régulier. **Épidémie** : soudaine. **Pandémie** : mondiale."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Infection virale, immunité naturelle et transmission : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Trajet du virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Entrée** → multiplication locale → **ganglions** → **virémie** (virus dans le sang) → **organe-cible** → **excrétion**."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "Peu d'étapes = incubation **courte** (grippe). Beaucoup d'étapes = incubation **longue**."
+    },
+    {
+     "id": "b4",
+     "k": "clin",
+     "t": "Signes de la maladie : destruction des cellules **par le virus** ou **par l'immunité** (hépatites : lymphocytes cytotoxiques)."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Types d'infections et cancers",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "table",
+     "cap": "Trois évolutions",
+     "rows": [
+      [
+       "**Aiguë**",
+       "Éliminé en quelques jours",
+       "Grippe, gastro-entérite"
+      ],
+      [
+       "**Latente**",
+       "**Dort**, peut se réactiver",
+       "HSV, VZV, CMV, EBV"
+      ],
+      [
+       "**Chronique**",
+       "**Se réplique** toujours",
+       "Hépatite B"
+      ]
+     ],
+     "head": [
+      "Infection",
+      "Le virus",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "Cancers : **EBV** → Burkitt, nasopharynx. **HBV, HCV** → foie. **HTLV-1** → leucémie T."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Immunité naturelle",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "**Innée**, **non spécifique**, présente sans contact antérieur."
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "Barrières : peau, mucus, larmes (**lysozyme**), acidité gastrique, **flore normale**."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Facteurs dans le sang",
+     "rows": [
+      [
+       "**Complément** (**C3** au centre)",
+       "Inflammation (C3a, C5a), **opsonisation** (C3b), lyse (CAM)"
+      ],
+      [
+       "**Interférons**",
+       "Bloquent les **protéines virales** (α leucocytes, β fibroblastes, γ lymphocytes T)"
+      ],
+      [
+       "**Cytokines**",
+       "IL-1 : fièvre. IL-6 : phase aiguë. IL-8 : attire les neutrophiles"
+      ],
+      [
+       "**CRP**",
+       "Produite par le **foie**, monte en 24-48 h"
+      ]
+     ],
+     "head": [
+      "Facteur",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. Phagocytose et inflammation",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Phagocytose : **chemotaxie → opsonisation → inclusion → digestion**. Cellules : neutrophiles, macrophages."
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Inflammation : **rougeur, chaleur, douleur, œdème**."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**NK** : tuent les cellules infectées ou tumorales avec une **perforine**. Elles ne phagocytent pas."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "5. Transmission",
+     "sec": 5
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "cap": "Les modes",
+     "rows": [
+      [
+       "**Respiratoire**",
+       "Grippe, rougeole"
+      ],
+      [
+       "**Féco-orale** (virus **nus**)",
+       "Rotavirus, hépatite A"
+      ],
+      [
+       "**Sang**",
+       "VIH, hépatites B et C"
+      ],
+      [
+       "**Sexuelle**",
+       "VIH, HSV"
+      ],
+      [
+       "**Mère-enfant**",
+       "Avant, pendant ou après la naissance"
+      ],
+      [
+       "**Arthropodes**",
+       "Dengue, fièvre jaune, chikungunya"
+      ],
+      [
+       "**Animaux** (zoonose)",
+       "Rage"
+      ]
+     ],
+     "head": [
+      "Mode",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "h2",
+     "t": "6. Épidémiologie",
+     "sec": 6
+    },
+    {
+     "id": "b19",
+     "k": "table",
+     "cap": "Quatre chiffres",
+     "rows": [
+      [
+       "**Incidence**",
+       "**Nouveaux** cas sur une période"
+      ],
+      [
+       "**Prévalence**",
+       "**Tous** les cas à un instant"
+      ],
+      [
+       "**Mortalité**",
+       "Décès / population totale"
+      ],
+      [
+       "**Létalité**",
+       "Décès / **infectés**"
+      ]
+     ],
+     "head": [
+      "Mot",
+      "Sens"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "**Sporadique** : cas isolés. **Endémique** : régulier. **Épidémie** : soudaine. **Pandémie** : mondiale."
+    }
+   ]
+  }
+ }
+}

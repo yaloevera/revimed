@@ -1,0 +1,800 @@
+{
+ "schema": 1,
+ "id": "bgpos",
+ "v": 1,
+ "title": "Examen final · Bacillus, Corynebacterium, Listeria",
+ "h1": "Bacilles à Gram positif aérobies",
+ "lead": "Cours 5.2, l'essentiel pour l'examen final.",
+ "source": "Cours 5.2 « Bacilles à Gram positif aérobies »",
+ "sections": [
+  "1. Bacillus",
+  "2. Corynebacterium diphteriae",
+  "3. Listeria monocytogenes"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "bgpos-b52",
+   "name": "Cours 5.2 Bacilles à Gram positif aérobies",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Bacilles à gram-positif aérobies",
+     "text": "Bacilles à gram-positif aérobies"
+    },
+    {
+     "n": 2,
+     "title": "Le genre Bacillus",
+     "text": "Le genre Bacillus"
+    },
+    {
+     "n": 3,
+     "title": "Caractères généraux",
+     "text": "Caractères généraux\nLe genre Bacillus inclue les bacilles à gram-positif, aérobies, facultativement anaérobies, la plupart d`entre eux mobiles, très résistants aux conditions du milieu. La sporulation est produite seulement dans la présence de l`oxygène atmosphérique."
+    },
+    {
+     "n": 5,
+     "title": "Considérations taxonomiques",
+     "text": "Considérations taxonomiques\nLe genre Bacillus fait partie de la famille Bacillaceae, à côté du\ngenre Clostridium. Jusqu`à présent on connait plus de 50 espèces, parmi lesquelles seulement B. anthracis – l`agent étiologique de l`anthrax, est considéré toujours pathogène. Les autres espèces (B. cereus, B. subtilis, etc.) sont pathogènes opportunes."
+    },
+    {
+     "n": 6,
+     "title": "L`habitat",
+     "text": "L`habitat\nB. anthracis est un pathogène primaire des herbivores et\noccasionnellement de l`homme. Il est éliminé par l`intermédiaire des secrétions orales et par les excréments des animaux malades, passent dans la forme sporulée et peuvent survivre des années dans le sol, dans la végétation et les produits animaliers (carcasses, peaux, laine, fourrure, farine d`os)."
+    },
+    {
+     "n": 7,
+     "title": "Les espèces B. cereus, B. subtilis, B. licheniformis grandissent",
+     "text": "Les espèces B. cereus, B. subtilis, B. licheniformis grandissent\ndans des sols pauvres et contaminent fréquemment le riz, les légumes et les fruits secs.\nPlusieurs espèces de Bacillus font partie de la microbiote indigène, résidente ou flottante, du colon."
+    },
+    {
+     "n": 8,
+     "title": "A cause de la résistance des endospores, ces bactéries peuvent être occasionnellement isolées dans des sites ambiants, q",
+     "text": "A cause de la résistance des endospores, ces bactéries peuvent être occasionnellement isolées dans des sites ambiants, qui sont seulement des voies de passage."
+    },
+    {
+     "n": 9,
+     "title": "La pathogénicité et la signification clinique",
+     "text": "La pathogénicité et la signification clinique\nLes deux facteurs majeurs responsables de la virulence B.anthracis sont la capsule et la toxine du bacille charbonneux.\nB. cereus secrète deux types d`entérotoxine (thermostable et thermolabile) qui peuvent causer des toxiinfections alimentaires."
+    },
+    {
+     "n": 11,
+     "title": "Le diagnostic de laboratoire - est bactériologique.",
+     "text": "Le diagnostic de laboratoire - est bactériologique.\nDans l`infection charbonneuse, le traitement des prélevés est\neffectué seulement dans les laboratoires spécialisés, après avoir pris toutes les mesures de précaution, pour la prévention de la contamination.\nPour TIA le diagnostic consiste dans l`isolation du germe et la\nmise en évidence de l`entérotoxine.\nDans les infections posttraumatiques de l`oeil, l`isolation du B.cereus du niveau de l`oeil a toujours une signification clinique."
+    },
+    {
+     "n": 12,
+     "title": "Le traitement, la prophylaxie",
+     "text": "Le traitement, la prophylaxie\nLa plupart des souches de B. anthracis sont sensibles à la pénicilline, qui représente en effet le traitement d`élection. Le microorganisme est aussi sensible aux fluoroquinolones, à la gentamicine, à l`érythromycine, à la tétracycline et au chloramphénicol.\nAu cas des gastroentérites produites par le B. cereus on recommande seulement le traitement symptomatique."
+    },
+    {
+     "n": 13,
+     "title": "Le traitement des infections produites par les autres espèces de",
+     "text": "Le traitement des infections produites par les autres espèces de\nBacillus est compliqué par leur évolution rapidement progressive ainsi que par leur croissance aux antibiotiques (la pénicilline, la\ncéphalosporine). On peut utiliser la vancomycine, la clindamycine et les aminoglycosides."
+    },
+    {
+     "n": 14,
+     "title": "La prophylaxie de l`anthrax impose la vaccination des animaux des zones endémiques et l`enterrement des animaux décédés ",
+     "text": "La prophylaxie de l`anthrax impose la vaccination des animaux des zones endémiques et l`enterrement des animaux décédés par anthrax.\nL`éradication complète de l`anthrax des zones endémiques est pourtant peu probable, étant donné le fait que les spores peuvent persister longuement dans le sol.\nLa prophylaxie TIA est non-spécifique et fait référence à la\nréfrigération correcte des produits alimentaires, après la préparation thermique, ainsi qu`avant d`être servis."
+    },
+    {
+     "n": 15,
+     "title": "Le genre Corynebacterium",
+     "text": "Le genre Corynebacterium"
+    },
+    {
+     "n": 16,
+     "title": "Caractères généraux",
+     "text": "Caractères généraux\nIls sont des bacilles à gram-positifs, droits et légèrement courbés, non-sporulés, facultativement anaérobies, immobiles, non-capsulés, disposés sous forme de majuscules ou ”lettre chinoises”."
+    },
+    {
+     "n": 18,
+     "title": "Considérations taxonomiques",
+     "text": "Considérations taxonomiques\nL`espèce type du genre est Corynebacterium diphteriae, l`agent étiologique de la diphtérie. Il est encadré dans le groupe Corynebacterium diphteriae, dont les membres (C. diphteriae, C. ulcerans et C. pseudotuberculosis), sont différentiés des autres espèces du genre par leur capacité de produire des exotoxines, ainsi que par des particularités de structure de la paroi cellulaire. Le genre comprend aussi\nd`autres espèces (bacilles diphtérimorphes ou diphtéroïdes), qui peuvent\ngénérer des infections à diverses localisations chez les patients immunosupprimés."
+    },
+    {
+     "n": 19,
+     "title": "L`habitat",
+     "text": "L`habitat\nLes corynébactéries rencontrées dans la pathologie humaine colonisent le tégument et les muqueuses. Elles peuvent s`isoler aussi des plantes et des animaux, du sol, des eaux résiduelles.\nC. diphteriae – l`homme est le seul hôte naturel. La transmission interhumaine se fait par voie respiratoire, par les gouttes de Pfflüge ou par le contact direct avec la peau contaminée. Chez les porteurs sains C.\ndiphteriae est présente dans l`oropharynx ou sur la peau."
+    },
+    {
+     "n": 20,
+     "title": "La pathogénicité et la signification clinique",
+     "text": "La pathogénicité et la signification clinique\nLe principal facteur de pathogénicité est l`exotoxine diphtérique, produite seulement par les souches lysogènes. L`exotoxine diphtérique est présente aussi à certaines souches de C. ulcerans et C. pseudotuberculosis."
+    },
+    {
+     "n": 21,
+     "title": "La destruction locale de l`épithélium naso-pharyngien qui résulte à la suite de la multiplication des germes et de l`act",
+     "text": "La destruction locale de l`épithélium naso-pharyngien qui résulte à la suite de la multiplication des germes et de l`action de la toxine détermine la formation d`une fausse membrane diphtérique. Les bacilles restent cantonnés à la porte d`entrée et la toxine diffuse par voie sanguine, étant responsable des lésions cardiaques, rénales et nerveuses.\nIl existe 2 formes cliniques de diphtérie: respiratoire et cutanée."
+    },
+    {
+     "n": 22,
+     "title": "Le diagnostic de laboratoire de la diphtérie a le rôle de",
+     "text": "Le diagnostic de laboratoire de la diphtérie a le rôle de\nconfirmer la suspicion clinique – il est bactériologique – il suit\nl`isolation et l`identification du bacille diphtérique de l`exsudat nasalpharyngé ou des preuves tégumentaires et la mise en évidence de la toxinogènes (le test Elek)."
+    },
+    {
+     "n": 23,
+     "title": "Le traitement, la prophylaxie",
+     "text": "Le traitement, la prophylaxie\nLe traitement de la diphtérie – l`antitoxine diphtérique (sérum\nantidiphtérique).\nL`antibiothérapie (la pénicilline ou l`érythromycine) – l`élimination de C. dyphteriae des personnes malades, mais aussi chez les personnes asymptomatiques ou les contactés de diphtérie.\nLa prophylaxie spécifique à la diphtérie est obligatoire – la\nvaccination avec l`anatoxine diphtérique."
+    },
+    {
+     "n": 24,
+     "title": "Le genre Listeria",
+     "text": "Le genre Listeria"
+    },
+    {
+     "n": 25,
+     "title": "Caractères généraux",
+     "text": "Caractères généraux\nLe genre Listeria comprend les bacilles à gram-positif, courts,\navec les têtes arrondies, disposés en palissades ou chaines. Dans les cultures anciennes ils peuvent apparaitre sous forme des filaments longs. Ils sont non-sporulés, non-capsulés, facultativement anaérobies,\nmobiles à 28 C. Listeria monocytogenes a la forme coccobacillaire."
+    },
+    {
+     "n": 27,
+     "title": "Considérations taxonomiques",
+     "text": "Considérations taxonomiques\nLe genre comprend 7 espèces, parmi lesquelles L. monocytogenes et rarement L. ivanovii et L. seeligeri sont pathogènes pour l`homme."
+    },
+    {
+     "n": 29,
+     "title": "L`habitat",
+     "text": "L`habitat\nLes listérias sont largement répandues en nature. Elles ont été\nisolées du sol, de l`eau, de la canalisation, des plantes, du matériel végétal en décomposition, des fourrages. L. monocytogenes a été mis en évidence dans les aliments crus ou insuffisamment préparés thermiquement. (la viande, les produits de viande, le poisson, les crustacées), les légumes, les produits de lait, ainsi que chez les porteurs sains humains ou animaux."
+    },
+    {
+     "n": 30,
+     "title": "La pathogénicité et la signification clinique",
+     "text": "La pathogénicité et la signification clinique\nLa Listeria monocytogenes est un microorganisme pathogène, à habitat facultatif intracellulaire. Les souches virulentes élaborent une B-hémolysine, la listériolysine O, le principal facteur de virulence.\nLa listériose est une zoonose qui affecte spécialement les herbivores, après la consommation des fourrages contaminés.\nChez l`homme, la plus grave forme de listériose est celle maternelle-foetale. La mère peut présenter pendant la grossesse une bactériémie, qui non-traitée peut mener à des avortements ou accouchement prématurés."
+    },
+    {
+     "n": 31,
+     "title": "Chez le nouveau-né, on décrit deux formes cliniques:",
+     "text": "Chez le nouveau-né, on décrit deux formes cliniques:\n- La forme précoce, acquise de manière transplacentaire -\ngranulomatose septique infantile ;\n- La forme tardive, après 2-3 semaines après la naissance – la\nméningite ou la méningoencéphalite avec septicémie."
+    },
+    {
+     "n": 32,
+     "title": "Chez l’hôte immunosupprimée, la méningite, l`encéphalite, la septicémie sont plus fréquemment rencontrées, pendant que l",
+     "text": "Chez l’hôte immunosupprimée, la méningite, l`encéphalite, la septicémie sont plus fréquemment rencontrées, pendant que la péritonite, l`ostéomyélite, la lymphadénite et l`endocardite ont signalées plus rarement.\nDans la toxiinfection alimentaire, les germes entrent par la voie digestive, se multiplient au niveau de l`intestin et par voie sanguine arrivent au foie et à la rate. Si les mécanismes de défense de l`organisme sont dépassés, ils sont localisés au niveau du SNC ou au niveau du placenta chez la femme enceinte."
+    },
+    {
+     "n": 33,
+     "title": "Les autres formes cliniques:",
+     "text": "Les autres formes cliniques:\n- Dans les maternités on a signalé aussi des listérioses à caractère nosocomial.\n- Chez les ouvriers des abattoirs, chez les médecins vétérinaires, la listériose peut avoir un caractère professionnel."
+    },
+    {
+     "n": 34,
+     "title": "Le diagnostic de laboratoire - est bactériologique",
+     "text": "Le diagnostic de laboratoire - est bactériologique\nLe traitement, la prophylaxie\nLes listérias sont sensibles à: la pénicilline, l`ampicilline, la gentamycine, l`érythromycine, la tétracycline, la rifampicine, au\nchloramphénicol. Dans la thérapie on préfère l`association pénicilline avec un aminoglycoside.\nLa prophylaxie est non-spécifique."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "bgpos-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle maladie donne Bacillus anthracis ?",
+   "o": [
+    "L'anthrax",
+    "La diphtérie",
+    "La listériose",
+    "La peste"
+   ],
+   "h": "Maladie des herbivores.",
+   "e": "Anthrax, ou infection charbonneuse.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 5,
+    "quote": "étiologique de l`anthrax"
+   }
+  },
+  {
+   "id": "bgpos-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Pourquoi l'anthrax est-il difficile à éradiquer ?",
+   "o": [
+    "Ses spores persistent dans le sol",
+    "Aucun antibiotique n'est actif sur lui",
+    "Il se transmet par les moustiques",
+    "Le vaccin animal n'existe pas encore"
+   ],
+   "h": "Pense à la résistance du germe.",
+   "e": "Les spores persistent longtemps.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 14,
+    "quote": "les spores peuvent persister longuement dans le sol"
+   }
+  },
+  {
+   "id": "bgpos-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le traitement de choix de l'anthrax ?",
+   "o": [
+    "La pénicilline",
+    "La vancomycine",
+    "Le métronidazole",
+    "L'acyclovir"
+   ],
+   "h": "L'antibiotique le plus classique.",
+   "e": "Pénicilline.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 12,
+    "quote": "sensibles à la pénicilline"
+   }
+  },
+  {
+   "id": "bgpos-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Que provoque surtout Bacillus cereus ?",
+   "o": [
+    "Une toxi-infection alimentaire",
+    "Une fausse membrane dans la gorge",
+    "Une méningite du nouveau-né",
+    "Un chancre indolore"
+   ],
+   "h": "On le trouve dans le riz.",
+   "e": "Deux entérotoxines ; traitement symptomatique.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 9,
+    "quote": "peuvent causer des toxiinfections alimentaires"
+   }
+  },
+  {
+   "id": "bgpos-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Comment sont disposées les corynébactéries ?",
+   "o": [
+    "En lettres chinoises",
+    "En grappes de raisin",
+    "En chaînes de cocci",
+    "En grains de café"
+   ],
+   "h": "Comme une écriture.",
+   "e": "Gram positif, non sporulé, immobile, non capsulé.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 16,
+    "quote": "lettre chinoises"
+   }
+  },
+  {
+   "id": "bgpos-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelle lésion est typique de la diphtérie ?",
+   "o": [
+    "La fausse membrane",
+    "Le chancre induré",
+    "Le bubon inguinal",
+    "La gomme"
+   ],
+   "h": "Elle se forme dans la gorge.",
+   "e": "Multiplication locale + toxine = fausse membrane.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 21,
+    "quote": "fausse membrane diphtérique"
+   }
+  },
+  {
+   "id": "bgpos-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quel est le principal facteur responsable de la diphtérie ?",
+   "o": [
+    "Une exotoxine",
+    "Une spore",
+    "Une capsule",
+    "Une endotoxine"
+   ],
+   "h": "Seules certaines souches la produisent.",
+   "e": "Exotoxine des souches lysogènes.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 20,
+    "quote": "produite seulement par les souches lysogènes"
+   }
+  },
+  {
+   "id": "bgpos-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel test montre que la souche diphtérique produit la toxine ?",
+   "o": [
+    "Le test d'Elek",
+    "Le test à l'uréase",
+    "Le test VDRL",
+    "Le test de Widal"
+   ],
+   "h": "Test de toxinogenèse.",
+   "e": "Test d'Elek.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 22,
+    "quote": "le test Elek"
+   }
+  },
+  {
+   "id": "bgpos-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Comment prévient-on la diphtérie ?",
+   "o": [
+    "Par la vaccination avec l'anatoxine",
+    "Par un antibiotique chaque hiver",
+    "Par la vaccination des animaux",
+    "Par la cuisson des aliments"
+   ],
+   "h": "La prévention est obligatoire.",
+   "e": "Vaccin à base d'anatoxine.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 23,
+    "quote": "vaccination avec l`anatoxine diphtérique"
+   }
+  },
+  {
+   "id": "bgpos-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Comment attrape-t-on le plus souvent Listeria ?",
+   "o": [
+    "Par des aliments contaminés",
+    "Par une piqûre de tique",
+    "Par un rapport sexuel",
+    "Par une blessure souillée"
+   ],
+   "h": "Viande, poisson, légumes, produits laitiers.",
+   "e": "Aliments crus ou mal cuits.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 29,
+    "quote": "dans les aliments crus ou insuffisamment préparés thermiquement"
+   }
+  },
+  {
+   "id": "bgpos-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Chez qui la listériose est-elle la plus grave ?",
+   "o": [
+    "La femme enceinte et le fœtus",
+    "Le sportif jeune et vacciné",
+    "L'adolescent en bonne santé",
+    "L'adulte allergique au pollen"
+   ],
+   "h": "Risque d'avortement.",
+   "e": "Forme maternelle-fœtale.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 30,
+    "quote": "la plus grave forme de listériose"
+   }
+  },
+  {
+   "id": "bgpos-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la forme tardive de la listériose du nouveau-né ?",
+   "o": [
+    "La méningite",
+    "La granulomatose septique",
+    "La diarrhée riziforme",
+    "La fausse membrane"
+   ],
+   "h": "Elle survient après 2-3 semaines.",
+   "e": "Précoce : granulomatose septique ; tardive : méningite.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 31,
+    "quote": "La forme tardive, après 2-3 semaines"
+   }
+  },
+  {
+   "id": "bgpos-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels sont les caractères de Bacillus ?",
+   "o": [
+    "Bacille Gram positif",
+    "Capable de former des spores",
+    "Bacille Gram négatif",
+    "Disposé en lettres chinoises"
+   ],
+   "h": "Il survit des années dans le sol.",
+   "e": "Gram positif, sporulé, la plupart mobiles.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 3,
+    "quote": "Le genre Bacillus inclue les bacilles à gram-positif"
+   }
+  },
+  {
+   "id": "bgpos-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Comment traite-t-on la diphtérie ?",
+   "o": [
+    "Par le sérum antidiphtérique",
+    "Par la pénicilline ou l'érythromycine",
+    "Par l'acyclovir ou le ganciclovir",
+    "Par une réhydratation seule"
+   ],
+   "h": "Il faut neutraliser la toxine et tuer le germe.",
+   "e": "Antitoxine + antibiotique.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 23,
+    "quote": "Le traitement de la diphtérie"
+   }
+  },
+  {
+   "id": "bgpos-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels sont les caractères de Listeria ?",
+   "o": [
+    "Bacille Gram positif court",
+    "Germe intracellulaire facultatif",
+    "Bacille sporulé",
+    "Bacille Gram négatif"
+   ],
+   "h": "Habitat particulier.",
+   "e": "Intracellulaire facultatif, mobile à 28 °C, non sporulé.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 30,
+    "quote": "à habitat facultatif intracellulaire"
+   }
+  },
+  {
+   "id": "bgpos-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Compare Bacillus anthracis et Bacillus cereus.",
+   "a": [
+    "B. anthracis : anthrax, herbivores, toujours pathogène, pénicilline",
+    "B. cereus : aliments comme le riz, toxi-infection alimentaire, traitement symptomatique"
+   ],
+   "h": "Animal ou aliment ?",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 12,
+    "quote": "on recommande seulement le traitement symptomatique"
+   }
+  },
+  {
+   "id": "bgpos-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Décris la diphtérie : transmission, lésion, traitement, prévention.",
+   "a": [
+    "Transmission respiratoire, réservoir humain",
+    "Fausse membrane due à la toxine",
+    "Sérum antidiphtérique et antibiotique",
+    "Vaccin obligatoire"
+   ],
+   "h": "De la contagion au vaccin.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 19,
+    "quote": "La transmission interhumaine se fait par voie respiratoire"
+   }
+  },
+  {
+   "id": "bgpos-o003",
+   "type": "open",
+   "c": 3,
+   "t": 4,
+   "q": "Pourquoi Listeria est-elle dangereuse pendant la grossesse ?",
+   "a": [
+    "Bactériémie chez la mère",
+    "Avortement ou accouchement prématuré",
+    "Infection du nouveau-né : granulomatose septique ou méningite"
+   ],
+   "h": "Mère, grossesse, bébé.",
+   "tags": [],
+   "source": {
+    "doc": "bgpos-b52",
+    "slide": 30,
+    "quote": "peut mener à des avortements ou accouchement prématurés"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Bacilles à Gram positif aérobies",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Bacillus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram +**, **sporulé**, très résistant. Les spores survivent des **années** dans le sol."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Deux espèces",
+     "rows": [
+      [
+       "**Source**",
+       "**Herbivores**, sol",
+       "**Riz**, légumes, fruits secs"
+      ],
+      [
+       "**Maladie**",
+       "**Anthrax** (charbon)",
+       "**Toxi-infection alimentaire**"
+      ],
+      [
+       "**Traitement**",
+       "**Pénicilline**",
+       "Symptômes seulement"
+      ],
+      [
+       "**Prévention**",
+       "Vacciner les animaux",
+       "Réfrigérer les aliments"
+      ]
+     ],
+     "head": [
+      "",
+      "B. anthracis",
+      "B. cereus"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Corynebacterium diphteriae",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "**Gram +**, **non sporulé**, immobile, en **lettres chinoises**. Réservoir : **homme**. Voie **respiratoire**."
+    },
+    {
+     "id": "b6",
+     "k": "clin",
+     "t": "**Diphtérie** : la **toxine** crée une **fausse membrane** dans la gorge. Il existe une forme cutanée."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "Preuve de la toxine : **test d'Elek**."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "**Sérum antidiphtérique** + pénicilline ou érythromycine. **Vaccin obligatoire** (anatoxine)."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Listeria monocytogenes",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Gram +** court, **non sporulé**, mobile à 28 °C, **intracellulaire**. Aliments crus ou mal cuits."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Qui est touché ?",
+     "rows": [
+      [
+       "**Femme enceinte**",
+       "**Avortement**, accouchement prématuré"
+      ],
+      [
+       "**Nouveau-né, forme précoce**",
+       "Granulomatose septique"
+      ],
+      [
+       "**Nouveau-né, forme tardive** (2-3 semaines)",
+       "**Méningite**"
+      ],
+      [
+       "**Immunodéprimé**",
+       "Méningite, septicémie"
+      ]
+     ],
+     "head": [
+      "Personne",
+      "Risque"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "piege",
+     "t": "Traitement : **pénicilline + aminoside**."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Bacilles à Gram positif aérobies : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Bacillus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram +**, **sporulé**, très résistant. Les spores survivent des **années** dans le sol."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Deux espèces",
+     "rows": [
+      [
+       "**Source**",
+       "**Herbivores**, sol",
+       "**Riz**, légumes, fruits secs"
+      ],
+      [
+       "**Maladie**",
+       "**Anthrax** (charbon)",
+       "**Toxi-infection alimentaire**"
+      ],
+      [
+       "**Traitement**",
+       "**Pénicilline**",
+       "Symptômes seulement"
+      ],
+      [
+       "**Prévention**",
+       "Vacciner les animaux",
+       "Réfrigérer les aliments"
+      ]
+     ],
+     "head": [
+      "",
+      "B. anthracis",
+      "B. cereus"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Corynebacterium diphteriae",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "**Gram +**, **non sporulé**, immobile, en **lettres chinoises**. Réservoir : **homme**. Voie **respiratoire**."
+    },
+    {
+     "id": "b6",
+     "k": "clin",
+     "t": "**Diphtérie** : la **toxine** crée une **fausse membrane** dans la gorge. Il existe une forme cutanée."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "Preuve de la toxine : **test d'Elek**."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "**Sérum antidiphtérique** + pénicilline ou érythromycine. **Vaccin obligatoire** (anatoxine)."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Listeria monocytogenes",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Gram +** court, **non sporulé**, mobile à 28 °C, **intracellulaire**. Aliments crus ou mal cuits."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Qui est touché ?",
+     "rows": [
+      [
+       "**Femme enceinte**",
+       "**Avortement**, accouchement prématuré"
+      ],
+      [
+       "**Nouveau-né, forme précoce**",
+       "Granulomatose septique"
+      ],
+      [
+       "**Nouveau-né, forme tardive** (2-3 semaines)",
+       "**Méningite**"
+      ],
+      [
+       "**Immunodéprimé**",
+       "Méningite, septicémie"
+      ]
+     ],
+     "head": [
+      "Personne",
+      "Risque"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "piege",
+     "t": "Traitement : **pénicilline + aminoside**."
+    }
+   ]
+  }
+ }
+}

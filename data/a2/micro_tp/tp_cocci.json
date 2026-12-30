@@ -1,0 +1,831 @@
+{
+ "schema": 1,
+ "id": "tp_cocci",
+ "v": 1,
+ "title": "Cocci : staphylocoques, streptocoques, entérocoques",
+ "h1": "Diagnostic des cocci Gram positif",
+ "lead": "TP 6.1, 6.2 et 6.3, l'essentiel pour l'examen de TP.",
+ "source": "TP 6.1 « Staphylococcus », TP 6.2 « Enterococcus » et TP 6.3 « Streptococcaceae »",
+ "sections": [
+  "1. Staphylocoques",
+  "2. Entérocoques",
+  "3. Streptococcus pyogenes",
+  "4. Pneumocoque"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "tp_cocci-t61",
+   "name": "TP 6.1 Staphylococcus",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LA FAMILLE MICROCOCCACEAE. LE GENRE STAPHYLOCOCCUS",
+     "text": "LA FAMILLE MICROCOCCACEAE. LE GENRE STAPHYLOCOCCUS\nLa famille Micrococcaceae comporte plusieurs genres, entre quels Staphylococcus présente un intérêt médical, avec les espèces principales:\n-   S. aureus, responsable pour la majorette des infections staphylococciques chez l’homme ;\n-   S. epidermidis, plus fréquent saprophyte, mais il peut donner des infections de la peau, dans des conditions de la décroissance de la résistance de l’organisme ;\n-   S. saprophyticus, rarement incriminé dans la pathologie, peut être la cause du quelques cystites ;\nLes espèces du genre Staphylococcus sont très répandues, elles sont saprophytes des téguments et muqueuses, se trouvent dans les cavités naturelles de l’homme (buco-pharynx, fosses du nez, tube digestif), mais aussi dans l’environnement externe (air, la poussière des chambres, etc.).\nCaractères morphologiques et tinctoriales: ils sont coccus Gram-positifs, avec dimensions entre 0,7-1,2 µm, disposés dans des piles en forme de grappe de raisin, en pairs ou isolés, immobiles et non capsulés, aérobies et facultatif anaérobies.\nCaractères culturales: se développent sur des milieux naturels avec un ajoute de NaCl, comme le milieu Chapmann hyperchloruré; trouble uniformément les milieux liquides, et sur les milieux solides donnent des colonies rotondes, bombées, opaques, crémeuses, brillantes, de 1-3 mm, avec surface lisse (colonies de type S)."
+    },
+    {
+     "n": 2,
+     "title": "-   les colonies de S. aureus produisent un pigment de couleur dorée -jaune, qui était considéré un critère de pathogéni",
+     "text": "-   les colonies de S. aureus produisent un pigment de couleur dorée -jaune, qui était considéré un critère de pathogénie. Aujourd’hui cette chose n’est plus valable, parce que on a constaté l’existence du quelques colonies blanches ou des citrines pathogènes; sur la gélose sang, produit normalement hémolyse.\n-   S. epidermidis se développe sous forme de colonies blanches, rarement hémolytiques;\n-   S. saprophyticus donne des colonies blanches-salées, non hémolytiques;\nLa structure antigénique est très complexe, les principaux antigènes en étant:\n-   antigènes spécifiques d’espèce, de nature polysaccharidique;\n-   antigènes cellulaires:\n-   la capsule responsable pour la virulence S. aureus;\n-   la protéine A, détermine la production d’anticorps spécifiques, a un rôle anti phagocytaire et dans les mécanismes d’agressivité des staphylocoques ;\n-   le facteur d’agglutination;\n- antigènes extracellulaires:\n-   la coagulasse détermine la coagulation du plasma par la formation d’une substance similaire a la thrombine ; même s’il reste un des tests de pathogénie les plus importants pour les staphylocoques, aujourd’hui on a identifié des nombreuses souches pathogènes coagulasse-négatives;\n-   Les hémolysines, de plusieurs types, sont responsables de la zone d’hémolyse produite sur la gélose de sang (claire, de type α, respectif trouble, de type β)."
+    },
+    {
+     "n": 3,
+     "title": "-   La leucocidine avec action cytotoxique sur les neutrophiles et macrophages.",
+     "text": "-   La leucocidine avec action cytotoxique sur les neutrophiles et macrophages.\n-   Les enterotoxines, de 5 types, notés avec majuscules de A au E, détermine les toxiinfections alimentaires staphylococciques et les entérocolites post-antibiotiques.\n-   La toxine 1 produit le syndrome toxique staphylococcique.\n-   La toxine épidermolitique et exfoliante avec tropisme cutané, responsable de le syndrome « peau bouilli ».\n-   Ensimes extracellulaires : hyaluronidase, qui favorise la pénétration dans les tissus, la staphylokinase, phospholipase, désoxyribonucléase, fibrinolysine, lipases.\nLe pouvoir pathogène des staphylocoques. En fonction du mécanisme de production, les affections produites par les staphylocoques se classifient en:\n1.  Des affections invasives, caractérisées par des abscisses, avec des localisations au niveau des:\n-   téguments et tissu cellulaire sous cutanée: abscisses, folliculites, furoncles, carboncles, hidrosadénite (l’infection des glandes sudoripares de l’axile), mastites (l’infection des glandes mammaires); dans ces situations, le produit pathologique est le pus, qui se récolte par la ponction de la zone plus confluente, avec un aiguille épais, stérile.\n-   système ostéo articulaire et les phanères: ostéomyélites, arthrite, panaris;"
+    },
+    {
+     "n": 4,
+     "title": "-   séreuses: pleurésies, arthrites, sinusites. Le produit pathologique est le liquide pleural, articulaire, ou l’entier",
+     "text": "-   séreuses: pleurésies, arthrites, sinusites. Le produit pathologique est le liquide pleural, articulaire, ou l’entier pus, qui se récolte par la ponction des cavités respectives;\n-   système nerveux central: méningite (se récolte liquide céphalo-rachidien LCR par ponction rachidienne), abcèses cérébrales;\n-   appareil uro-génital: cystites, septicémies post-partum, septicémies post-abortum, autres infections (métrites, salpingites, etc.).\n-   sphère O.R.L. et de l’appareil respiratoire: angines, pharyngites (rarement), otites, sinusites, mastoïdites, pneumonies et bronchopneumonies, abcèses;\n- appareil cardio- vasculaire: endo- et péricardites, phlébites, septicémies.\n2.  Affections toxigènes, produites par les substances extracellulaires libères par les staphylocoques aureus:\n-   La toxiinfection alimentaire, déterminée par l’enterotoxine staphylococcique des aliments, qui peuvent persister même si la bactérie a été détruite ; les produits pathologiques sont représentés par des vomissements, matières fécales, monstres des aliments incriminées. La décellation de l’enterotoxine se peut faire par des tests de précipitation.\n-   La toxine épidermolitique et exfoliante est responsable pour le syndrome exfoliatif, la maladie Lyell, staphylococcie maligne.\n-   Le syndrome toxico-septique staphylococcique, déterminé par la toxine 1 du staphylocoque, très grave, souvent avec fin létal."
+    },
+    {
+     "n": 5,
+     "title": "L’IMMUNITÉ ANTIINFECTIEUSE. La défense cellulaire se réalise par phagocytasse à la porte d’entrance ; la défense humoral",
+     "text": "L’IMMUNITÉ ANTIINFECTIEUSE. La défense cellulaire se réalise par phagocytasse à la porte d’entrance ; la défense humorale entre anticorps spécifiques dans les infections staphylococciques n’est pas de grande importance.\nLE DIAGNOSTIC DE LABORATOIRE.\n-   se fait chez les malades et gardeurs apparentement sains et se base sur l’isolation des staphylocoques dans les produits pathologiques récoltés, suivit obligatoirement par la preuve de la pathogénie et le test de la sensibilité aux antibiotiques. Schématique, on suivit les suivantes étapes :\n-   la récolte et transport des produits pathologiques chez le laboratoire ;\n-   l’examen macroscopique peut offrir quelques indications d’orientation : le pus staphylococcique est jaune-crémeux, caillouté ;\n-   l’examen microscopique par frottis coloré Gram, direct du produit pathologique;\n-   isolation sur les milieux de culture : si le produit provient d’une collection fermée, l’insémination se peut faire directe sur les milieux usuels (bouillon, gélose), sur laquelle les colonies vont se développer. Si le pus provient d’une collection ouverte, sont il a été contaminé, s’insémine sur le milieu Chapmann hyperchloruré, qu’est un milieu liquide, d’enrichissement, du quel se font après 24 heures, des passages sur les milieux usuelles. Dans le cas des septicémies, se récolte du sang, pour l’hémoculture."
+    },
+    {
+     "n": 6,
+     "title": "-   L’identification se fait sur la base des caractères morphologiques (frottis coloré Gram fait des colonies caractéris",
+     "text": "-   L’identification se fait sur la base des caractères morphologiques (frottis coloré Gram fait des colonies caractéristiques) et culturales et est suivie obligatoirement par les tests de pathogénie: la coagulasse, les hémolysines, fibrinolysine, catalase, la fermentation de la mannite, la preuve de la toxigenèse (lorsque c’est le cas).\n-   L’antibiogramme est absolument nécessaire, dans les conditions du traitement des infections staphylococciques est toujours plus difficile, à cause de l’installation rapide de la multichimiorésistance. C’est bien connue la résistance à la pénicilline, à cause de la secrétions de pénicillinase, caractère qui se transmet par des bactériophages translocateurs, par transfère d’ADN.\n- sans être une règle, en général les staphylocoques sont sensibles à l’Oxacilline, Dicloxacilline, Vancomycine, Méticilline, céphalosporines."
+    }
+   ]
+  },
+  {
+   "id": "tp_cocci-t62",
+   "name": "TP 6.2 Enterococcus",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Le genre Enterococcus",
+     "text": "Le genre Enterococcus\nLe genre Enterococcus est rentré récemment dans la taxonomie. Il inclut 12 espèces dont 10 qui ont été isolées dans des infections humaines. Il faisait auparavant partie du genre Streptococcus du groupe D. Ces bactéries se trouvent essentiellement dans l’intestin et passent dans l’environnement.\nLes infections à Enterococcus surviennent le plus souvent dans un environnement hospitalier, en postopératoire. La transmission peut se faire d’un patient à l’autre, ou par les mains du personnel soignant.\nParmi les espèces habitant l’homme, E.faecalis et E.faecium constituent le groupe des Entérocoques qui ont la capacité de se développer sur milieu NaCl 6,5%.\nL’isolement se fait sur gélose-sang, les colonies sont petites, avec une hémolyse variable.\nL’identification se base sur la structure antigénique (polysaccharide de groupe D) et sur les caractères biochimiques.\nEn microscopie on voit des cocci à Gram positifs, en chainettes.\nLes Entérocoques sont naturellement résistants face aux Céphalosporines de troisième génération, Clindamycine, Trimethoprim-sulfamethoxazol et Aminoglycosides (ils sont plus résistants que les streptocoques).\nLes suivants sont testés:"
+    },
+    {
+     "n": 2,
+     "title": "Il y a une augmentation continue du pourcentage de souches d'E. faecalis et d'E. faecium résistant à la vancomycine (phé",
+     "text": "Il y a une augmentation continue du pourcentage de souches d'E. faecalis et d'E. faecium résistant à la vancomycine (phénotype VRE). La résistance à la vancomycine est de nature plasmidique, fournis par les gènes vanA et vanB et peuvent poser des problèmes de contrôle des infections nosocomiales, en raison de la transmission de la résistance et d’autres souches.\nEt dans le cas même où ils seraient sensibles à la Vancomycine ou à la Pénicilline, aucun de ces antibiotiques ne peut atteindre une concentration sérique suffisante et efficace dans les infections graves, comme par exemple dans les endocardites. Dans ce cas, on opte pour une association de Pénicilline, ou de Vancomycine, avec un Aminoglycoside. La résistance n’empêche pas la synergie."
+    }
+   ]
+  },
+  {
+   "id": "tp_cocci-t63",
+   "name": "TP 6.3 Streptococcaceae",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LA FAMILLE STREPTOCOCCACEAE",
+     "text": "LA FAMILLE STREPTOCOCCACEAE\nLes streptocoques sont des germes avec une grande diffusion chez les hommes et animaux, avec un numéro grand de genres, entre quels quelques pathogène pour l’homme, autres parte de la flore normale de l’oropharynx ou tract gastro-intestinal. Les plus importantes espèces pathogènes pour l’homme sont: S. pyogenes, S. pneumoniae, S.faecalis, S. agalactiae, S. viridans.\nCaractères morphologiques: coccus Gram – positif, disposés en chaînes, ou en pairs, avec des dimensions entre 0,5 et 1μm.\nCaractères culturales: les streptocoques se développent sue des moyens enrichies avec sang ou sérum, avec ajoute de glucose;\n-   Sur les milieux liquides, laisse le milieu claire, avec dépôt de grunges sur le mur de l’éprouvette ;\nSur la gélose sang, donnent des colonies petites, pulvérulentes, mates, de couleur terreux-gri, et entourées par une zone d’hémolyse très caractéristique pour quelques types :\n-   l’alfa-hémolyse est incomplète, avec une tente verte, qu’apparait surtout au S. viridans et aux pneumocoques;\n-   la bêta-hémolyse est très claire, en étant une hémolyse totale, caractéristique S. pyogenes;\n-   la gamma-hémolyse n’est pas visible avec l’œil libre.\nLes streptocoques sont aérobies et facultatif anaérobies, catalase-négatifs.\nS. pyogenes (β-hémolytiques de groupe A)\nLa structure antigénique est très complexe:"
+    },
+    {
+     "n": 2,
+     "title": "-   le polysaccharide C, détermine la spécificité de group (R. Lancefield, 1830), les groupes sont notés avec majuscules",
+     "text": "-   le polysaccharide C, détermine la spécificité de group (R. Lancefield, 1830), les groupes sont notés avec majuscules, de A au R;\n-   les antigènes protéiques M, présentes seulement au group sérologique A, responsable de leur virulence, ont une action antiphagocytaire, inhibe la migration leucocytaire, est très immunogène. Sur la base du cet antigène, les streptocoques de groupe A sont divisés en types (approximatif 80 types).\n-   Les antigènes protéiques T, sans rôle dans la virulence, avec importance épidémiologique ;\n-   Antigènes R avec rôle biologique incomplet élucidé;\n- Antigènes extracellulaires:\n-   La streptolysine « O » (SLO), synthétisée par les streptocoques de group A, C, et G, très importante, avec effet cardio toxique, leucotoxique et létal. Elle détermine la production dans l’organisme des anticorps spécifiques antistreptolysine « O », dénommées ASLO, al avec un titre haut même depuis le début des complications rhumatismales et rénales se considère qu’il ont un rôle important dans leur pathogénie ; les complexes SLO-ASLO peuvent précipiter dans les tissus, en donnant le phénomène Arthus, ou se déposent dans la membrane glomérulaire et/ ou synoviale et ensemble au complément sont responsables pour les lésions qu’apparent au cet niveau.\n-   La streptolysine « S » détermine la β-hémolyse sur les milieux de culture, elle n’est pas antigénique;"
+    },
+    {
+     "n": 3,
+     "title": "-   La toxine erythrogene Dick responsable pour l’éruption (rush) de la scarlatine, est pyrogène;",
+     "text": "-   La toxine erythrogene Dick responsable pour l’éruption (rush) de la scarlatine, est pyrogène;\n-   La streptokinase avec action fibrinolytique;\n-   La protéinase détermine des lésions du myocarde et de la musculature squelettique;\n-   L’hyaluronidase favorise la pénétration des tissus.\nLe pouvoir pathogène.\n1.  des infections streptococciques primaires :\n-   la scarlatine, c’est une fièvre éruptive, donnée par la toxine érythrogène, la porte d’entrance pour le streptocoque en étant le pharynx ;\n-   pharyngites, angine- sont les plus fréquentes infections streptococciques ;\n-   infections cutanées, de type impétigo, intertrigo, érysipèle, plaies infectées;\n-   des infections génitales: fièvre puerpérale, endométrites, etc.\n-   des infections urinaires;\n2. des complications post streptococciques précoces, suppuratives: lymphadenite cervicale, otite moyenne, sinusite, mastoïdite, abcèses peritonsilaires, méningites, pneumonies, bronchopneumonies, endocardites sévères.\n3. complications post streptococciques tardive, non suppuratives\na.  glomérulonéphrite acute GNA- par le dépôt des complexes antigène- anticorps au niveau de la membrane basale glomérulaire ;\nb.  rhumatisme articulaire acut RAA- par mécanisme de réaction croisée entre les anticorps antistreptococciques et les fibres striées du myocarde (à cause de la « similarité » au niveau moléculaire de la structure antigénique)."
+    },
+    {
+     "n": 4,
+     "title": "c.  la cardite rhumatismale;",
+     "text": "c.  la cardite rhumatismale;\nd.  la chorée;\ne.  l’érythème noueux ;\nf.  purpura rhumatoïde;\nL’immunité antiinfectieuse est spécialement humorale, par les anticorps anti-protéine M et ASLO, qu’apparent après 7-8 jours depuis le début de l’infection acute et arrivent à un titre maxime de 3-4 semaines. Même si les valeurs varient en fonction de la méthode utilisée pour le titrage, en principe, des titres de sous 200 unités ASLO/ml signifie guérison, pendant que des valeurs hautes qui se maintenant en temps, accompagnent l’installation des complications poststreptococciques.\n- la défense cellulaire est moins importante.\nLE DIAGNOSTIC DE LABORATOIRE se peut faire direct par l’isolation et identification des streptocoques dans les produits pathologiques ou indirects, par la détermination d titre des anticorps ASLO, en dynamique.\nLe diagnostic direct (bactériologique) suivit schématique les suivantes étapes:\n-   récolté du produit pathologique et la réalisation d’un frottis coloré Gram;\n-   isolation sur des milieux de culture avec ajoute de glucose ; (le milieu spécial Pike pour les streptocoques), dans le cas des septicémies se fait l’hémoculture ;\n-   identification se réalise sur la base de plusieurs caractères : morphologiques et culturales, la sensibilité au bacitracine, réactions de coagglutination avec des tests « septiques »."
+    },
+    {
+     "n": 5,
+     "title": "Le diagnostic indirect (sérologique) se base sur la détermination du titre des anticorps ASLO dans le sérum des malades.",
+     "text": "Le diagnostic indirect (sérologique) se base sur la détermination du titre des anticorps ASLO dans le sérum des malades. La réaction est de type quantitatif, en utilisant des dilutions successives de sérum sur lesquelles s’introduisent des quantités fixes de streptolysine O. Le titre du sérum est donné par le tube avec la dilution plus haute dans laquelle la réaction de neutralisation entre SLO et ASLO se produit encore.\nL’antibiogramme n’est pas nécessaire normalement, les streptocoques en étant encore sensibles au Pénicilline.\nStreptococcus pneumoniae\nC’est un germen conditionné pathogène, avec habitat normal dans les voies respiratoires supérieures de l’homme, en déterminant les maladies dans des conditions de la décroissance de la résistance de l’organisme (favorisée par des infections respiratoires virales, alcoolisme, diabète, sous-nutrition, obésité, infection chronique, maladies consomptives, SIDA).\nCaractères morphologiques: coccus Gram positives, disposés en paires de deux, tète au tète, dans « la flamme de chandelle », encapsulés (sur le frottis Gram, la capsule apparait sous la forme d’une zone claire autour de la bactérie).\nCaractères culturales: pneumocoques se développent sur des moyens avec ajoute de sérum ou sang et glucose ; (milieu spécial Truche).\n-   trouble uniforme les milieux liquides;"
+    },
+    {
+     "n": 6,
+     "title": "-   sur la gélose sang, ils apparent des colonies « en goutte de rosée », translucides, avec une zone d’hémolyse verte a",
+     "text": "-   sur la gélose sang, ils apparent des colonies « en goutte de rosée », translucides, avec une zone d’hémolyse verte autour.\nLes maladies plus fréquentes de l’appareil respiratoire (pneumonie franche lobaire acute, bronchopneumonies), infections ORL, des séreuses (pleurésies, péritonites primaires), et cutanées, te type des abcèdes.\nLa structure antigénique et les facteurs de pathogénie sont représentées par :\n-   antigènes somatiques communes au genre;\n-   antigènes capsulaires, de nature polysaccharidique, spécifiques au type, et qui sont responsables pour la virulence des pneumocoques ;\n-   autres facteurs de pathogénie: hémolysine, hyaluronidase;\nLe diagnostic de laboratoire est direct, et comporte l’isolation et identification des pneumocoques des produits pathologiques ;\n-   l’examen macroscopique de l’expectoration peut être suggestif, lorsqu’il a une rouleur rouille et a un aspect « aéré » ;\n-   pour l’identification, hors les caractères morphologiques et culturales, on utilise des tests spécifiques : la sensibilité au optochines, la bilolyse, la fermentation de l’inuline ;\n- identification de type se fait sur la base de l’antigène capsulaire, par une réaction d’agglutination sur la lame, avec des sérums spécifiques de type, réaction connue aussi sous le nom de « gonflage de la capsule ».\nL’antibiogramme confirme en général la sensibilité aux pénicillines."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "tp_cocci-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Comment sont disposés les staphylocoques ?",
+   "o": [
+    "En grappes de raisin",
+    "En chaînettes",
+    "En lettres chinoises",
+    "En flamme de bougie"
+   ],
+   "h": "Un fruit.",
+   "e": "Cocci Gram positif en grappes.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 1,
+    "quote": "en forme de grappe de raisin"
+   }
+  },
+  {
+   "id": "tp_cocci-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Sur quel milieu isole-t-on les staphylocoques ?",
+   "o": [
+    "Le milieu de Chapman",
+    "Le milieu de Löwenstein-Jensen",
+    "Le milieu TCBS",
+    "Le milieu de Sabouraud"
+   ],
+   "h": "Il est très salé.",
+   "e": "Chapman hyperchloruré.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 1,
+    "quote": "Chapmann hyperchloruré"
+   }
+  },
+  {
+   "id": "tp_cocci-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle espèce de staphylocoque donne le plus d'infections chez l'homme ?",
+   "o": [
+    "S. aureus",
+    "S. epidermidis",
+    "S. saprophyticus",
+    "S. pyogenes"
+   ],
+   "h": "Ses colonies sont dorées.",
+   "e": "S. aureus.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 1,
+    "quote": "S. aureus, responsable pour la majorette des infections"
+   }
+  },
+  {
+   "id": "tp_cocci-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel staphylocoque peut donner des cystites ?",
+   "o": [
+    "S. saprophyticus",
+    "S. epidermidis",
+    "S. pneumoniae",
+    "S. viridans"
+   ],
+   "h": "Rarement pathogène.",
+   "e": "S. saprophyticus.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 1,
+    "quote": "peut être la cause du quelques cystites"
+   }
+  },
+  {
+   "id": "tp_cocci-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Pourquoi l'antibiogramme est-il indispensable pour les staphylocoques ?",
+   "o": [
+    "Ils deviennent vite résistants",
+    "Ils ne se cultivent pas",
+    "Ils n'ont pas de paroi",
+    "Ils sont toujours sensibles"
+   ],
+   "h": "Pense à la pénicilline.",
+   "e": "Résistance rapide, souvent à la pénicilline.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 6,
+    "quote": "L’antibiogramme est absolument nécessaire"
+   }
+  },
+  {
+   "id": "tp_cocci-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Sur quel milieu les entérocoques peuvent-ils se développer ?",
+   "o": [
+    "Un milieu à 6,5 % de NaCl",
+    "Un milieu sans aucun sel",
+    "Un milieu au charbon",
+    "Un milieu au vert malachite"
+   ],
+   "h": "Ils supportent le sel.",
+   "e": "E. faecalis et E. faecium.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t62",
+    "slide": 1,
+    "quote": "se développer sur milieu NaCl 6,5%"
+   }
+  },
+  {
+   "id": "tp_cocci-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "À quel groupe antigénique appartient Enterococcus ?",
+   "o": [
+    "Le groupe D",
+    "Le groupe A",
+    "Le groupe B",
+    "Le groupe C"
+   ],
+   "h": "Il était classé avec les streptocoques.",
+   "e": "Polysaccharide de groupe D.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t62",
+    "slide": 1,
+    "quote": "polysaccharide de groupe D"
+   }
+  },
+  {
+   "id": "tp_cocci-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Que veut dire VRE ?",
+   "o": [
+    "Entérocoque résistant à la vancomycine",
+    "Entérocoque sensible à la vancomycine",
+    "Virus respiratoire de l'enfant",
+    "Vibrion résistant à l'érythromycine"
+   ],
+   "h": "Gènes vanA et vanB.",
+   "e": "Problème d'infection à l'hôpital.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t62",
+    "slide": 2,
+    "quote": "résistant à la vancomycine (phénotype VRE)"
+   }
+  },
+  {
+   "id": "tp_cocci-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Comment traite-t-on une infection grave à entérocoque ?",
+   "o": [
+    "Pénicilline ou vancomycine avec un aminoside",
+    "Céphalosporine de 3e génération seule",
+    "Clindamycine seule pendant un mois",
+    "Cotrimoxazole avec un antiviral"
+   ],
+   "h": "Il faut une association.",
+   "e": "Les deux agissent en synergie.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t62",
+    "slide": 2,
+    "quote": "on opte pour une association de Pénicilline"
+   }
+  },
+  {
+   "id": "tp_cocci-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel test distingue streptocoques et staphylocoques ?",
+   "o": [
+    "La catalase",
+    "L'oxydase",
+    "L'uréase",
+    "L'indole"
+   ],
+   "h": "Les streptocoques sont négatifs.",
+   "e": "Streptocoque catalase −, staphylocoque catalase +.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 1,
+    "quote": "catalase-négatifs"
+   }
+  },
+  {
+   "id": "tp_cocci-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle hémolyse donne Streptococcus pyogenes ?",
+   "o": [
+    "Bêta, complète et claire",
+    "Alpha, incomplète et verte",
+    "Gamma, non visible à l'œil",
+    "Aucune hémolyse possible"
+   ],
+   "h": "Elle est totale.",
+   "e": "β : pyogenes ; α : viridans et pneumocoque ; γ : non visible.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 1,
+    "quote": "la bêta-hémolyse est très claire"
+   }
+  },
+  {
+   "id": "tp_cocci-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "À quel antibiotique d'identification S. pyogenes est-il sensible ?",
+   "o": [
+    "La bacitracine",
+    "L'optochine",
+    "La novobiocine",
+    "La colistine"
+   ],
+   "h": "L'optochine, c'est pour le pneumocoque.",
+   "e": "Bacitracine.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 4,
+    "quote": "la sensibilité au bacitracine"
+   }
+  },
+  {
+   "id": "tp_cocci-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Que mesure l'ASLO ?",
+   "o": [
+    "Les anticorps contre la streptolysine O",
+    "La toxine du staphylocoque doré",
+    "Le nombre de streptocoques vivants",
+    "La résistance à la pénicilline"
+   ],
+   "h": "C'est un diagnostic indirect.",
+   "e": "Anticorps antistreptolysine O.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 5,
+    "quote": "détermination du titre des anticorps ASLO"
+   }
+  },
+  {
+   "id": "tp_cocci-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel aspect a le pneumocoque au microscope ?",
+   "o": [
+    "Des paires en flamme de bougie",
+    "Des amas en grappe de raisin",
+    "Des bâtonnets en lettres chinoises",
+    "Des spirales très mobiles"
+   ],
+   "h": "Il est entouré d'une zone claire.",
+   "e": "Diplocoque Gram positif encapsulé.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 5,
+    "quote": "la flamme de chandelle"
+   }
+  },
+  {
+   "id": "tp_cocci-q015",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel aspect du crachat évoque le pneumocoque ?",
+   "o": [
+    "Couleur rouille",
+    "Couleur verte",
+    "Couleur noire",
+    "Couleur blanche"
+   ],
+   "h": "Comme un métal vieilli.",
+   "e": "Expectoration rouille et aérée.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 6,
+    "quote": "L’examen macroscopique de l’expectoration peut être suggestif"
+   }
+  },
+  {
+   "id": "tp_cocci-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelles sont des affections dues à une toxine staphylococcique ?",
+   "o": [
+    "La toxi-infection alimentaire",
+    "Le syndrome de la peau ébouillantée",
+    "Le furoncle",
+    "L'ostéomyélite"
+   ],
+   "h": "Les autres sont des infections invasives.",
+   "e": "Toxines : alimentaire, exfoliante, choc toxique.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 4,
+    "quote": "Affections toxigènes"
+   }
+  },
+  {
+   "id": "tp_cocci-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelles complications tardives suivent une infection à S. pyogenes ?",
+   "o": [
+    "La glomérulonéphrite aiguë",
+    "Le rhumatisme articulaire aigu",
+    "L'otite moyenne",
+    "La sinusite"
+   ],
+   "h": "Elles ne sont pas suppuratives.",
+   "e": "Elles sont dues à l'immunité.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 3,
+    "quote": "complications post streptococciques tardive, non suppuratives"
+   }
+  },
+  {
+   "id": "tp_cocci-m003",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quels tests identifient le pneumocoque ?",
+   "o": [
+    "La sensibilité à l'optochine",
+    "La bilolyse",
+    "La coagulase",
+    "La croissance à 42 °C"
+   ],
+   "h": "Le troisième est l'inuline.",
+   "e": "Optochine, bilolyse, inuline.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 6,
+    "quote": "la sensibilité au optochines"
+   }
+  },
+  {
+   "id": "tp_cocci-o001",
+   "type": "open",
+   "c": 1,
+   "t": 4,
+   "q": "Comment identifie-t-on Staphylococcus aureus au laboratoire ?",
+   "a": [
+    "Cocci Gram positif en grappes",
+    "Milieu de Chapman, colonies dorées",
+    "Coagulase positive, catalase positive",
+    "Mannitol fermenté",
+    "Antibiogramme obligatoire"
+   ],
+   "h": "Microscope, culture, tests.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t61",
+    "slide": 6,
+    "quote": "la coagulasse, les hémolysines"
+   }
+  },
+  {
+   "id": "tp_cocci-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Compare S. pyogenes et S. pneumoniae.",
+   "a": [
+    "S. pyogenes : chaînettes, hémolyse β, bacitracine sensible, angine, ASLO",
+    "S. pneumoniae : paires encapsulées, hémolyse α verte, optochine sensible, pneumonie"
+   ],
+   "h": "Forme, hémolyse, test, maladie.",
+   "tags": [],
+   "source": {
+    "doc": "tp_cocci-t63",
+    "slide": 6,
+    "quote": "avec une zone d’hémolyse verte autour"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Diagnostic des cocci Gram positif",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Staphylocoques",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Cocci Gram +** en **grappes**, immobiles, **catalase +**, milieu de **Chapman** (salé)."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Trois espèces",
+     "rows": [
+      [
+       "**S. aureus**",
+       "**Dorées**, hémolytiques",
+       "**Coagulase +**, **mannitol +**"
+      ],
+      [
+       "**S. epidermidis**",
+       "Blanches",
+       "Peau, si défenses basses"
+      ],
+      [
+       "**S. saprophyticus**",
+       "Blanches, non hémolytiques",
+       "**Cystite**"
+      ]
+     ],
+     "head": [
+      "Espèce",
+      "Colonies",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "clin",
+     "t": "**Invasif** : furoncle, abcès, ostéomyélite, septicémie. **Par toxine** : toxi-infection alimentaire, peau ébouillantée, choc toxique."
+    },
+    {
+     "id": "b5",
+     "k": "piege",
+     "t": "**Antibiogramme obligatoire** (résistance à la pénicilline)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Entérocoques",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Cocci Gram +** en chaînettes, **groupe D**, poussent dans **NaCl 6,5 %**. **E. faecalis, E. faecium**. Intestin, hôpital."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Résistants aux **C3G**. **VRE** = résistant à la **vancomycine**. Infection grave : pénicilline ou vancomycine **+ aminoside**."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Streptococcus pyogenes",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Cocci Gram +** en **chaînettes**, **catalase −**, **groupe A**."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Les hémolyses",
+     "rows": [
+      [
+       "**α**",
+       "Incomplète, **verte**",
+       "S. viridans, pneumocoque"
+      ],
+      [
+       "**β**",
+       "**Totale**, claire",
+       "**S. pyogenes**"
+      ],
+      [
+       "**γ**",
+       "Non visible",
+       "Autres"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Aspect",
+      "Germe"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "clin",
+     "t": "**Angine**, **scarlatine**, érysipèle, impétigo. Tardif : **glomérulonéphrite**, **rhumatisme articulaire aigu**."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Diagnostic : **bacitracine** sensible ; sérologie : **ASLO**. Traitement : **pénicilline**."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. Pneumocoque",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**Diplocoque Gram +** en **flamme de bougie**, **encapsulé**, hémolyse **α** verte. Crachat **rouille**."
+    },
+    {
+     "id": "b16",
+     "k": "meca",
+     "t": "**Optochine sensible, bilolyse +, inuline +.** Typage : gonflement de la capsule."
+    },
+    {
+     "id": "b17",
+     "k": "clin",
+     "t": "**Pneumonie** lobaire, infections ORL, pleurésie."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Diagnostic des cocci Gram positif : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Staphylocoques",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Cocci Gram +** en **grappes**, immobiles, **catalase +**, milieu de **Chapman** (salé)."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Trois espèces",
+     "rows": [
+      [
+       "**S. aureus**",
+       "**Dorées**, hémolytiques",
+       "**Coagulase +**, **mannitol +**"
+      ],
+      [
+       "**S. epidermidis**",
+       "Blanches",
+       "Peau, si défenses basses"
+      ],
+      [
+       "**S. saprophyticus**",
+       "Blanches, non hémolytiques",
+       "**Cystite**"
+      ]
+     ],
+     "head": [
+      "Espèce",
+      "Colonies",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "clin",
+     "t": "**Invasif** : furoncle, abcès, ostéomyélite, septicémie. **Par toxine** : toxi-infection alimentaire, peau ébouillantée, choc toxique."
+    },
+    {
+     "id": "b5",
+     "k": "piege",
+     "t": "**Antibiogramme obligatoire** (résistance à la pénicilline)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Entérocoques",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Cocci Gram +** en chaînettes, **groupe D**, poussent dans **NaCl 6,5 %**. **E. faecalis, E. faecium**. Intestin, hôpital."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Résistants aux **C3G**. **VRE** = résistant à la **vancomycine**. Infection grave : pénicilline ou vancomycine **+ aminoside**."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Streptococcus pyogenes",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Cocci Gram +** en **chaînettes**, **catalase −**, **groupe A**."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Les hémolyses",
+     "rows": [
+      [
+       "**α**",
+       "Incomplète, **verte**",
+       "S. viridans, pneumocoque"
+      ],
+      [
+       "**β**",
+       "**Totale**, claire",
+       "**S. pyogenes**"
+      ],
+      [
+       "**γ**",
+       "Non visible",
+       "Autres"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Aspect",
+      "Germe"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "clin",
+     "t": "**Angine**, **scarlatine**, érysipèle, impétigo. Tardif : **glomérulonéphrite**, **rhumatisme articulaire aigu**."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Diagnostic : **bacitracine** sensible ; sérologie : **ASLO**. Traitement : **pénicilline**."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. Pneumocoque",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**Diplocoque Gram +** en **flamme de bougie**, **encapsulé**, hémolyse **α** verte. Crachat **rouille**."
+    },
+    {
+     "id": "b16",
+     "k": "meca",
+     "t": "**Optochine sensible, bilolyse +, inuline +.** Typage : gonflement de la capsule."
+    },
+    {
+     "id": "b17",
+     "k": "clin",
+     "t": "**Pneumonie** lobaire, infections ORL, pleurésie."
+    }
+   ]
+  }
+ }
+}
