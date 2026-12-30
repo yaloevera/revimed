@@ -1,0 +1,992 @@
+{
+ "schema": 1,
+ "id": "genm",
+ "v": 1,
+ "title": "Testicules et voies spermatiques",
+ "h1": "Testicules et voies spermatiques",
+ "lead": "Tubes séminifères, voies spermatiques à lister, canal déférent : l'essentiel de l'examen.",
+ "source": "Cours de TP « Les organes génitaux internes masculins »",
+ "sections": [
+  "1. Testicule",
+  "2. Tubes séminifères",
+  "3. Voies spermatiques",
+  "4. Canal déférent",
+  "5. Prostate"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Fonction",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "genm-tp8",
+   "name": "Organes génitaux internes masculins",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Les organes génitaux internes masculins",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "La prostate",
+     "text": "La prostate est une glande située dans l’espace pelvi-sous-péritonéal, en dessous de la vessie urinaire, développée autour de la portion initiale de l’urètre.\nSa couleur est gris-rougeâtre.\nSa consistance est élastique mais ferme, ce qui permet de l’apprécier facilement lors du toucher rectal.\nÀ l’état normal, sa surface est lisse ; dans certaines conditions pathologiques, elle peut présenter des zones indurées et des irrégularités."
+    },
+    {
+     "n": 5,
+     "title": "Dimensions de la prostate",
+     "text": "La prostate est peu développée à la naissance. Elle connaît une croissance rapide à la puberté et continue de se développer à l’âge adulte.\nChez les personnes âgées, la prostate peut s’atrophier, mais le plus souvent elle s’hypertrophie et comprime l’urètre.\nSes dimensions sont les suivantes :\n3 cm dans le sens vertical,\n4 cm dans le sens transversal,\n2,5 cm dans le sens sagittal.\nChez l’adulte, son poids est de 20 à 25 g."
+    },
+    {
+     "n": 7,
+     "title": "Conformation externe de la prostate",
+     "text": "Chez le nouveau-né, elle a une forme sphérique.\nChez l’adulte, elle est généralement comparée à une châtaigne légèrement aplatie dans le sens antéro-postérieur, ou à un cône légèrement courbé vers l’avant.\nOn décrit :\nune face antérieure et une face postérieure,\ndeux faces inféro-latérales, droite et gauche,\nla base, orientée vers le haut,\nl’apex (sommet), dirigé vers le bas."
+    },
+    {
+     "n": 8,
+     "title": "Loge prostatique",
+     "text": "La prostate est située sous la vessie, derrière la symphyse pubienne, devant l’ampoule rectale, au-dessus du diaphragme urogénital et des muscles élévateurs de l’anus.\nComme ces muscles séparent le pelvis du périnée, la prostate se trouve profondément dans le pelvis, dans l’espace pelvi-sous-péritonéal."
+    },
+    {
+     "n": 10,
+     "title": "Moyens de fixation",
+     "text": "La prostate est solidement fixée par le périnée, qui constitue un important moyen de soutien.\nÀ cela s’ajoutent les adhérences aux organes voisins — la vessie et l’urètre — ainsi qu’aux structures fibreuses environnantes, principalement les ligaments puboprostatique.\nCes ligaments sont constitués de faisceaux puissants de fibres conjonctives s’étendant de la face postérieure de la symphyse pubienne aux faces antérieure et inféro-latérales de la prostate.\nParmi les fibres des ligaments se trouvent également des faisceaux de cellules musculaires lisses formant le muscle puboprostatique."
+    },
+    {
+     "n": 12,
+     "title": "Structure de la prostate",
+     "text": "Rappelons que la prostate est enveloppée à l’extérieur par le sphincter urétral strié, tandis qu’à l’intérieur, l’urètre est entourée par le sphincter vésical lisse.\nRappelons que la prostate est enveloppée à l’extérieur par le sphincter urétral strié, tandis qu’à l’intérieur, l’urètre est entourée par le sphincter vésical lisse.\nToutes ces structures ne font pas partie de la prostate."
+    },
+    {
+     "n": 14,
+     "title": "Structure interne de la prostate",
+     "text": "La prostate est principalement glandulaire.\nLes glandes prostatiques forment le parenchyme et sont organisées en plusieurs groupes, regroupés assez artificiellement en lobes.\nOutre les glandes, on trouve un stroma musculo-conjonctif-élastique, dans lequel prédominent les fibres musculaires lisses, une particularité qui constitue une caractéristique essentielle de l’organe.\nLa prostate est une glande de stockage, et sa musculature abondante joue un rôle biologique en permettant l’évacuation rapide de la sécrétion pendant l’éjaculation.\nD’un point de vue ontogénique, fonctionnel et architectural, les glandes prostatiques sont regroupées en cinq lobes : deux lobes latéraux reliés par un isthme (lobe moyen), un lobe antérieur et un lobe postérieur."
+    },
+    {
+     "n": 16,
+     "title": "Le parenchyme",
+     "text": "Le parenchyme est constitué de deux types de glandes, qui, selon leur taille et leur situation topographique, se répartissent ainsi :\nGlandes péri-urétrales – deux catégories :\nPetites glandes muqueuses, situées dans le tissu péri-urétral ; elles s’ouvrent directement dans l’urètre, sans canal excréteur ou avec un canal très court et étroit.\nGlandes sous-muqueuses de taille moyenne, également situées dans le tissu péri-urétral, possédant un canal court et courbé."
+    },
+    {
+     "n": 18,
+     "title": "Le parenchyme",
+     "text": "Les glandes prostatiques propres sont tubulo-alvéolaires, longues et fortement ramifiées. Leur nombre est de 30 à 50, mais leurs canaux excréteurs peuvent se rejoindre, ce qui donne finalement 15 à 30 canalicules prostatiques.\nCes canalicules s’ouvrent par de petits orifices ponctiformes, la plupart situés dans les sinus prostatiques qui flanquent le colliculus séminal.\nLes glandes prostatiques propres se trouvent en dehors du sphincter de la vessie (extra-sphinctériennes).\nElles sont constituées d’un canal excréteur et d’un segment sécréteur, ce dernier ayant une forme alvéolaire et étant tapissé d’un épithélium uni- ou bi-stratifié, selon l’état fonctionnel.\nCes glandes jouent à la fois un rôle sécréteur et un rôle de réservoir pour le liquide prostatique."
+    },
+    {
+     "n": 20,
+     "title": "Stroma fibro-musculaire",
+     "text": "Caractéristique de la structure de la prostate, la présence d’une composante importante de muscle lisse est notoire — tant dans la structure de la capsule et des septa qui en dépendent, que dans celle du stroma interglandulaire.\nLa substance musculaire constitue environ un tiers de la masse totale de la glande."
+    },
+    {
+     "n": 22,
+     "title": "Vaisseaux et nerfs",
+     "text": "Les artères proviennent des artères vésicales inférieures et des artères rectales moyennes. De celles-ci se détachent des branches capsulaires et trabéculaires ; les deux types émettent des artérioles qui se capillarise autour des glandes.\nLes veines, issues de ce réseau capillaire, suivent un trajet parallèle mais inverse aux artères. Elles s’ouvrent largement dans le plexus veineux prostatique, qui entoure la glande et se jette ensuite dans la veine honteuse interne.\nLes vaisseaux lymphatiques se forment à partir de plexus périalvéolaires, rejoignent un plexus périprostatique, puis aboutissent aux ganglions iliaques externes, internes et sacrés.\nLes nerfs proviennent du plexus nerveux prostatique, situé sur les faces postérieure et latérales de la glande. Ce plexus provient lui-même du plexus hypogastrique inférieur (plexus mixte : sympathique et parasympathique). Les nerfs cheminent le long des vaisseaux et se terminent par des fibres sensitives, sécrétoires et motrices."
+    },
+    {
+     "n": 24,
+     "title": "LES TESTICULES",
+     "text": "Le testicule est la glande génitale masculine. Il remplit les fonctions suivantes :\nLa spermatogenèse, c’est-à-dire la formation des cellules sexuelles masculines, les spermatozoïdes (spermium, spermatozoon). Cette fonction se déroule au niveau des tubes séminifères contournés, pendant la période fœtale puis — après une longue période de latence — reprend à la puberté et se poursuit tout au long de la vie.\nLa fonction endocrine, grâce aux hormones qui déterminent les caractères sexuels secondaires masculins. Ces hormones sont produites par les cellules interstitielles du parenchyme testiculaire."
+    },
+    {
+     "n": 26,
+     "title": "LES TESTICULES",
+     "text": "La couleur du testicule et de l’épididyme est blanchâtre bleuâtre.\nCette coloration est due à l’albuginée brillante qui les enveloppe.\nLorsqu’on réalise une section, le parenchyme testiculaire apparaît jaunâtre-rougeâtre.\nChez le nouveau-né, le testicule este d’ailleurs rougeâtre également à l’extérieur, car son albuginée est fine et laisse transparaître la couleur du parenchyme\nLa consistance des testicules est ferme et élastique. Elle est due à l’albuginée.\nLe parenchyme testiculaire, en revanche, est mou. Lorsqu’on incise l’albuginée, le parenchyme testiculaire hérnie immédiatement vers l’extérieur."
+    },
+    {
+     "n": 28,
+     "title": "LES TESTICULES",
+     "text": "Situation:\nLe testicule est situé dans le scrotum, au niveau du périnée antérieur.\nDans le scrotum, le testicule est mobile et peut être facilement palpé.\nSa mobilité diminue en cas d’adhérences pathologiques.\nÀ l’inverse, une mobilité excessive du testicule peut entraîner une torsion de son pédicule vasculonerveux, phénomène grave qui, en compromettant la circulation sanguine, peut conduire à la nécrose de la glande."
+    },
+    {
+     "n": 29,
+     "title": "LES TESTICULES",
+     "text": "Conformation externe et rapports: Le testicule a une forme ovoïde. On y distingue les éléments descriptifs suivants :\nLa face latérale, convexe, orientée légèrement vers l’arrière, est recouverte par la tunique vaginale ; l’épididyme la recouvre également, mais seulement en partie.\nLa face médiale, tournée légèrement vers l’avant, est parfois convexe, parfois plane. Elle est également recouverte par la tunique vaginale."
+    },
+    {
+     "n": 31,
+     "title": "LES TESTICULES",
+     "text": "L’extrémité supérieure, orientée en avant et latéralement, est arrondie et correspond à la tête de l’épididyme. À ce niveau se fixe l’appendice du testicule, vestige embryonnaire du canal paramésonéphrotique (de Müller).\nL’extrémité inférieure, orientée vers le bas, l’arrière et médialement, est arrondie et correspond à la queue de l’épididyme ainsi qu’au ligament scrotal."
+    },
+    {
+     "n": 33,
+     "title": "LES TESTICULES",
+     "text": "Le bord antérieur est orienté vers l’avant et vers le bas ; il est légèrement convexe.\nLe bord postérieur est dirigé vers l’arrière et vers le haut. Il est rectiligne et est en rapport avec l’épididyme, qui occupe la partie latérale de ce bord. L’épididyme n’adhère au testicule qu’au niveau de sa tête et de sa queue, tandis que son corps s’arque comme une voûte au-dessus de ce bord. Le bord postérieur laisse passage à de nombreux vaisseaux et nerfs destinés au testicule, d’où son appellation de bord hilaire."
+    },
+    {
+     "n": 35,
+     "title": "L’épididyme",
+     "text": "L’épididyme est une formation allongée, située sur le bord postérieur et légèrement sur la face latérale du testicule.\nIl se compose de trois parties : la tête, le corps et la queue."
+    },
+    {
+     "n": 37,
+     "title": "L’épididyme",
+     "text": "La tête: C’est la portion la plus volumineuse et arrondie, qui adhère à l’extrémité supérieure du testicule par l’intermédiaire du ligament épididymaire supérieur. À la tête de l’épididyme est attaché l’appendice de l’épididyme.\nLe corps: Il est prismatique triangulaire ; il est arqué au-dessus du bord postérieur du testicule. La face médiale du corps présente des rapports avec les vaisseaux du testicule.\nLa queue: Elle adhère à l’extrémité inférieure du testicule par l’intermédiaire du ligament épididymaire inférieur, puis se continue ensuite, sans aucune limite nette, avec le canal déférent."
+    },
+    {
+     "n": 39,
+     "title": "L’épididyme",
+     "text": "La tunique vaginale du scrotum, plus précisément sa lame viscérale, recouvre le testicule et l’épididyme, à l’exception de l’extrémité inférieure du testicule et de la queue de l’épididyme, qui restent extravaginales.\nLe bord postérieur, recouvert par le corps de l’épididyme, n’est que partiellement enveloppé par la tunique vaginale, qui s’insinue entre les deux formations et constitue le sinus de l’épididyme."
+    },
+    {
+     "n": 41,
+     "title": "Structure du testicule",
+     "text": "Le testicule est constitué d’une enveloppe, la tunique albuginée, d’un stroma conjonctif et d’un parenchyme."
+    },
+    {
+     "n": 42,
+     "title": "La tunique albuginée",
+     "text": "C’est une enveloppe fibreuse, résistante, de couleur blanchâtre-bleutée, qui se réfléchit également sur l’épididyme. Elle a une épaisseur d’environ 500 µm.\nAu niveau du bord postérieur du testicule, l’albuginée présente un épaississement qui s’étend de l’extrémité supérieure à l’extrémité inférieure du testicule. Cette formation, de forme triangulaire, s’appelle le médiastin du testicule ou corps de Highmore."
+    },
+    {
+     "n": 44,
+     "title": "Le stroma conjonctif",
+     "text": "Le stroma conjonctif est constitué par les cloisons testiculaires. Celles-ci sont des prolongements de l’albuginée et prennent naissance au niveau du médiastin du testicule.\nLes cloisons partent de manière radiaire et traversent le parenchyme sans toutefois atteindre l’albuginée.\nCes cloisons délimitent ainsi les lobules du testicule, qui contiennent le parenchyme glandulaire.\nDans l’épaisseur des cloisons cheminent les vaisseaux sanguins destinés au parenchyme."
+    },
+    {
+     "n": 46,
+     "title": "Le parenchyme testiculaire",
+     "text": "Le parenchyme du testicule est formé de 200 à 300 lobules de forme conique ou pyramidale, plus grands ou plus petits, dont le sommet est orienté vers le médiastin du testicule, tandis que la base est dirigée vers la périphérie, en direction de l’albuginée."
+    },
+    {
+     "n": 48,
+     "title": "Les tubes séminifères contournés",
+     "text": "Les tubes séminifères contournés sont des conduits sinueux et enchevêtrés dans lesquels se déroule la spermatogenèse.\nChaque lobule contient 1 à 3 tubes séminifères contournés, ce qui représente 400 à 800 tubes dans un testicule.\nEn atteignant le sommet du lobule, les tubes séminifères contournés s’anastomosent entre eux, formant un tube séminifère droit unique.\nDans les tubes séminifères droits, il ne se déroule plus de spermatogenèse, raison pour laquelle ils appartiennent aux voies spermatiques, dont ils représentent d’ailleurs le premier segment."
+    },
+    {
+     "n": 50,
+     "title": "Les tubes séminifères droits",
+     "text": "Les tubes séminifères droits quittent le sommet des lobules et pénètrent dans le médiastin du testicule, où ils s’anastomosent entre eux pour former le réseau testiculaire (Rete testis).\nDans le réseau testiculaire, aucune production de spermatozoïdes n’a lieu Il est important de retenir que la lumière du réseau testiculaire ne se canalise, comme celle des autres conduits du testicule, qu’à la puberté.\nLe réseau testiculaire représente le deuxième segment des voies spermatiques.\nDe celui-ci se détachent les canalicules efférents (ductules efférents)."
+    },
+    {
+     "n": 52,
+     "title": "Le tissu conjonctif interstitiel",
+     "text": "Le tissu conjonctif interstitiel, faiblement représenté, est situé entre les tubes séminifères.\nDans ce tissu se trouvent les cellules interstitielles de Leydig.\nLes cellules de ce tissu sont disposées en groupes ou isolées autour des tubes séminifères et sont en étroite relation avec les capillaires sanguins.\nElles sécrètent principalement des hormones androgènes (la testostérone) et, en quantité plus réduite, des œstrogènes.\nLa testostérone détermine la maturation des organes génitaux et stimule le développement des caractères sexuels secondaires masculins."
+    },
+    {
+     "n": 54,
+     "title": "Vestiges embryonnaires attachés au testicule et à l’épididyme",
+     "text": "Appendice du testicule ou hydatide sessile de Morgagni : c’est une toute petite vésicule, sans pédicule, fixée à la tête de l’épididyme ou à l’extrémité supérieure du testicule. Il s’agit d’un reste de l’extrémité crâniale du canal paramesonéphrique (de Müller).\nAppendice de l’épididyme ou hydatide pédiculée de Morgagni : c’est une vésicule de 2 à 10 mm, suspendue par un pédicule à la tête de l’épididyme, à proximité de l’appendice du testicule. Cet appendice est un reste de l’extrémité supérieure du canal mésonéphrique (de Wolff)."
+    },
+    {
+     "n": 55,
+     "title": "Vestiges embryonnaires attachés au testicule et à l’épididyme",
+     "text": "Paradidyme ou organe de Giraldes: Le paradidyme ou organe de Giraldes est une très petite formation, attachée au cordon spermatique, immédiatement au-dessus de la tête de l’épididyme. Il est constitué de canalicules et de vésicules et représente un reste des tubules mésonéphriques.\nCanalicules aberrants de l’épididyme: Au cours de son trajet, le canal de l’épididyme reçoit quelques canalicules fins, tortueux et en cul-de-sac, vestiges des canalicules mésonéphriques caudaux. Parmi ceux-ci :\nle canalicule aberrant supérieur, situé au niveau de la tête de l’épididyme ;\nle canalicule aberrant inférieur, situé au niveau de la queue de l’épididyme."
+    },
+    {
+     "n": 57,
+     "title": "Vaisseaux et nerfs",
+     "text": "Artères : Trois artères vascularisent le testicule et l’épididyme :\nArtère testiculaire (branche de l’aorte abdominale);\nArtère du canal déférent (branche de l’artère ombilicale ou de l’artère vésicale inférieure);\nArtère crémastérique (branche de l’artère épigastrique inférieure).\nL’artère testiculaire, lorsqu’elle atteint la tête de l’épididyme, donne des branches pour l’épididyme. Parmi celles-ci, une branche postérieure s’anastomose avec l’artère du canal déférent, formant un arc le long de la queue de l’épididyme. Cette anastomose explique pourquoi la ligature de l’artère testiculaire peut être réalisée sans provoquer de nécrose testiculaire : la circulation sanguine est rétablie par l’artère du canal déférent."
+    },
+    {
+     "n": 60,
+     "title": "Artère du canal déférent",
+     "text": "L’artère du canal déférent accompagne le canal déférent et s’anastomose avec l’artère épididymaire postérieure, qui est une branche de l’artère testiculaire.\nLes branches terminales de l’artère testiculaire et de l’artère du canal déférent se divisent et pénètrent par le bord postérieur du testicule, dans le médiastin testiculaire. De là, elles suivent les septa testiculaires et atteignent le parenchyme, où elles se ramifient en capillaires."
+    },
+    {
+     "n": 62,
+     "title": "Artère crémastérique",
+     "text": "Au départ, l’artère crémastérique est située à l’extérieur du cordon spermatique, puis elle pénètre entre les éléments du cordon et se termine dans la boucle d’anastomose entre l’artère épididymaire postérieure et l’artère du canal déférent.\nL’artère crémastérique peut assurer seule la vascularisation du testicule si les deux autres artères ont été ligaturées."
+    },
+    {
+     "n": 64,
+     "title": "Les veines",
+     "text": "Les veines du testicule sont profondes et superficielles. Elles traversent le médiaste testiculaire et rejoignent le cordon spermatique, où elles se regroupent en deux groupes principaux :\nGroupe antérieur – le plus important. Les veines de ce groupe s’anastomosent fortement entre elles et forment le plexus pampiniforme. De ce plexus émerge la veine testiculaire :\nÀ droite, elle se jette dans la veine cave inférieure.\nÀ gauche, elle se jette dans la veine rénale homolatérale.\nGroupe postérieur – draine le sang du corps et de la queue de l’épididyme et se jette dans la veine épigastrique inférieure.\nRemarque : l’existence de ces deux groupes veineux n’est pas unanimement admise. Selon certains auteurs, le plexus pampiniforme se forme à la fois à partir du groupe antérieur et du groupe postérieur."
+    },
+    {
+     "n": 66,
+     "title": "Les lymphatiques",
+     "text": "Les vaisseaux lymphatiques naissent du réseau péricanaliculaire entourant les tubes séminifères, traversent le médiaste testiculaire, remontent le long du cordon spermatique et se terminent dans les nœuds lymphatiques lombaires pré- et latéro-aortiques."
+    },
+    {
+     "n": 67,
+     "title": "Les nerfs",
+     "text": "Les nerfs accompagnent l’artère testiculaire et forment le plexus testiculaire, lequel contient des fibres végétatives.\nLes fibres sensitives du plexus assurent la sensibilité de l’albuginée et de la tunique vaginale.\nLa perte de la sensibilité testiculaire indique des lésions, parfois graves, au niveau de la moelle épinière.\nLes fibres motrices sont vasoconstrictrices et provoquent également la contraction de la musculature des canaux efférents et du canal de l’épididyme, afin de permettre l’élimination du liquide séminal à ce niveau.\nL’épididyme reçoit aussi des fibres nerveuses provenant du plexus déférentiel."
+    },
+    {
+     "n": 69,
+     "title": "Les voies spermatiques extratesticulaires",
+     "text": "Les voies spermatiques extratesticulaires sont :\nles canaux efférents,\nle canal de l’épididyme,\nle canal déférent,\nle canal éjaculateur,\nl’urètre."
+    },
+    {
+     "n": 71,
+     "title": "Le canal de l’épididyme",
+     "text": "Le canal de l’épididyme est un conduit très sinueux et enroulé qui, s’il était déroulé, mesurerait 6 à 7 mètres.\nIl prolonge le premier canal efférent, formant le corps et la queue de l’épididyme. Il est recouvert, ainsi que les canaux efférents, par l’albuginée.\nÀ mesure qu’il se rapproche de la queue de l’épididyme, le canal devient de plus en plus épais et se continue finalement avec le canal déférent.\nIl résulte de ce qui précède que l’épididyme est constitué :\nd’un long conduit enroulé, le canal de l’épididyme,\net d’une série de canaux efférents.\nLes canaux efférents et le canal de l’épididyme forment la tête, tandis que le canal de l’épididyme seul forme le corps et la queue de cette formation"
+    },
+    {
+     "n": 73,
+     "title": "Le canal déférent",
+     "text": "Le canal déférent est un conduit long d’environ 50 cm et d’un diamètre de 2 mm. Il part de la queue de l’épididyme (où il prolonge le canal de l’épididyme) et se termine à la base de la prostate, où il s’unit au canal excréteur de la vésicule séminale pour former le canal éjaculateur.\nÀ son origine, le canal déférent est cylindrique, légèrement sinueux, puis il devient rectiligne, et dans sa portion préterminale il présente une dilatation irrégulière, appelée ampoule du canal déférent.\nLe canal déférent possède une consistance ferme, ce qui en facilite la palpation sur certains segments de son trajet."
+    },
+    {
+     "n": 75,
+     "title": "Trajet et divisions",
+     "text": "À partir de son origine, le canal déférent remonte parallèlement à l’épididyme, auquel il est accolé, puis il pénètre entre les éléments du cordon spermatique. En quittant le scrotum, il traverse l’orifice inguinal superficiel, parcourt le canal inguinal, puis passe par l’orifice inguinal profond pour entrer dans l’abdomen, puis dans le bassin.\nIl atteint finalement le fond de la vessie et la base de la prostate, où il se poursuit par le canal éjaculateur.\nAinsi, le canal déférent présente trois segments :\nSegment épididymaire,\nSegment funiculaire (lui-même divisé en portion scrotale et portion inguinale),\nSegment abdomino-pelvien."
+    },
+    {
+     "n": 77,
+     "title": "Vascularisation et innervation du canal déférent",
+     "text": "L’artère du canal déférent est une branche de l’artère ombilicale ou de l’artère vésicale inférieure.\nLes veines se drainent vers la veine épigastrique inférieure et vers le plexus veineux prostatique.\nLes vaisseaux lymphatiques se dirigent vers les nœuds lymphatiques iliaques externes et internes.\nLes nerfs proviennent du plexus déférentiel et du plexus hypogastrique inférieur."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "genm-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Comment s'appelle l'enveloppe fibreuse du testicule ?",
+   "o": [
+    "L'albuginée",
+    "La dure-mère",
+    "Le péritoine",
+    "La capsule de Ténon"
+   ],
+   "h": "Elle est blanchâtre et résistante.",
+   "e": "L'albuginée, blanche et résistante, donne la consistance ferme.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 42,
+    "quote": "enveloppe fibreuse, résistante"
+   }
+  },
+  {
+   "id": "genm-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelles cellules sécrètent la testostérone ?",
+   "o": [
+    "Les cellules de Leydig",
+    "Les spermatozoïdes",
+    "Les cellules de Schwann",
+    "Les cellules de l'épididyme"
+   ],
+   "h": "Elles sont entre les tubes séminifères.",
+   "e": "Cellules interstitielles de Leydig → testostérone.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 52,
+    "quote": "les cellules interstitielles de Leydig"
+   }
+  },
+  {
+   "id": "genm-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Combien de lobules contient un testicule ?",
+   "o": [
+    "200 à 300",
+    "10 à 20",
+    "30 à 50",
+    "1000 à 2000"
+   ],
+   "h": "Leur sommet regarde le médiastin.",
+   "e": "200 à 300 lobules coniques.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 46,
+    "quote": "formé de 200 à 300 lobules"
+   }
+  },
+  {
+   "id": "genm-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Où se déroule la spermatogenèse ?",
+   "o": [
+    "Dans les tubes séminifères contournés",
+    "Dans les tubes séminifères droits",
+    "Dans le réseau testiculaire",
+    "Dans le canal de l'épididyme"
+   ],
+   "h": "Ces conduits sont sinueux.",
+   "e": "Uniquement dans les tubes contournés.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 48,
+    "quote": "dans lesquels se déroule la spermatogenèse"
+   }
+  },
+  {
+   "id": "genm-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Combien de tubes séminifères contournés y a-t-il par lobule ?",
+   "o": [
+    "1 à 3",
+    "10 à 15",
+    "30 à 50",
+    "400 à 800"
+   ],
+   "h": "Le grand nombre est celui du testicule entier.",
+   "e": "1 à 3 par lobule, 400 à 800 par testicule.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 48,
+    "quote": "1 à 3 tubes séminifères contournés"
+   }
+  },
+  {
+   "id": "genm-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que forment les tubes contournés au sommet du lobule ?",
+   "o": [
+    "Un tube séminifère droit",
+    "Un canal éjaculateur",
+    "Un canal déférent",
+    "Un canal efférent"
+   ],
+   "h": "C'est le premier segment des voies spermatiques.",
+   "e": "Ils s'anastomosent en un tube droit unique.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 48,
+    "quote": "formant un tube séminifère droit unique"
+   }
+  },
+  {
+   "id": "genm-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que forment les tubes droits dans le médiastin du testicule ?",
+   "o": [
+    "Le réseau testiculaire",
+    "Le plexus pampiniforme",
+    "Le canal déférent",
+    "L'utricule prostatique"
+   ],
+   "h": "En latin, rete testis.",
+   "e": "Tubes droits → rete testis → canaux efférents.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 50,
+    "quote": "pour former le réseau testiculaire (Rete testis)"
+   }
+  },
+  {
+   "id": "genm-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "À quoi appartiennent les tubes séminifères droits ?",
+   "o": [
+    "Aux voies spermatiques",
+    "Au tissu interstitiel",
+    "Aux voies urinaires",
+    "À l'albuginée"
+   ],
+   "h": "Ils ne produisent plus de spermatozoïdes.",
+   "e": "Sans spermatogenèse, ils sont le premier segment des voies spermatiques.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 48,
+    "quote": "ils appartiennent aux voies spermatiques"
+   }
+  },
+  {
+   "id": "genm-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel est le dernier segment des voies spermatiques extratesticulaires ?",
+   "o": [
+    "L'urètre",
+    "Le canal éjaculateur",
+    "Le canal déférent",
+    "L'épididyme"
+   ],
+   "h": "Il sert aussi à l'urine.",
+   "e": "Efférents → épididyme → déférent → éjaculateur → urètre.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 69,
+    "quote": "le canal éjaculateur, l'urètre"
+   }
+  },
+  {
+   "id": "genm-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Combien mesure le canal de l'épididyme déroulé ?",
+   "o": [
+    "6 à 7 mètres",
+    "50 centimètres",
+    "1 à 2 mètres",
+    "20 à 25 mètres"
+   ],
+   "h": "Il est très enroulé.",
+   "e": "6 à 7 mètres s'il était déroulé.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 71,
+    "quote": "mesurerait 6 à 7 mètres"
+   }
+  },
+  {
+   "id": "genm-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle est la longueur du canal déférent ?",
+   "o": [
+    "Environ 50 cm",
+    "Environ 5 cm",
+    "Environ 16 cm",
+    "Environ 6 m"
+   ],
+   "h": "Son diamètre est de 2 mm.",
+   "e": "50 cm de long, 2 mm de diamètre.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 73,
+    "quote": "long d'environ 50 cm"
+   }
+  },
+  {
+   "id": "genm-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "D'où part le canal déférent ?",
+   "o": [
+    "De la queue de l'épididyme",
+    "De la tête de l'épididyme",
+    "Du réseau testiculaire",
+    "De la vésicule séminale"
+   ],
+   "h": "Il prolonge le canal de l'épididyme.",
+   "e": "De la queue de l'épididyme à la base de la prostate.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 73,
+    "quote": "Il part de la queue de l'épididyme"
+   }
+  },
+  {
+   "id": "genm-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Avec quoi le canal déférent s'unit-il pour former le canal éjaculateur ?",
+   "o": [
+    "Le canal de la vésicule séminale",
+    "Le canal de la glande de Cowper",
+    "L'uretère",
+    "Le canal efférent"
+   ],
+   "h": "L'union se fait à la base de la prostate.",
+   "e": "Déférent + canal de la vésicule séminale = canal éjaculateur.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 73,
+    "quote": "s'unit au canal excréteur de la vésicule séminale"
+   }
+  },
+  {
+   "id": "genm-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce que l'ampoule du canal déférent ?",
+   "o": [
+    "Sa dilatation préterminale",
+    "Son origine cylindrique",
+    "Son passage dans le canal inguinal",
+    "Son enveloppe fibreuse"
+   ],
+   "h": "Elle est proche de la prostate.",
+   "e": "Dilatation irrégulière avant la fin du canal.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 73,
+    "quote": "appelée ampoule du canal déférent"
+   }
+  },
+  {
+   "id": "genm-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Où est située la prostate ?",
+   "o": [
+    "Sous la vessie",
+    "Au-dessus de la vessie",
+    "Derrière le rectum",
+    "Dans le scrotum"
+   ],
+   "h": "Elle entoure le début de l'urètre.",
+   "e": "Sous la vessie, autour de la portion initiale de l'urètre.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 2,
+    "quote": "en dessous de la vessie urinaire"
+   }
+  },
+  {
+   "id": "genm-q016",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel est le poids de la prostate adulte ?",
+   "o": [
+    "20 à 25 g",
+    "2 à 5 g",
+    "50 à 70 g",
+    "120 à 150 g"
+   ],
+   "h": "Elle mesure environ 3 × 4 × 2,5 cm.",
+   "e": "20 à 25 g.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 5,
+    "quote": "son poids est de 20 à 25 g"
+   }
+  },
+  {
+   "id": "genm-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelles sont les deux fonctions du testicule ?",
+   "o": [
+    "Spermatogenèse",
+    "Fonction endocrine",
+    "Stockage de l'urine",
+    "Sécrétion du liquide prostatique"
+   ],
+   "h": "Des cellules et des hormones.",
+   "e": "Formation des spermatozoïdes et sécrétion hormonale.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 24,
+    "quote": "La spermatogenèse"
+   }
+  },
+  {
+   "id": "genm-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles sont des voies spermatiques extratesticulaires ?",
+   "o": [
+    "Les canaux efférents",
+    "Le canal de l'épididyme",
+    "Le canal déférent",
+    "Le canal éjaculateur",
+    "Les tubes séminifères"
+   ],
+   "h": "Elles sont hors du testicule.",
+   "e": "Canaux efférents, épididyme, déférent, éjaculateur, urètre.",
+   "n": 4,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 69,
+    "quote": "Les voies spermatiques extratesticulaires sont"
+   }
+  },
+  {
+   "id": "genm-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles sont les trois parties de l'épididyme ?",
+   "o": [
+    "La tête",
+    "Le corps",
+    "La queue",
+    "Le col",
+    "La base"
+   ],
+   "h": "De haut en bas.",
+   "e": "Tête, corps, queue.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 35,
+    "quote": "la tête, le corps et la queue"
+   }
+  },
+  {
+   "id": "genm-m004",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quels sont les trois segments du canal déférent ?",
+   "o": [
+    "Épididymaire",
+    "Funiculaire",
+    "Abdomino-pelvien",
+    "Prostatique",
+    "Membraneux"
+   ],
+   "h": "L'un d'eux a une portion scrotale et une portion inguinale.",
+   "e": "Épididymaire, funiculaire (scrotal et inguinal), abdomino-pelvien.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 75,
+    "quote": "Segment funiculaire"
+   }
+  },
+  {
+   "id": "genm-o001",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Compare tubes séminifères contournés et tubes droits.",
+   "a": [
+    "Contournés : dans les lobules, 1 à 3 par lobule, spermatogenèse",
+    "Droits : au sommet des lobules, pas de spermatogenèse",
+    "Droits : premier segment des voies spermatiques, forment le réseau testiculaire"
+   ],
+   "h": "Où se forment les spermatozoïdes ?",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 48,
+    "quote": "Les tubes séminifères contournés"
+   }
+  },
+  {
+   "id": "genm-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Liste les voies spermatiques extratesticulaires dans l'ordre.",
+   "a": [
+    "Canaux efférents",
+    "Canal de l'épididyme",
+    "Canal déférent",
+    "Canal éjaculateur",
+    "Urètre"
+   ],
+   "h": "Il y en a cinq.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 69,
+    "quote": "les canaux efférents"
+   }
+  },
+  {
+   "id": "genm-o003",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Décris le trajet et les divisions du canal déférent.",
+   "a": [
+    "Part de la queue de l'épididyme",
+    "Monte dans le cordon spermatique puis le canal inguinal",
+    "Entre dans l'abdomen puis le bassin",
+    "Arrive à la base de la prostate et devient canal éjaculateur",
+    "Segments : épididymaire, funiculaire, abdomino-pelvien"
+   ],
+   "h": "Du scrotum à la prostate.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 75,
+    "quote": "le canal déférent présente trois segments"
+   }
+  },
+  {
+   "id": "genm-o004",
+   "type": "open",
+   "c": 1,
+   "t": 3,
+   "q": "Donne les fonctions du testicule.",
+   "a": [
+    "Spermatogenèse dans les tubes séminifères contournés",
+    "Fonction endocrine : testostérone par les cellules de Leydig"
+   ],
+   "h": "Deux fonctions, deux lieux.",
+   "tags": [],
+   "source": {
+    "doc": "genm-tp8",
+    "slide": 24,
+    "quote": "La fonction endocrine"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Testicules et voies spermatiques",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Testicule",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Glande génitale masculine, dans le **scrotum**, entourée de l'**albuginée**. Divisée en **200 à 300 lobules**."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "Deux fonctions : **spermatogenèse** (tubes contournés) et **hormones** (cellules de **Leydig** → testostérone)."
+    },
+    {
+     "id": "b4",
+     "k": "clin",
+     "t": "Testicule trop mobile : risque de **torsion** du pédicule, puis nécrose."
+    },
+    {
+     "id": "b5",
+     "k": "note",
+     "t": "Artère testiculaire (de l'aorte). Veine : à droite → veine cave inférieure ; à gauche → veine rénale."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Tubes séminifères",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Contournés ou droits",
+     "rows": [
+      [
+       "**Contournés**",
+       "Dans les lobules (1 à 3 chacun, 400 à 800 au total)",
+       "**Spermatogenèse**"
+      ],
+      [
+       "**Droits**",
+       "Du sommet du lobule au médiastin",
+       "Conduisent (1er segment des voies) ; forment le **rete testis**"
+      ]
+     ],
+     "head": [
+      "Tubes",
+      "Où",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Pas de spermatogenèse dans les tubes **droits**."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Voies spermatiques extratesticulaires",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Canaux efférents → canal de l'épididyme → canal déférent → canal éjaculateur → urètre**."
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "Épididyme : **tête, corps, queue** ; son canal déroulé mesure **6 à 7 m**."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. Canal déférent",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "val",
+     "t": "**50 cm** de long, **2 mm** de diamètre."
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "t": "Trajet",
+     "items": [
+      "Part de la **queue de l'épididyme**",
+      "Monte dans le **cordon spermatique**, puis le **canal inguinal**",
+      "Entre dans l'abdomen, puis le bassin",
+      "Rejoint la **base de la prostate** : avec le canal de la vésicule séminale, il forme le **canal éjaculateur**"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**3 segments** : épididymaire, funiculaire (scrotal + inguinal), abdomino-pelvien."
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Dilatation avant la fin : l'**ampoule** du canal déférent."
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "5. Prostate (pour comprendre)",
+     "sec": 5
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Glande **sous la vessie**, autour du début de l'urètre."
+    },
+    {
+     "id": "b19",
+     "k": "val",
+     "t": "**3 × 4 × 2,5 cm**, 20 à 25 g. Elle grossit souvent chez l'homme âgé et comprime l'urètre."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Testicules et voies spermatiques : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Testicule",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Glande génitale masculine, dans le **scrotum**, entourée de l'**albuginée**. Divisée en **200 à 300 lobules**."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "Deux fonctions : **spermatogenèse** (tubes contournés) et **hormones** (cellules de **Leydig** → testostérone)."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Tubes séminifères",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "Contournés ou droits",
+     "rows": [
+      [
+       "**Contournés**",
+       "Dans les lobules (1 à 3 chacun, 400 à 800 au total)",
+       "**Spermatogenèse**"
+      ],
+      [
+       "**Droits**",
+       "Du sommet du lobule au médiastin",
+       "Conduisent (1er segment des voies) ; forment le **rete testis**"
+      ]
+     ],
+     "head": [
+      "Tubes",
+      "Où",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "piege",
+     "t": "Pas de spermatogenèse dans les tubes **droits**."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Voies spermatiques extratesticulaires",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "**Canaux efférents → canal de l'épididyme → canal déférent → canal éjaculateur → urètre**."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "4. Canal déférent",
+     "sec": 4
+    },
+    {
+     "id": "b10",
+     "k": "val",
+     "t": "**50 cm** de long, **2 mm** de diamètre."
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "t": "Trajet",
+     "items": [
+      "Part de la **queue de l'épididyme**",
+      "Monte dans le **cordon spermatique**, puis le **canal inguinal**",
+      "Entre dans l'abdomen, puis le bassin",
+      "Rejoint la **base de la prostate** : avec le canal de la vésicule séminale, il forme le **canal éjaculateur**"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**3 segments** : épididymaire, funiculaire (scrotal + inguinal), abdomino-pelvien."
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "5. Prostate (pour comprendre)",
+     "sec": 5
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Glande **sous la vessie**, autour du début de l'urètre."
+    }
+   ]
+  }
+ }
+}

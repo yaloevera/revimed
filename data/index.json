@@ -45,7 +45,26 @@
     },
     {
      "id": "anat",
-     "name": "Anatomie",
+     "name": "Anatomie (cours)",
+     "chapters": [
+      {
+       "id": "snc",
+       "title": "Système nerveux central",
+       "file": "a2/anat/snc.json",
+       "v": 1,
+       "source": "Cours « Développement du système nerveux », « Encéphale », « Moelle épinière », « Crête neurale » et « S.N.C. »",
+       "counts": {
+        "qcm": 32,
+        "open": 6,
+        "cm": 7,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "anat_tp",
+     "name": "Anatomie (TP)",
      "chapters": [
       {
        "id": "reins",
@@ -57,6 +76,155 @@
         "qcm": 102,
         "open": 21,
         "cm": 4,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "uro",
+       "title": "Uretères, surrénales, vessie, urètre",
+       "file": "a2/anat_tp/uro.json",
+       "v": 1,
+       "source": "Cours de TP « Reins » (parties 2 et 3) et « La vessie urinaire ; L'urètre »",
+       "counts": {
+        "qcm": 31,
+        "open": 7,
+        "cm": 7,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "perinee",
+       "title": "Bassin et périnée",
+       "file": "a2/anat_tp/perinee.json",
+       "v": 1,
+       "source": "Cours de TP « Le bassin » et « Le périnée »",
+       "counts": {
+        "qcm": 18,
+        "open": 4,
+        "cm": 4,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "genf",
+       "title": "Vagin et utérus",
+       "file": "a2/anat_tp/genf.json",
+       "v": 1,
+       "source": "Cours de TP « Les organes génitaux internes féminins »",
+       "counts": {
+        "qcm": 19,
+        "open": 4,
+        "cm": 3,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "genm",
+       "title": "Testicules et voies spermatiques",
+       "file": "a2/anat_tp/genm.json",
+       "v": 1,
+       "source": "Cours de TP « Les organes génitaux internes masculins »",
+       "counts": {
+        "qcm": 20,
+        "open": 4,
+        "cm": 4,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "sens",
+       "title": "Organes des sens",
+       "file": "a2/anat_tp/sens.json",
+       "v": 1,
+       "source": "Cours de TP « Les organes des sens »",
+       "counts": {
+        "qcm": 13,
+        "open": 2,
+        "cm": 3,
+        "fiche": 2
+       }
+      }
+     ]
+    },
+    {
+     "id": "hyg",
+     "name": "Hygiène",
+     "chapters": [
+      {
+       "id": "hyg_air",
+       "title": "Hygiène de l'air",
+       "file": "a2/hyg/hyg_air.json",
+       "v": 1,
+       "source": "Cours 2 « Hygiène de l'air »",
+       "counts": {
+        "qcm": 32,
+        "open": 6,
+        "cm": 8,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "hyg_eau",
+       "title": "Hygiène de l'eau",
+       "file": "a2/hyg/hyg_eau.json",
+       "v": 1,
+       "source": "Cours 3 « Hygiène de l'eau »",
+       "counts": {
+        "qcm": 29,
+        "open": 6,
+        "cm": 3,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "hyg_habitat",
+       "title": "Hygiène de l'habitat",
+       "file": "a2/hyg/hyg_habitat.json",
+       "v": 1,
+       "source": "Cours 5 « Hygiène de l'habitat »",
+       "counts": {
+        "qcm": 24,
+        "open": 6,
+        "cm": 6,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "hyg_rayons",
+       "title": "Hygiène des rayonnements",
+       "file": "a2/hyg/hyg_rayons.json",
+       "v": 1,
+       "source": "Cours « Hygiène des rayonnements »",
+       "counts": {
+        "qcm": 24,
+        "open": 5,
+        "cm": 5,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "hyg_iaas",
+       "title": "Infections associées aux soins",
+       "file": "a2/hyg/hyg_iaas.json",
+       "v": 1,
+       "source": "Cours « Les infections associées aux soins »",
+       "counts": {
+        "qcm": 25,
+        "open": 5,
+        "cm": 6,
+        "fiche": 2
+       }
+      },
+      {
+       "id": "hyg_semin",
+       "title": "Séminaires d'hygiène",
+       "file": "a2/hyg/hyg_semin.json",
+       "v": 1,
+       "source": "Séminaires « Transmission des maladies infectieuses », « Risques liés à l'air », « Confort du logement » et « Accidents nucléaires »",
+       "counts": {
+        "qcm": 12,
+        "open": 2,
+        "cm": 2,
         "fiche": 2
        }
       }

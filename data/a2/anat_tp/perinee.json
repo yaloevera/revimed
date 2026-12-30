@@ -1,0 +1,1129 @@
+{
+ "schema": 1,
+ "id": "perinee",
+ "v": 1,
+ "title": "Bassin et périnée",
+ "h1": "Bassin osseux et périnée",
+ "lead": "Le périnée comme demandé à l'examen (forme, limites, muscles à lister), avec un rappel sur le bassin.",
+ "source": "Cours de TP « Le bassin » et « Le périnée »",
+ "sections": [
+  "1. Bassin osseux",
+  "2. Périnée : forme et limites",
+  "3. Muscles du périnée",
+  "4. Diaphragmes"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Fonction",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "perinee-tp4",
+   "name": "Le bassin",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 2,
+     "title": "Rapport n.1: Le rein et ses rapports topographiques : importance en pratique médicale",
+     "text": "Rapport n.2: Le rein comme organe excréteur et endocrinien ."
+    },
+    {
+     "n": 3,
+     "title": "Le bassin. Étude de la topographie pelvienne. Limite supérieure et limite inférieure de la cavité pelvienne. Parois du bassin. Périnée postérieur : fosse ischiorectale.",
+     "text": ""
+    },
+    {
+     "n": 4,
+     "title": "Le pelvis osseux",
+     "text": ""
+    },
+    {
+     "n": 5,
+     "title": "Le pelvis osseux",
+     "text": "Le bassin ou pelvis osseux délimite la région caudale ou inférieure de la cavité du tronc et est constitué des deux os coxaux (formés par la fusion de trois os distincts : ilion, ischion et pubis), qui sont articulés et solidarisés en avant au niveau de la symphyse pubienne, et en arrière avec l’os sacrum, formant les articulations sacro-iliaques.\nIl est situé dans la partie inférieure du tronc et participe à la formation de la cavité abdomino-pelvienne. Le bassin communique en haut, largement, avec la cavité abdominale."
+    },
+    {
+     "n": 7,
+     "title": "Les limites du bassin",
+     "text": "Les limites du bassin sont représentées en haut par l’ouverture supérieure du bassin osseux et en bas par le diaphragme pelvien formé par les muscles élévateurs de l’anus et ischiococcygiens.\nLe diaphragme pelvien est renforcé sur sa face inférieure par un plancher musculo-fibreux, à savoir le diaphragme urogénital, qui est une structure musculo-tendineuse complexe et très résistante appartenant au périnée."
+    },
+    {
+     "n": 9,
+     "title": "Le pelvis osseux",
+     "text": "Le pelvis osseux délimite en son intérieur la cavité pelvienne (cavitas pelvis) qui contient les organes pelviens suivants, énumérés de l’avant vers l’arrière : la vessie, l’utérus et, en dessous de celui-ci, le vagin chez la femme ; chez l’homme, la prostate est située sous la vessie. En arrière de ces organes, chez la femme comme chez l’homme, se trouve le rectum, qui se prolonge en haut et paramédialement à gauche par le côlon sigmoïde."
+    },
+    {
+     "n": 11,
+     "title": "Le pelvis osseux",
+     "text": "Un repère important pour l’exploration morphologique externe du bassin est le losange de Michaelis, qui peut être délimité sur la face postérieure et sur la ligne médiane du bassin. Il est délimité par quatre lignes reliant quatre points correspondant à des repères osseux, à savoir : en haut, l’apophyse épineuse de la vertèbre L5 ; en bas, le sommet du coccyx ; latéralement, à droite et à gauche, les épines iliaques postéro-supérieures."
+    },
+    {
+     "n": 13,
+     "title": "Le pelvis osseux",
+     "text": "L’application pratique de la connaissance du losange de Michaelis réside dans le fait qu’elle permet d’apprécier la symétrie et le développement dimensionnel des os du bassin, des données très utiles en obstétrique, lors de l’examen morphoclinique préventif et antepartum de la femme enceinte.\nLes modifications morphologiques du bassin osseux peuvent représenter des facteurs de risque pour un accouchement normal."
+    },
+    {
+     "n": 14,
+     "title": "Le pelvis osseux",
+     "text": "Le pelvis osseux a la forme d’un tronc de cône, avec la grande base orientée vers le haut et la petite base vers le bas.\nLe pelvis osseux présente deux circonférences, une supérieure et une inférieure, une surface externe ou exopelvienne et une surface interne ou endopelvienne."
+    },
+    {
+     "n": 16,
+     "title": "Le pelvis osseux",
+     "text": "La grande base ou circonférence supérieure du pelvis osseux est délimitée par une ligne sinueuse qui part du promontoire, c’est-à-dire de la base du sacrum, et se poursuit par la crête iliaque (de l’épine iliaque antéro-supérieure à l’épine iliaque antéro-inférieure), le bord antérieur de l’os coxal et le bord supérieur de la symphyse pubienne. Elle présente les diamètres suivants :\nLe diamètre bi-iliaque supérieur est la ligne qui relie les épines iliaques antéro-supérieures et mesure en moyenne 24-25 cm.\nLe diamètre transversal maximal est la ligne qui relie les points les plus éloignés de la crête iliaque et mesure en moyenne 28-29 cm.\nLe diamètre bi-iliaque inférieur relie les épines iliaques antéro-inférieures et mesure en moyenne 20-21 cm."
+    },
+    {
+     "n": 17,
+     "title": "Le pelvis osseux",
+     "text": "Les diamètres décrits ont une grande importance clinique et sont particulièrement utiles pour l’obstétricien. Leur mesure chez la femme enceinte fait partie d’une méthode d’évaluation obstétricale, connue sous le nom de pelvimétrie externe."
+    },
+    {
+     "n": 18,
+     "title": "Le pelvis osseux La surface externe (exopelvienne)",
+     "text": "La surface externe (exopelvienne) permet d’étudier les éléments anatomiques des faces externes ou latérales des deux os coxaux et des faces dorsales ou postérieures du sacrum et du coccyx.\nDans la partie antérieure, au niveau médian, on observe la face antérieure de la symphyse pubienne, située sur la ligne médiane, et latéralement à celle-ci se trouvent les angles pubiens et les foramens obturés, avec les cadres osseux qui les délimitent, à savoir les branches iliaque et ischiopubienne."
+    },
+    {
+     "n": 19,
+     "title": "Le pelvis osseux La surface externe (exopelvienne)",
+     "text": "Postérieurement : les faces dorsales du sacrum et du coccyx, ainsi que les bords postérieurs des os coxaux. Entre le sacrum et le coccyx, d’une part, et les bords postérieurs des os coxaux, d’autre part, se délimitent les incisure sacro-ischiatique.\nLatéralement : les faces latérales ou externes de l’os iliaque présentent la face glutéale, l’acétabulum et la tubérosité ischiatique. On y trouve également une partie de l’incisure sacro-ischiatique, qui appartient à la fois à la face dorsale ou postérieure et à la face latérale du pelvis osseux."
+    },
+    {
+     "n": 22,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "La surface interne (endopelvienne) présente un relief osseux de forme semi-circulaire, appelé ligne terminale (linea terminalis) au niveau de chaque aile iliaque.\nCes deux lignes terminales, droite et gauche, délimitent l’ouverture supérieure du petit bassin. L’ouverture supérieure se comporte comme un plan conventionnel horizontal qui divise le pelvis en deux parties : une située au-dessus et l’autre en dessous de ce plan."
+    },
+    {
+     "n": 24,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "La base du tronc de cône, orientée avec son sommet vers le bas, ou le grand bassin (pelvis major), appartient topographiquement à l’abdomen. Il est formé par les deux fosses iliaques des os coxaux et par les ailes du sacrum ; il est limité en haut par la circonférence supérieure et en bas par l’ouverture supérieure du bassin. Le grand bassin présente une concavité dorsale ou postérieure, dans laquelle s’engage la colonne lombaire, et une autre concavité antérieure, fermée par l’insertion des muscles de la paroi abdominale antérieure (droit de l’abdomen, oblique externe, oblique interne et transverse)."
+    },
+    {
+     "n": 27,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "L’ouverture supérieure du pelvis (apertura pelvis superior) est de forme approximativement ovale et irrégulière. Elle est délimitée, dans sa moitié droite et sa moitié gauche, par la ligne terminale (linea terminalis) droite et gauche, respectivement."
+    },
+    {
+     "n": 28,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "L’ouverture inférieure du pelvis, ou circonférence inférieure (apertura pelvis inferior), ou petite base du pelvis osseux, est délimitée : en avant, par le bord inférieur de la symphyse pubienne ; en arrière, par le sommet du coccyx ; elle est reliée en avant à la symphyse pubienne par les branches ischio-pubiennes, et en arrière au sacrum et au coccyx par les ligaments sacrotubéreux et sacroépineux.."
+    },
+    {
+     "n": 29,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "Les branches ischiopubiennes droite et gauche forment ensemble un arc osseux dont le sommet est représenté par le bord inférieur de la symphyse pubienne. Cet arc est appelé arcade pubienne (arcus pubiens). L’angle formé entre les branches inférieures des deux os pubiens porte le nom d’angle sous-pubien (angulus subpubicus). Il mesure environ 75° chez l’homme et 90 à 100° chez la femme."
+    },
+    {
+     "n": 30,
+     "title": "Le pelvis osseux La surface interne (endopelvienne)",
+     "text": "Le petit bassin, ou pelvis minor, ou excavation pelvienne, représente la partie inférieure comprise entre deux ouvertures : l’ouverture supérieure et l’ouverture inférieure du bassin.\nLe petit bassin est également appelé « bassin obstétrical » ou excavation pelvienne. En clinique, on utilise aussi le terme de canal pelvien, désignant par là le petit bassin accompagné de ses deux ouvertures."
+    },
+    {
+     "n": 32,
+     "title": "Le pelvis osseux La surface interne (endopelvienne) Le petit bassin",
+     "text": "Le petit bassin est formé : en arrière, par la face antérieure du sacrum et du coccyx ; latéralement, par les surfaces planes correspondant aux cavités cotyloïdes (L'acetabulum) (situées sur les faces médiales des os coxaux) et par les foramens obturés ; en avant, par la face postérieure de la symphyse pubienne."
+    },
+    {
+     "n": 33,
+     "title": "Le pelvis osseux La surface interne (endopelvienne) Le petit bassin",
+     "text": "Le petit bassin présente le relief de l’ouverture moyenne ; celui-ci est peu appréciable sur le pelvis osseux, mais devient évident chez le sujet vivant grâce aux formations musculo-aponévrotiques et ligamentaires qui tapissent le petit bassin.\nL’ouverture moyenne est formée :\nen arrière (postérieure), par la ligne transversale située entre les 4ᵉ et 5ᵉ vertèbres sacrées ;\nlatéralement, par le bord supérieur des ligaments sacro-épineux et par les épines ischiatiques ;\nen avant (antérieure), par une ligne courbe s’étendant des épines ischiatiques au tiers inférieur de la face postérieure de la symphyse pubienne."
+    },
+    {
+     "n": 36,
+     "title": "Rapport- Anatomie du bassin osseux et importance clinique",
+     "text": "Objectifs :\nDécrire les composants du bassin osseux (os coxal, sacrum, coccyx).\nPrésenter les limites, les diamètres et les particularités sexuelles du bassin.\nExpliquer la signification anatomique en orthopédie et en obstétrique (pelvimétrie, traumatismes pelviens)."
+    },
+    {
+     "n": 37,
+     "title": "Exercice 1 – Vrai ou Faux",
+     "text": "Le bassin osseux est formé par les deux os coxaux et le sacrum.\n✓ Vrai\nLa symphyse pubienne unit les deux os coxaux à l’arrière.\nX Faux - La symphyse pubienne unit les deux os coxaux en avant, pas à l’arrière.\nLe grand bassin appartient topographiquement à l’abdomen.\n✓ Vrai\nL’angle sous-pubien est plus ouvert chez la femme (90–100°) que chez l’homme (75°).\n✓ Vrai\nLe diaphragme pelvien est formé par les muscles élévateurs de l’anus et ischiococcygiens.\n✓ Vrai"
+    },
+    {
+     "n": 38,
+     "title": "Exercice 2 – Complétez les phrases",
+     "text": "Le pelvis osseux a la forme d’un de cône.\nL’ouverture supérieure du bassin est délimitée par la terminale.\nLe petit bassin est aussi appelé pelvienne.\nL’arcade formée par les branches ischiopubiennes s’appelle pubienne.\ntronc\nligne\nexcavation\narcade"
+    }
+   ]
+  },
+  {
+   "id": "perinee-tp5",
+   "name": "Le périnée",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Le périnée",
+     "text": "L’espace pelvi-sous-péritonéal, les fascias sacro-recto-génito-pubiens"
+    },
+    {
+     "n": 2,
+     "title": "La région périnéale, ou le périnée",
+     "text": "La région périnéale, ou le périnée au sens large anatomique, est constituée par l’ensemble des parties molles qui ferment vers le bas l’excavation pelvienne.\nLe périnée comprend des fascias, des muscles, des vaisseaux et des nerfs propres, et il est traversé par des conduits appartenant aux appareils urogénital et digestif.\nÉtant donné que des organes génitaux externes sont annexés à la région périnéale, il est nécessaire de la décrire séparément chez l’homme et chez la femme."
+    },
+    {
+     "n": 4,
+     "title": "Forme et situation",
+     "text": "À la surface externe du corps, la forme du périnée varie selon la position du sujet examiné.\nChez le sujet dont les cuisses sont rapprochées, en adduction, le périnée se présente sous la forme d’un sillon, situé profondément entre les faces médiales des deux cuisses et s’étendant du coccyx à la symphyse pubienne.\nEn position de décubitus, avec les cuisses en abduction et fléchies sur l’abdomen, le sillon mentionné précédemment s’ouvre, et la région périnéale se présente sous la forme d’un losange, dont le grand axe est orienté dans le plan sagittal. Dans ce cas, on peut observer facilement les repères servant à délimiter le périnée."
+    },
+    {
+     "n": 5,
+     "title": "Les limites du périnée",
+     "text": "À la surface du corps, le périnée, décrit comme un losange, présente : quatre angles, quatre bords et deux axes.\nLes angles sont :\nun antérieur, formé par la symphyse pubienne ;\nun postérieur, marqué par la fossette coccygienne, où l’on peut palper la pointe du coccyx ;\net deux latéraux, représentés par les tubérosités ischiatiques."
+    },
+    {
+     "n": 6,
+     "title": "Les limites du périnée",
+     "text": "Les bords sont :\ndeux antérieurs (droit et gauche), représentés par les sillons génito-fémoraux correspondants ;\net deux postérieurs, formés par les bords inférieurs des muscles grands fessiers.\nLes axes sont :\nLe grand axe, orienté dans le plan médio-sagittal, qui unit la symphyse pubienne à la pointe du coccyx;\nle petit axe, de direction transversale, qui relie les deux tubérosités ischiatiques."
+    },
+    {
+     "n": 7,
+     "title": "",
+     "text": "angle latéral\nangle latéral\nangle antérieur\nangle postérieur\nmarge antérieure\nmarge antérieure\nmarge postérieure\nmarge postérieure\naxe majeur\naxe mineur"
+    },
+    {
+     "n": 8,
+     "title": "Le périnée",
+     "text": "En profondeur, le périnée s’étend jusqu’au fascia pelvien pariétal, qui recouvre les muscles élévateurs de l’anus et coccygiens. Ce plan musculo-fascial sépare le bassin de la région périnéale.\nL’espace pelvi-sous-péritonéal est compris entre le péritoine et le plan musculo-fascial des muscles élévateurs de l’anus.\nLa ligne bi-ischiatique divise le périnée en deux triangles.\nLe triangle antérieur est appelé périnée antérieur ou région urogénitale.\nLe triangle postérieur porte le nom de périnée postérieur ou région anale."
+    },
+    {
+     "n": 10,
+     "title": "Présentation descriptive du périnée",
+     "text": "Le périnée est constitué d’une série de muscles striés, d’un ensemble de fascias, de vaisseaux et de nerfs.\nLes muscles se répartissent en deux groupes :\nMuscles du plancher pelvien;\nMuscles du périnée.\nMuscles du périnée antérieur;\nMuscles du périnée postérieur."
+    },
+    {
+     "n": 11,
+     "title": "Le centre tendineux du périnée (corps perineal) et le ligament ano-coccygien",
+     "text": "Le centre tendineux, appelé par les chirurgiens corps du périnée, est une formation musculo-fibreuse, constituée par la rencontre de tous les fascias et par l’entrelacement des fibres musculaires et tendineuses de la plupart des muscles du périnée (c’est le « rendez-vous » des muscles et fascias du périnée). Après soulèvement de la peau, il apparaît comme un raphé – le raphé ano-bulbaire – s’étendant de l’orifice anal jusqu’au bulbe du pénis ; en profondeur, le centre tendineux s’étend jusqu’aux muscles élévateurs de l’anus.\nLe ligament ano-coccygien est une formation fibreuse linéaire, s’étendant du coccyx à l’anus."
+    },
+    {
+     "n": 13,
+     "title": "Les muscles du plancher pelvien Le muscle élévateur de l’anus",
+     "text": "Le muscle élévateur de l’anus est un muscle pair, large et mince, de forme losangique. Les deux muscles descendent obliquement des parois latérales de l’excavation pelvienne vers le canal anal. Le muscle élévateur de l’anus exerce une action globale.\nLes deux muscles, associés aux deux muscles coccygiens, forment le diaphragme pelvien, qui soutient les organes pelviens et les maintient dans leur position normale.\nLe muscle élévateur de l’anus maintient un tonus constant et actif, même pendant le sommeil. La contraction du diaphragme pelvien contribue à l’augmentation de la pression intra-abdominale. Il participe à la compression des organes pelviens (lors de la miction, de la défécation) ainsi qu’à l’accouchement, en collaboration avec les muscles antéro-latéraux de l’abdomen et le diaphragme thoraco-abdominal."
+    },
+    {
+     "n": 15,
+     "title": "Les muscles du plancher pelvien Le muscle coccygien",
+     "text": "Le muscle coccygien est une lame musculo-tendineuse triangulaire, située en arrière du muscle élévateur de l’anus, qu’il prolonge souvent.\nPar son sommet, il s’attache à l’épine ischiatique (sur sa face médiale) et au ligament sacro-épineux ; de là, il s’élargit pour s’insérer, par sa base, sur les bords du coccyx et du sacrum (dernière vertèbre).\nEn arrière du muscle coccygien se trouve le muscle piriforme ; entre eux se délimite l’orifice infrapiriforme."
+    },
+    {
+     "n": 17,
+     "title": "Les muscles du plancher pelvien Le muscle coccygien",
+     "text": "Le muscle coccygien est perforé par le cinquième nerf sacré et par le nerf coccygien ; tous deux passent sur sa face antérieure.\nLe muscle coccygien participe à la formation du plancher pelvien. Il tire le coccyx vers l’avant, après que celui-ci a été déplacé vers l’arrière lors de la défécation ou de l’accouchement."
+    },
+    {
+     "n": 18,
+     "title": "Les muscles du périnée antérieur",
+     "text": "Les muscles du périnée antérieur sont au nombre de cinq :\nIschiocaverneux;\nBulbospongieux;\nTransverse superficiel;\nTransverse profond;\nSphincter strié de l’urètre."
+    },
+    {
+     "n": 21,
+     "title": "Le muscle Ischiocaverneux",
+     "text": "Le muscle ischiocaverneux est une lame musculaire allongée, de la forme d’une demi-cylindre, qui enveloppe la racine du corps caverneux.\nAction : l’ischiocaverneux contribue au maintien de l’érection ; il comprime la racine du corps caverneux et, par ce mécanisme, propulse le sang vers le corps du pénis."
+    },
+    {
+     "n": 23,
+     "title": "Le muscle bulbospongieux",
+     "text": "Le muscle bulbospongieux est un muscle pair qui enveloppe, comme une demi-cylindre, le bulbe du pénis. À peine séparés sur la ligne médiane par un raphé tendineux, les deux muscles semblent fusionner en un seul corps musculaire impair."
+    },
+    {
+     "n": 24,
+     "title": "Le muscle bulbospongieux",
+     "text": "Insertions: il prend origine sur le centre tendineux du périnée et sur le raphé médian de la face inférieure du bulbe du pénis. De là, il contourne la face latérale de celui-ci et se fixe sur la feuille inférieure du diaphragme urogénital et sur la face dorsale du pénis."
+    },
+    {
+     "n": 25,
+     "title": "Le muscle bulbospongieux",
+     "text": "Origine et insertion : Origine sur le centre tendineux du périnée et sur le raphé médian de la face inférieure du bulbe du pénis. Il contourne la face latérale du bulbe et se fixe sur la feuille inférieure du diaphragme urogénital et sur la face dorsale du pénis.\nOrganisation des fibres :\nFibres postérieures : forment une fine nappe qui se fixe sur la feuille inférieure du diaphragme urogénital.\nFibres moyennes (ou urétrales) : enveloppent le bulbe du pénis et s’attachent sur la face dorsale de l’albuginée du corps spongieux.\nFibres antérieures (ou péniennes) : entourent la face latérale du corps caverneux et s’insèrent sur son albuginée."
+    },
+    {
+     "n": 26,
+     "title": "Le muscle bulbospongieux",
+     "text": "Action du muscle bulbospongieux:\nSe contracte à la fin de la miction pour expulser les dernières gouttes d’urine.\nSe contracte rythmiquement pendant l’éjaculation, aidant à propulser le sperme dans l’urètre.\nParticipe à l’érection :\nFibres moyennes : compressent le tissu érectile du bulbe.\nFibres antérieures : compressent les corps caverneux et la veine dorsale profonde du pénis."
+    },
+    {
+     "n": 27,
+     "title": "Muscle transverse superficiel du périnée",
+     "text": "Description : Bande musculaire étroite et inconstante.\nInsertions : Origine sur la face médiale de la tubérosité ischiatique, s’étend transversalement et se mêle au centre tendineux du périnée.\nAction : La contraction simultanée des deux muscles transverses superficiels tend et fixe le centre tendineux."
+    },
+    {
+     "n": 28,
+     "title": "Muscle transverse profond du périnée",
+     "text": "Description : Muscle pair.\nInsertions : Origine sur la face médiale de la branche ischiopubienne ; il se dirige médialement et se termine sur le centre tendineux du périnée et sur un raphé médian situé entre les deux muscles.\nRapports : Fait partie du diaphragme urogénital et est traversé par de nombreuses veines. Les glandes bulbo-urétrales y sont incluses, et en avant, dans le même plan, se trouve le muscle sphincter de l’urètre.\nAction du muscle transverse profond du périnée:\nRenforce le diaphragme urogénital et met le centre tendineux sous tension, participant ainsi au soutien des organes pelviens.\nParticipe à l’érection."
+    },
+    {
+     "n": 30,
+     "title": "Muscle sphincter de l’urètre",
+     "text": "Constitué de fibres striées, à ne pas confondre avec le sphincter vésical.\nLe sphincter vésical est formé de fibres lisses et se trouve au niveau de la vessie et de l’urètre.\nLe sphincter de l’urètre enveloppe la prostate et la portion membraneuse de l’urètre.\nLe sphincter vésical est situé à l’intérieur de la prostate, autour de la portion prostatique de l’urètre."
+    },
+    {
+     "n": 31,
+     "title": "Muscle sphincter de l’urètre",
+     "text": "Action du muscle sphincter de l’urètre:\nFonction urinaire : il ferme l’urètre. Lorsque le sphincter vésical (lisse) a épuisé sa capacité occlusive, le sphincter strié de l’urètre intervient pour arrêter volontairement la miction.\nFonction génitale : il contribue à l’expulsion du sperme vers la portion distale de l’urètre.\nFonction mécanique : il fixe l’urètre grâce à son adhérence au pubis via le ligament transverse du périnée et par sa continuité avec le muscle transverse profond."
+    },
+    {
+     "n": 33,
+     "title": "Muscles du périnée postérieur",
+     "text": "Dans cette région, on trouve un seul muscle:\nSphincter externe de l’anus:\nMuscle strié, volontaire, de forme ovale et assez bien développé.\nDimensions approximatives : 8-10 cm de longueur, 3 cm de hauteur, 1 cm d’épaisseur.\nInsertions : Le sphincter externe de l’anus prend origine sur le ligament ano-coccygien. Ses fibres décrivent deux demi-ellipses qui entourent l’anus et le canal anal, puis se terminent sur le centre tendineux.\nOrganisation : Le muscle est composé de trois portions partiellement séparées."
+    },
+    {
+     "n": 35,
+     "title": "Muscles du périnée postérieur Le muscle sphincter externe de l’anus",
+     "text": "a) Portion sous-cutanée :\nSe fixe en arrière sur le ligament ano-coccygien et en avant sur le centre tendineux.\nAdhère au derme de la région anale.\nb) Portion superficielle :\nConstitue la partie principale du muscle.\nOrigine : sommet du coccyx et ligament ano-coccygien.\nDeux bandes musculaires larges passent le long des faces latérales du canal anal et se terminent sur le centre tendineux.\nRecouvre le sphincter interne (lisse) de l’anus.\nc) Portion profonde :\nForme un anneau complet autour du canal anal.\nS’entrelace en avant avec les autres muscles du centre tendineux.\nRecouvre la partie supérieure du sphincter interne de l’anus.\nSes fibres les plus profondes se mêlent à celles du muscle puborctalis."
+    },
+    {
+     "n": 36,
+     "title": "Muscles du périnée postérieur",
+     "text": ""
+    },
+    {
+     "n": 37,
+     "title": "Muscles du périnée postérieur Le muscle sphincter externe de l’anus",
+     "text": "Action du sphincter externe de l’anus:\nLe muscle est en contraction tonique permanente et, n’ayant pas d’antagoniste, maintient l’anus et le canal anal fermés.\nGrâce à cette contraction, le canal anal prend l’aspect d’une fente étroite.\nIl intervient de manière volontaire pour s’opposer à la contraction des muscles abdominaux et à la musculature lisse du rectum.\nSes synergiques sont les muscles élévateurs de l’anus (portion puborectale) et les grands fessiers."
+    },
+    {
+     "n": 38,
+     "title": "Fascias du périnée",
+     "text": "Dans la structure du périnée, on décrit trois fascias (aponévroses) : superficiel, moyen et profond.\nFascia périnéale superficielle:\nFormation sous-cutanée qui recouvre entièrement les plans sous-jacents de la région urogénitale.\nDe forme triangulaire, elle occupe l’espace délimité par les branches ischiopubiennes. Ses bords latéraux s’insèrent sur ces branches.\nLa base se fixe au bord postérieur du muscle transverse profond et à la feuille inférieure du diaphragme urogénital.\nLe sommet se poursuit avec le fascia profond du pénis et le fascia superficiel des muscles abdominaux."
+    },
+    {
+     "n": 40,
+     "title": "Fascias du périnée",
+     "text": "2. Fascia périnéale Moyenne:\nFormation conjonctive résistante et complexe.\nDe forme triangulaire, elle est située entre les branches ischiopubiennes.\nConstituée de deux feuillets, tous deux insérés sur ces branches :\nFeuillet inférieur (fascia diaphragmatis urogenitalis inferior), souvent appelé membrane du périnée (membrana perinei) : épais et résistant. Le bulbe du pénis et les racines des corps caverneux y adhèrent intimement, contribuant ainsi à la fixation des corps érectiles.\nFeuillet supérieur (fascia diaphragmatis urogenitalis superior) : beaucoup plus mince, actuellement souvent non reconnu par l’anatomie moderne."
+    },
+    {
+     "n": 43,
+     "title": "Fascias du périnée Fascia périnéale Moyenne",
+     "text": "Les deux feuillets se rejoignent à la fois en avant et en arrière.\nEn arrière : ils fusionnent au bord postérieur du muscle transverse profond et adhèrent ensuite au centre tendineux.\nEn avant : ils se rejoignent devant l’urètre, formant une structure fibreuse épaissie et résistante, appelée ligament transverse du périnée."
+    },
+    {
+     "n": 44,
+     "title": "Fascias du périnée Fascia périnéale Moyenne",
+     "text": "Dans l’espace délimité entre le feuillet supérieur et le feuillet inférieur du fascia périnéal moyen se trouvent le muscle transverse profond et la portion inférieure du sphincter de l’urètre.\nLe complexe formé par le fascia périnéal moyen et les deux muscles inclus entre ses feuillets constitue le diaphragme urogénital."
+    },
+    {
+     "n": 45,
+     "title": "Fascias du périnée",
+     "text": "3. Fascia pelvienne pariétale:\nSépare, du point de vue topographique, la région périnéale de la cavité pelvienne (fascia endopelvien).\nC’est une nappe fibreuse continue qui tapisse la face supérieure des muscles du plancher pelvien et la portion des parois de l’excavation pelvienne située au-dessus de l’insertion de ces muscles."
+    },
+    {
+     "n": 46,
+     "title": "PRÉSENTATION TOPOGRAPHIQUE",
+     "text": "L’étude topographique de la région périnéale montre la présence de deux diaphragmes :\nDiaphragme pelvien : formé par les muscles élévateurs de l’anus et les muscles coccygiens.\nDiaphragme urogénital : formé par le fascia périnéal moyen, associé aux muscles transverse profond et sphincter de l’urètre."
+    },
+    {
+     "n": 47,
+     "title": "PRÉSENTATION TOPOGRAPHIQUE",
+     "text": "La diaphragme pelvienne a la forme d’un entonnoir et est située au-dessus de toute la région périnéale.\nEn avant : on trouve le hiatus urogénital, une fente allongée et ovale qui constitue une zone faible de ce diaphragme.\nLe hiatus urogénital est fermé par la plaque triangulaire du diaphragme urogénital, plus superficielle et située uniquement dans la région urogénitale (périnée antérieur)."
+    },
+    {
+     "n": 49,
+     "title": "RÉGION ANALE",
+     "text": "La région anale, ou périnée postérieur, est située en arrière de la ligne bi-ischiatique. Cette ligne est facilement repérable par la palpation des tubérosités ischiatiques. La région a une forme triangulaire, dont le sommet, orienté vers l’arrière, correspond à la fossette coccygienne."
+    },
+    {
+     "n": 50,
+     "title": "Rapport : Affections du périnée postérieur",
+     "text": "Phlegmons ischio-anaux : déforment la région périnéale.\nLésions : syphilitiques, cancéreuses, tuberculeuses, touchant principalement la périphérie de l’anus.\nTumeurs : hémorroïdes, cancer."
+    },
+    {
+     "n": 51,
+     "title": "RÉGION ANALE Stratigraphie du périnée postérieur",
+     "text": "Disposition des éléments du périnée postérieur:\nLa disposition des structures du périnée postérieur apparaît clairement sur une coupe frontale passant par le rectum.\nSur la ligne médiane : on observe le rectum.\nSur les côtés : les deux muscles élévateurs de l’anus avec leur direction caractéristique, oblique de haut en bas et de l’extérieur vers l’intérieur.\nLe muscle élévateur part du fascia de l’obturateur interne et se termine sur le sphincter externe de l’anus.\nTopographie : toutes les structures situées au-dessus des élévateurs appartiennent au bassin, tandis que celles situées en dessous appartiennent au périnée postérieur."
+    },
+    {
+     "n": 53,
+     "title": "RÉGION ANALE",
+     "text": "1. Couches superficielles :\na) Peau : épaisse et mobile dans la région glutéale, s’amincit et adhère aux plans sous-jacents à mesure qu’elle se rapproche de l’anus.\nb) Tissu cellulaire sous-cutané : se prolonge avec le corps adipeux de la fosse ischio-anale."
+    },
+    {
+     "n": 54,
+     "title": "RÉGION ANALE",
+     "text": "2. Fosses ischio-anales:\nCe sont deux espaces larges, séparés par le rectum.\nChaque fosse a une forme pyramidale et présente :\nBase : constituée par les plans superficiels.\nParoi latérale : ischion et muscle obturateur interne recouvert de son fascia. Dans ce fascia passe le canal pudendal d’Alcock, par lequel passe le plexus vasculo-nerveux pudendal.\nParoi médiale : muscle élévateur de l’anus et sphincter externe de l’anus. Cette face de l’élévateur est recouverte par le fascia inférieur du diaphragme pelvien.\nSommet : situé à la jonction de la paroi médiale avec la paroi latérale."
+    },
+    {
+     "n": 56,
+     "title": "Vascularisation de la région anale",
+     "text": "Artère pudendale interne : située sur la paroi latérale, dans le canal pudendal, à éviter lors de l’incision des phlegmons de la fosse.\nElle donne naissance à :\nArtère rectale inférieure pour le rectum.\nArtère périnéale pour le périnée antérieur.\nVeines : accompagnent les artères homonymes ; ce sont les veines rectales inférieures qui se jettent dans la veine pudendale interne."
+    },
+    {
+     "n": 58,
+     "title": "Vaisseaux lymphatiques et innervation de la région anale",
+     "text": "Lymphatiques : suivent les vaisseaux sanguins et s’anastomosent avec ceux des organes et régions voisines.\nNerfs : proviennent du nerf pudendal ; de celui-ci partent les nerfs rectaux internes pour le rectum, le sphincter externe de l’anus et la peau."
+    },
+    {
+     "n": 59,
+     "title": "Région urogénitale ou périnée antérieur",
+     "text": "Forme externe et exploration :\nSur la ligne médiane se trouve une saillie allongée, le bulbe du pénis, qui se prolonge en avant par le pénis. À partir de l’anus, part le raphe périnéal, une ligne pigmentée brune, qui passe sur le bulbe du pénis et se poursuit sur le scrotum."
+    },
+    {
+     "n": 60,
+     "title": "STRATIGRAPHIE DU PÉRINÉ ANTÉRIEUR",
+     "text": "Organe central et médian : la prostate, traversée par l’urètre. La prostate est située dans la cavité pelvienne.\nDe part et d’autre, on observe les deux muscles élévateurs de l’anus, descendant en entonnoir vers le diaphragme urogénital.\nEn coupe transversale, sous la prostate : se trouve le diaphragme urogénital.\nEntre le diaphragme urogénital et le fascia périnéal superficiel se trouve une loge bien fermée contenant les racines des corps caverneux : c’est la loge pénienne."
+    },
+    {
+     "n": 62,
+     "title": "STRATIGRAPHIE DU PÉRINÉ ANTÉRIEUR",
+     "text": "1. Peau et tissu cellulaire sous-cutané: a) Peau : fine, pigmentée, présentant des poils ; elle se prolonge avec la peau du scrotum. Sur la ligne médiane se trouve le raphe périnéal. b) Tissu cellulaire sous-cutané : souvent riche en graisse, se prolonge avec celui des régions voisines. Il contient des fibres lisses pâles du dartos périnéal.\n2. Fascia périnéal superficiel.\n3. Loge pénienne ou espace superficiel du périnée:\nContenu : les trois corps érectiles :\nRacines des corps caverneux (latérales)\nBulbe du pénis (médian)\nCes structures sont enveloppées par les muscles ischiocaverneux et bulbospongieux.\nContient également le muscle transverse superficiel."
+    },
+    {
+     "n": 64,
+     "title": "Vaisseaux et nerfs de la loge pénienne",
+     "text": "Les vaisseaux sont les artères et veines du bulbe du pénis.\nIls sont accompagnés de branches des nerfs périnéaux provenant du nerf pudendal."
+    },
+    {
+     "n": 65,
+     "title": "Diaphragme urogénitale",
+     "text": "La diaphragme urogénitale est un véritable squelette musculo-fibreux, rigide et résistant, servant à soutenir l’urètre et la prostate.\nElle est constituée par le fascia périnéal moyen avec ses deux feuillets, entre lesquels se trouvent :\nMuscles transverses profonds et sphincter de l’urètre;\nUrètre membraneux;\nGlandes bulbo-urétrales (de Cowper).\nContient également les vaisseaux pudendaux internes et le nerf dorsal du pénis."
+    },
+    {
+     "n": 67,
+     "title": "Diaphragme pelvienne",
+     "text": "La diaphragme pelvienne est ici formée uniquement par les deux muscles élévateurs de l’anus, recouverts sur chaque face par un fascia : fascia supérieur et fascia inférieur du diaphragme pelvien.\nAu-dessus du fascia supérieur du diaphragme pelvien se trouve l’espace pelvi-sous-péritonéal."
+    },
+    {
+     "n": 69,
+     "title": "Exercice 1 – Complète les phrases :",
+     "text": "Le est constitué par l’ensemble des parties molles qui ferment vers le bas l’excavation pelvienne.\nLa divise le périnée en deux triangles : le périnée antérieur et le périnée postérieur.\nLe est une formation musculo-fibreuse, constituée par la rencontre de tous les fascias et des fibres musculaires du périnée.\nLe est formé par les muscles élévateurs de l’anus et les muscles coccygiens.\nLe recouvre les muscles élévateurs de l’anus et coccygiens, séparant le bassin de la région périnéale.\npérinée\nligne bi-ischiatique\ncentre tendineux\ndiaphragme pelvien\nfascia pelvien pariétal"
+    },
+    {
+     "n": 70,
+     "title": "Exercice 2 – Choisis la bonne réponse",
+     "text": "1.Le périnée, observé en position de décubitus avec les cuisses fléchies, se présente sous la forme : a) d’un triangle b) d’un rectangle c) d’un losange\n2.Les angles latéraux du périnée correspondent : a) aux tubérosités ischiatiques b) aux épines iliaques antéro-supérieures c) aux fosses ischio-anales\n3.Le muscle ischiocaverneux : a) soutient les organes pelviens b) contribue au maintien de l’érection c) ferme le canal anal\n4. Le fascia périnéal moyen est constitué : a) d’un seul feuillet fibreux b) de deux feuillets insérés sur les branches ischiopubiennes c) uniquement de tissu adipeux"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "perinee-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Que délimitent les deux lignes terminales ?",
+   "o": [
+    "L'ouverture supérieure du petit bassin",
+    "L'ouverture inférieure du petit bassin",
+    "Le losange de Michaelis",
+    "L'arcade pubienne"
+   ],
+   "h": "Elles séparent grand et petit bassin.",
+   "e": "Elles délimitent l'ouverture supérieure, entre grand et petit bassin.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp4",
+    "slide": 22,
+    "quote": "délimitent l'ouverture supérieure du petit bassin"
+   }
+  },
+  {
+   "id": "perinee-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Combien mesure l'angle sous-pubien chez la femme ?",
+   "o": [
+    "90 à 100°",
+    "Environ 75°",
+    "45 à 50°",
+    "120 à 140°"
+   ],
+   "h": "Il est plus ouvert que chez l'homme.",
+   "e": "Femme 90 à 100°, homme environ 75°.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp4",
+    "slide": 29,
+    "quote": "90 à 100° chez la femme"
+   }
+  },
+  {
+   "id": "perinee-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "À quelle région appartient le grand bassin ?",
+   "o": [
+    "À l'abdomen",
+    "Au périnée",
+    "Au thorax",
+    "À la cuisse"
+   ],
+   "h": "Il est au-dessus de la ligne terminale.",
+   "e": "Le grand bassin appartient topographiquement à l'abdomen.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp4",
+    "slide": 24,
+    "quote": "appartient topographiquement à l'abdomen"
+   }
+  },
+  {
+   "id": "perinee-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce que le périnée ?",
+   "o": [
+    "Les parties molles fermant le bas du pelvis",
+    "Les os et ligaments qui forment le bas du pelvis",
+    "Le péritoine qui recouvre la vessie",
+    "Les muscles de la paroi abdominale"
+   ],
+   "h": "Il est sous l'excavation pelvienne.",
+   "e": "Ensemble des parties molles fermant vers le bas l'excavation pelvienne.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 2,
+    "quote": "parties molles qui ferment vers le bas l'excavation pelvienne"
+   }
+  },
+  {
+   "id": "perinee-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle est la forme du périnée, cuisses écartées et fléchies ?",
+   "o": [
+    "Un losange",
+    "Un sillon",
+    "Un cercle",
+    "Un carré"
+   ],
+   "h": "Cuisses rapprochées, c'est un sillon.",
+   "e": "Losange cuisses écartées, sillon cuisses rapprochées.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 4,
+    "quote": "sous la forme d'un losange"
+   }
+  },
+  {
+   "id": "perinee-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que représentent les angles latéraux du périnée ?",
+   "o": [
+    "Les tubérosités ischiatiques",
+    "Les épines iliaques",
+    "Les grands trochanters",
+    "Les sillons génito-fémoraux"
+   ],
+   "h": "On s'assoit dessus.",
+   "e": "Avant : symphyse ; arrière : coccyx ; côtés : tubérosités ischiatiques.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 5,
+    "quote": "représentés par les tubérosités ischiatiques"
+   }
+  },
+  {
+   "id": "perinee-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que représente l'angle antérieur du périnée ?",
+   "o": [
+    "La symphyse pubienne",
+    "La pointe du coccyx",
+    "Le promontoire",
+    "L'épine ischiatique"
+   ],
+   "h": "C'est l'avant du bassin.",
+   "e": "Angle antérieur = symphyse pubienne.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 5,
+    "quote": "formé par la symphyse pubienne"
+   }
+  },
+  {
+   "id": "perinee-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que représentent les bords postérieurs du périnée ?",
+   "o": [
+    "Les muscles grands fessiers",
+    "Les sillons génito-fémoraux",
+    "Les ligaments sacro-épineux",
+    "Les muscles piriformes"
+   ],
+   "h": "Ce sont des muscles volumineux.",
+   "e": "Bords postérieurs : grands fessiers ; bords antérieurs : sillons génito-fémoraux.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 6,
+    "quote": "bords inférieurs des muscles grands fessiers"
+   }
+  },
+  {
+   "id": "perinee-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle ligne divise le périnée en deux triangles ?",
+   "o": [
+    "La ligne bi-ischiatique",
+    "La ligne terminale",
+    "La ligne blanche",
+    "La ligne pectinée"
+   ],
+   "h": "Elle joint les deux tubérosités.",
+   "e": "En avant : région urogénitale ; en arrière : région anale.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 8,
+    "quote": "La ligne bi-ischiatique divise le périnée en deux triangles"
+   }
+  },
+  {
+   "id": "perinee-q010",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Comment s'appelle le triangle postérieur du périnée ?",
+   "o": [
+    "La région anale",
+    "La région urogénitale",
+    "La région fessière",
+    "La région sacrée"
+   ],
+   "h": "Il correspond au périnée postérieur.",
+   "e": "Postérieur = région anale ; antérieur = région urogénitale.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 8,
+    "quote": "périnée postérieur ou région anale"
+   }
+  },
+  {
+   "id": "perinee-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Combien y a-t-il de muscles dans le périnée antérieur ?",
+   "o": [
+    "5",
+    "2",
+    "3",
+    "8"
+   ],
+   "h": "Un par doigt de la main.",
+   "e": "Ischiocaverneux, bulbospongieux, transverses superficiel et profond, sphincter strié de l'urètre.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 18,
+    "quote": "sont au nombre de cinq"
+   }
+  },
+  {
+   "id": "perinee-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel est le seul muscle du périnée postérieur ?",
+   "o": [
+    "Le sphincter externe de l'anus",
+    "Le sphincter strié de l'urètre",
+    "Le transverse superficiel",
+    "Le muscle ischiocaverneux"
+   ],
+   "h": "Il est strié et volontaire.",
+   "e": "Sphincter externe de l'anus : strié, volontaire.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 33,
+    "quote": "Sphincter externe de l'anus"
+   }
+  },
+  {
+   "id": "perinee-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quel est le rôle principal du muscle élévateur de l'anus ?",
+   "o": [
+    "Soutenir les organes pelviens",
+    "Fléchir la cuisse sur le bassin",
+    "Fermer l'urètre",
+    "Maintenir l'érection"
+   ],
+   "h": "Il fait partie d'un diaphragme.",
+   "e": "Avec le coccygien, il soutient les organes pelviens.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 13,
+    "quote": "qui soutient les organes pelviens"
+   }
+  },
+  {
+   "id": "perinee-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce que le centre tendineux du périnée ?",
+   "o": [
+    "Le point de rencontre des muscles et fascias",
+    "Un muscle strié à contraction volontaire",
+    "Un os situé derrière le pubis",
+    "Une glande annexée à l'urètre"
+   ],
+   "h": "Le cours parle de « rendez-vous ».",
+   "e": "Formation musculo-fibreuse, « rendez-vous » des muscles et fascias du périnée.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 11,
+    "quote": "rendez-vous"
+   }
+  },
+  {
+   "id": "perinee-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels os forment l'os coxal ?",
+   "o": [
+    "L'ilion",
+    "L'ischion",
+    "Le pubis",
+    "Le sacrum",
+    "Le coccyx"
+   ],
+   "h": "Trois os fusionnés.",
+   "e": "Ilion + ischion + pubis.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "perinee-tp4",
+    "slide": 5,
+    "quote": "ilion, ischion et pubis"
+   }
+  },
+  {
+   "id": "perinee-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels muscles forment le plancher pelvien ?",
+   "o": [
+    "L'élévateur de l'anus",
+    "Le muscle coccygien",
+    "Le muscle bulbospongieux",
+    "Le muscle ischiocaverneux"
+   ],
+   "h": "Ils sont deux, et pairs.",
+   "e": "Élévateur de l'anus + coccygien = diaphragme pelvien.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 13,
+    "quote": "forment le diaphragme pelvien"
+   }
+  },
+  {
+   "id": "perinee-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels muscles appartiennent au périnée antérieur ?",
+   "o": [
+    "Ischiocaverneux",
+    "Bulbospongieux",
+    "Transverse superficiel",
+    "Élévateur de l'anus",
+    "Coccygien"
+   ],
+   "h": "Les deux intrus sont dans le plancher pelvien.",
+   "e": "Ils sont 5 : ces trois-là, plus transverse profond et sphincter strié de l'urètre.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 18,
+    "quote": "Bulbospongieux"
+   }
+  },
+  {
+   "id": "perinee-m004",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "De quoi est formé le diaphragme urogénital ?",
+   "o": [
+    "Le fascia périnéal moyen",
+    "Le transverse profond",
+    "Le sphincter de l'urètre",
+    "Le muscle coccygien",
+    "L'élévateur de l'anus"
+   ],
+   "h": "Les intrus forment l'autre diaphragme.",
+   "e": "Fascia périnéal moyen + transverse profond + sphincter de l'urètre.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 46,
+    "quote": "Diaphragme urogénital : formé par le fascia périnéal moyen"
+   }
+  },
+  {
+   "id": "perinee-o001",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Donne les limites du périnée.",
+   "a": [
+    "Losange : 4 angles, 4 bords, 2 axes",
+    "Avant : symphyse pubienne ; arrière : pointe du coccyx",
+    "Côtés : tubérosités ischiatiques",
+    "Bords antérieurs : sillons génito-fémoraux",
+    "Bords postérieurs : grands fessiers"
+   ],
+   "h": "Angles puis bords.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 5,
+    "quote": "quatre angles, quatre bords et deux axes"
+   }
+  },
+  {
+   "id": "perinee-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Liste les muscles du plancher pelvien et du périnée antérieur.",
+   "a": [
+    "Plancher pelvien : élévateur de l'anus, coccygien",
+    "Ischiocaverneux",
+    "Bulbospongieux",
+    "Transverse superficiel",
+    "Transverse profond",
+    "Sphincter strié de l'urètre"
+   ],
+   "h": "2 + 5.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 10,
+    "quote": "Muscles du plancher pelvien"
+   }
+  },
+  {
+   "id": "perinee-o003",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Décris la forme du périnée selon la position.",
+   "a": [
+    "Cuisses rapprochées : sillon, du coccyx à la symphyse pubienne",
+    "Cuisses écartées et fléchies : losange"
+   ],
+   "h": "Deux positions, deux formes.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 4,
+    "quote": "sous la forme d'un sillon"
+   }
+  },
+  {
+   "id": "perinee-o004",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Compare diaphragme pelvien et diaphragme urogénital.",
+   "a": [
+    "Pelvien : élévateurs de l'anus et coccygiens",
+    "Urogénital : fascia périnéal moyen, transverse profond, sphincter de l'urètre"
+   ],
+   "h": "Donne la composition de chacun.",
+   "tags": [],
+   "source": {
+    "doc": "perinee-tp5",
+    "slide": 46,
+    "quote": "la présence de deux diaphragmes"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Bassin osseux et périnée",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Bassin osseux",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Deux **os coxaux** (ilion, ischion, pubis) + **sacrum**. La **ligne terminale** sépare grand bassin (abdomen) et petit bassin (excavation pelvienne)."
+    },
+    {
+     "id": "b3",
+     "k": "val",
+     "t": "Angle sous-pubien : **75°** chez l'homme, **90 à 100°** chez la femme."
+    },
+    {
+     "id": "b4",
+     "k": "note",
+     "t": "**Losange de Michaelis** : L5, sommet du coccyx, deux épines iliaques postéro-supérieures. Utile en obstétrique."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Périnée : forme et limites",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Parties molles qui **ferment le bas du pelvis**. Forme : **sillon** cuisses rapprochées, **losange** cuisses écartées et fléchies."
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Limites du losange",
+     "rows": [
+      [
+       "Angle antérieur",
+       "**Symphyse pubienne**"
+      ],
+      [
+       "Angle postérieur",
+       "**Pointe du coccyx**"
+      ],
+      [
+       "Angles latéraux",
+       "**Tubérosités ischiatiques**"
+      ],
+      [
+       "Bords antérieurs",
+       "Sillons génito-fémoraux"
+      ],
+      [
+       "Bords postérieurs",
+       "Grands fessiers"
+      ]
+     ],
+     "head": [
+      "Repère",
+      "Structure"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "La **ligne bi-ischiatique** sépare le périnée **antérieur (urogénital)** et **postérieur (anal)**."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Muscles (à lister)",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Muscles",
+     "rows": [
+      [
+       "**Plancher pelvien** (2)",
+       "Élévateur de l'anus, coccygien"
+      ],
+      [
+       "**Périnée antérieur** (5)",
+       "Ischiocaverneux, bulbospongieux, transverse superficiel, transverse profond, sphincter strié de l'urètre"
+      ],
+      [
+       "**Périnée postérieur** (1)",
+       "Sphincter externe de l'anus"
+      ]
+     ],
+     "head": [
+      "Groupe",
+      "Muscles"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Centre tendineux** : point de rencontre des muscles et fascias du périnée."
+    },
+    {
+     "id": "b12",
+     "k": "list",
+     "t": "Rôles simples",
+     "items": [
+      "Élévateur de l'anus : soutient les organes pelviens",
+      "Ischiocaverneux et bulbospongieux : érection, éjaculation",
+      "Sphincter strié de l'urètre : arrête volontairement la miction"
+     ],
+     "cat": "meca"
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. Deux diaphragmes",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "**Pelvien** = élévateurs de l'anus + coccygiens."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**Urogénital** = fascia périnéal moyen + transverse profond + sphincter de l'urètre."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Bassin osseux et périnée : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Bassin osseux",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Deux **os coxaux** (ilion, ischion, pubis) + **sacrum**. La **ligne terminale** sépare grand bassin (abdomen) et petit bassin (excavation pelvienne)."
+    },
+    {
+     "id": "b3",
+     "k": "val",
+     "t": "Angle sous-pubien : **75°** chez l'homme, **90 à 100°** chez la femme."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Périnée : forme et limites",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Parties molles qui **ferment le bas du pelvis**. Forme : **sillon** cuisses rapprochées, **losange** cuisses écartées et fléchies."
+    },
+    {
+     "id": "b6",
+     "k": "table",
+     "cap": "Limites du losange",
+     "rows": [
+      [
+       "Angle antérieur",
+       "**Symphyse pubienne**"
+      ],
+      [
+       "Angle postérieur",
+       "**Pointe du coccyx**"
+      ],
+      [
+       "Angles latéraux",
+       "**Tubérosités ischiatiques**"
+      ],
+      [
+       "Bords antérieurs",
+       "Sillons génito-fémoraux"
+      ],
+      [
+       "Bords postérieurs",
+       "Grands fessiers"
+      ]
+     ],
+     "head": [
+      "Repère",
+      "Structure"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "La **ligne bi-ischiatique** sépare le périnée **antérieur (urogénital)** et **postérieur (anal)**."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Muscles (à lister)",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Muscles",
+     "rows": [
+      [
+       "**Plancher pelvien** (2)",
+       "Élévateur de l'anus, coccygien"
+      ],
+      [
+       "**Périnée antérieur** (5)",
+       "Ischiocaverneux, bulbospongieux, transverse superficiel, transverse profond, sphincter strié de l'urètre"
+      ],
+      [
+       "**Périnée postérieur** (1)",
+       "Sphincter externe de l'anus"
+      ]
+     ],
+     "head": [
+      "Groupe",
+      "Muscles"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "4. Deux diaphragmes",
+     "sec": 4
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Pelvien** = élévateurs de l'anus + coccygiens."
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**Urogénital** = fascia périnéal moyen + transverse profond + sphincter de l'urètre."
+    }
+   ]
+  }
+ }
+}

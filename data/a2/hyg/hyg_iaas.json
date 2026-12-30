@@ -1,0 +1,1481 @@
+{
+ "schema": 1,
+ "id": "hyg_iaas",
+ "v": 1,
+ "title": "Infections associées aux soins",
+ "h1": "Infections associées aux soins",
+ "lead": "Précautions, AES, stérilisation, déchets et circuits de l'hôpital : l'essentiel, uniquement à partir de ton cours.",
+ "source": "Cours « Les infections associées aux soins »",
+ "sections": [
+  "1. Définition et transmission",
+  "2. Principaux types",
+  "3. Précautions standard",
+  "4. AES",
+  "5. Précautions complémentaires",
+  "6. Stérilisation, déchets, circuits"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Effets et prévention",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hyg_iaas-iaas",
+   "name": "Les infections associées aux soins",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Les infections associées aux soins",
+     "text": "HYGIÈNE HOSPITALIÈRE\nPrévention, précautions, organisation de l'hôpital et circuits fonctionnels\nMaître de conférences Dr Daniela Cîrnațu"
+    },
+    {
+     "n": 2,
+     "title": "Objectifs du cours",
+     "text": "Définir\nles IAS, les facteurs favorisants, les sources et les agents causaux\nReconnaître\nles principaux types : ISU, bactériémies sur cathéter, PAVM, infection du site opératoire\nAppliquer\nles précautions standard et les précautions complémentaires selon le mode de transmission\nOrganiser\nle zonage, les circuits fonctionnels, la surveillance et les bundles de soins\n2"
+    },
+    {
+     "n": 3,
+     "title": "Plan du cours",
+     "text": "1\nLes IAS : notions de base — définition, sources, agents, transmission\n2\nPrincipaux types — urinaires, sanguines, pulmonaires, du site opératoire\n3\nPrécautions standard — 7 précautions, gants, équipements, AES, déversements\n4\nPrécautions complémentaires — contact, gouttelettes, air\n5\nL'hôpital comme système — zonage et circuits fonctionnels\n6\nSurveillance et prévention — indicateurs, bundles de soins, législation\n3"
+    },
+    {
+     "n": 4,
+     "title": "Les IAS : notions de base",
+     "text": "PARTIE 1\nDéfinition, épidémiologie, sources, agents et modes de transmission"
+    },
+    {
+     "n": 5,
+     "title": "L'infection associée aux soins",
+     "text": "IAS\nSynonymes : infection nosocomiale, infection hospitalière. Affection locale ou générale due à la réaction à un agent infectieux ou à ses toxines, sans preuve de sa présence ou de son incubation à l'admission.\nCritère du CDC\ndébut à partir du 3e jour calendaire d'hospitalisation (jour d'admission = 1)\nAprès la sortie\nles infections survenant ultérieurement sont aussi incluses\nProfessionnelles\ninfections du personnel de santé\n5"
+    },
+    {
+     "n": 6,
+     "title": "Ce qui est inclus et exclu de la définition",
+     "text": "Inclus\nInfections acquises à l'hôpital\nInfections survenant après la sortie, liées aux soins\nInfections professionnelles du personnel\nExclus\nColonisation\nInflammation par réponse tissulaire à une agression\nInflammation due à des agents non infectieux\n6"
+    },
+    {
+     "n": 7,
+     "title": "Le poids des IAS en Europe",
+     "text": "4,3 millions\nde patients avec IAS par an dans les hôpitaux de l'UE/EEE\n≥ 20%\ndes IAS sont considérées comme évitables\n1 sur 3\nmicro-organismes des IAS résistants à des antibiotiques importants\nSource : ECDC, enquête de prévalence ponctuelle 2022–2023. Les plus fréquentes : respiratoires (environ un tiers), urinaires, du site opératoire, sanguines, digestives.\n7"
+    },
+    {
+     "n": 8,
+     "title": "Facteurs influençant les IAS",
+     "text": "Statut immunitaire\nâge, maladies sous-jacentes, immunosuppression\nEnvironnement hospitalier\nair, eau, surfaces, équipements\nMicro-organismes\nflore hospitalière, souvent résistante\nInterventions\nactes diagnostiques ou thérapeutiques invasifs\nTransfusions\nrisque d'infections transmises par le sang\nGestion déficiente\norganisation, ressources, formation\n8"
+    },
+    {
+     "n": 9,
+     "title": "Sources d'infection",
+     "text": "Endogènes\nFlore propre du patient\nPeau, tube digestif, voies respiratoires\nDevient pathogène en cas d'affaiblissement des défenses\nExogènes\nEnvironnement : surfaces, air, eau, équipements\nPersonnel soignant\nAutres patients\n9"
+    },
+    {
+     "n": 10,
+     "title": "Agents impliqués : le groupe ESKAPE",
+     "text": "Enterococcus faecium\nentérocoque résistant à la vancomycine (ERV)\nStaphylococcus aureus\ndont SARM\nKlebsiella pneumoniae\nBLSE, carbapénémases\nAcinetobacter baumannii\nmultirésistant, survit sur les surfaces\nPseudomonas aeruginosa\nhumidité, ventilation mécanique\nEnterobacter spp. et E. coli\ntube digestif, voies urinaires\n10"
+    },
+    {
+     "n": 11,
+     "title": "Infections transmises par le sang",
+     "text": "1\nAgents\nVIH, virus de l'hépatite B, virus de l'hépatite C\n2\nVoies\ntransfusion, piqûres, coupures, projections\n3\nExposés\npatients et personnel de santé\nPrévention : précautions standard, manipulation sûre des objets piquants, vaccination contre l'hépatite B.\n11"
+    },
+    {
+     "n": 12,
+     "title": "Modes de transmission",
+     "text": "Mode | Mécanisme | Exemples\nContact direct | peau à peau ; le plus fréquent | SARM, gale\nContact indirect | objets contaminés : pansements, gants, stéthoscope | C. difficile\nParentérale | piqûres, projections, seringues, flacons | VHB, VHC, VIH\nGouttelettes | particules > 5 µm, courte portée | méningite, diphtérie, VRS\nAéroportée | noyaux ≤ 5 µm ou poussières, longues distances | TB, rougeole, varicelle\nVéhicule commun | aliments, eau, médicaments, dispositifs | Salmonella\nVecteur | moustiques, mouches ; voie rare | —\n12"
+    },
+    {
+     "n": 13,
+     "title": "Gouttelettes ou aérosols ?",
+     "text": "Transmission par gouttelettes\nParticules > 5 µm\nParcourent de courtes distances (moins de 1 m)\nÉmises en toussant, éternuant, parlant\nEx. : méningite bactérienne, diphtérie, VRS\nTransmission aéroportée\nNoyaux ≤ 5 µm ou particules de poussière\nRestent longtemps en suspension et vont loin\nPlus efficace que les gouttelettes\nEx. : Legionella, TB, rougeole, varicelle\n13"
+    },
+    {
+     "n": 14,
+     "title": "Testez-vous : notions de base",
+     "text": "Quand une infection est-elle considérée comme associée aux soins selon le critère du CDC ?\nQuels sont les agents du groupe ESKAPE ?\nQuelle différence entre transmission par gouttelettes et transmission aéroportée ?\n14"
+    },
+    {
+     "n": 15,
+     "title": "Principaux types d'IAS",
+     "text": "PARTIE 2\nISU, bactériémies sur cathéter, PAVM et infections du site opératoire"
+    },
+    {
+     "n": 16,
+     "title": "Quatre infections associées aux dispositifs et aux actes",
+     "text": "ISU sur sonde\ninfection urinaire associée à une sonde urinaire\nBLC\ninfection sanguine associée à un cathéter veineux central\nPAVM\npneumonie associée à la ventilation mécanique\nISO\ninfection du site opératoire\n16"
+    },
+    {
+     "n": 17,
+     "title": "ISU sur sonde : infection urinaire associée à la sonde",
+     "text": "Facteurs de risque\nÂge avancé\nSexe féminin\nMaladie sous-jacente grave\nSonde urinaire en place depuis plus de 2 jours\nAgents\nBacilles à Gram négatif : la majorité ; E. coli, le plus fréquent\nCocci à Gram positif : parfois\nS. aureus, entérocoques : occasionnellement\n17"
+    },
+    {
+     "n": 18,
+     "title": "BLC : bactériémie liée au cathéter central",
+     "text": "Facteurs de risque\nÂge de moins de 1 an ou de plus de 60 ans, dénutrition, immunité faible\nBrûlures, escarres ; séjour prolongé en réanimation\nCathéter multilumière, non tunnellisé\nHygiène des mains insuffisante\nAgents\nStaphylocoques à coagulase négative et S. aureus : les plus fréquents\nPuis bacilles à Gram négatif\nCandida\n18"
+    },
+    {
+     "n": 19,
+     "title": "PAVM : pneumonie associée à la ventilation mécanique",
+     "text": "Facteurs de risque\nDispositif : intubation endotrachéale\nSéjour long en réanimation : colonisation multirésistante\nInhalation de flore oropharyngée (semi-conscience, décubitus dorsal)\nPersonnel : hygiène des mains insuffisante\nAgents\nBacilles à Gram négatif : Acinetobacter, Pseudomonas\nAutres Gram négatif\nBactéries à Gram positif\n19"
+    },
+    {
+     "n": 20,
+     "title": "Infection du site opératoire : définition",
+     "text": "30 jours\ndélai habituel après l'intervention\n90 jours\nsi du matériel prothétique a été implanté, et pour certaines interventions\n≈ 50%\nsurviennent après la sortie, donc sous-déclarées\nInterventions avec un délai de 90 jours : sein, cardiaque, pontage coronarien, craniotomie, arthrodèse vertébrale, réduction ouverte de fracture, pacemaker, hernie, dérivation ventriculaire, pontage vasculaire périphérique.\n20"
+    },
+    {
+     "n": 21,
+     "title": "Types d'infection du site opératoire",
+     "text": "Superficielle\nPeau et tissu sous-cutané, dans les 30 jours, quelle que soit l'intervention.\nProfonde\nMuscle et fascia, dans les 30 jours (90 jours en cas d'implant et d'interventions particulières).\nOrgane ou espace\nOrgane ou espace opéré, dans les 30 jours (90 jours en cas d'implant et d'interventions particulières).\n21"
+    },
+    {
+     "n": 22,
+     "title": "Classification des plaies opératoires et agents",
+     "text": "1\nPropre\nsans ouverture d'un tractus\n2\nPropre-contaminée\ntractus ouvert, contamination minime\n3\nContaminée\ncontamination évidente\n4\nSale\ninfection présente\nDans les plaies propres prédomine la flore cutanée (S. aureus) ; dans les autres, la flore endogène (anaérobies et bacilles à Gram négatif en chirurgie digestive).\n22"
+    },
+    {
+     "n": 23,
+     "title": "Infection de plaie : facteurs de risque et prophylaxie",
+     "text": "Facteurs de risque\nÂge avancé, obésité, dénutrition, diabète\nInfection à distance, disséminée par voie sanguine\nRasage préopératoire\nMoment inapproprié de l'antibioprophylaxie\nAntibioprophylaxie\nPrévient l'ensemencement de la plaie\nAdministrée une heure avant l'incision\nEn général lors de l'induction de l'anesthésie\n23"
+    },
+    {
+     "n": 24,
+     "title": "Testez-vous : types d'IAS",
+     "text": "Quel est l'agent le plus fréquent des ISU sur sonde ?\nQuels sont les principaux agents des BLC ?\nPourquoi les infections du site opératoire sont-elles sous-déclarées ?\n24"
+    },
+    {
+     "n": 25,
+     "title": "Précautions standard",
+     "text": "PARTIE 3\nMesures pour tous les patients, en toutes situations"
+    },
+    {
+     "n": 26,
+     "title": "Précautions standard : composantes",
+     "text": "Hygiène des mains\nla mesure la plus importante\nÉquipements de protection\ngants, blouse, masque, visière\nDéchets de soins\ndont les objets piquants\nDéversements\nnettoyage et décontamination\nDésinfection\nsurfaces, dispositifs\nHygiène respiratoire\nétiquette de la toux\nRègle : S'appliquent à tous les patients, tous les prélèvements (sang, liquides), toutes les aiguilles et objets tranchants.\n26"
+    },
+    {
+     "n": 27,
+     "title": "Hygiène des mains",
+     "text": "LES MAINS\nLes mains sont la principale source de transmission des infections lors des soins. L'hygiène des mains est la mesure la plus importante pour éviter la transmission des microbes et les IAS.\nFriction\nsolution hydroalcoolique, 20–30 s\nLavage\neau et savon, 40–60 s\n27"
+    },
+    {
+     "n": 28,
+     "title": "Friction ou lavage ?",
+     "text": "Friction avec une solution hydroalcoolique\nAlcool 70–80 % ou chlorhexidine 2–4 %\nDurée : 20–30 secondes\nS'évapore seule ; pas de séchage nécessaire\nNe s'utilise pas sur des mains visiblement souillées\nLavage à l'eau et au savon\nSavon antimicrobien ou ordinaire\nDurée : 40–60 secondes\nMains souillées de sang, d'excrétions, de pus\nAvant et après les repas, après être allé aux toilettes\n28"
+    },
+    {
+     "n": 29,
+     "title": "Les cinq indications de l'hygiène des mains (OMS)",
+     "text": "1\n1 · Avant\nde toucher le patient\n2\n2 · Avant\nun geste propre ou aseptique\n3\n3 · Après\nle risque d'exposition à des liquides biologiques\n4\n4 · Après\navoir touché le patient\n5\n5 · Après\navoir touché l'environnement du patient\nIndications 4 et 5 : après avoir touché le patient et après avoir touché son environnement.\n29"
+    },
+    {
+     "n": 30,
+     "title": "Technique de lavage des mains (OMS), étape par étape",
+     "text": "Étape | Geste\n1 | paume contre paume\n2 | paume sur le dos de l'autre main, des deux côtés\n3 | espaces interdigitaux\n4 | dos des doigts contre la paume opposée\n5 | pouce, par friction rotative\n6 | ongles, frottés sur la paume opposée\n7 | rinçage à l'eau et séchage avec un essuie-mains à usage unique\n8 | fermeture du robinet avec l'essuie-mains ou le coude\n30"
+    },
+    {
+     "n": 31,
+     "title": "Équipements de protection individuelle",
+     "text": "1\nA, B, C\ngants, tablier plastique, blouse\n2\nD, E\nmasque chirurgical et appareil de protection respiratoire N95\n3\nF, G, H\ncharlotte, visière, lunettes de protection\n4\nI\nchaussures chirurgicales\n31"
+    },
+    {
+     "n": 32,
+     "title": "Équipements de protection : quand les utiliser",
+     "text": "Équipement | Utilisation\nGants non stériles | sang, liquides, sécrétions, matériel\nGants stériles | personnel et patient : actes invasifs\nTablier plastique, blouse | interventions chirurgicales ; lorsque des souillures sont probables\nMasque, appareil N95 | masque : chirurgie, gouttelettes ; N95 : précautions air (TB)\nCharlotte, visière, lunettes | risque de projection de sang (ex. : chirurgie cardiaque majeure)\nChaussures | réanimation et bloc opératoire\n32"
+    },
+    {
+     "n": 33,
+     "title": "Choisir l'équipement approprié",
+     "text": "Niveau de risque\nContamination de la peau, des muqueuses et des vêtements\nPar du sang ou des liquides biologiques\nPropre à l'activité de soins\nMode de transmission\nContact\nGouttelettes\nInhalation (aéroportée)\n33"
+    },
+    {
+     "n": 34,
+     "title": "Habillage et déshabillage",
+     "text": "1\nHabillage\nblouse, masque ou appareil de protection respiratoire, lunettes ou visière, gants\n2\nSoins au patient\néquipement intact, sans toucher le visage\n3\nDéshabillage\ngants, lunettes, blouse, masque, puis hygiène des mains\nLe déshabillage est le moment de risque maximal d'autocontamination : il se termine par l'hygiène des mains.\n34"
+    },
+    {
+     "n": 35,
+     "title": "Déversements de sang ou de liquides biologiques",
+     "text": "Petit déversement (moins de 10 mL)\nKit de déversement, équipement (gants, blouse), panneau d'accès interdit\nEssuyer aussitôt avec un matériau absorbant et jeter\nEssuyer la zone avec de l'hypochlorite de sodium à 10 %, laisser sécher\nSe déséquiper et pratiquer l'hygiène des mains\nGrand déversement (plus de 10 mL)\nEssuie-tout sur le déversement\nHypochlorite de sodium à 10 % dessus, 15 minutes\nRetirer les papiers, nettoyer avec des papiers neufs\nÉliminer dans le conteneur approprié\n35"
+    },
+    {
+     "n": 36,
+     "title": "Hygiène respiratoire et étiquette de la toux",
+     "text": "Couvrir le nez et la bouche avec un mouchoir à usage unique en toussant, éternuant ou se mouchant\nSans mouchoir : tousser ou éternuer dans le pli du coude, pas dans la main\nHygiène des mains après contact avec les sécrétions respiratoires\nTenir les mains contaminées éloignées des yeux et du nez\nZones à risque aéroporté (ex. : consultation de pneumologie) : masque pour le patient qui tousse, file d'attente séparée, recueil des crachats à l'air libre ou dans un local ventilé\n36"
+    },
+    {
+     "n": 37,
+     "title": "Les 7 précautions standard (PS1–PS7)",
+     "text": "Code | Précaution\nPS1 | conduite en cas d'accident avec exposition au sang (AES)\nPS2 | hygiène des mains\nPS3 | port de gants\nPS4 | surblouse, lunettes, masque\nPS5 | matériel souillé\nPS6 | surfaces souillées\nPS7 | transport des prélèvements, du linge et du matériel souillés\n37"
+    },
+    {
+     "n": 38,
+     "title": "Hygiène des mains : quand et avec quoi",
+     "text": "Moments obligatoires\nAprès le retrait des gants\nEntre deux patients\nEntre deux activités chez un même patient\nSolution hydroalcoolique\nUniquement sur des mains non souillées\nMains sèches, non mouillées\nSans poudre sur les mains\n38"
+    },
+    {
+     "n": 39,
+     "title": "Port de gants",
+     "text": "Quand\nrisque de contact avec du sang, des liquides biologiques, des muqueuses, une peau lésée, du linge ou du matériel souillés, des déchets infectieux\nRisque de piqûre\ngants aussi en cas de risque de piqûre ou de coupure\nLa règle\nune paire de gants = un geste = un patient\nAttention\nles gants ne remplacent pas l'hygiène des mains\n39"
+    },
+    {
+     "n": 40,
+     "title": "Le masque : pour qui et comment le porter",
+     "text": "Pour qui\npersonnel, visiteurs et patients, contre la transmission aérienne interhumaine\nComment\najusté au visage ; une fois en place, ne pas le manipuler ; hygiène des mains avant et après\nCombien de temps\nefficace environ 3 heures, moins s'il est mouillé\nLimites : Il ne protège pas contre les gaz ou les vapeurs. Appareils de protection respiratoire : classes FFP1–FFP3 (EN 149) ou N95.\n40"
+    },
+    {
+     "n": 41,
+     "title": "Surblouse, lunettes et coiffe",
+     "text": "Surblouse ou tablier\nsoins souillants ou à large contact ; protège la tenue de travail, qui ne doit pas devenir un support de transmission\nLunettes ou masque à visière\nrisque de projection : chirurgie, intubation, aspiration, accouchement ; risque chimique (chimiothérapie)\nCoiffe\ndans les secteurs et lors d'actes à risque ; couvre toute la chevelure\nÀ retenir : La surblouse ne se porte pas uniquement dans le cas de précautions spécifiques.\n41"
+    },
+    {
+     "n": 42,
+     "title": "Le matériel souillé",
+     "text": "Objets piquants et tranchants\nNe pas recapuchonner les aiguilles\nNe pas désadapter les aiguilles à la main\nÉlimination immédiate par l'utilisateur\nCollecteur à moins de 50 cm du soin\nNe pas dépasser le niveau de remplissage\nRéutilisable\nManipulation prudente, gants adaptés\nImmersion rapide en détergent-désinfectant\nPuis nettoyage, selon le risque\nDésinfection à froid si thermosensible\nOu stérilisation\n42"
+    },
+    {
+     "n": 43,
+     "title": "Surfaces souillées et transport",
+     "text": "PS6 : surfaces\ngants, essuyage immédiat avec du papier absorbant, puis nettoyage et désinfection selon le protocole validé\nPS7 : transport\nemballage adapté pour les prélèvements ; linge et matériel souillés dans des emballages fermés, étanches, à usage unique ou nettoyés après chaque rotation\n43"
+    },
+    {
+     "n": 44,
+     "title": "Glossaire",
+     "text": "Terme | Signification\nColonisation | présence de micro-organismes sans manifestation clinique\nPortage | présence de micro-organismes avec ou sans manifestation ; patient colonisé ou infecté\nLiquides biologiques | sang et tout produit d'origine humaine\nSoins propres | sur peau non lésée, en dehors des zones contaminées\nSoins souillants | exposent la tenue : toilette au lit, diarrhée, pansement chirurgical\nRisque de projection | soins à risque de projection ou d'aérosolisation de sang\n44"
+    },
+    {
+     "n": 45,
+     "title": "L'accident avec exposition au sang (AES)",
+     "text": "AES\nToute exposition accidentelle à du sang ou à un autre liquide biologique, avec effraction cutanée (piqûre, coupure) ou projection sur une muqueuse (conjonctive) ou une peau lésée.\nFréquence\nl'accident du travail le plus fréquent en établissement de santé (environ un tiers)\nRisque\nVIH, VHB, VHC\n45"
+    },
+    {
+     "n": 46,
+     "title": "AES : conduite immédiate",
+     "text": "1\nLavage\nabondant et immédiat, à l'eau et au savon\n2\nRinçage\nsans faire saigner la plaie\n3\nAntisepsie\nde la plaie, pendant environ 10 minutes\nLa procédure doit être affichée dans toutes les unités.\n46"
+    },
+    {
+     "n": 47,
+     "title": "AES : étapes après l'accident",
+     "text": "Délai | Action\n0–5 minutes | premiers soins en urgence\n0–4 heures | consultation du médecin référent ou des urgences ; évaluation du risque, avec le statut du patient source (VIH rapide, sérologie VHC)\n0–24 heures | prophylaxie éventuelle ; déclaration de l'accident du travail\n3 à 6 mois | suivi médical\n47"
+    },
+    {
+     "n": 48,
+     "title": "Prévention des AES",
+     "text": "Respect des précautions standard\nMatériels de sécurité\nCollecteurs pour objets piquants et tranchants\nGants\nComportement attentif et formation\nVaccination contre l'hépatite B\n48"
+    },
+    {
+     "n": 49,
+     "title": "Testez-vous : précautions standard",
+     "text": "Quand préfère-t-on le lavage à l'eau et au savon à la friction hydroalcoolique ?\nComment traite-t-on un grand déversement de sang ?\nQuel appareil de protection respiratoire pour un patient atteint de tuberculose pulmonaire ?\n49"
+    },
+    {
+     "n": 50,
+     "title": "Précautions selon le mode de transmission",
+     "text": "PARTIE 4\nContact, gouttelettes, air"
+    },
+    {
+     "n": 51,
+     "title": "Précautions complémentaires : synthèse",
+     "text": "Type | Exemples d'indications | Isolement | Masque\nContact | bactéries multirésistantes, C. difficile, diarrhées infectieuses, infections cutanées contagieuses | essentiel | chirurgical, si transmission aussi par gouttelettes\nGouttelettes | VRS, Mycoplasma, virus parainfluenza, coqueluche, méningocoque, peste | essentiel | chirurgical, essentiel\nAir | TB pulmonaire, varicelle, rougeole, SRAS | essentiel, pression négative | appareil N95, essentiel\n51"
+    },
+    {
+     "n": 52,
+     "title": "Précautions contact",
+     "text": "Gants et blouse\nessentiels\nÉquipement\nà usage unique, ou retraité avant utilisation chez un autre patient\nVisiteurs\nmêmes précautions que le personnel\nChambre\nindividuelle ou regroupement des porteurs, avec signalisation\nQuand : Indications : bactéries multirésistantes, C. difficile, agents diarrhéiques, infections cutanées très contagieuses.\n52"
+    },
+    {
+     "n": 53,
+     "title": "Précautions gouttelettes",
+     "text": "Masque chirurgical\nessentiel\nProtection oculaire\nselon les besoins\nVisiteurs\nnombre limité, mêmes précautions que le personnel\nQuand : Indications : VRS, Mycoplasma, virus parainfluenza, coqueluche, méningocoque, peste. Gants et blouse selon les besoins.\n53"
+    },
+    {
+     "n": 54,
+     "title": "Précautions air",
+     "text": "Isolement\nchambre à pression négative\nAppareil N95\nessentiel\nVisiteurs\nnombre limité, mêmes précautions que le personnel\nQuand : Indications : TB pulmonaire, varicelle, rougeole, SRAS. Gants et blouse selon les besoins.\n54"
+    },
+    {
+     "n": 55,
+     "title": "L'hôpital comme système",
+     "text": "PARTIE 5\nOrganisation spatio-fonctionnelle et zonage"
+    },
+    {
+     "n": 56,
+     "title": "Organisation spatio-fonctionnelle des hôpitaux",
+     "text": "Catégories d'utilisateurs\npatients, personnel, accompagnants, visiteurs\nSpécificité des activités\nmédicales, hôtelières, techniques, administratives\nContraintes technologiques\nappareillage et installations utilisés\nCritères d'hygiène et d'asepsie\nrisque de contamination\n56"
+    },
+    {
+     "n": 57,
+     "title": "Catégories d'utilisateurs",
+     "text": "Patients\nhospitalisés ou ambulatoires ; selon âge, sexe, gravité, risque de contamination\nPersonnel médical\nselon les attributions dans le processus médical\nPersonnel paramédical\nactivités techniques, de service et administratives\nAccompagnants\nmembres de la famille qui restent auprès du patient\nProches et visiteurs\nfamille et autres personnes en contact avec les patients\nÉtudiants et chercheurs\ndans les hôpitaux universitaires et les instituts\n57"
+    },
+    {
+     "n": 58,
+     "title": "Principaux types d'activités",
+     "text": "Médicales\nconsultations, examens, traitements\nComplémentaires\nsurveillance, documentation, stérilisation\nDe service\nentretien, blanchisserie, restauration\nDirection et organisation\ngestion\nAdministratives\ngestion administrative\nTechniques\nexploitation des installations et équipements\n58"
+    },
+    {
+     "n": 59,
+     "title": "Principes de structuration des services",
+     "text": "Ségrégation des espaces\nselon le risque de contamination : septiques, aseptiques, stériles\nDifférenciation des circuits\nmédicaux et non médicaux, septiques et aseptiques, ouverts et fermés\nBarrières et filtres\ncontrôle et hygiène lors du passage entre zones\nÉquipements spéciaux\npour l'air, l'eau, les effluents, les personnes, les aliments, les instruments, le linge\n59"
+    },
+    {
+     "n": 60,
+     "title": "Modèle général de zonage de l'hôpital",
+     "text": "Zone propre\nPatients hospitalisés uniquement : bloc opératoire, réanimation, maternité, stérilisation, unités d'hospitalisation.\nZone neutre\nInterface avec le public : urgences, consultations, admissions, sorties ; rez-de-chaussée.\nZone intermédiaire\nLaboratoires, explorations fonctionnelles, radiologie, administration.\nZone sale\nMorgue, pharmacie, zone de services généraux, services techniques ; accès restreint.\n60"
+    },
+    {
+     "n": 61,
+     "title": "Circuits fonctionnels",
+     "text": "PARTIE 6\nPatient, visiteurs, instruments, bloc opératoire, alimentation, linge, déchets"
+    },
+    {
+     "n": 62,
+     "title": "Les circuits fonctionnels de l'hôpital",
+     "text": "CIRCUITS\nAssurer les circuits fonctionnels est la condition de la maîtrise des risques, c'est-à-dire des mesures de réduction ou d'élimination. Le croisement des circuits contaminés et propres est la principale cause de transmission.\nPersonnes\npatient, personnel, étudiants, visiteurs\nMatériels\ninstruments, bloc opératoire, alimentation, linge, déchets\n62"
+    },
+    {
+     "n": 63,
+     "title": "Principaux circuits",
+     "text": "Le patient\nadmission, hospitalisation, sortie\nLe personnel\nmédical, étudiants, stagiaires\nLes visiteurs\net accompagnants ; circuit religieux\nLes instruments\nmatériels aseptiques et bloc opératoire\nL'alimentation\nde la cuisine au patient\nLinge et déchets\ncircuits séparés, propre et sale\n63"
+    },
+    {
+     "n": 64,
+     "title": "Le circuit du patient",
+     "text": "1\nAdmission\nsalle de garde, préparation sanitaire\n2\nPréparation sanitaire\ndéshabillage, bain, vestiaire pour les vêtements du patient\n3\nHospitalisation\nchambres, espaces de soins\n4\nSortie\ncircuit propre\nL'accès au service évite le croisement avec les circuits contaminés (déchets, linge sale), qui ont horaires et ascenseurs distincts.\n64"
+    },
+    {
+     "n": 65,
+     "title": "Dans le service : conditions et mesures d'hygiène",
+     "text": "Chambres — surface par lit, éclairage, installations sanitaires\nLocaux annexes — salle de soins et de pansements, office alimentaire, réserves de linge et de désinfectants\nProgramme d'hygiène — nettoyage, désinfection des surfaces et de l'air\nIsolement — dans le service ou en maladies infectieuses, pour tout cas suspect de maladie transmissible\nTenue et mains — ni faux ongles ni bijoux ; lavage au savon ; gants selon le geste\n65"
+    },
+    {
+     "n": 66,
+     "title": "Circuit des visiteurs et accompagnants",
+     "text": "Horaires\naux heures fixées ; interdiction générale en situation épidémiologique particulière\nBlouse de protection\nfournie au vestiaire, portée pendant la visite\nAliments apportés\ncontrôlés ; les aliments contre-indiqués sont restitués\nAccompagnants\ncircuit comme celui des patients ; déplacements limités\nRisque : Visiteurs : porteurs de germes inconnus, vêtements contaminés.\n66"
+    },
+    {
+     "n": 67,
+     "title": "Circuit des instruments et stérilisation",
+     "text": "1\nMatériel utilisé\ncollecte, nettoyage, désinfection\n2\nPréparation\nconditionnement, en stérilisation centrale ou dans les services\n3\nStérilisation\nvapeur sous pression ou chimique\n4\nStockage et utilisation\ntraçabilité par enregistrement\nLe circuit sépare strictement les matériels stériles des matériels utilisés ; stérilisation centrale ou par points (bloc opératoire), chimique pour les endoscopes.\n67"
+    },
+    {
+     "n": 68,
+     "title": "Contrôle de l'efficacité de la stérilisation",
+     "text": "Test de Bowie-Dick\nquotidien, avant le premier cycle : vérifie la pénétration de la vapeur\nIndicateurs biologiques\nspores de Geobacillus (Bacillus) stearothermophilus\nIndicateurs physico-chimiques\nsur chaque plateau, boîte ou paquet\nObligatoire : Traçabilité : enregistrement et archivage des données sur le déroulement de chaque cycle.\n68"
+    },
+    {
+     "n": 69,
+     "title": "Bloc opératoire : zonage selon les exigences d'asepsie",
+     "text": "Filtres d'accès\nZone neutre : passage progressif vers les zones propres.\nFonctions annexes\nZone neutre : protocole opératoire, secrétariat, laboratoire d'examens urgents.\nZone propre\nPréparation préopératoire, réveil, espace des infirmières, salle de plâtre.\nZone aseptique\nSalle d'opération, lavage chirurgical et habillage stérile de l'équipe.\n69"
+    },
+    {
+     "n": 70,
+     "title": "Accès au bloc et à la salle d'opération",
+     "text": "1\nFiltre\ndésinfection hygiénique des mains, tenue de filtre, chaussures comprises\n2\nÉquipement\ntunique et pantalon, pas de blouse ; changés à la sortie\n3\nSalle d'opération\nlavage chirurgical, tenue stérile, gants stériles, masque\nL'accès au bloc opératoire est strictement limité ; seule l'équipe opératoire entre en salle.\n70"
+    },
+    {
+     "n": 71,
+     "title": "Bloc opératoire : règles d'hygiène",
+     "text": "Aseptique et septique\nespaces distincts pour les interventions aseptiques et septiques\nNettoyage\naprès chaque intervention ; désinfection de l'air chaque matin et selon les besoins ; désinfection cyclique hebdomadaire\nDiscipline\nportes et fenêtres fermées, déplacements limités dans la salle\nCircuit sale\ntraitements sales après le programme opératoire ; couloirs dédoublés dans les grands blocs\n71"
+    },
+    {
+     "n": 72,
+     "title": "Circuit des aliments",
+     "text": "Cuisine centrale\nréception, préparations primaires et finales, réserve du jour, office de distribution, contrôle diététique ; circuit fermé\nCuisine diététique\npréparations pour nourrissons et jeunes enfants ; personnel dédié ; circuit fermé\nBiberonnerie\nautoclave, évier, réfrigérateur, tables séparées pour biberons sales et stériles\nHACCP\ndocuments ; durée et conditions de conservation des aliments préparés\n72"
+    },
+    {
+     "n": 73,
+     "title": "Circuit du linge",
+     "text": "1\nCollecte à la source\nséparément : souillé ou contaminé ; conditionnement\n2\nTransport\nvers la blanchisserie, selon un circuit et un horaire fixés\n3\nLavage\nprélavage, désinfection, lavage principal, rinçage\n4\nLivraison\nrepassage, transport propre, stockage dans le service\nUne blanchisserie externalisée doit être autorisée pour l'hôpital, et la qualité du service est contrôlée.\n73"
+    },
+    {
+     "n": 74,
+     "title": "Circuit des déchets de soins",
+     "text": "Non dangereux\ndéchets ménagers et assimilés, non contaminés par du sang ou d'autres liquides\nDangereux\ncompresses, tampons, tubulures, seringues, en contact avec du sang ou des liquides biologiques\nPerforants et tranchants\naiguilles, lames de bistouri ; conteneurs rigides\nAnatomo-pathologiques\nrestes anatomiques\n74"
+    },
+    {
+     "n": 75,
+     "title": "Gestion des déchets : les étapes",
+     "text": "1\nCollecte au lieu de production, par catégorie\n2\nConditionnement : récipients, code couleur\n3\nStockage temporaire, pour des durées fixées\n4\nTransport selon un circuit et un horaire distincts\n5\nÉlimination finale par des opérateurs autorisés\n6\nTraçabilité et formation du personnel\n75"
+    },
+    {
+     "n": 76,
+     "title": "Testez-vous : hôpital et circuits",
+     "text": "Quelles sont les quatre zones du modèle général de zonage ?\nComment vérifie-t-on chaque jour la pénétration de la vapeur dans l'autoclave ?\nComment le linge est-il collecté ?\n76"
+    },
+    {
+     "n": 77,
+     "title": "Surveillance et prévention organisée",
+     "text": "PARTIE 7\nIndicateurs, épidémies, bundles de soins, législation"
+    },
+    {
+     "n": 78,
+     "title": "Surveillance des IAS",
+     "text": "Active\nrecherche systématique des cas, avec des définitions standardisées\nCiblée\nsur les dispositifs (ISU sur sonde, BLC, PAVM) et sur les interventions (ISO)\nIndicateurs\nincidence, prévalence ; taux pour 1000 jours-dispositif\nRetour d'information\ndonnées transmises aux équipes, pour l'action\n78"
+    },
+    {
+     "n": 79,
+     "title": "Indicateurs de surveillance",
+     "text": "Indicateur | Calcul\nIncidence des IAS | nouveaux cas d'IAS / patients à risque × 100\nPrévalence ponctuelle | patients avec IAS à un moment donné / patients présents × 100\nTaux d'ISU sur sonde | cas / jours-sonde urinaire × 1000\nTaux de BLC | cas / jours-cathéter central × 1000\nTaux de PAVM | cas / jours de ventilation × 1000\nTaux d'ISO | infections de plaie / interventions × 100, avec suivi après la sortie\n79"
+    },
+    {
+     "n": 80,
+     "title": "Réponse à une épidémie d'IAS",
+     "text": "1\nDétection et confirmation\naugmentation des cas ou agent inhabituel ; définition de cas\n2\nInvestigation\nsource et mode de transmission\n3\nMaîtrise\nisolement, hygiène, nettoyage, dépistage\n4\nÉvaluation\ndéclaration, enseignements\nL'équipe de maîtrise du risque infectieux coordonne l'investigation et les mesures.\n80"
+    },
+    {
+     "n": 81,
+     "title": "Bundles de soins",
+     "text": "Infection | Éléments clés\nISU sur sonde | indication justifiée ; pose aseptique ; système clos ; sac sous le niveau de la vessie ; retrait précoce\nBLC | hygiène des mains ; barrières stériles maximales à la pose ; antisepsie par chlorhexidine alcoolique ; choix du site ; réévaluation quotidienne\nPAVM | tête de lit surélevée à 30–45° ; soins de bouche ; sédation minimale et test quotidien d'extubation ; pression du ballonnet\nISO | pas de rasage (tonte) ; antibioprophylaxie une heure avant l'incision ; antisepsie cutanée ; normothermie ; contrôle glycémique\n81"
+    },
+    {
+     "n": 82,
+     "title": "Cadre législatif roumain (sélection)",
+     "text": "Ordre du ministère de la Santé 1101/2016\nsurveillance, prévention et limitation des IAS dans les établissements de santé\nOrdre du ministère de la Santé 961/2016\nnettoyage, désinfection et stérilisation\nOrdre du ministère de la Santé 1226/2012\ngestion des déchets d'activités de soins\nOrdre du ministère de la Santé 914/2006\nconditions d'autorisation sanitaire des hôpitaux\nAttention : Vérifier toujours la version en vigueur des textes.\n82"
+    },
+    {
+     "n": 83,
+     "title": "Les IAS : points clés à retenir",
+     "text": "Les mains\nL'hygiène des mains aux cinq indications est la mesure au plus fort impact.\nPrécautions\nStandard pour tous ; complémentaires selon le mode de transmission : contact, gouttelettes, air.\nLe système\nZonage, circuits séparés, stérilisation contrôlée, surveillance et bundles de soins réduisent les IAS.\nQuestions ?"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hyg_iaas-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "À partir de quel jour d'hospitalisation parle-t-on d'infection associée aux soins ?",
+   "o": [
+    "Le 3e jour",
+    "Le 1er jour",
+    "Le 10e jour",
+    "Le 30e jour"
+   ],
+   "h": "Le jour d'admission compte pour 1.",
+   "e": "Critère du CDC : 3e jour calendaire.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 5,
+    "quote": "début à partir du 3e jour calendaire d'hospitalisation"
+   }
+  },
+  {
+   "id": "hyg_iaas-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel est le mode de transmission le plus fréquent ?",
+   "o": [
+    "Le contact direct",
+    "La voie aéroportée",
+    "Le vecteur",
+    "La voie parentérale"
+   ],
+   "h": "Peau à peau.",
+   "e": "Contact direct, peau à peau.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 12,
+    "quote": "peau à peau ; le plus fréquent"
+   }
+  },
+  {
+   "id": "hyg_iaas-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle est la taille des particules de la transmission par gouttelettes ?",
+   "o": [
+    "Plus de 5 µm",
+    "Moins de 1 µm",
+    "Moins de 5 µm",
+    "Plus de 5 mm"
+   ],
+   "h": "Elles tombent vite, à moins de 1 m.",
+   "e": "Gouttelettes > 5 µm ; aéroportée ≤ 5 µm.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 13,
+    "quote": "Particules > 5 µm"
+   }
+  },
+  {
+   "id": "hyg_iaas-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel est l'agent le plus fréquent de l'infection urinaire sur sonde ?",
+   "o": [
+    "E. coli",
+    "S. aureus",
+    "Candida",
+    "Pseudomonas"
+   ],
+   "h": "C'est un bacille à Gram négatif du tube digestif.",
+   "e": "E. coli, le plus fréquent.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 17,
+    "quote": "E. coli, le plus fréquent"
+   }
+  },
+  {
+   "id": "hyg_iaas-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel est le délai habituel d'une infection du site opératoire ?",
+   "o": [
+    "30 jours",
+    "3 jours",
+    "10 jours",
+    "180 jours"
+   ],
+   "h": "Il est de 90 jours avec une prothèse.",
+   "e": "30 jours, ou 90 jours en cas d'implant.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 20,
+    "quote": "délai habituel après l'intervention"
+   }
+  },
+  {
+   "id": "hyg_iaas-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quand donne-t-on l'antibioprophylaxie avant une opération ?",
+   "o": [
+    "Une heure avant l'incision",
+    "Une semaine avant",
+    "Juste après la suture",
+    "Le lendemain"
+   ],
+   "h": "En général à l'induction de l'anesthésie.",
+   "e": "Une heure avant l'incision.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 23,
+    "quote": "Administrée une heure avant l'incision"
+   }
+  },
+  {
+   "id": "hyg_iaas-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "À quels patients s'appliquent les précautions standard ?",
+   "o": [
+    "À tous les patients",
+    "Aux patients infectés seulement",
+    "Aux patients opérés seulement",
+    "Aux patients isolés seulement"
+   ],
+   "h": "Elles sont « standard ».",
+   "e": "Tous les patients, tous les prélèvements, tous les objets tranchants.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 26,
+    "quote": "S'appliquent à tous les patients"
+   }
+  },
+  {
+   "id": "hyg_iaas-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quelle est la mesure la plus importante contre les IAS ?",
+   "o": [
+    "L'hygiène des mains",
+    "Le port de la coiffe",
+    "La désinfection de l'air",
+    "L'isolement du patient"
+   ],
+   "h": "Les mains sont la principale source de transmission.",
+   "e": "L'hygiène des mains.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 27,
+    "quote": "L'hygiène des mains est la mesure la plus importante"
+   }
+  },
+  {
+   "id": "hyg_iaas-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Combien de temps dure la friction hydroalcoolique ?",
+   "o": [
+    "20 à 30 secondes",
+    "5 à 10 secondes",
+    "40 à 60 secondes",
+    "2 à 3 minutes"
+   ],
+   "h": "Le lavage au savon est plus long.",
+   "e": "Friction 20-30 s ; lavage 40-60 s.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 27,
+    "quote": "solution hydroalcoolique, 20–30 s"
+   }
+  },
+  {
+   "id": "hyg_iaas-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quand faut-il préférer l'eau et le savon ?",
+   "o": [
+    "Quand les mains sont souillées",
+    "Quand les mains sont sèches",
+    "Avant chaque prise de sang",
+    "Entre deux patients propres"
+   ],
+   "h": "Sang, excrétions, pus.",
+   "e": "Mains visiblement souillées → lavage.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 28,
+    "quote": "Mains souillées de sang, d'excrétions, de pus"
+   }
+  },
+  {
+   "id": "hyg_iaas-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Combien y a-t-il d'indications de l'hygiène des mains selon l'OMS ?",
+   "o": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "h": "2 avant et 3 après.",
+   "e": "Avant le patient, avant un geste aseptique, après un risque de liquide, après le patient, après son environnement.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 29,
+    "quote": "Les cinq indications de l'hygiène des mains (OMS)"
+   }
+  },
+  {
+   "id": "hyg_iaas-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle est la règle du port de gants ?",
+   "o": [
+    "Une paire, un geste, un patient",
+    "Une paire pour toute la journée",
+    "Une paire pour chaque chambre",
+    "Une paire à la place du lavage"
+   ],
+   "h": "Les gants ne remplacent pas l'hygiène des mains.",
+   "e": "Une paire de gants = un geste = un patient.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 39,
+    "quote": "une paire de gants = un geste = un patient"
+   }
+  },
+  {
+   "id": "hyg_iaas-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Que ne faut-il jamais faire avec une aiguille utilisée ?",
+   "o": [
+    "La recapuchonner",
+    "La jeter aussitôt",
+    "La mettre au collecteur",
+    "La garder à distance"
+   ],
+   "h": "C'est une cause de piqûre.",
+   "e": "Ne pas recapuchonner ni désadapter à la main ; éliminer aussitôt.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 42,
+    "quote": "Ne pas recapuchonner les aiguilles"
+   }
+  },
+  {
+   "id": "hyg_iaas-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Que signifie AES ?",
+   "o": [
+    "Accident avec exposition au sang",
+    "Analyse des effets des soins",
+    "Asepsie avant une effraction de la sonde",
+    "Agent extérieur au service"
+   ],
+   "h": "Piqûre, coupure, projection.",
+   "e": "Accident avec exposition au sang.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 45,
+    "quote": "L'accident avec exposition au sang (AES)"
+   }
+  },
+  {
+   "id": "hyg_iaas-q015",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quel est le premier geste après une piqûre ?",
+   "o": [
+    "Laver à l'eau et au savon",
+    "Faire saigner la plaie",
+    "Mettre un garrot",
+    "Attendre l'avis du médecin"
+   ],
+   "h": "Il est immédiat.",
+   "e": "Laver, rincer sans faire saigner, antisepsie environ 10 minutes.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 46,
+    "quote": "abondant et immédiat, à l'eau et au savon"
+   }
+  },
+  {
+   "id": "hyg_iaas-q016",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Dans quel délai faut-il consulter un médecin après un AES ?",
+   "o": [
+    "0 à 4 heures",
+    "24 à 48 heures",
+    "3 à 6 jours",
+    "3 à 6 mois"
+   ],
+   "h": "Le suivi, lui, dure des mois.",
+   "e": "0-5 min : soins ; 0-4 h : médecin ; 0-24 h : déclaration ; 3-6 mois : suivi.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 47,
+    "quote": "consultation du médecin référent ou des urgences"
+   }
+  },
+  {
+   "id": "hyg_iaas-q017",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quel équipement est essentiel dans les précautions gouttelettes ?",
+   "o": [
+    "Le masque chirurgical",
+    "L'appareil N95",
+    "La coiffe",
+    "Les chaussures de bloc"
+   ],
+   "h": "Exemple : méningocoque, coqueluche.",
+   "e": "Gouttelettes → masque chirurgical.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 53,
+    "quote": "Masque chirurgical"
+   }
+  },
+  {
+   "id": "hyg_iaas-q018",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quel test vérifie chaque jour la pénétration de la vapeur ?",
+   "o": [
+    "Le test de Bowie-Dick",
+    "Le test de Schick",
+    "Le test de Coombs",
+    "Le test de Mantoux"
+   ],
+   "h": "On le fait avant le premier cycle.",
+   "e": "Bowie-Dick, quotidien, avant le premier cycle.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 68,
+    "quote": "Test de Bowie-Dick"
+   }
+  },
+  {
+   "id": "hyg_iaas-q019",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Dans quoi jette-t-on les aiguilles et les lames ?",
+   "o": [
+    "Un conteneur rigide",
+    "Un sac ménager",
+    "Un sac de linge",
+    "Un carton ouvert"
+   ],
+   "h": "Il ne doit pas pouvoir être percé.",
+   "e": "Perforants et tranchants → conteneurs rigides.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 74,
+    "quote": "conteneurs rigides"
+   }
+  },
+  {
+   "id": "hyg_iaas-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles maladies ont une transmission aéroportée ?",
+   "o": [
+    "La tuberculose",
+    "La rougeole",
+    "La varicelle",
+    "La gale",
+    "La diphtérie"
+   ],
+   "h": "Les noyaux restent longtemps dans l'air.",
+   "e": "TB, rougeole, varicelle ; diphtérie = gouttelettes ; gale = contact.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 13,
+    "quote": "TB, rougeole, varicelle"
+   }
+  },
+  {
+   "id": "hyg_iaas-m002",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quels virus peut-on attraper lors d'un AES ?",
+   "o": [
+    "VIH",
+    "VHB",
+    "VHC",
+    "VHA",
+    "VRS"
+   ],
+   "h": "Ils sont transmis par le sang.",
+   "e": "VIH, hépatites B et C.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 45,
+    "quote": "VIH, VHB, VHC"
+   }
+  },
+  {
+   "id": "hyg_iaas-m003",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelles mesures demandent les précautions air ?",
+   "o": [
+    "Une chambre à pression négative",
+    "Un appareil N95",
+    "Un simple masque chirurgical",
+    "Une chambre partagée"
+   ],
+   "h": "Exemple : tuberculose pulmonaire.",
+   "e": "Pression négative + N95.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 54,
+    "quote": "chambre à pression négative"
+   }
+  },
+  {
+   "id": "hyg_iaas-m004",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quels équipements sont essentiels dans les précautions contact ?",
+   "o": [
+    "Les gants",
+    "La blouse",
+    "L'appareil N95",
+    "Les lunettes"
+   ],
+   "h": "Exemple : C. difficile.",
+   "e": "Contact → gants et blouse.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 52,
+    "quote": "Gants et blouse"
+   }
+  },
+  {
+   "id": "hyg_iaas-m005",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelles sont des catégories de déchets de soins ?",
+   "o": [
+    "Non dangereux",
+    "Perforants et tranchants",
+    "Anatomo-pathologiques",
+    "Aseptiques",
+    "Recyclables"
+   ],
+   "h": "Il y en a quatre avec les dangereux.",
+   "e": "Non dangereux, dangereux, perforants et tranchants, anatomo-pathologiques.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 74,
+    "quote": "Anatomo-pathologiques"
+   }
+  },
+  {
+   "id": "hyg_iaas-m006",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelles sont les quatre zones de l'hôpital ?",
+   "o": [
+    "Propre",
+    "Neutre",
+    "Intermédiaire",
+    "Sale",
+    "Stérile"
+   ],
+   "h": "De la moins contaminée à la plus contaminée.",
+   "e": "Propre, neutre, intermédiaire, sale.",
+   "n": 4,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 60,
+    "quote": "Zone intermédiaire"
+   }
+  },
+  {
+   "id": "hyg_iaas-o001",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Définis l'infection associée aux soins.",
+   "a": [
+    "Infection absente et non en incubation à l'admission",
+    "Début à partir du 3e jour d'hospitalisation",
+    "Inclut les infections après la sortie et celles du personnel"
+   ],
+   "h": "Critère de temps.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 5,
+    "quote": "sans preuve de sa présence ou de son incubation à l'admission"
+   }
+  },
+  {
+   "id": "hyg_iaas-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Liste les 7 précautions standard.",
+   "a": [
+    "Conduite en cas d'AES",
+    "Hygiène des mains",
+    "Port de gants",
+    "Surblouse, lunettes, masque",
+    "Matériel souillé",
+    "Surfaces souillées",
+    "Transport des prélèvements, du linge et du matériel"
+   ],
+   "h": "PS1 à PS7.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 37,
+    "quote": "conduite en cas d'accident avec exposition au sang"
+   }
+  },
+  {
+   "id": "hyg_iaas-o003",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Décris la conduite à tenir après un AES.",
+   "a": [
+    "Laver à l'eau et au savon, rincer sans faire saigner",
+    "Antisepsie environ 10 minutes",
+    "Médecin dans les 4 heures",
+    "Prophylaxie éventuelle et déclaration dans les 24 heures",
+    "Suivi 3 à 6 mois"
+   ],
+   "h": "Geste, médecin, déclaration, suivi.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 46,
+    "quote": "sans faire saigner la plaie"
+   }
+  },
+  {
+   "id": "hyg_iaas-o004",
+   "type": "open",
+   "c": 6,
+   "t": 2,
+   "q": "Décris le circuit des instruments et le contrôle de la stérilisation.",
+   "a": [
+    "Collecte, nettoyage, désinfection",
+    "Conditionnement",
+    "Stérilisation : vapeur sous pression ou chimique",
+    "Stockage et traçabilité",
+    "Contrôle : Bowie-Dick, indicateurs biologiques et physico-chimiques"
+   ],
+   "h": "Quatre étapes et trois contrôles.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 67,
+    "quote": "vapeur sous pression ou chimique"
+   }
+  },
+  {
+   "id": "hyg_iaas-o005",
+   "type": "open",
+   "c": 6,
+   "t": 2,
+   "q": "Donne les étapes de la gestion des déchets de soins.",
+   "a": [
+    "Collecte par catégorie",
+    "Conditionnement avec code couleur",
+    "Stockage temporaire",
+    "Transport séparé",
+    "Élimination par un opérateur autorisé",
+    "Traçabilité"
+   ],
+   "h": "Du lit du patient à l'élimination.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_iaas-iaas",
+    "slide": 75,
+    "quote": "Conditionnement : récipients, code couleur"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Infections associées aux soins",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "note",
+     "t": "Les cours « Hygiène du cabinet médical » et « Les précautions standard » de ta liste d'examen **ne m'ont pas été envoyés** : cette fiche vient du cours sur les infections associées aux soins."
+    },
+    {
+     "id": "b2",
+     "k": "h2",
+     "t": "1. Définition et transmission",
+     "sec": 1
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Infection **absente à l'admission**, qui commence à partir du **3e jour** d'hospitalisation (ou après la sortie, ou chez le personnel)."
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Transmission",
+     "rows": [
+      [
+       "**Contact**",
+       "Le plus fréquent",
+       "SARM, gale, C. difficile"
+      ],
+      [
+       "**Gouttelettes**",
+       "> 5 µm, moins de 1 m",
+       "Méningite, diphtérie"
+      ],
+      [
+       "**Air**",
+       "≤ 5 µm, longues distances",
+       "Tuberculose, rougeole, varicelle"
+      ],
+      [
+       "**Sang**",
+       "Piqûres, projections",
+       "VIH, VHB, VHC"
+      ]
+     ],
+     "head": [
+      "Mode",
+      "À retenir",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Principaux types",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Urinaire** sur sonde (E. coli), **sanguine** sur cathéter (staphylocoques), **pneumonie** sous ventilation, **site opératoire** (30 jours, 90 si prothèse)."
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "Prévention du site opératoire : pas de rasage, antibiotique **une heure avant** l'incision."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Précautions standard",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Pour **tous les patients**. La plus importante : l'**hygiène des mains**."
+    },
+    {
+     "id": "b10",
+     "k": "val",
+     "t": "**Friction 20-30 s** (mains propres à l'œil) ; **lavage 40-60 s** (mains souillées)."
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "t": "5 indications de l'hygiène des mains",
+     "items": [
+      "Avant le patient",
+      "Avant un geste aseptique",
+      "Après un risque de liquide biologique",
+      "Après le patient",
+      "Après son environnement"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "piege",
+     "t": "Une paire de gants = **un geste = un patient**. Ne **jamais recapuchonner** une aiguille."
+    },
+    {
+     "id": "b13",
+     "k": "list",
+     "t": "Les 7 précautions",
+     "items": [
+      "AES, mains, gants, tenue de protection",
+      "Matériel souillé, surfaces souillées, transport"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. AES",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Contact accidentel avec du **sang** par piqûre, coupure ou projection. Risque : **VIH, VHB, VHC**."
+    },
+    {
+     "id": "b16",
+     "k": "list",
+     "t": "Que faire ?",
+     "items": [
+      "Laver à l'eau et au savon, **sans faire saigner**",
+      "Antisepsie environ **10 minutes**",
+      "Médecin dans les **4 heures**, déclaration dans les **24 heures**",
+      "Suivi **3 à 6 mois**"
+     ],
+     "cat": "clin"
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "5. Précautions complémentaires",
+     "sec": 5
+    },
+    {
+     "id": "b18",
+     "k": "table",
+     "cap": "Selon la transmission",
+     "rows": [
+      [
+       "**Contact**",
+       "Gants et blouse",
+       "C. difficile, bactéries résistantes"
+      ],
+      [
+       "**Gouttelettes**",
+       "Masque chirurgical",
+       "Méningocoque, coqueluche"
+      ],
+      [
+       "**Air**",
+       "N95 et pression négative",
+       "Tuberculose, rougeole, varicelle"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Protection",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b19",
+     "k": "h2",
+     "t": "6. Stérilisation, déchets, circuits",
+     "sec": 6
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "Instruments : nettoyage et désinfection → conditionnement → **stérilisation** → stockage. Contrôle quotidien : **Bowie-Dick**."
+    },
+    {
+     "id": "b21",
+     "k": "def",
+     "t": "Déchets : **non dangereux**, **dangereux**, **perforants et tranchants** (conteneur rigide), **anatomo-pathologiques**."
+    },
+    {
+     "id": "b22",
+     "k": "def",
+     "t": "Hôpital : zones **propre, neutre, intermédiaire, sale**. Les circuits propres et sales ne se croisent pas."
+    },
+    {
+     "id": "b23",
+     "k": "list",
+     "t": "Étapes des déchets",
+     "items": [
+      "Collecte, conditionnement, stockage, transport, élimination, traçabilité"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Infections associées aux soins : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "note",
+     "t": "Les cours « Hygiène du cabinet médical » et « Les précautions standard » de ta liste d'examen **ne m'ont pas été envoyés** : cette fiche vient du cours sur les infections associées aux soins."
+    },
+    {
+     "id": "b2",
+     "k": "h2",
+     "t": "1. Définition et transmission",
+     "sec": 1
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Infection **absente à l'admission**, qui commence à partir du **3e jour** d'hospitalisation (ou après la sortie, ou chez le personnel)."
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Transmission",
+     "rows": [
+      [
+       "**Contact**",
+       "Le plus fréquent",
+       "SARM, gale, C. difficile"
+      ],
+      [
+       "**Gouttelettes**",
+       "> 5 µm, moins de 1 m",
+       "Méningite, diphtérie"
+      ],
+      [
+       "**Air**",
+       "≤ 5 µm, longues distances",
+       "Tuberculose, rougeole, varicelle"
+      ],
+      [
+       "**Sang**",
+       "Piqûres, projections",
+       "VIH, VHB, VHC"
+      ]
+     ],
+     "head": [
+      "Mode",
+      "À retenir",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Principaux types",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Urinaire** sur sonde (E. coli), **sanguine** sur cathéter (staphylocoques), **pneumonie** sous ventilation, **site opératoire** (30 jours, 90 si prothèse)."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Précautions standard",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Pour **tous les patients**. La plus importante : l'**hygiène des mains**."
+    },
+    {
+     "id": "b9",
+     "k": "val",
+     "t": "**Friction 20-30 s** (mains propres à l'œil) ; **lavage 40-60 s** (mains souillées)."
+    },
+    {
+     "id": "b10",
+     "k": "list",
+     "t": "5 indications de l'hygiène des mains",
+     "items": [
+      "Avant le patient",
+      "Avant un geste aseptique",
+      "Après un risque de liquide biologique",
+      "Après le patient",
+      "Après son environnement"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "piege",
+     "t": "Une paire de gants = **un geste = un patient**. Ne **jamais recapuchonner** une aiguille."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. AES",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Contact accidentel avec du **sang** par piqûre, coupure ou projection. Risque : **VIH, VHB, VHC**."
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "t": "Que faire ?",
+     "items": [
+      "Laver à l'eau et au savon, **sans faire saigner**",
+      "Antisepsie environ **10 minutes**",
+      "Médecin dans les **4 heures**, déclaration dans les **24 heures**",
+      "Suivi **3 à 6 mois**"
+     ],
+     "cat": "clin"
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "5. Précautions complémentaires",
+     "sec": 5
+    },
+    {
+     "id": "b16",
+     "k": "table",
+     "cap": "Selon la transmission",
+     "rows": [
+      [
+       "**Contact**",
+       "Gants et blouse",
+       "C. difficile, bactéries résistantes"
+      ],
+      [
+       "**Gouttelettes**",
+       "Masque chirurgical",
+       "Méningocoque, coqueluche"
+      ],
+      [
+       "**Air**",
+       "N95 et pression négative",
+       "Tuberculose, rougeole, varicelle"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Protection",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "6. Stérilisation, déchets, circuits",
+     "sec": 6
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Instruments : nettoyage et désinfection → conditionnement → **stérilisation** → stockage. Contrôle quotidien : **Bowie-Dick**."
+    },
+    {
+     "id": "b19",
+     "k": "def",
+     "t": "Déchets : **non dangereux**, **dangereux**, **perforants et tranchants** (conteneur rigide), **anatomo-pathologiques**."
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "Hôpital : zones **propre, neutre, intermédiaire, sale**. Les circuits propres et sales ne se croisent pas."
+    }
+   ]
+  }
+ }
+}

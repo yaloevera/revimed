@@ -1,0 +1,2045 @@
+{
+ "schema": 1,
+ "id": "snc",
+ "v": 1,
+ "title": "Système nerveux central",
+ "h1": "Développement du système nerveux",
+ "lead": "L'essentiel sur les vésicules cérébrales et l'organisation du système nerveux, uniquement à partir de tes cours.",
+ "source": "Cours « Développement du système nerveux », « Encéphale », « Moelle épinière », « Crête neurale » et « S.N.C. »",
+ "sections": [
+  "1. Origine du système nerveux",
+  "2. Vésicules cérébrales",
+  "3. Télencéphale, courbures, ventricules",
+  "4. Tronc cérébral et moelle",
+  "5. Crête neurale et anomalies"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Fonction",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "snc-dev",
+   "name": "Développement du système nerveux",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Développement du système nerveux central et du système nerveux périphérique",
+     "text": "Conf. Univ. Dr. Precup Cris\nAsist. Univ. Drd. Onita Vlad-Adrian"
+    },
+    {
+     "n": 2,
+     "title": "DÉVELOPPEMENT DU SYSTÈME NERVEUX",
+     "text": "Pour comprendre le système nerveux, il faut regarder au tout début du développement de l'embryon. Le système nerveux a une origine unique et se divise très tôt en deux grandes parties."
+    },
+    {
+     "n": 3,
+     "title": "L'origine : L'Ectoderme et la Plaque Neurale",
+     "text": "Au début de la vie embryonnaire, l'embryon possède une couche de cellules externe appelée l'ectoderme.\nUne région spécifique de cet ectoderme va s'épaissir : c'est la plaque neurale céphalique.\nCette plaque neurale va progressivement se creuser et se replier sur elle-même pour former deux structures embryonnaires fondamentales : le tube neural et la crête neurale."
+    },
+    {
+     "n": 5,
+     "title": "Le Tube Neural Le Système Nerveux Central (SNC)",
+     "text": "En se refermant comme une fermeture éclair, la plaque neurale forme un cylindre creux : c'est le tube neural.\nCe tube neural reste au centre de l'embryon et est à l'origine de tout le Système Nerveux Central (l'encéphale dans la tête et la moelle épinière dans le dos)."
+    },
+    {
+     "n": 7,
+     "title": "La Crête Neurale Le Système Nerveux Périphérique",
+     "text": "Lors de la fermeture du tube neural, des cellules situées sur les bords (les crêtes) se détachent du tube.\nCe sont les cellules de la crête neurale (CCN).\nContrairement au tube neural qui est fixe, les cellules de la crête neurale vont migrer (se déplacer) dans tout le corps de l'embryon.\nElles vont donner naissance aux neurones et aux cellules gliales du Système Nerveux Périphérique (les ganglions nerveux qui relient le SNC aux organes)"
+    },
+    {
+     "n": 10,
+     "title": "Les Vésicules Cérébrales : La formation de l'Encéphale (Cerveau)",
+     "text": "La partie antérieure (crâniale) du tube neural ne reste pas droite. Elle va se dilater (gonfler) pour former l'encéphale (le cerveau et le tronc cérébral). Ce développement se fait en deux grandes étapes chronologiques:\nLe stade des 3 vésicules primaires (Autour du 24ème jour);\nLe stade des 5 vésicules secondaires (5ème semaine)."
+    },
+    {
+     "n": 11,
+     "title": "Le stade des 3 vésicules primaires (Autour du 24ème jour)",
+     "text": "La plaque neurale céphalique se gonfle d'abord pour former trois grandes \"bulles\" :\nLe Prosencéphale (Cerveau antérieur).\nLe Mésencéphale (Cerveau moyen).\nLe Rhombencéphale (Cerveau postérieur)."
+    },
+    {
+     "n": 13,
+     "title": "Le stade des 5 vésicules secondaires (5ème semaine)",
+     "text": "Pour que le cerveau devienne plus complexe, ces vésicules vont se diviser (sauf le mésencéphale qui reste intact). On passe ainsi de 3 à 5 vésicules :\nLe Prosencéphale se divise en : Télencéphale et Diencéphale.\nLe Mésencéphale reste : Mésencéphale.\nLe Rhombencéphale se divise en : Métencéphale (en avant) et Myélencéphale (en arrière)"
+    },
+    {
+     "n": 15,
+     "title": "Que deviennent ces 5 vésicules chez l'adulte ? (Les Dérivés)",
+     "text": "Chaque vésicule secondaire va se développer pour donner des structures très précises du système nerveux central adulte.\nVésicule Secondaire | Dérivés principaux\nTélencéphale | Le Cortex cérébral (les deux hémisphères), l'Hippocampe, les Corps striés et le Bulbe olfactif.\nDiencéphale | Le Thalamus et l'Hypothalamus\nMésencéphale | Les Collicules, le Noyau Rouge, et les Pédoncules cérébraux.\nMétencéphale | Le Cervelet et le Pont de Varole.\nMyélencéphale | Le Bulbe (moelle allongée)."
+    },
+    {
+     "n": 17,
+     "title": "Le Télencéphale : Développement et Dérivés Majeurs",
+     "text": "Le télencéphale est la vésicule la plus antérieure (rostrale) du cerveau embryonnaire. Chez l'être humain, sa croissance est si spectaculaire qu'il finit par recouvrir presque toutes les autres structures nerveuses.\nIl donne naissance à quatre éléments fondamentaux : le cortex cérébral, l'hippocampe, les corps striés et le bulbe olfactif."
+    },
+    {
+     "n": 18,
+     "title": "Le Cortex Cérébral (Les Hémisphères Cérébraux)",
+     "text": "Développement : Les parois latérales du télencéphale subissent une expansion massive pour former les deux hémisphères cérébraux (gauche et droit).\nLa notion de plissement : Au fur et à mesure que les hémisphères grandissent, ils manquent de place dans la boîte crânienne. Pour s'adapter, la surface du cortex va se plisser. Cela crée des creux appelés sillons (ou scissures) et des bosses appelées circonvolutions (ou gyrus). Cela permet d'augmenter considérablement la surface de matière grise sans augmenter la taille de la tête !\nRôle : C'est le siège des fonctions supérieures : la pensée consciente, le langage, la perception sensorielle (vue, ouïe, toucher) et la commande des mouvements volontaires."
+    },
+    {
+     "n": 20,
+     "title": "L'Hippocampe",
+     "text": "Développement : L'hippocampe se forme à partir de la paroi interne (médiale) du télencéphale. Au cours de la croissance massive des hémisphères, il est \"enroulé\" et repoussé vers l'intérieur, dans la profondeur du cerveau.\nParticularité : Il fait partie de ce qu'on appelle le système limbique (le cerveau des émotions). Il a une forme qui rappelle celle d'un cheval de mer (d'où son nom).\nRôle : L'hippocampe est le \"disque dur\" de notre cerveau. Il est absolument essentiel pour la mémoire (transformer les souvenirs à court terme en souvenirs à long terme) et pour la navigation spatiale (notre GPS interne)."
+    },
+    {
+     "n": 22,
+     "title": "Les Corps Striés (Le Striatum)",
+     "text": "Développement : Alors que le cortex se forme sur la paroi externe (le \"toit\"), la base (le \"plancher\") du télencéphale va s'épaissir considérablement. Cet épaississement basal forme les corps striés.\nStructure : Ils sont composés de gros noyaux de substance grise enfouis profondément sous le cortex (principalement le noyau caudé et le putamen).\nRôle : Ils sont les \"chefs d'orchestre\" de la motricité. Ils ne déclenchent pas le mouvement, mais ils le régulent. Ils sont responsables des mouvements automatiques, de la coordination, et de la formation des habitudes (comme faire du vélo sans y penser). (Note clinique : C'est la dégénérescence de la zone liée au striatum qui provoque la maladie de Parkinson)."
+    },
+    {
+     "n": 24,
+     "title": "Le Bulbe Olfactif",
+     "text": "Développement : C'est la toute première structure à émerger à l'avant (au pôle rostral) du télencéphale. Il forme une petite excroissance qui va se placer juste au-dessus de la cavité nasale.\nParticularité : C'est l'une des structures les plus primitives du cerveau.\nRôle : Il est responsable du traitement de l'odorat (l'olfaction). C'est le seul sens dont l'information va directement au cortex cérébral sans passer par un \"filtre\" central au préalable. C'est pourquoi les odeurs sont si fortement liées aux souvenirs et aux émotions !"
+    },
+    {
+     "n": 26,
+     "title": "La Dynamique de Croissance : Courbures et Ventricules",
+     "text": "Le cerveau ne se développe pas de manière rectiligne. Il subit des modifications de forme et conserve une architecture interne creuse."
+    },
+    {
+     "n": 27,
+     "title": "Les Courbures du Cerveau",
+     "text": "L'encéphale grandit beaucoup plus vite que les structures qui l'entourent, il est donc forcé de se plier. Il forme trois courbures principales :\nLa courbure mésencéphalique.\nLa courbure cervicale (entre le cerveau et la moelle épinière).\nLa courbure pontique.\nDe plus, le Télencéphale (qui donne les hémisphères cérébraux) a une croissance spectaculaire. Vers la 7ème semaine, il augmente tellement de volume qu'il recouvre progressivement les autres structures situées derrière lui (le diencéphale puis le mésencéphale)."
+    },
+    {
+     "n": 29,
+     "title": "Les Cavités Internes : Les Ventricules et le LCS",
+     "text": "Puisque le Système Nerveux Central dérive d'un tube, il possède des cavités internes. Au niveau de l'encéphale, ces cavités s'appellent des ventricules et contiennent le Liquide Cérébro-Spinal (LCS, ou LCR).\nChaque vésicule possède sa propre cavité :\nTélencéphale Ventricules latéraux.\nDiencéphale 3ème ventricule. (Il est relié aux ventricules latéraux par le Foramen interventriculaire, ou trou de Monro).\nMésencéphale Aqueduc cérébral (de Sylvius).\nRhombencéphale 4ème ventricule.\nMoelle épinière Canal médullaire."
+    },
+    {
+     "n": 31,
+     "title": "Les Cavités Internes : Les Ventricules et le LCS",
+     "text": "Le liquide circule dans ces cavités et sort finalement du 4ème ventricule pour rejoindre l'espace autour du cerveau par trois petits orifices : les foramens de Luschka (latéraux) et le foramen de Magendie (médian)."
+    },
+    {
+     "n": 33,
+     "title": "Classification et Propriétés du Système Nerveux",
+     "text": "A. Division Principale (SNC vs SNP)\nLe Système Nerveux Central (SNC) :\nOrigine : Dérive exclusivement du Tube neural.\nComposants : L'encéphale (cerveau, cervelet, tronc cérébral) et la moelle épinière.\nRôle : Centre d'intégration, de commande et de traitement des informations.\nLe Système Nerveux Périphérique (SNP) :\nOrigine : Dérive principalement de la Crête neurale.\nComposants : Les nerfs crâniens et spinaux, les ganglions nerveux (sensitifs et végétatifs).\nRôle : Assurer la communication entre le SNC et le reste du corps."
+    },
+    {
+     "n": 34,
+     "title": "Classification et Propriétés du Système Nerveux",
+     "text": "B. Organisation Fonctionnelle du Tronc Cérébral\nDans le tronc cérébral (formé par le myélencéphale et le métencéphale autour du 4ème ventricule), les cellules s'organisent selon leurs propriétés fonctionnelles :\nLes Lames Alaires (en position dorsale) : Elles donnent naissance aux noyaux de substance grise avec des propriétés sensitives (comme les noyaux sensitifs des nerfs crâniens et le noyau vestibulo-acoustique).\nLes Lames Fondamentales (en position ventrale) : Elles donnent naissance aux noyaux de substance grise avec des propriétés motrices (noyaux moteurs somatiques et parasympathiques des nerfs crâniens)."
+    },
+    {
+     "n": 36,
+     "title": "Anomalies de Développement (Pathologies Congénitales)",
+     "text": "Le développement du système nerveux est un processus extrêmement complexe. Des erreurs lors de la formation du tube neural ou de la migration des cellules de la crête neurale (CCN) conduisent à de graves malformations."
+    },
+    {
+     "n": 37,
+     "title": "Anomalies du Système Nerveux Central : L'Hydrocéphalie Congénitale",
+     "text": "Définition : L'hydrocéphalie est une distension (dilatation) des cavités ventriculaires. Elle est provoquée par une anomalie de l'écoulement ou de la résorption du Liquide Cérébro-Spinal (LCS).\nCauses fréquentes : L'obstruction de l'aqueduc du mésencéphale (aqueduc de Sylvius) est une cause majeure. Cette obstruction peut être due à des infections (toxoplasmose, cytomégalovirus, rubéole), des tumeurs, ou associée à d'autres malformations (Spina-bifida, Arnold-Chiari, Dandy-Walker). Elle peut aussi avoir des causes génétiques ou inconnues.\nConséquences cliniques : Chez le nouveau-né, elle se traduit par une augmentation du volume de la tête, une absence de fermeture des fontanelles et un écartement des sutures des os du crâne."
+    },
+    {
+     "n": 38,
+     "title": "Les Neurocristopathies (Anomalies de la Crête Neurale)",
+     "text": "Définition : Ce sont des anomalies du développement affectant les structures dérivées des cellules de la crête neurale (CCN).\nMécanismes : Elles résultent d'un déficit cellulaire (par défaut de migration, de prolifération ou de différenciation des CCN) ou par un excès de mort cellulaire programmée.\nÉtiologies (Causes) : Elles peuvent être d'origine génétique (ex: syndrome de Treacher Collins, maladie de Hirschsprung), cytogénétique (ex: syndrome de DiGeorge), ou causées par des facteurs tératogènes externes (comme l'alcool ou l'acide rétinoïque)."
+    },
+    {
+     "n": 39,
+     "title": "Anomalies du squelette craniofacial",
+     "text": "Isolées : Fente palatine et Fente labiale.\nHoloprosencéphalie : Agénésie (absence) des structures médianes de la face, caractérisée par une fente palatine médiane, une narine unique, et parfois associée à une agnathie (absence de mâchoire).\nSyndrome de Treacher Collins (Hypoplasie du premier arc) : Transmission selon un mode autosomique dominant. Il affecte les éléments dérivés du premier arc branchial : micrognatie (petite mâchoire), hypoplasie des os malaires, colobome (fissure de l'œil), microtie (petites oreilles) avec agénésie du conduit auditif externe, fente palatine, et surdité de transmission (liée à des anomalies des osselets)."
+    },
+    {
+     "n": 40,
+     "title": "Syndromes Systémiques (Cardiaques et Viscéraux)",
+     "text": "Syndrome de DiGeorge : Dû à une microdélétion sur le chromosome 22 (22q11). Il associe : des cardiopathies congénitales (touchant le segment cono-trucal, le tronc artériel commun, ou l'interruption de la crosse aortique), des anomalies faciales et fentes palatines, une hypocalcémie (due à un hypoparathyroïdisme), une hypoplasie ou agénésie du thymus (entraînant des problèmes immunitaires), et des difficultés d'apprentissage.\nMaladie de Hirschsprung : Agénésie (absence) des micro-ganglions parasympathiques dans la paroi du rectum et d'une portion du côlon. Cette absence empêche le péristaltisme intestinal, entraînant une dilatation massive du côlon en amont du segment aganglionnaire (Mégacôlon).\nSyndrome de Waardenbourg : Une autre neurocristopathie associée à des anomalies de la pigmentation."
+    }
+   ]
+  },
+  {
+   "id": "snc-enc",
+   "name": "Développement précoce de l'encéphale",
+   "file": "",
+   "kind": "pdf",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "DEVELOPPEMENT PRECOCE DE L’ENCEPHALE",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "LES SUBDIVISIONS DU CERVEAU EMBRYONNAIRE",
+     "text": "Subdivisions du cerveau\nembryonnaire\n(microscopie électronique à\nbalayage)\néquivalent humain = 22 jours =\nstade de la gouttière neurale"
+    },
+    {
+     "n": 3,
+     "title": "STADE DES 3 VESICULES CEREBRALES",
+     "text": "(24è jour)\nPros. Mes. Rhomb."
+    },
+    {
+     "n": 4,
+     "title": "STADE DES 5 VESICULES CEREBRALES",
+     "text": "(5è semaine)\nTél.\nMes. Rhomb.\nPros.\nMes. Met.\nMyel.\nDi."
+    },
+    {
+     "n": 5,
+     "title": "VESICULES CEREBRALES",
+     "text": ""
+    },
+    {
+     "n": 6,
+     "title": "PRINCIPAUX DERIVES DES VESICULES CEREBRALES",
+     "text": "Hippocampe\nCollicules\nCorps striés\nCortex\nThalamus\nCervelet\nTel. Bulbe\nDi. Mes. Met. Myel.\nPro. Rhomb.\nHypothal. Moelle\nMes. Bulbe N. Rouge Pont\nolfactif L. Niger de Varole\nPédoncules cérébraux"
+    },
+    {
+     "n": 7,
+     "title": "VENTRICULES CEREBRAUX PRIMITIFS",
+     "text": "Vent.latéral Aqueduc cérébral (de Sylvius)\n4è vent.\nForamen\ninterventriculaire\n(trou de Monro) Canal médullaire.\n3è vent."
+    },
+    {
+     "n": 8,
+     "title": "COURBURES DU CERVEAU ET CROISSANCE DES VESICULES TELENCEPHALIQUES",
+     "text": "I. COURBURES DU CERVEAU\nCourbure mésencéphalique\nRhombencéphale\nMésencéphale\nCoubure pontique\nCourbure cervicale 35 jours\nProsencéphale\n26 jours\nMoelle épinière"
+    },
+    {
+     "n": 9,
+     "title": "COURBURES DU CERVEAU ET CROISSANCE DES VESICULES TELENCEPHALIQUES",
+     "text": "I. COURBURES DU CERVEAU\nMes.\nTel\nMet.\nDi.\nMyel.\nMoelle"
+    },
+    {
+     "n": 10,
+     "title": "I. COURBURES DU CERVEAU",
+     "text": "32 jours Animations ; Imagerie par résonance magnétique nucléaire 37 jours"
+    },
+    {
+     "n": 11,
+     "title": "COURBURES DU CERVEAU ET CROISSANCE DES VESICULES TELENCEPHALIQUES",
+     "text": "II. CROISSANCE DU TELENCEPHALE\nVers 7 semaines\nA partir de 7 semaines de\ndéveloppement, les\nhémisphères cérébraux Naissance\naugmentent de volume et\nrecouvrent progressivement le\ndiencéphale puis le\nmésencéphale."
+    },
+    {
+     "n": 12,
+     "title": "II. CROISSANCE DU TELENCEPHALE",
+     "text": "Animation ; Imagerie par résonance magnétique\n50 jours"
+    },
+    {
+     "n": 13,
+     "title": "ORGANISATION DU TRONC CÉRÉBRAL",
+     "text": "(coupe transversale schématique du myèlencéphale)\nCouche\n4ème ventricule du manteau\nlames alaires\nCouche\nmarginale\nlames\nfondamentales Couche\nventriculaire"
+    },
+    {
+     "n": 14,
+     "title": "ORGANISATION DU TRONC CÉRÉBRAL",
+     "text": "(coupe transversale schématique du myèlencéphale)\nNoyaux dérivés des lames\nalaires = n.sensitifs des nerfs\ncrâniens et n. vestibulo- 4ème ventricule\nacoustique\nNoyaux de substance grise\ndérivés des lames fondamentales\n= n. moteurs somatiques et\nparasympathiques des nerfs crâniens"
+    },
+    {
+     "n": 15,
+     "title": "ORGANISATION DU TRONC CÉRÉBRAL",
+     "text": "(coupe transversale schématique du myèlencéphale)\nCervelet\nCollicules\n4ème ventricule\nNoyaux olivaires\nNoyaux du pont"
+    },
+    {
+     "n": 16,
+     "title": "ORGANISATION DU TRONC CÉRÉBRAL",
+     "text": "(vues dorsales du rhombencéphale )\nMésencéphale\nCollicules\nEbauche du cervelet\ncervelet\nLame fondamentale\nLame alaire\nBord sectionné de la toile\nchoroïdienne"
+    },
+    {
+     "n": 17,
+     "title": "UN EXEMPLE: LE DEVELOPPEMENT DU 4è VENTRICULE",
+     "text": "(coupe transversale schématique du myèlencéphale)\nForamen Plexus choroïde\nde Luschka Toile choroïdienne\n4ème ventricule\nLa plaque du toit s'étire entre les 2 plaques alaires la cavité du rhombencéphale (le futur\n4è ventricule) est beaucoup plus large que celle de la moelle."
+    },
+    {
+     "n": 18,
+     "title": "PLEXUS CHOROÏDES ET LCR",
+     "text": "Le LCR circule entre les ventricules cérébraux"
+    },
+    {
+     "n": 19,
+     "title": "UN EXEMPLE: LE DEVELOPPEMENT",
+     "text": "PLEXUS CHOROÏDES ETDU 4è VENTRICULE\nLCR\n(coupe transversale schématique du myèlencéphale)\nForamen Plexus choroïde\nde Luschka\nForamen Foramen\nde Luschka de Luschka\nForamen\nde Magendie\nLe LCR sort des ventricules cérébraux par 3 orifices ménagés dans le toit du 4è\nventricule (les 2 orifices latéraux de Luschka et l’orifice médian de Magendie)."
+    },
+    {
+     "n": 20,
+     "title": "PLEXUS CHOROÏDES ET LCR",
+     "text": "Sinus veineux central\nDure mère Villosités arachnoïdiennes\nVoute crânienne\nCortex\ncérébral\nArachnoïde\nPie mère\nEspace\nsous arachnoïdien\nLe LCR circule ensuite dans l’espaces sous-arachnoïdien et est réabsorbé au niveau\ndes villosités arachnoïdiennes (= granulations de Pacchioni),\nprojections de l’arachnoïde à travers la dure-mère, dans le sang veineux."
+    },
+    {
+     "n": 21,
+     "title": "PLEXUS CHOROÏDES ET LCR",
+     "text": "Une autre représentation de\nl’espace sous-arachnoïdien"
+    },
+    {
+     "n": 22,
+     "title": "HYDROCÉPHALIE CONGENITALE",
+     "text": "Distension des cavités ventriculaires,\nprovoquée par une anomalie de\nl’écoulement ou de la résorption du LCS."
+    },
+    {
+     "n": 23,
+     "title": "HYDROCÉPHALIE CONGENITALE",
+     "text": "- Obstruction de l'aqueduc du\nmésencéphale +++ (toxoplasmose,\ncytomégalovirus, rubéole; tumeur)\n- Malformation d’Arnold-Chiari ++\n- Spina-bifida ++\n- Syndrome de Dandy-Walker +\n- Hydrocéphalies de causes génétiques +\n- Hydrocéphalies de causes inconnues ++++\nAugmentation du volume de la tête\nabsence de fermeture des fontanelles et\nécartement des sutures des os du crâne"
+    }
+   ]
+  },
+  {
+   "id": "snc-moe",
+   "name": "Histogenèse du SNC (moelle épinière)",
+   "file": "",
+   "kind": "pdf",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "HISTOGENESE DU SNC",
+     "text": "(exemple de la moelle épinière)"
+    },
+    {
+     "n": 2,
+     "title": "PROLIFERATION ET DIFFERENCIATION CELLULAIRES",
+     "text": "Pie mère\nEpithélium pseudostratifié\nLumière du tube neural"
+    },
+    {
+     "n": 3,
+     "title": "PROLIFERATION ET DIFFERENCIATION CELLULAIRES",
+     "text": "Périphérie du tube neural, au contact de la pie-mère\nMembrane basale entre le neuroépithelium et la pie mère\nS\nLumière\nEmbryon\nM G2 S G1 M\nau stade neurula\nTemps"
+    },
+    {
+     "n": 5,
+     "title": "PROLIFERATION ET DIFFERENCIATION CELLULAIRES",
+     "text": "AUTORADIOGRAPHIE A LA THYMIDINE TRITIEE\nCellules en phase S\nCellules en\nmitose\nLumière du\ntube neural"
+    },
+    {
+     "n": 6,
+     "title": "DERIVES DES NEUROBLASTES",
+     "text": "Neurone bipolaire du SNC (rétine )\nLes neurone pseudo-unipolaires\nNeurone multipolaire font partie du SNP et sont dérivés de la crête neurale"
+    },
+    {
+     "n": 7,
+     "title": "Prolongements de",
+     "text": "l’oligodendrocyte DERIVES DES GLIOBLASTES\nCorps de\nl’oligodendrocyte axones\nNœud\nde Ranvier\nGaine\nde myéline\nAstrocyte\nInternodes\nCellule gliale radiale (en bleu)"
+    },
+    {
+     "n": 8,
+     "title": "CAS PARTICULIER DES MICROGLIOCYTES",
+     "text": "Noyau\n- Proviennent des monocytes sanguins ayant pénétré dans le SNC\n(= origine hématopoïétique donc mésodermique)\n- Peuvent, lors de lésions du tissu nerveux, se transformer en macrophages et se\ndéplacent alors par mouvements amiboïdes.\n- Sont aussi les cellules présentatrices d’antigènes du SNC."
+    },
+    {
+     "n": 9,
+     "title": "EPENDYMOCYTES",
+     "text": "Ependymocytes\nL’épithélium épendymaire forme la barrière LCR-cerveau qui règle les mouvements\nd’eau entre le liquide céphalo-rachidien (LCR; dans les ventricules cérébraux) et le\nliquide extracellulaire du SNC localisé dans les espaces interstitiels du tissu nerveux."
+    },
+    {
+     "n": 10,
+     "title": "EPENDYMOCYTES (encéphale)",
+     "text": "Capillaire appartenant\nà la pie mère\nVentricule cérébral\nL’épithélium épendymaire doublé par la pie-mère (= tissu conjonctif lâche très vascularisé)\nforme des projections locales dans les ventricules cérébraux, les plexus choroïdes\nstructures spécialisées dans la sécrétion du LCR, un ultrafiltrat du plasma sanguin."
+    },
+    {
+     "n": 11,
+     "title": "PROLIFERATION",
+     "text": "ET\nDIFFERENCIATION\nCELLULAIRES\n- La multiplication des cellules\nneuroépithéliales souches s’épuise à la\n16e semaine.\n- Les neuroblastes ou neurones\nimmatures:\n1. ne sont pas morphologiquement\ndifférenciés (= ni neurites, ni\nneurofilaments)\n2. ont déjà définitivement perdu la\ncapacité de dupliquer leur ADN: ce sont\ndes cellules post-mitotiques"
+    },
+    {
+     "n": 12,
+     "title": "D’après Wolpert et coll. Principles of Development, 2002",
+     "text": "Cell. Gliale radiale\nMIGRATION RADIALE\nNeuroblaste migrant par\nmouvement amiboïde\nProlongement de\nla cellule gliale radiale\nZone\nventriculaire"
+    },
+    {
+     "n": 13,
+     "title": "HISTOGENESE: EXEMPLE DE LA MOELLE EPINIERE",
+     "text": "multipotente"
+    },
+    {
+     "n": 14,
+     "title": "HISTOGENESE: EXEMPLE DE LA MOELLE EPINIERE",
+     "text": "Couche ventriculaire\nCanal central\nGanglion spinal médullaire\nCouche\nRacine dorsale du du manteau\nnerf spinal\nCouche\nRacine ventrale du\nmarginale\nnerf spinal\nNerf spinal"
+    },
+    {
+     "n": 15,
+     "title": "HISTOGENESE: EXEMPLE DE LA MOELLE EPINIERE",
+     "text": "Toit\nLame alaire\n(ébauche d’une\ncolonne dorsale Couche ventriculaire\nou sensitive)\nSillon limitant\nLame fondamentale\n(ébauche d’une\ncolonne ventrale plancher\nou motrice)"
+    },
+    {
+     "n": 16,
+     "title": "LA COUCHE DU MANTEAU",
+     "text": "Colonne dorsale\nCanal\népendymaire\nSubstance\nblanche\nColonne\nlatérale\nColonne ventrale\nLes neuroblastes des lames fondamentales donnent:\n- les motoneurones alpha innervant les muscles squelettiques striés des parois du corps\nainsi que ceux des membres\n- les motoneurones gamma assurant l’innervation des fuseaux neuro-musculaires."
+    },
+    {
+     "n": 17,
+     "title": "LA COUCHE DU MANTEAU",
+     "text": "Axone d’un\nmotoneurone\nalpha\nAxone d’un\nmotoneurone\ngamma\nMotoneurones alpha et gamma"
+    },
+    {
+     "n": 18,
+     "title": "LA COUCHE DU MANTEAU",
+     "text": "Substance blanche\nmédullaire\nSubstance grise\nmédullaire\nGanglion spinal\nRacine ventrale\ndu nerf spinal\nRacine dorsale\ndu nerf spinal\nNerf spinal\nLes axones des motoneurones alpha et gamma forment l'essentiel des racines\nventrales des nerfs spinaux."
+    },
+    {
+     "n": 19,
+     "title": "LA COUCHE DU MANTEAU",
+     "text": "Canal épendymaire\nColonne dorsale\nSubstance\nblanche\nColonne\nlatérale\nColonne ventrale\nLes neuroblastes des lames alaires forment des neurones d'association ou\ninterneurones, sensitifs, connectant les axones afférents des neurones pseudo-unipolaires\n(sensitifs) des ganglions spinaux aux motoneurones (somatiques et viscéraux)"
+    },
+    {
+     "n": 20,
+     "title": "LA COUCHE DU MANTEAU",
+     "text": "Colonne\nlatérale\n- Les colonnes latérales de la moelle épinière se différencient à partir des lames\nfondamentales dans la plupart des niveaux de la moelle [tous les niveaux thoracique, niveaux\nlombaires de L1 à L3 et niveaux sacrés de S2 à S4].\n- Elles contiennent les motoneurones centraux (ou pré-ganglionnaires) du système\nnerveux végétatif (= autonome)."
+    },
+    {
+     "n": 21,
+     "title": "Axone sympathique",
+     "text": "post-ganglionnaire\nVers les organes\ncibles effecteurs\n(muscles lisses,\nmyocarde, glandes,\nvaisseaux\nNeurone\nsympathique central Rameau\ncommunicant\nRameau communicant gris blanc\nNeurone post-ganglionnaire\nGanglion des chaînes\nsympathique\nsympathiques\nGanglion pré-viscéral latéro-vertébrales\nParoi Axone sympathique HISTOGENESE\nd’un organe pré-ganglionnaire DE LA\ncible\nMOELLE\nEPINIERE\n(niveaux T2-L3)"
+    },
+    {
+     "n": 22,
+     "title": "DIFFERENCIATION DES NEURONES",
+     "text": "Chorde\nNormal Expérimental\nSonic hedgehog"
+    },
+    {
+     "n": 23,
+     "title": "COUCHES MARGINALE ET VENTRICULAIRE",
+     "text": ""
+    },
+    {
+     "n": 24,
+     "title": "DEVENIR DU CANAL CENTRAL DU TUBE NEURAL",
+     "text": "Canal\népendymaire"
+    },
+    {
+     "n": 25,
+     "title": "FORMATION DES RENFLEMENTS CERVICAL ET LOMBAIRE",
+     "text": "Renflement cervical\nRenflement lombaire"
+    },
+    {
+     "n": 26,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "Moelle épinière\nRacines du 1er nerf spinal sacré\nPremier nerf spinal sacré\nCanal vertébral\nDure mère\nA la fin de la période embryonnaire (< 8 sem.), la moelle épinière occupe\ntoute la longueur du canal vertébral."
+    },
+    {
+     "n": 27,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "À partir du 3è mois, la colonne vertébrale et la\ndure-mère grandissent plus rapidement que la\nmoelle épinière: il se produit une ascension\nDure mère\nrelative de la moelle épinière dans le canal\nvertébral.\nRacine du 1er nerf spinal sacré\nCône médullaire La partie postérieure de la moelle épinière dégénère\nFilum terminale\ndonnant le cône médullaire et le filum terminale,\nformé par de la substance nerveuse atrophiée et par\nPérioste de la 1ere\nvertèbre coccygienne de la pie-mère (= la méninge interne)."
+    },
+    {
+     "n": 28,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "Moelle épinière\nRacines du 1er nerf spinal sacré\nPremier nerf spinal sacré\nCanal vertébral\nDure mère Chez l'embryon, chaque nerf spinal suit un trajet\n\"horizontal\" et traverse le trou intervertébral à\nson niveau d'origine."
+    },
+    {
+     "n": 29,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "ASCENSION DE LA MOELLE\nQueue de cheval\nÀ partir du 3è mois, du fait de l'ascension\nrelative de la moelle épinière, les racines\ndorsales et ventrales des nerfs spinaux\nlombaires et sacrés s'allongent et se\nVers la 1ere\nvertèbre rassemblent autour du cône terminal pour\ncoccygienne former, avec le filum terminale, la queue de\ncheval."
+    },
+    {
+     "n": 30,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "Cône médullaire\n(entre D12-L3)\nL3 Queue de\ncheval\nL4\nAiguille de PL\nL5\nEspace sous-arachnoïdien\nNaissance"
+    },
+    {
+     "n": 31,
+     "title": "A : période embryonnaire",
+     "text": "B, C : période fœtale\nASCENSION DE LA MOELLE"
+    },
+    {
+     "n": 32,
+     "title": "ASCENSION DE LA MOELLE",
+     "text": "Sagittal section of vertebral canal to show the\nlower end of the medulla spinalis and the filum\nterminale.\nLi, Lv. First and fifth lumbar vertebra.\nSII Second sacral vertebra.\n1. Dura mater.\n2. Lower part of subarachnoid cavity.\n3. Lower extremity of medulla spinalis.\n6. Attachment of filum terminale to first segment\nof coccyx.\nLocalisation définitive du cône médullaire"
+    }
+   ]
+  },
+  {
+   "id": "snc-cre",
+   "name": "La crête neurale",
+   "file": "",
+   "kind": "pdf",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LA CRETE NEURALE",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "PRECURSEURS",
+     "text": "Précurseurs des CCN\nChorde\nectoderme\nCCN\nen train\nde migrer\nTube neural"
+    },
+    {
+     "n": 3,
+     "title": "INDIVIDUALISATION DE LA CRETE NEURALE",
+     "text": "Neurectoderme\n= un épithélium = cellules juxtaposées\nEctoderme\net jointives, sans interposition\nde matrice extracellulaire\nCellules de la crête neurale\n= cellules aux contours irréguliers, séparées par de la MEC\nConversion épithélium-mésenchyme donnant naissance à la crête neurale"
+    },
+    {
+     "n": 4,
+     "title": "Précurseurs des CCN:",
+     "text": "arrêt de MIGRATION,\nl’expression de la PROLIFERATION,\nN-cadhérine DIFFERENCIATION\net la N-CAM) DE LA CRETE\nNEURALE\nectoderme Chorde - Dissémination dans tout l'embryon\npar mouvements amiboïdes;\n- Multiplication très active pendant (et\naprès) la migration;\nCCN\n- Différenciation en de très nombreux\nen train\ntypes cellulaires au terme de leur\nde migrer\nmigration .\nTube neural"
+    },
+    {
+     "n": 5,
+     "title": "DIFFERENCIATION",
+     "text": "Cellules gliales Mélanocytes\ndu SNP Potentialités des CCN\nCrâne:\n- Chondrocytes\n- Ostéoblastes Neurones du SNP\n- Odontoblastes (sauf placodes)\n- Fibroblastes\nMédullo surrénale\nCrâne: cellules musculaires lisses\nPotentialités des cellules de la crête neurale"
+    },
+    {
+     "n": 6,
+     "title": "TECHNIQUES DE MARQUAGE DES",
+     "text": "CELLULES EMBRYONNAIRES\n1. Marqueurs fluorescents transitoires\n- Micro-injection d’une cellule par un\ncolorant vital fluorescent lipophile:\nincorporation aux membranes cellulaires\nAu moment de l’injection et transfert aux descendants de la cellule .\n- Le marquage est transitoire: le colorant\nest dilué au cours des divisions cellulaires,\nl’intensité de la fluorescence décroît et\ntombe en dessous du seuil de détection.\nMarquage d’une cellule neuroépithéliale\nmultipotente dans la région dorsale du\nQuelques heures après l’injection tube neural."
+    },
+    {
+     "n": 7,
+     "title": "TECHNIQUES DE MARQUAGE DES CELLULES EMBRYONNAIRES",
+     "text": "2. Marquage nucléaire permanent grâce au système des chimères caille-poulet\nCaille Poulet\n- Les noyaux de la caille possèdent une masse d'hétérochromatine associée au nucléole.\n- L'hétérochromatine du poulet est dispersée dans l’ensemble du noyau.\n- Lorsqu'au cours de l'embryogenèse, on associe les cellules des 2 espèces, on peut\n(1) en suivre la migration et (2) en identifier les descendants quelle qu'ait été la durée de\nl'association."
+    },
+    {
+     "n": 8,
+     "title": "TECHNIQUES DE MARQUAGE DES CELLULES EMBRYONNAIRES",
+     "text": "2. Chimères caille-poulet\nPortion de crête neurale de caille\ntransplantée chez le poulet)\nEmbryon de poulet (receveur )\nEmbryon de caille (donneur)\nAu moment de la transplantation\nQuelques heures, jours ou semaines\naprès la transplantation, on réalise des coupes histologiques"
+    },
+    {
+     "n": 9,
+     "title": "MIGRATION",
+     "text": "DE LA CRETE NEURALE\n- Le long de chemins migratoires tracés\ndans la MEC;\n- N’est pas cellulaire-autonome.\nMarquage d’une cellule\nneuroépithéliale multipotente Marquage d’une cellule\ndans la région dorsale du neuroépithéliale multipotente\ntube neural dans la région dorsale du\n(embryon de poulet) tube neural\n(embryon de souris en culture)"
+    },
+    {
+     "n": 10,
+     "title": "LES 3 POPULATIONS DE",
+     "text": "CELLULLES DE LA\nCRETE NEURALE"
+    },
+    {
+     "n": 11,
+     "title": "DERIVES NERVEUX DE LA CRÊTE",
+     "text": "NEURALE"
+    },
+    {
+     "n": 12,
+     "title": "DÉRIVÉS NERVEUX DE LA CRETE NEURALE CEPHALIQUE",
+     "text": ""
+    },
+    {
+     "n": 13,
+     "title": "DERIVES DE LA CRÊTE NEURALE CEPHALIQUE",
+     "text": "Neurones bipolaires des ganglions sensitifs des nerfs des arcs branchiaux\n(dérivés, en partie, de placodes)\nNeurones multipolaires des ganglions parasympathiques (moteurs), annexés aux nerfs crâniens.\nTrijumeau (V)\nPlacode CCN\népibranchiale Facial (VII)\nv Glosso-\nPharyngien\n(IX)\nVague (X)"
+    },
+    {
+     "n": 14,
+     "title": "III",
+     "text": "1\nVII\n2+3\nDERIVES DE LA\nX IX CRETE NEURALE CRANIENNE\nGanglions parasympathiques annexés aux\nnerfs crâniens\n1. Ganglion ciliaire\n2. Ganglion sous maxillaire (VII)\n3. Ganglion otique, pour la parotide (IX)"
+    },
+    {
+     "n": 15,
+     "title": "DERIVES NERVEUX DE LA CRÊTE NEURALE CEPHALIQUE",
+     "text": "Cellules gliales satellites des ganglions nerveux"
+    },
+    {
+     "n": 16,
+     "title": "CRÊTE NEURALE VAGALE",
+     "text": "Cellules de la crête neurale vagale\nmarquées par un colorant fluorescent"
+    },
+    {
+     "n": 17,
+     "title": "CRÊTE NEURALE VAGALE",
+     "text": "Nerf vague\nSes cellules migrent en direction postérieure, à\ntravers le méso du tube digestif primitif : elles\ncolonisent l'ensemble du territoire de distribution\ndu nerf vague, de l’œsophage au rectum.\nElle forme des microganglions\nparasympathiques intraviscéraux"
+    },
+    {
+     "n": 18,
+     "title": "DERIVES DE LA",
+     "text": "CRETE NEURALE VAGALE ET\nSACREE:\nGanglions parasympathiques péri- et\nintraviscéraux"
+    },
+    {
+     "n": 19,
+     "title": "CRETE NEURALE TRONCALE",
+     "text": "Gg. spinal\nMélanocyte\nSomite\nDermatome\nChorde\nMoitié postérieure\ndu sclérotome\nAorte\nGg. sympathique\n1. Voie superficielle\nMoitié antérieure du sclérotome\n2. Voie profonde"
+    },
+    {
+     "n": 20,
+     "title": "CRETE NEURALE TRONCALE",
+     "text": "Voie de migration superficielle\nMélanocytes\nGanglions spinaux\nGanglions des chaines\nsympathiques latérovertébrales\nMédullosurrénale Ganglions\npréviscéraux\nGanglions intraviscéraux\nVoie de migration profonde, dorso-ventrale"
+    },
+    {
+     "n": 21,
+     "title": "CRETE NEURALE TRONCALE",
+     "text": ""
+    },
+    {
+     "n": 22,
+     "title": "DERIVES DE LA",
+     "text": "CRETE NEURALE TRONCALE:\nGanglions sympathiques\n1\n2\n3\n1. Ganglion coeliaque\n2. Ganglion mésentérique sup.\n3. Ganglion mésentérique inf."
+    },
+    {
+     "n": 23,
+     "title": "DERIVES DE LA",
+     "text": "CRETE NEURALE SACREE:\nGanglions parasympathiques péri- et\nintraviscéraux des organes pelviens\nDouble origine des ganglions nerveux\nintraviscéraux dans la région caudale"
+    },
+    {
+     "n": 24,
+     "title": "CRETE NEURALE TRONCALE",
+     "text": "Double origine des ganglions nerveux\nintraviscéraux dans la région caudale"
+    },
+    {
+     "n": 25,
+     "title": "DÉRIVÉS NERVEUX COMMUNS DES CCN À TOUTES",
+     "text": "LES CELLULES DE LA CRETE NEURALE ORIGINAIRES DE\nL’ENCÉPHALE ET LA MOELLE ÉPINIÈRE\n1. Cellules de Schwann\n2. Cellules gliales satellites des ganglions nerveux"
+    },
+    {
+     "n": 26,
+     "title": "DERIVES NON-NERVEUX DE LA",
+     "text": "CRÊTE NEURALE"
+    },
+    {
+     "n": 27,
+     "title": "DÉRIVÉS NON-NERVEUX COMMUNS DES CCN À TOUTES",
+     "text": "LES CELLULES DE LA CRETE NEURALE ORIGINAIRES DE\nL’ENCÉPHALE ET LA MOELLE ÉPINIÈRE\nMélanocytes : cutanés, iriens, choroïdiens, cochléaires et ceux situés dans les méninges"
+    },
+    {
+     "n": 28,
+     "title": "Mélanocytes de caille chez des poulets",
+     "text": "transplantés\nChimère de 2 mois: à 2 jours d ’incubation\nun fragment de l’ébauche neurale\nprélevé dans la région brachiale à été échangé\ncontre son équivalent prélevé chez\nun embryon de caille au même stade\nde développement\nChimère de 8 jours: le prosencéphale.\net le mésencéphale ont été remplacés par\nles mêmes vésicules encéphaliques\nprélevées chez l’embryon de caille"
+    },
+    {
+     "n": 29,
+     "title": "DÉRIVÉS NON NERVEUX SPECIFIQUES DE LA CRETE NEURALE CRANIALE",
+     "text": "(= DES CCN ORIGINAIRES DE L’ENCÉPHALE)"
+    },
+    {
+     "n": 30,
+     "title": "DERIVES DE LA CRÊTE NEURALE CRÂNIALE",
+     "text": "Os (de membranes, endochondraux)\ndérivés de la masse frontonasale et des\n3 premiers arcs pharyngiens, c'est-à-\ndire le squelette crâniofacial (de l'os\nfrontal à l'os hyoïde), odontoblastes,\nfibroblastes dermiques de la face du\ncou du cuir chevelu, méninges\nprosencéphaliques"
+    },
+    {
+     "n": 31,
+     "title": "DERIVES DE LA CRÊTE NEURALE CRÂNIALE",
+     "text": "CRÊTE NEURALE CARDIAQUE\nA1\nA2\nA4 A3 Crête neurale\nA6 cardiaque"
+    },
+    {
+     "n": 32,
+     "title": "DERIVES DE LA CRÊTE NEURALE CRÂNIALE",
+     "text": "CRÊTE NEURALE CARDIAQUE\nSous-population de la crête\nneurale céphalique donnant\nnaissance aux cellules\nmusculaires lisses formant:\n1. la couche moyenne (= média)\nde la paroi de la crosse aortique,\ndes gros vaisseaux artériels issus\nde la crosse aortique\n2. la cloison (= septum) aortico-\npulmonaire.\nD’après M Kirby, 1999"
+    },
+    {
+     "n": 33,
+     "title": "DERIVES DE LA CRÊTE NEURALE CRÂNIALE",
+     "text": ""
+    },
+    {
+     "n": 34,
+     "title": "NEUROCRISTOPATHIES",
+     "text": "- Anomalies du développement affectant des\nstructures dérivées de CCN.\n- Résultent d’un déficit cellulaire, par défaut de\nmigration, prolifération ou différenciation des\nCCN ou par un excès de mort cellulaire\nprogrammée."
+    },
+    {
+     "n": 35,
+     "title": "ANOMALIES ISOLEES DU SQUELETTE CRANIOFACIAL",
+     "text": "Fente palatine\nFente labiale\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 36,
+     "title": "ANOMALIES MULTIPLES DU SQUELETTE CRANIOFACIAL",
+     "text": "HOLOPROSENCEPHALIE (rappel)\nFente palatine médiane; Agénésie des structures médianes de la face; narine\nunique\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 37,
+     "title": "ANOMALIES MULTIPLES DU SQUELETTE CRANIOFACIAL",
+     "text": "Holoprosencéphalie avec agnathie\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 38,
+     "title": "ANOMALIES MULTIPLES DU SQUELETTE CRANIOFACIAL",
+     "text": "HYPOPLASIE DU PREMIER ARC: SYNDROME DE TREACHER COLLINS (rappel)\nTransmission selon un mode autosomique dominant\nRare: < 1/10.000 naissances\nAffecte la plupart des éléments dérivée du\npremier arc:\n- Micrognatie;\n- Hypoplasie des os malaires;\n- Colobome de la paupière <;\n- Microtie et agénésie du conduit auditif externe ;\n- Fente palatine;\n- Surdité de transmission en\nrapport avec des anomalies\nRq Colobome = malformation se\ncaractérisant par une fissure (= des osselets.\nfente) pouvant siéger à différents\nniveaux de l’oeil. http://www.otologytextbook.com\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 39,
+     "title": "ANOMALIES MULTIPLES DU SQUELETTE CRANIOFACIAL",
+     "text": "SYNDROME DE Di GEORGE (Rappel)\n(syndrome velo-cardiofacial ou microdélétion 22q11)\n- Touche un nouveau-né sur 4000\n- Associe notamment:\n- Cardiopathies congénitales prédominant sur le segment cono-trucal;\n- Anomalies faciales et fentes palatines;\n- Hypocalcémie, résultant de l’hypoparathyoïdisme ;\n- Hypoplasie ou agénésie du thymus à l’origine d’affections auto immunes et d’infections;\n- Difficultés d’apprentissage. NEUROCRISTOPATHIES"
+    },
+    {
+     "n": 40,
+     "title": "SYNDROME DE Di GEORGE (Rappel)",
+     "text": "Le syndrome de DiGeorge est du à une\nmicro-délétion portant sur la région 11 du\nbras long (= q pour queue) du chromosome\n22, qu'il est possible de détecter par FISH\n(Fluoresence in Situ Hybridization).\nInterruption de la crosse de l’aorte (échographie)"
+    },
+    {
+     "n": 41,
+     "title": "ANOMALIES DE LA CROSSE DE L’AORTE",
+     "text": "ET DES TRONCS ARTERIELS CEPHALIQUES; TRONC ARTERIEL COMMUN\nArtère sous clavière\nDouble rétro-oesophagienne Coarctation de\ncrosse aortique l’aorte\nCanal artériel\npersistant\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 42,
+     "title": "MALADIE DE HIRSCHSPRUNG",
+     "text": "Agénésie des micro ganglions\nparasympathiques dans la paroi du\nrectum et d'une portion variable du\ncolon, d'où absence de péristaltisme et\ndilatation du colon en amont du\nsegment aganglionnaire.\nNEUROCRISTOPATHIES"
+    },
+    {
+     "n": 43,
+     "title": "SYNDROME DE WAARDENBOURG",
+     "text": "NEUROCRISTOPATHIES"
+    },
+    {
+     "n": 44,
+     "title": "Note sur les albinismes",
+     "text": "Ce sont des maladies génétiques se caractérisant par un déficit de\nla production de mélanine.\n- Le nombre total de mélanocytes est normal. Il ne s’agit donc PAS\nd’anomalies de ma crête neurale .\n- L’anomalie concerne souvent une enzyme indispensable à la\nproduction de la mélanine, la tyrosinase.\nPhénotypes des personnes atteintes d’albinisme oculo-cutané :\n- Cheveux blancs ou bond très pâles.\n- Iris des yeux gris ou bleu.\n- Pupille à reflet rouge\n- Peau très claire"
+    },
+    {
+     "n": 45,
+     "title": "ETIOLOGIES",
+     "text": "Génétique (syndrome de Treacher Collins,\nmaladie de Hirschsprung)\nCytogénétique (syndrome de DiGeorge)\nFacteurs tératogènes externes\n- acide rétinoïque\n- alcool\nNEUROCRISTOPATHIES"
+    }
+   ]
+  },
+  {
+   "id": "snc-prat",
+   "name": "Système nerveux central",
+   "file": "",
+   "kind": "pdf",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "SYSTEME NERVEUX",
+     "text": "CENTRAL\nStructures protégées par\nle canal vertébral\nle neurocrane"
+    },
+    {
+     "n": 2,
+     "title": "S.N.C.",
+     "text": " 1- DEFINITON\n 2- CELLULE DE BASE: LE NEURONE\n 3- SUBSTANCE GRISE\nSUBSTANCE BLANCHE\n 4- MOELLE EPINIERE, Récepteur,Effecteur\n 5-TRONC CEREBRAL,CERVELET\n 6-HEMISPHERES CEREBRAUX\n 7-VOIES NERVEUSES\n 8-PROTECTION DU S.N.C.\n 9-VASCULARISATION"
+    },
+    {
+     "n": 4,
+     "title": "1- Le S.N.C : DEFINITION",
+     "text": "LOCALISATION\n Canal vertébral: Moelle épinière\n Neurocrâne : Encéphale\nLe tronc cérébral\nLe cervelet\nLes hémisphères cérébraux"
+    },
+    {
+     "n": 5,
+     "title": "1-Le S.N.C : DEFINITION",
+     "text": "LOCALISATION\n MOELLE EPINIERE avec une cavité centrale:\nle CANAL SPINAL\n ENCEPHALE qui comprend\n*TRONC CEREBRAL\n* LE CERVELET avec la présence d’un cavité\nle 4ème VENTRICULE\n* LES HEMISPHERES CEREBRAUX\navec le 3ème VENTRICULE et les\nVENTRICULES LATERAUX ( droit et\ngauche)"
+    },
+    {
+     "n": 6,
+     "title": "1- Le S.N.C",
+     "text": "DEFINITION LOCALISATION\nMOELLE EPINIERE\n Étage segmentaire\n Lieu de réalisation des réflexes\nélémentaires\nACTION RAPIDE SANS INTERVENTION\nDE LA CONSCIENCE"
+    },
+    {
+     "n": 7,
+     "title": "1- Le S.N.C",
+     "text": "DEFINITION LOCALISATION\nENCEPHALE\n Tronc Cérébral avec\nle bulbe spinal\nle pont\nles pédoncule cérébraux\n Le cervelet\n Les hémisphères cérébraux"
+    },
+    {
+     "n": 8,
+     "title": "1- Le S.N.C",
+     "text": "DEFINITION LOCALISATION\nENCEPHALE\n Tronc Cérébral avec\nbulbe spinal ou myélencéphale\npont ou métencéphale\npédoncule cérébral ou mésencéphale\nIl a deux fonctions très différentes organisées en fonction de la\nnotion d’étage\nÉtage segmentaire action comparable à celle de la moelle\népinière\nÉtage supra segmentaire correspond à un\ncentre de commande et de coordination"
+    },
+    {
+     "n": 9,
+     "title": "2- LE NEURONE",
+     "text": " Unité de base qui s’organise dans le\nsystème nerveux en deux structures\ndistinctes\n3 - SUBSTANCE\n La substance grise : corps des cellules\n La substance blanche formée des fibres\nnerveuses dont la majorité sont myélinisées\nce qui donne la coloration blanche"
+    },
+    {
+     "n": 10,
+     "title": "4- MOELLE EPINIERE",
+     "text": " Structure cylindrique légèrement aplatie d’avant en\narrière qui occupe le canal vertébral de la jonction\noccipito-atloidienne:Foramen Magnum.\n Jusqu’en regard de la 2ème vertèbre lombaire\n au dessous ne sont présentes que les racines spinales\nqui portent le nom de queue de cheval\n La moelle est décomposée en segment spinaux\ncorrespondants à une portion de moelle reliée à\n2 nerfs spinaux symétriques qui émergent des foramens\nintervertébraux"
+    },
+    {
+     "n": 11,
+     "title": "4-MOELLE EPINIERE",
+     "text": " On peut décrire :\n* une portion cervicale\n* un renflement cervico-thoracique destiné\naux membres supérieurs\n*une portion thoracique\n*une portion lombaire\n* un renflement lombo-sacrée destiné\naux membres inférieurs\n*une portion sacro-coccygienne."
+    },
+    {
+     "n": 12,
+     "title": "4-DIFFERENTES",
+     "text": "STUCTURES DE LA\nMOELLE EPINIERE\nSubstance Grise :centrale divisée en\nCorne ventrale motrice\nCorne dorsale sensitive\nZone intermédiaire autonome\nSubstance Blanche: périphérique divisée en\nCordon dorsal\nCordon ventro-latéral"
+    },
+    {
+     "n": 13,
+     "title": "4-MOELLE EPINIERE",
+     "text": "CENTRE SEGMENTAIRE\n en relation avec l’ensembles des structures\nnerveuses reliées au différents organes\n Organes somatiques:\nos, articulations,muscles,tendons,peau\npar le systèmes nerveux périphérique cérébro-\nspinaux\n Viscères par le système nerveux périphérique\nautonome."
+    },
+    {
+     "n": 14,
+     "title": "4-METAMERE",
+     "text": " Définition chaque segment de moelle relié\npar les 2 nerfs spinaux aux différentes\nstructures de l’organisme constitue\nle métamère\n Le segment de moelle est relié par les nerfs\naux différents éléments périphériques (aux\nrécepteurs et aux effecteurs)."
+    },
+    {
+     "n": 15,
+     "title": "4-MOELLE EPINIERE",
+     "text": " Connectée par les nerfs spinaux aux\ndifférents organes\n Chaque nerf est relié à la périphérie ou se\ntrouve soit un RECEPTEUR\nsoit un EFFECTEUR"
+    },
+    {
+     "n": 16,
+     "title": "4- M. E. et RECEPTEUR",
+     "text": " Structure qui reçoit une information\n(pression,chaleur, stimulus électrique)\n Est capable de la transformer en un influx\nnerveux qui va cheminer dans la fibre\nnerveuse."
+    },
+    {
+     "n": 17,
+     "title": "4-M.E. et EFFECTEUR",
+     "text": " Structure qui reçoit un influx nerveux et qui\nle transforme en une réaction;\n Motrice\n Sécrétion glandulaire……"
+    },
+    {
+     "n": 18,
+     "title": "5-1TRONC CEREBRAL",
+     "text": "Substance Grise\n*noyaux des nerfs encéphaliques (équivalents des\nnerfs spinaux mais destinés à la face).\n*centres de commande et coordination:\nNoyau Rouge (moteur)\nNoyau Gracile et Cunéiforme (sensitif)\nFormation Réticulaire ( système autonome)\nSubstance Blanche\n*Voies de conduction centrale ascendantes et\ndescendantes"
+    },
+    {
+     "n": 19,
+     "title": "COUPE ANATOMIQUE",
+     "text": " EXTREMITHE\nCEPHALIQUE\n Coupe horizontale"
+    },
+    {
+     "n": 20,
+     "title": "5-2 CERVELET",
+     "text": "Substance grise:\nnoyau de relais en relation avec\nla molle épinière:sensibilité proprioceptive\nle tronc cérébral\nNoyau Rouge:adaptation motrice\nNoyaux Vestibulaires:équilibration.\nSubstance Blanche :voies de conductions qui font\nrelais ou transitent dans le tronc cérébral"
+    },
+    {
+     "n": 21,
+     "title": "6-Hémisphères Cérébraux",
+     "text": "Substance Grise:\nNoyaux gris centraux: Caudé,Lenticulaires\nThalamus,Hypothalamus,\nCorps Géniculé médial et latéral\nLe Cortex Cérébral situé à la surface des\nhémisphères et\n.\nSubstance Blanche:\nVoies Sensitives et Motrices"
+    },
+    {
+     "n": 23,
+     "title": "7 -VOIES SENSITIVES",
+     "text": " Faisceau spino-thalamique\nLes fibres nerveuses arrivent dans la moelle épinière par\nla corne dorsale, le premier neurone fait relais le 2éme\nneurone croise la ligne médiane puis la voie de\nconduction centrale emprunte le cordon ventrolatéral\nde la moelle pour devenir une voie ascendante pour\nrejoindre le thalamus (le noyau latéral) ,là le 3éme\nneurone se projette sur le cortex sensitif,les aires\n3,2,1selon une représentation bien précise décrite par\nPenfield,c’est ce qu’on appelle la représentation\nsomatotopique."
+    },
+    {
+     "n": 24,
+     "title": "7-2 VOIE MOTRICE",
+     "text": "PRINCIPALE\n Origine Cortex Cérébral : Aires 4 qui donne\nnaissance au Faisceau Pyramidal qui rejoint\nle tronc cérébral,croise la ligne médiane\npuis descend dans le cordon ventrolatéral de\nla moelle puis fait relais dans la corne\nventrale de la moelle pour se connecter avec\nle moto neurone qui se destine au muscle.\n Siège de la commande motrice volontaire"
+    },
+    {
+     "n": 25,
+     "title": "7-3 VOIE MOTRICE",
+     "text": "COMPLEMENTAIRE\nNoyau Rouge\ndonne le Faisceau Rubrospinal\nNoyau Vestibulaire\ndonne le Faisceau Vestibulospinal\nLieu des automatismes et des coordinations\ndes fonction motrices"
+    },
+    {
+     "n": 26,
+     "title": "7- 4 VOIE AUTONOME",
+     "text": " Faisceau Réticulospinal\nProvient de la Formation Réticulaire du\ntronc cérébral\nCe faisceau reçoit des voies nerveuses en\nprovenance du Cortex cérébral et plus\nparticulièrement du Cortex PréFrontal\nDes voies nerveuses en provenance de\nl ’Hypothalamus"
+    },
+    {
+     "n": 27,
+     "title": "8-PROTECTON DU S.N.C.",
+     "text": " DURE-MERE (pachyméninge)\n ARACHNOIDE (leptoméninge)\n PIE-MERE (leptoméninge)\n LIDUIDE CEPHALO- RACHIDIENavec la\nprésence d’espaces spécifiques"
+    },
+    {
+     "n": 28,
+     "title": "9-VASCULARISATION DU",
+     "text": "S.N.C.\n ARTERIELLE\nMOELLE EPINIERE:\n*Système ventral médian, unique discontinue\n*Système dorsal segmentaire pair et symétrique\nENCEPHALE :\nVascularisation par deux systèmes,se destinant aux\ncortex et au structures profondes noyau gris centraux.\nantérieur (Carotide Interne)\nPostérieur (Tronc Basilaire réunion des 2artères\nVertébrales)"
+    },
+    {
+     "n": 29,
+     "title": "9-VASCULARISATION DU",
+     "text": "S.N.C.\n VEINEUSES\n MOELLE EPINIERE\nSystème superposé au système artériel\n ENCEPHALE retour par des veines superficielles(\ncorticales) et profondes (noyau gris centraux)vers\nla veine Jugulaire Interne\n PAS DE LYMPHATIQUE, c’est le LCR qui joue\nce rôle"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "snc-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "De quelle couche embryonnaire vient la plaque neurale ?",
+   "o": [
+    "L'ectoderme",
+    "L'endoderme",
+    "Le mésoderme",
+    "Le sclérotome"
+   ],
+   "h": "C'est la couche la plus externe de l'embryon.",
+   "e": "La plaque neurale est un épaississement de l'ectoderme, la couche externe.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 3,
+    "quote": "couche de cellules externe appelée l'ectoderme"
+   }
+  },
+  {
+   "id": "snc-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Que forme le tube neural ?",
+   "o": [
+    "Tout le système nerveux central",
+    "Tout le système nerveux périphérique",
+    "Seulement les ganglions nerveux",
+    "Seulement les nerfs crâniens"
+   ],
+   "h": "Il reste au centre de l'embryon.",
+   "e": "Tube neural = encéphale + moelle épinière, donc le SNC.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 5,
+    "quote": "à l'origine de tout le Système Nerveux Central"
+   }
+  },
+  {
+   "id": "snc-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "D'où dérive principalement le système nerveux périphérique ?",
+   "o": [
+    "De la crête neurale",
+    "Du tube neural",
+    "De la chorde",
+    "Du mésoderme"
+   ],
+   "h": "Ses cellules migrent dans tout l'embryon.",
+   "e": "SNC = tube neural ; SNP = principalement crête neurale.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 33,
+    "quote": "Dérive principalement de la Crête neurale"
+   }
+  },
+  {
+   "id": "snc-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle est la particularité des cellules de la crête neurale par rapport au tube neural ?",
+   "o": [
+    "Elles migrent dans tout l'embryon",
+    "Elles restent fixes au centre",
+    "Elles disparaissent à la naissance",
+    "Elles forment la moelle épinière"
+   ],
+   "h": "Le tube neural, lui, est fixe.",
+   "e": "Le tube neural reste fixe, les cellules de la crête neurale migrent.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 7,
+    "quote": "les cellules de la crête neurale vont migrer"
+   }
+  },
+  {
+   "id": "snc-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quand observe-t-on le stade des 3 vésicules primaires ?",
+   "o": [
+    "Autour du 24ème jour",
+    "Autour du 10ème jour",
+    "À la 7ème semaine",
+    "À la 16ème semaine"
+   ],
+   "h": "C'est avant la 5ème semaine.",
+   "e": "3 vésicules vers le 24ème jour, puis 5 vésicules à la 5ème semaine.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 11,
+    "quote": "3 vésicules primaires (Autour du 24ème jour)"
+   }
+  },
+  {
+   "id": "snc-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quand observe-t-on le stade des 5 vésicules secondaires ?",
+   "o": [
+    "À la 5ème semaine",
+    "Au 24ème jour",
+    "À la 8ème semaine",
+    "Au 3ème mois"
+   ],
+   "h": "Il suit le stade du 24ème jour.",
+   "e": "5 vésicules = 5ème semaine.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 13,
+    "quote": "5 vésicules secondaires (5ème semaine)"
+   }
+  },
+  {
+   "id": "snc-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle vésicule primaire ne se divise pas ?",
+   "o": [
+    "Le mésencéphale",
+    "Le prosencéphale",
+    "Le rhombencéphale",
+    "Le télencéphale"
+   ],
+   "h": "C'est le cerveau moyen.",
+   "e": "Seul le mésencéphale reste intact : on passe ainsi de 3 à 5 vésicules.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 13,
+    "quote": "sauf le mésencéphale qui reste intact"
+   }
+  },
+  {
+   "id": "snc-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "En quoi se divise le prosencéphale ?",
+   "o": [
+    "Télencéphale et diencéphale",
+    "Métencéphale et myélencéphale",
+    "Mésencéphale et diencéphale",
+    "Télencéphale et métencéphale"
+   ],
+   "h": "Il donne les deux vésicules les plus antérieures.",
+   "e": "Prosencéphale → télencéphale + diencéphale.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 13,
+    "quote": "Télencéphale et Diencéphale"
+   }
+  },
+  {
+   "id": "snc-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "En quoi se divise le rhombencéphale ?",
+   "o": [
+    "Métencéphale et myélencéphale",
+    "Télencéphale et diencéphale",
+    "Mésencéphale et myélencéphale",
+    "Diencéphale et métencéphale"
+   ],
+   "h": "L'un est en avant, l'autre en arrière.",
+   "e": "Rhombencéphale → métencéphale (en avant) + myélencéphale (en arrière).",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 13,
+    "quote": "Métencéphale (en avant) et Myélencéphale (en arrière)"
+   }
+  },
+  {
+   "id": "snc-q010",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les dérivés du diencéphale ?",
+   "o": [
+    "Thalamus et hypothalamus",
+    "Cervelet et pont de Varole",
+    "Cortex et hippocampe",
+    "Collicules et noyau rouge"
+   ],
+   "h": "Leurs noms se terminent de la même façon.",
+   "e": "Diencéphale → thalamus et hypothalamus.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 15,
+    "quote": "Le Thalamus et l'Hypothalamus"
+   }
+  },
+  {
+   "id": "snc-q011",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les dérivés du métencéphale ?",
+   "o": [
+    "Cervelet et pont de Varole",
+    "Thalamus et hypothalamus",
+    "Corps striés et hippocampe",
+    "Collicules et pédoncules cérébraux"
+   ],
+   "h": "L'un d'eux porte le nom d'un anatomiste.",
+   "e": "Métencéphale → cervelet et pont de Varole.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 15,
+    "quote": "Le Cervelet et le Pont de Varole"
+   }
+  },
+  {
+   "id": "snc-q012",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que devient le myélencéphale ?",
+   "o": [
+    "Le bulbe",
+    "Le pont",
+    "Le cervelet",
+    "Le thalamus"
+   ],
+   "h": "On l'appelle aussi moelle allongée.",
+   "e": "Myélencéphale → bulbe (moelle allongée).",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 15,
+    "quote": "Le Bulbe (moelle allongée)"
+   }
+  },
+  {
+   "id": "snc-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quel est le rôle essentiel de l'hippocampe ?",
+   "o": [
+    "La mémoire",
+    "L'odorat",
+    "La respiration",
+    "L'équilibre"
+   ],
+   "h": "Le cours le compare à un disque dur.",
+   "e": "L'hippocampe sert à la mémoire et à la navigation spatiale.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 20,
+    "quote": "absolument essentiel pour la mémoire"
+   }
+  },
+  {
+   "id": "snc-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quel est le rôle des corps striés ?",
+   "o": [
+    "Réguler les mouvements",
+    "Déclencher les mouvements",
+    "Traiter l'odorat",
+    "Sécréter le LCS"
+   ],
+   "h": "Ce sont les chefs d'orchestre de la motricité.",
+   "e": "Ils ne déclenchent pas le mouvement, ils le régulent.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 22,
+    "quote": "Ils ne déclenchent pas le mouvement, mais ils le régulent"
+   }
+  },
+  {
+   "id": "snc-q015",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle cavité correspond au mésencéphale ?",
+   "o": [
+    "L'aqueduc cérébral de Sylvius",
+    "Le 4ème ventricule",
+    "Le 3ème ventricule",
+    "Les ventricules latéraux"
+   ],
+   "h": "C'est un canal étroit, pas un ventricule.",
+   "e": "Mésencéphale → aqueduc cérébral (de Sylvius).",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 29,
+    "quote": "Aqueduc cérébral (de Sylvius)"
+   }
+  },
+  {
+   "id": "snc-q016",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle cavité correspond au rhombencéphale ?",
+   "o": [
+    "Le 4ème ventricule",
+    "Le 3ème ventricule",
+    "Le canal médullaire",
+    "L'aqueduc de Sylvius"
+   ],
+   "h": "C'est le ventricule le plus bas.",
+   "e": "Rhombencéphale → 4ème ventricule.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 29,
+    "quote": "4ème ventricule"
+   }
+  },
+  {
+   "id": "snc-q017",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Par quoi le 3ème ventricule est-il relié aux ventricules latéraux ?",
+   "o": [
+    "Le trou de Monro",
+    "Le trou de Magendie",
+    "Le trou de Luschka",
+    "L'aqueduc de Sylvius"
+   ],
+   "h": "On l'appelle aussi foramen interventriculaire.",
+   "e": "Foramen interventriculaire = trou de Monro.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 29,
+    "quote": "Foramen interventriculaire, ou trou de Monro"
+   }
+  },
+  {
+   "id": "snc-q018",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles propriétés ont les noyaux issus des lames alaires ?",
+   "o": [
+    "Sensitives",
+    "Motrices",
+    "Sécrétoires",
+    "Végétatives"
+   ],
+   "h": "Ces lames sont en position dorsale.",
+   "e": "Lames alaires (dorsales) = sensitif ; lames fondamentales (ventrales) = moteur.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 34,
+    "quote": "propriétés sensitives"
+   }
+  },
+  {
+   "id": "snc-q019",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles lames du tronc cérébral donnent les noyaux moteurs ?",
+   "o": [
+    "Les lames fondamentales",
+    "Les lames alaires",
+    "Les lames choroïdiennes",
+    "Les lames marginales"
+   ],
+   "h": "Elles sont en position ventrale.",
+   "e": "Lames fondamentales, ventrales → propriétés motrices.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 34,
+    "quote": "propriétés motrices"
+   }
+  },
+  {
+   "id": "snc-q020",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelle est la fonction de la corne ventrale de la moelle ?",
+   "o": [
+    "Motrice",
+    "Sensitive",
+    "Autonome",
+    "Endocrine"
+   ],
+   "h": "C'est l'inverse de la corne dorsale.",
+   "e": "Corne ventrale motrice, corne dorsale sensitive, zone intermédiaire autonome.",
+   "tags": [],
+   "source": {
+    "doc": "snc-prat",
+    "slide": 12,
+    "quote": "Corne ventrale motrice"
+   }
+  },
+  {
+   "id": "snc-q021",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Où se trouve la substance blanche dans la moelle épinière ?",
+   "o": [
+    "En périphérie",
+    "Au centre",
+    "Dans les cornes",
+    "Dans le canal spinal"
+   ],
+   "h": "La substance grise occupe l'autre place.",
+   "e": "Moelle : grise au centre, blanche en périphérie.",
+   "tags": [],
+   "source": {
+    "doc": "snc-prat",
+    "slide": 12,
+    "quote": "Substance Blanche: périphérique"
+   }
+  },
+  {
+   "id": "snc-q022",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Qu'est-ce que l'hydrocéphalie ?",
+   "o": [
+    "Une dilatation des cavités ventriculaires",
+    "Une absence des hémisphères cérébraux",
+    "Une inflammation des méninges",
+    "Une fermeture trop rapide des fontanelles"
+   ],
+   "h": "Le problème vient du liquide cérébro-spinal.",
+   "e": "Distension des ventricules par défaut d'écoulement ou de résorption du LCS.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 37,
+    "quote": "distension (dilatation) des cavités ventriculaires"
+   }
+  },
+  {
+   "id": "snc-q023",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle obstruction est une cause majeure d'hydrocéphalie ?",
+   "o": [
+    "L'aqueduc de Sylvius",
+    "Le canal médullaire",
+    "Le trou occipital",
+    "Le sinus veineux"
+   ],
+   "h": "C'est la cavité du mésencéphale.",
+   "e": "L'obstruction de l'aqueduc du mésencéphale est une cause majeure.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 37,
+    "quote": "L'obstruction de l'aqueduc du mésencéphale"
+   }
+  },
+  {
+   "id": "snc-q024",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Qu'est-ce qu'une neurocristopathie ?",
+   "o": [
+    "Une anomalie de la crête neurale",
+    "Une anomalie du tube neural",
+    "Une infection du cortex",
+    "Une tumeur du cervelet"
+   ],
+   "h": "Le mot contient « crist ».",
+   "e": "Anomalie des structures dérivées des cellules de la crête neurale.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 38,
+    "quote": "structures dérivées des cellules de la crête neurale"
+   }
+  },
+  {
+   "id": "snc-q025",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle maladie est due à l'absence de ganglions parasympathiques dans le rectum et le côlon ?",
+   "o": [
+    "La maladie de Hirschsprung",
+    "Le syndrome de DiGeorge",
+    "Le syndrome de Waardenbourg",
+    "Le syndrome de Treacher Collins"
+   ],
+   "h": "Elle provoque un mégacôlon.",
+   "e": "Hirschsprung : pas de péristaltisme, dilatation du côlon en amont.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 40,
+    "quote": "Maladie de Hirschsprung"
+   }
+  },
+  {
+   "id": "snc-m001",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelles sont les 3 vésicules primaires ?",
+   "o": [
+    "Prosencéphale",
+    "Mésencéphale",
+    "Rhombencéphale",
+    "Télencéphale",
+    "Myélencéphale"
+   ],
+   "h": "Cerveau antérieur, moyen et postérieur.",
+   "e": "Prosencéphale (antérieur), mésencéphale (moyen), rhombencéphale (postérieur).",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 11,
+    "quote": "Le Rhombencéphale (Cerveau postérieur)"
+   }
+  },
+  {
+   "id": "snc-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les dérivés du mésencéphale ?",
+   "o": [
+    "Les collicules",
+    "Le noyau rouge",
+    "Les pédoncules cérébraux",
+    "Le cervelet",
+    "L'hippocampe"
+   ],
+   "h": "Il y en a trois à lister.",
+   "e": "Mésencéphale → collicules, noyau rouge, pédoncules cérébraux.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 15,
+    "quote": "Les Collicules, le Noyau Rouge, et les Pédoncules cérébraux"
+   }
+  },
+  {
+   "id": "snc-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les dérivés du télencéphale ?",
+   "o": [
+    "Le cortex cérébral",
+    "L'hippocampe",
+    "Les corps striés",
+    "Le bulbe olfactif",
+    "Le thalamus"
+   ],
+   "h": "Il y en a quatre à lister.",
+   "e": "Télencéphale → cortex, hippocampe, corps striés, bulbe olfactif.",
+   "n": 4,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 17,
+    "quote": "le cortex cérébral, l'hippocampe, les corps striés et le bulbe olfactif"
+   }
+  },
+  {
+   "id": "snc-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles sont les trois courbures de l'encéphale ?",
+   "o": [
+    "Mésencéphalique",
+    "Cervicale",
+    "Pontique",
+    "Lombaire",
+    "Télencéphalique"
+   ],
+   "h": "L'une est entre le cerveau et la moelle épinière.",
+   "e": "Courbures mésencéphalique, cervicale et pontique.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 27,
+    "quote": "La courbure mésencéphalique"
+   }
+  },
+  {
+   "id": "snc-m005",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Par quels orifices le LCS sort-il du 4ème ventricule ?",
+   "o": [
+    "Les foramens de Luschka",
+    "Le foramen de Magendie",
+    "Le trou de Monro",
+    "Le foramen magnum"
+   ],
+   "h": "Deux sont latéraux et un est médian.",
+   "e": "Luschka = latéraux (2) ; Magendie = médian (1).",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 31,
+    "quote": "les foramens de Luschka (latéraux) et le foramen de Magendie (médian)"
+   }
+  },
+  {
+   "id": "snc-m006",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles sont les trois parties du tronc cérébral ?",
+   "o": [
+    "Le bulbe",
+    "Le pont",
+    "Les pédoncules cérébraux",
+    "Le cervelet",
+    "Le thalamus"
+   ],
+   "h": "Elles correspondent au myélencéphale, au métencéphale et au mésencéphale.",
+   "e": "Tronc cérébral = bulbe + pont + pédoncules cérébraux.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-prat",
+    "slide": 7,
+    "quote": "les pédoncule cérébraux"
+   }
+  },
+  {
+   "id": "snc-m007",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quels types cellulaires viennent de la crête neurale ?",
+   "o": [
+    "Mélanocytes",
+    "Neurones du SNP",
+    "Cellules gliales du SNP",
+    "Neurones du cortex",
+    "Cellules de la rétine"
+   ],
+   "h": "Pense au système périphérique et à la pigmentation.",
+   "e": "Crête neurale → neurones et glie du SNP, mélanocytes, médullosurrénale.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "snc-cre",
+    "slide": 5,
+    "quote": "Mélanocytes"
+   }
+  },
+  {
+   "id": "snc-o001",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Décris les stades des 3 et des 5 vésicules cérébrales.",
+   "a": [
+    "3 vésicules vers le 24ème jour : prosencéphale, mésencéphale, rhombencéphale",
+    "5 vésicules à la 5ème semaine",
+    "Prosencéphale → télencéphale et diencéphale",
+    "Mésencéphale inchangé",
+    "Rhombencéphale → métencéphale et myélencéphale"
+   ],
+   "h": "Donne la date, puis les noms.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 13,
+    "quote": "On passe ainsi de 3 à 5 vésicules"
+   }
+  },
+  {
+   "id": "snc-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Liste les dérivés principaux des 5 vésicules.",
+   "a": [
+    "Télencéphale : cortex, hippocampe, corps striés, bulbe olfactif",
+    "Diencéphale : thalamus, hypothalamus",
+    "Mésencéphale : collicules, noyau rouge, pédoncules cérébraux",
+    "Métencéphale : cervelet, pont de Varole",
+    "Myélencéphale : bulbe"
+   ],
+   "h": "Va de l'avant vers l'arrière.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 15,
+    "quote": "Dérivés principaux"
+   }
+  },
+  {
+   "id": "snc-o003",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Associe chaque vésicule à sa cavité.",
+   "a": [
+    "Télencéphale : ventricules latéraux",
+    "Diencéphale : 3ème ventricule",
+    "Mésencéphale : aqueduc de Sylvius",
+    "Rhombencéphale : 4ème ventricule",
+    "Moelle épinière : canal médullaire"
+   ],
+   "h": "Deux sont paires, une est un canal étroit.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 29,
+    "quote": "Chaque vésicule possède sa propre cavité"
+   }
+  },
+  {
+   "id": "snc-o004",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Compare le SNC et le SNP : origine et composants.",
+   "a": [
+    "SNC : tube neural ; encéphale et moelle épinière",
+    "SNP : principalement crête neurale ; nerfs et ganglions"
+   ],
+   "h": "L'un est fixe, l'autre vient de cellules qui migrent.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 33,
+    "quote": "Dérive exclusivement du Tube neural"
+   }
+  },
+  {
+   "id": "snc-o005",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Compare lames alaires et lames fondamentales.",
+   "a": [
+    "Lames alaires : dorsales, sensitives",
+    "Lames fondamentales : ventrales, motrices"
+   ],
+   "h": "Une position et une fonction pour chacune.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 34,
+    "quote": "Les Lames Alaires (en position dorsale)"
+   }
+  },
+  {
+   "id": "snc-o006",
+   "type": "open",
+   "c": 5,
+   "t": 1,
+   "q": "Définis l'hydrocéphalie congénitale et donne ses signes chez le nouveau-né.",
+   "a": [
+    "Dilatation des ventricules par mauvais écoulement ou résorption du LCS",
+    "Augmentation du volume de la tête",
+    "Fontanelles non fermées et sutures écartées"
+   ],
+   "h": "Pense à ce qu'on voit sur le crâne.",
+   "tags": [],
+   "source": {
+    "doc": "snc-dev",
+    "slide": 37,
+    "quote": "augmentation du volume de la tête"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Développement du système nerveux",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Origine",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "L'**ectoderme** s'épaissit en **plaque neurale**, qui donne le **tube neural** et la **crête neurale**."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "SNC et SNP",
+     "rows": [
+      [
+       "**SNC**",
+       "Tube neural (fixe)",
+       "Encéphale + moelle épinière"
+      ],
+      [
+       "**SNP**",
+       "Surtout crête neurale (migre)",
+       "Nerfs + ganglions"
+      ]
+     ],
+     "head": [
+      "Système",
+      "Origine",
+      "Composants"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "meca",
+     "t": "Rôles : le SNC **intègre et commande** ; le SNP fait la **communication** entre le SNC et le corps."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Vésicules cérébrales",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "val",
+     "t": "**3 vésicules** vers le **24ème jour** ; **5 vésicules** à la **5ème semaine**."
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Des vésicules aux dérivés",
+     "rows": [
+      [
+       "**Prosencéphale**",
+       "Télencéphale",
+       "Cortex, hippocampe, corps striés, bulbe olfactif",
+       "Ventricules latéraux"
+      ],
+      [
+       "**Prosencéphale**",
+       "Diencéphale",
+       "Thalamus, hypothalamus",
+       "3ème ventricule"
+      ],
+      [
+       "**Mésencéphale**",
+       "Mésencéphale",
+       "Collicules, noyau rouge, pédoncules cérébraux",
+       "Aqueduc de Sylvius"
+      ],
+      [
+       "**Rhombencéphale**",
+       "Métencéphale",
+       "Cervelet, pont de Varole",
+       "4ème ventricule"
+      ],
+      [
+       "**Rhombencéphale**",
+       "Myélencéphale",
+       "Bulbe (moelle allongée)",
+       "4ème ventricule"
+      ]
+     ],
+     "head": [
+      "3 vésicules",
+      "5 vésicules",
+      "Dérivés chez l'adulte",
+      "Cavité"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Le **mésencéphale** est la seule vésicule qui **ne se divise pas**."
+    },
+    {
+     "id": "b9",
+     "k": "mnemo",
+     "t": "Ordre des 5 vésicules : **T-D-M-M-M** (Télen, Dien, Més, Mét, Myél).",
+     "hc": true
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Télencéphale, courbures, ventricules",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "t": "Rôle des dérivés du télencéphale",
+     "items": [
+      "**Cortex** : pensée, langage, sensations, mouvements volontaires",
+      "**Hippocampe** : mémoire et navigation spatiale",
+      "**Corps striés** : régulent le mouvement (ne le déclenchent pas)",
+      "**Bulbe olfactif** : odorat"
+     ],
+     "cat": "meca"
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**3 courbures** : mésencéphalique, cervicale, pontique."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Le **trou de Monro** relie ventricules latéraux et 3ème ventricule. Le LCS sort du 4ème ventricule par **Luschka** (2, latéraux) et **Magendie** (1, médian)."
+    },
+    {
+     "id": "b14",
+     "k": "val",
+     "t": "Dès la **7ème semaine**, le télencéphale recouvre le diencéphale puis le mésencéphale."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "4. Tronc cérébral et moelle",
+     "sec": 4
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Tronc cérébral = **bulbe** (myélencéphale) + **pont** (métencéphale) + **pédoncules cérébraux** (mésencéphale)."
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "cap": "Lames du tube neural",
+     "rows": [
+      [
+       "**Alaires**",
+       "Dorsale",
+       "Sensitive"
+      ],
+      [
+       "**Fondamentales**",
+       "Ventrale",
+       "Motrice"
+      ]
+     ],
+     "head": [
+      "Lames",
+      "Position",
+      "Fonction"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Moelle : substance **grise au centre**, **blanche en périphérie**. Corne **ventrale motrice**, corne **dorsale sensitive**."
+    },
+    {
+     "id": "b19",
+     "k": "def",
+     "t": "Protection du SNC : **dure-mère, arachnoïde, pie-mère** et liquide céphalo-rachidien."
+    },
+    {
+     "id": "b20",
+     "k": "note",
+     "t": "La moelle occupe tout le canal vertébral avant 8 semaines, puis « remonte » à partir du **3ème mois** : les racines forment la **queue de cheval**."
+    },
+    {
+     "id": "b21",
+     "k": "piege",
+     "t": "Fin de la moelle : ton cours « S.N.C. » dit en regard de la **2ème lombaire**, le cours « Moelle » place le cône médullaire **entre D12 et L3**."
+    },
+    {
+     "id": "b22",
+     "k": "h2",
+     "t": "5. Crête neurale et anomalies",
+     "sec": 5
+    },
+    {
+     "id": "b23",
+     "k": "def",
+     "t": "Crête neurale → neurones et glie du **SNP**, **mélanocytes**, **médullosurrénale**."
+    },
+    {
+     "id": "b24",
+     "k": "clin",
+     "t": "**Hydrocéphalie** : dilatation des ventricules (LCS mal écoulé ou mal résorbé), souvent par obstruction de l'**aqueduc de Sylvius**. Grosse tête, fontanelles ouvertes."
+    },
+    {
+     "id": "b25",
+     "k": "list",
+     "t": "Neurocristopathies",
+     "items": [
+      "**Hirschsprung** : pas de ganglions dans le rectum et le côlon → mégacôlon",
+      "**DiGeorge** : microdélétion 22q11 (cœur, thymus, hypocalcémie)",
+      "**Treacher Collins** : 1er arc, autosomique dominant",
+      "**Waardenbourg** : anomalies de la pigmentation"
+     ],
+     "cat": "clin"
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Développement du système nerveux : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Origine",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "L'**ectoderme** s'épaissit en **plaque neurale**, qui donne le **tube neural** et la **crête neurale**."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "SNC et SNP",
+     "rows": [
+      [
+       "**SNC**",
+       "Tube neural (fixe)",
+       "Encéphale + moelle épinière"
+      ],
+      [
+       "**SNP**",
+       "Surtout crête neurale (migre)",
+       "Nerfs + ganglions"
+      ]
+     ],
+     "head": [
+      "Système",
+      "Origine",
+      "Composants"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Vésicules cérébrales",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "val",
+     "t": "**3 vésicules** vers le **24ème jour** ; **5 vésicules** à la **5ème semaine**."
+    },
+    {
+     "id": "b6",
+     "k": "table",
+     "cap": "Des vésicules aux dérivés",
+     "rows": [
+      [
+       "**Prosencéphale**",
+       "Télencéphale",
+       "Cortex, hippocampe, corps striés, bulbe olfactif",
+       "Ventricules latéraux"
+      ],
+      [
+       "**Prosencéphale**",
+       "Diencéphale",
+       "Thalamus, hypothalamus",
+       "3ème ventricule"
+      ],
+      [
+       "**Mésencéphale**",
+       "Mésencéphale",
+       "Collicules, noyau rouge, pédoncules cérébraux",
+       "Aqueduc de Sylvius"
+      ],
+      [
+       "**Rhombencéphale**",
+       "Métencéphale",
+       "Cervelet, pont de Varole",
+       "4ème ventricule"
+      ],
+      [
+       "**Rhombencéphale**",
+       "Myélencéphale",
+       "Bulbe (moelle allongée)",
+       "4ème ventricule"
+      ]
+     ],
+     "head": [
+      "3 vésicules",
+      "5 vésicules",
+      "Dérivés chez l'adulte",
+      "Cavité"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "piege",
+     "t": "Le **mésencéphale** est la seule vésicule qui **ne se divise pas**."
+    },
+    {
+     "id": "b8",
+     "k": "mnemo",
+     "t": "Ordre des 5 vésicules : **T-D-M-M-M** (Télen, Dien, Més, Mét, Myél).",
+     "hc": true
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Télencéphale, courbures, ventricules",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**3 courbures** : mésencéphalique, cervicale, pontique."
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "Le **trou de Monro** relie ventricules latéraux et 3ème ventricule. Le LCS sort du 4ème ventricule par **Luschka** (2, latéraux) et **Magendie** (1, médian)."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. Tronc cérébral et moelle",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Tronc cérébral = **bulbe** (myélencéphale) + **pont** (métencéphale) + **pédoncules cérébraux** (mésencéphale)."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Lames du tube neural",
+     "rows": [
+      [
+       "**Alaires**",
+       "Dorsale",
+       "Sensitive"
+      ],
+      [
+       "**Fondamentales**",
+       "Ventrale",
+       "Motrice"
+      ]
+     ],
+     "head": [
+      "Lames",
+      "Position",
+      "Fonction"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Moelle : substance **grise au centre**, **blanche en périphérie**. Corne **ventrale motrice**, corne **dorsale sensitive**."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "5. Crête neurale et anomalies",
+     "sec": 5
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "Crête neurale → neurones et glie du **SNP**, **mélanocytes**, **médullosurrénale**."
+    },
+    {
+     "id": "b18",
+     "k": "clin",
+     "t": "**Hydrocéphalie** : dilatation des ventricules (LCS mal écoulé ou mal résorbé), souvent par obstruction de l'**aqueduc de Sylvius**. Grosse tête, fontanelles ouvertes."
+    }
+   ]
+  }
+ }
+}
