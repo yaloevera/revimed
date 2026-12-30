@@ -1,0 +1,1000 @@
+{
+ "schema": 1,
+ "id": "courbes",
+ "v": 1,
+ "title": "Examen final · Bactéries courbes et spirochètes",
+ "h1": "Helicobacter, Campylobacter, Vibrio et spirochètes",
+ "lead": "Cours 5.1 et 6, l'essentiel pour l'examen final.",
+ "source": "Cours 5.1 « Helicobacter, Campylobacter, Vibrio » et cours 6",
+ "sections": [
+  "1. Helicobacter pylori",
+  "2. Campylobacter",
+  "3. Vibrio cholerae",
+  "4. Treponema pallidum",
+  "5. Borrelia et Leptospira"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "courbes-b51",
+   "name": "Cours 5.1 Helicobacter, Campylobacter, Vibrio",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 2,
+     "title": "Le genre present jusqu’à 19 espèces.",
+     "text": "Le genre present jusqu’à 19 espèces.\nHelicobacter pylori est l'espèce type du genre, associée aux gastritis et impliqués dans l'étiologie d’ulcers gastriques et de carcinoma gastrique."
+    },
+    {
+     "n": 3,
+     "title": "Physiologie et Structure",
+     "text": "Physiologie et Structure\nbacteries a gram-négative,\ncourbes ou de spirales,\nTaille de 0,5 µm\nEt avec 4-6 flagelles située à l’un des poles de la bactérie.\nOxydase et catalase positives,\nProduisant une grande quantité d'uréase\nEt sont très mobiles."
+    },
+    {
+     "n": 5,
+     "title": "Electron micrograph showing Helicobacter pylori in the mucous layer of the surface mucosa (uranyl acetate and lead citra",
+     "text": "Electron micrograph showing Helicobacter pylori in the mucous layer of the surface mucosa (uranyl acetate and lead citrate, x45,000)\nCurved and coccoid morphologic features of Helicobacter pylori (arrows). Also noted is one organism between the nucleus of the epithelial cell and basement membrane (arrowhead) (immunoperoxidase stain for H pylori, x40)."
+    },
+    {
+     "n": 8,
+     "title": "Pathogenèse et Immunite",
+     "text": "Pathogenèse et Immunite\nLe microorganisme produit une protease qui alter la muqueuse gastrique, réduisant la capacité de l'acide gastrique de diffuser à travers d’elle.\nPar la production de l'uréase,\nH. pylori est également protégé contre l'acidité gastrique."
+    },
+    {
+     "n": 9,
+     "title": "D'autres facteurs importants dans la pathogenèse de la maladie sont",
+     "text": "D'autres facteurs importants dans la pathogenèse de la maladie sont\nLa mobilité,\nEt les facteurs d'adhésion.\nDans l'organisme, le microorganisme peut persister pendant des mois, ou toute la vie.\nLes individus infectés développe une réponse immunitaire de longue durée (par la production d'anticorps)."
+    },
+    {
+     "n": 10,
+     "title": "Épidémiologie",
+     "text": "Épidémiologie\nSe transmute par contact inter-humain, par voie féco-orale ou oralo-orale.\nL'habitat dans des conditions de agglomeration et le manque d’eau chaude ont été associés à une incidence augmenté des infections a H. pylori.\nL'homme est le principal reservoir de l'infection."
+    },
+    {
+     "n": 11,
+     "title": "Syndromes cliniques",
+     "text": "Syndromes cliniques\nH. pylori est impliqué dans l'étiologie :\n• ulcères gastriques et duodénaux\n• gastrite idiopathique\n• dyspepsie non-ulcèré"
+    },
+    {
+     "n": 13,
+     "title": "Diagnostique de laboratoire",
+     "text": "Diagnostique de laboratoire\nI. Bacteriologique\n•Les produits pathologiques sont des fragments de muqueuse gastrique obtenus par voie endoscopique, des fragments de brossage et aspiration gastrique.\n•Examen microscopique direct\n– coloration Giemsa,\n– Warthin-Starry\n– et lac oloration à hématoxyline-éosine."
+    },
+    {
+     "n": 14,
+     "title": "Isolement",
+     "text": "Isolement\n• Sur les milieux sélectifs (avec des antibiotiques ajoutés) ou non-sélectifs supplémenté avec 10% de sang, dans une microaérophilie et environement humide.\nIdentification\n• Parles caractéres morphologiques et culturelles.\n• L’Oxydase et l’urease sont positives."
+    },
+    {
+     "n": 15,
+     "title": "II. Diagnostique serologique",
+     "text": "II. Diagnostique serologique\n• Se compose par le titrage des Ac. Anti-H.pylori par la reaction ELISA.\n•N’est pas couramment utilize parce que le titrage les anticorps persistent une longue période, les tests ne peuvent pas distinguer une vieille infection d’une récente."
+    },
+    {
+     "n": 16,
+     "title": "Traitement",
+     "text": "Traitement\n•Dans la pratique on utilize la triple thérapie de ces infections: omeprasole+métronidazole/claritromicine+amoxicilline (OAM,OAC).\n•La claritromicine est l’un des nouveaux macrolides introduites dans le schema thérapeutique à la place de métronidazole."
+    },
+    {
+     "n": 18,
+     "title": "Genre Campylobacter",
+     "text": "Campylobacter = courbe\nC. jejuni, C. coli, C. fetus"
+    },
+    {
+     "n": 19,
+     "title": "Campylobacter : physiologie et structure",
+     "text": "bacilles à Gram négatif, non-sporulés, de forme spiralée ou recourbée en forme de la lettre S\nont 1 seul flagelle polaire ; micro-organismes microaérophiles"
+    },
+    {
+     "n": 23,
+     "title": "Campylobacter : épidémiologie",
+     "text": "La source d'infection chez l'homme est le plus souvent l'animal infecté, aussi ceux de compagnie (chiens, chats) : zoonoses"
+    },
+    {
+     "n": 24,
+     "title": "Voie de transmission",
+     "text": "aliments provenant d'animaux malades (lait non pasteurisé, viande pas assez cuite)"
+    },
+    {
+     "n": 25,
+     "title": "Campylobacter : syndrome clinique",
+     "text": "Les infections les plus courantes causées par C. jejuni sont gastro-entérites\nsepticémie chez les personnes présentant un déficit immunitaire, causée par C. fetus"
+    },
+    {
+     "n": 26,
+     "title": "Complications",
+     "text": "C. fetus : avortements et arthrite septique\nC. jejuni est considéré la cause de syndrome de Guillain - Barré (paralysie aiguë du système nerveux périphérique)"
+    },
+    {
+     "n": 28,
+     "title": "Examen microscopique",
+     "text": "mouvements actifs en vol de mouches ; ailes de mouette"
+    },
+    {
+     "n": 29,
+     "title": "Isolement",
+     "text": "température optimale d'incubation à 42°C-43°C, conditions microaérophiles, 48-72 heures"
+    },
+    {
+     "n": 31,
+     "title": "Traitement, prophylaxie",
+     "text": "L'antibiotique de choix pour une gastro-entérite est l'érythromycine"
+    }
+   ]
+  },
+  {
+   "id": "courbes-b6",
+   "name": "Cours 6 Vibrio, Helicobacter, spirochètes",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Le genre Vibrio",
+     "text": "Le genre Vibrio\nCaractères généraux: Ce sont des bacilles Gram négatifs, courbés en forme de virgule, mobiles, aérobies, facultativement anaérobies, non sporulés. Ils sont positifs à l'oxydase, fermentent le glucose, généralement sans production de gaz, et réduisent les nitrites de nitrates.\nL`habitat: Ces microorganismes sont généralement isolés du milieu aquatique (eau douce, salée, marine). Les espèces halophiles (par exemple V. parahaemolyticus, V. vulnificus, V. alginolyticus) se limitent aux eaux marines, tandis que les espèces non halophiles (par exemple V. cholerae) se propagent également dans les eaux douces. La présence de vibrions dans l'eau douce est transitoire. V. cholerae a été isolé des matières fécales des patients et de porteurs en bonne santé, sa présence dans les matières fécales ayant toujours une signification clinique."
+    },
+    {
+     "n": 2,
+     "title": "La pathogénicité et signification clinique: Les vibrions possèdent de nombreux facteurs pathogènes, le plus important ét",
+     "text": "La pathogénicité et signification clinique: Les vibrions possèdent de nombreux facteurs pathogènes, le plus important étant l'entéro-toxine du vibrion cholérique, qui provoque l'apparition de selles aqueuses présentant un aspect riziforme caractéristique, suivies d'une déshydratation intense avec hémoconcentration, choc hypovolémique et acidose métabolique. Le choléra est une intoxication alimentaire aiguë - une gastro-entérite aiguë, caractéristique de l'homme. On peut le trouver dans certaines régions du monde sous une forme endémique. D'autres espèces de Vibrio sont à l'origine d'infections gastro-intestinales et extra-intestinales, allant d'infections cutanées à une septicémie très grave. Ainsi, V. parahaemolyticus (deuxième espèce par ordre de fréquence), V. vulnificus, provoquent une gastro-entérite aiguë après la consommation de \"fruits de mer\". Ils produisent parfois des infections extra-entérales (infections de plaies, otites, conjonctivites, pneumonies).\nDiagnostic de laboratoire\nLe diagnostic bactériologique basé sur l'isolement et l'identification des vibrations du choléra dans les matières fécales présente un intérêt médical.\nPrélèvement: Le produit pathologique est représenté par des fragments riziformes de mucus provenant des selles."
+    },
+    {
+     "n": 3,
+     "title": "Examen microscopique: Le produit natif examiné au microscope sur fond sombre met en évidence la mobilité accentuée des v",
+     "text": "Examen microscopique: Le produit natif examiné au microscope sur fond sombre met en évidence la mobilité accentuée des vibrions. Les frottis de coloration Gram indiquent les bacilles gram-négatifs courbés, en forme de virgule.\nVibrio cholerae (coloration de Gram)\nL'isolement est effectué dans de l'eau peptonée alcaline (pH 9) ou dans un milieu sélectif à la bile et aux sels biliaires (TCBS) à pH 8. Sur un milieu sélectif tel que Mac Conkey, le vibrion cholérique produit des colonies sans lactose.\nL'identification finale est basée sur des tests biochimiques et la spécification de groupes et de biotypes, au moyen de réactions d'agglutination.\nLe diagnostic sérologique met en évidence la présence d’agglutinines anticholériques dans le sang.\nTraitement, prophylaxie\nLe traitement consiste en une réhydratation massive du patient et une antibiothérapie. Le choix est un traitement avec la tétracycline (doxycycline) ou le cotrimoxazole. V. vulnificus est naturellement résistant à la colistine et sensible à la carbénicilline, ce qui le distingue des autres vibrions. Une prophylaxie spécifique est faite par vaccination (dans les zones d'endémie) et permet une immunisation à court terme.\nHelicobacter pylori\nFamille: Helicobacteraceae\nGenre: Helicobacter"
+    },
+    {
+     "n": 4,
+     "title": "Ces germes ressemblent d’un point de vue morphologique, aux germes du genre Campylobacter. Ce sont des bactéries à Gram ",
+     "text": "Ces germes ressemblent d’un point de vue morphologique, aux germes du genre Campylobacter. Ce sont des bactéries à Gram négatif, incurvés ou spiralés, présentant 4 à 6 flagelles sur l’un des pôles de la bactérie.\nHelicobacter pylori (microscopie électronique)\nHelicobacter pylori est l’espèce caractéristique du genre, associée aux gastrites, ulcères gastriques et carcinomes gastriques.\nLocalisation: Cette espèce vit exclusivement dans la muqueuse gastrique de l'homme.\nPouvoir pathogène: Helicobacter pylori produit une protéase lui conférant des propriétés d'altération de la muqueuse gastrique, ce qui empêche l'acide gastrique de se répandre correctement. Elle produit également une uréase, lui permettant de survivre facilement dans l'environnement très acide de l'estomac, cette enzyme sécrétée transforme l'urée en ammoniac et en dioxyde de carbone.\nL'ammoniac étant toxique pour les cellules épithéliales, elle va, avec l'aide d'autres enzymes (protéase, catalase...), endommager la surface des cellules épithéliales, enclenchant de ce fait le processus de formation d'ulcères.\nHelicobacter pylori cause plusieurs maladies plus ou moins graves selon les individus:\n- Une dyspepsie non ulcéreuse,\n- Des ulcères gastriques et/ou duodénaux,\n- Des gastrites chroniques,\n- Une malabsorption de la vitamine B12,\n- Des cancers (cancer de l'estomac, adénocarcinome...)."
+    },
+    {
+     "n": 5,
+     "title": "Helicobacter serait l'un des principaux facteurs de risque du cancer gastrique.",
+     "text": "Helicobacter serait l'un des principaux facteurs de risque du cancer gastrique.\nDans l’organisme, les germes peuvent persister pendant des mois, ou même toute la vie. Les individus infectés développent une réponse immunitaire de longue durée.\nVoie de transmission: La transmission est essentiellement interhumaine, par voie féco-orale ou oro-oral, la contamination se fait par un contact direct avec la salive infectée par des régurgitations ou lors des vomissements. La transmission par les selles, suite à un contact par l’intermédiaire des mains ou encore à cause de l’eau et d’aliments contaminés, est plus rare et se rencontre plutôt dans les pays en voie de développement où l’hygiène est déficiente.\nDiagnostic bactériologique:\nIl met en jeu des méthodes invasives et non-invasives. Les méthodes invasives de diagnostic reposent sur l'obtention de biopsies gastriques, obtenues par fibroscopie.\n- Examen histologique: Il consiste à détecter des bactéries spiralées qui se forment en surface après coloration par Hématoxyline-Éosine-Safran (HES) ou Giemsa."
+    },
+    {
+     "n": 6,
+     "title": "- Culture: Elle nécessite des conditions particulières de transport de la biopsie et un broyage. Elle est effectuée sur ",
+     "text": "- Culture: Elle nécessite des conditions particulières de transport de la biopsie et un broyage. Elle est effectuée sur un milieu enrichi, contenant des antibiotiques et maintenu 7 jours à 37°C en atmosphère micro-aérobie. L'identification de H.pylori est basée sur des tests biochimiques (oxydase-positif, catalase-positif, uréase-positifs). Elle permet l'étude de la sensibilité aux antibiotiques.\nHelicobacter pylori (milieu Colombia sang agar)\n- Test à l'uréase: C'est un test spécial pour cette bactérie. Il est basé sur la production abondante d'uréase par H.pylori. Une biopsie, où ces bactéries sont présentes, est mise dans un milieu contenant de l'urée. Elles vont l'hydrolyser en libérant de l'ammoniaque, ce qui augmente le pH et fait virer un indicateur en une heure.\n- Microscopie optique: Les Helicobacter sont des mobiles à Gram négatif, elles ont une forme spiralée et possèdent 4 à 6 flagelles situés à l'un de ses pôles.\nHelicobacter pylori (coloration de Gram)\nLes méthodes non invasives sont les suivantes:\nH. pylori peut également être diagnostiqué par des réactions antigène-anticorps:\n- Identification des anticorps anti-H. pylori dans les sérums des patients. Il est le plus couramment utilisé ayant des dosages immuno-chromatographiques ou immunoenzymatiques rapides sont disponibles. Le résultat négatif exclut l'infection et le positif ne montre pas si l'infection est récente."
+    },
+    {
+     "n": 7,
+     "title": "- Identification des antigènes de H. pylori dans les fèces par des tests immuno-chromatographiques rapides ou par PCR.",
+     "text": "- Identification des antigènes de H. pylori dans les fèces par des tests immuno-chromatographiques rapides ou par PCR.\n- Le test respiratoire à l'urée: Le test consiste à faire ingérer au patient une solution d'urée marquée au carbone radioactif.\nSi la bactérie est présente, l'urée est transformée en ammoniac et gaz carbonique radio-marqué. Ce dernier passe alors dans le sang et est éliminé dans l'air expiré.\nDeux prélèvements d'air sont effectués (il faut expirer fortement dans un récipient approprié):\n- Le premier après avoir bu la moitié de la solution préparée,\n- Le second, 30 minutes après avoir bu la seconde moitié de la préparation.\n-PCR : Identification des antigènes d’H.pylori dans les matières fécales.\nSensibilité aux antibiotiques: Le traitement consiste à éradiquer la bactérie avec la « triple thérapie ». Pour cela, on associe deux antibiotiques actifs: Amoxicilline et Tétracycline (ou Clarithromycine, qui est un macrolide) et un anti-acide afin d'inhiber la pompe à protons : Oméprazole. Helicobacter pylori présente une résistance naturelle à Cefsulodin (Céphalosporine de troisième génération), à l’acide Nalidixique, Sulfonamide, Trimetoprim, Vancomycine.\nLe genre Treponema"
+    },
+    {
+     "n": 8,
+     "title": "Treponema pallidum est l’agent étiologique de la syphilis, maladie générique, spécifique humaine. Hors ce fait, il y a a",
+     "text": "Treponema pallidum est l’agent étiologique de la syphilis, maladie générique, spécifique humaine. Hors ce fait, il y a aussi des autres espèces d’intérêt médical qui donnent des maladies non vénériennes, constitues dans le si dénommé group de la syphilis tropical, et aussi des tréponèmes saprophytes localisées surtout au niveau de la muqueuse buccale et génitale.\nCaractères morphologiques:\n- Tr. Pallidum se peut mettre en évidence en stat de vie dans la sérosité du niveau du chancre, l’examen se fait au microscope avec le fond foncé; présente une forme hélicoïdale, avec extrémités effilâtes, très mobile, en présentant des mouvements des mouvements de rotatives, flexion, vissage, translation.\n- les préparâtes fixes se colorèrent par la méthode Fontana-Tribondeau d’imprégnation argentique, ou les tréponèmes sont argentées brillantes sur le fond obscur du préparât.\nTreponema pallidum (coloration Fontana-Tribondeau)\nCaractères culturales: Jusqu’au présent on n’a pas réussi à cultiver des tréponèmes pathogènes sur milieux de culture.\nLa résistance dans le milieu externe est très basse, les tréponèmes en perdant pratiquement la virulence hors l’organisme en approximatif 2 heures.\nLa structure antigénique est formée du:\n-   l’antigène Wassermann, de nature lipidique, commun pour tous les tréponèmes (le cardiolipide);\n-   un antigène protéique « de group », commun pour le genre Treponema;"
+    },
+    {
+     "n": 9,
+     "title": "-   antigènes protéiques et antigènes polyosidiques spécifiques Tr. Pallidum.",
+     "text": "-   antigènes protéiques et antigènes polyosidiques spécifiques Tr. Pallidum.\nLe pouvoir pathogène: La syphilis est une maladie avec transmission sexuelle, qui se développe en trois étapes successives, après une période d’incubation d’approximativement 3 semaines depuis le contact infectant.\n-   la phase primaire, dont la lésion caractéristique est le chancre syphilitique (non douloureux, bien circonscris, avec une base d’induration), localisé prédominent au niveau de la muqueuse génitale, du quelle par pression s’élimine une sérosité riche en tréponèmes ; elle est accompagnée par adénopathie satellite. Le chancre primaire se guérit spontanément, même dans l’absence d’un traitement, en approximatif 3 semaines, sans cicatrices, en donnant au malade l’impression illusoire qu’il a guéri.\n-   la phase secondaire se produit au 4-6 semaines depuis l’apparition du chancre, par des lésions maculo-papuleuses, dénommées roséoles syphilitiques, répandues dans des diverses zones du corps, et qui aussi se guérissent spontanément ;"
+    },
+    {
+     "n": 10,
+     "title": "-   la phase tertiaire, se produit seulement au approximatif 50% des malades infectés, traduite par des lésions graves d",
+     "text": "-   la phase tertiaire, se produit seulement au approximatif 50% des malades infectés, traduite par des lésions graves de nécrose et sclérose destructives, connues sous le nom de gommes syphilitiques, avec des localisations muqueuses, cutanées, osseuses, vasculaires, viscérales; se produisent des lésions nerveuses avec paralysie généralisée progressive, l’affection de la moelle épinière (tabes), de l’aorte (anévrismes). En reste, 25% des cases se guérit spontané, et 25% ont une évolution lente, qui peut durer toute la vie (bien sûr, le passage d’une phase a une autre se passe dans l’absence d’un traitement adéquat).\nLa syphilis congénital résulte par la contamination transplacentaire du fœtus, d’habitude lorsque l’infection de la mère se passe dans la IIème moitié de la grossesse ; mais même comme ça, c’est possible avoir un enfant sain, avec sérologie positive, par transfère passif d’IgG. La contamination dans les premières mois de grossesse, ou si la mère est malade pendant la conception détermine l’avortement ou la naissance d’un fœtus mort.\nL’immunité.\n-   l’immunité humorale est donne par des anticorps qu’apparent encore depuis les premiers semaines de l’infection et se maintenant durant toute l’évolution de la maladie, dans l’absence d’un traitement correct, ou d’un administré tardif. Les principaux anticorps sont:\n-   de type Wasseramann"
+    },
+    {
+     "n": 11,
+     "title": "-   antitréponèmiques : imobilysines (apparent au 3-4 semaines après les anticorps de type Wassermann, mais aussi dispar",
+     "text": "-   antitréponèmiques : imobilysines (apparent au 3-4 semaines après les anticorps de type Wassermann, mais aussi disparait les derniers) anticorps d’immunofluorescence (sont les premiers qu’apparent) antipoétiques de groupe Reiter (sur le deuxième place dans l’ordre de l’apparition). Les anticorps élaborés dans syphilis ne confèrent pas protection.\n-   l’immunité de type cellulaire assure une protection plus efficiente que les anticorps.\nLe diagnostic de laboratoire se peut faire direct par la misse en évidence du Tr, pallidum dans la période primaire, et indirect, par l’évidence des anticorps, par des différentes réactions sérologiques.\n-   l’évidence directe dans la sérosité du chancre primaire, se peut faire par préparât natif entre lame et lamelle, examiné puis en champs obscur, ou par des préparâtes fixés et colorés (Giemsa, imprégnation argentique, etc.). Le test d’immunofluorescence directe met en évidence les tréponèmes directement dans le produit pathologique, et est d’une grande spécificité.\n-   le diagnostic sérologique est fondé sur deux groupes de tests:\n-   tests avec antigènes cardiolipidiques, obtenues du cœur de bœuf, qui mettent en évidence les anticorps antilipidiques, par :"
+    },
+    {
+     "n": 12,
+     "title": "-   réactions de floculation de type VDRL (Veneral Disease Research Laboratory), qui se positivent précoce, sont sensibl",
+     "text": "-   réactions de floculation de type VDRL (Veneral Disease Research Laboratory), qui se positivent précoce, sont sensibles, mais pas assez spécifiques, en pouvant donner des résultats false positives. On utilise avec succès comme tests de screening, de dépistage en masse.\n- réactions de fixage du complément, au chaud (la réaction Bordet-Wassermann RBW) et au froid, avec spécificité grande, mais moins sensibles. Il est recommandé que pour le diagnostic de la syphilis on fait concomitant une réaction de floculation et une RFC avec antigène cardiolipidique.\n-   tests avec antigènes tréponèmiques spécifiques: immunofluorescence indirecte, tests ELISA, et autres.\nLe traitement est avec Pénicilline, jusqu’au présent n’ont pas été sélectées des souches résistantes.\nEpidémiologie. La source d’infection est seulement l’homme malade de syphilis, la contagiosité en étant plus grande pendant les premières deux phases de la maladie. La transmission est principalement sexuelle.\nLe genre Borrelia\nFamille: Spirochaetaceae\nGenre: Les Spirochètes du genre Borrelia sont des bactéries à Gram négatif, spiralées (3-20 spirales, larges), grandes, mobiles (flagellées), non-capsulée, non-sporulées, avec une croissance lentes et de hautes exigences nutritives. De plus, elles sont anaérobies ou micro-aérophiles.\nLocalisation: Essentiellement chez l’animal (mammifères, oiseaux, arthropodes).\nPouvoir pathogène:"
+    },
+    {
+     "n": 13,
+     "title": "Les espèces du genre Borrelia sont responsables de deux maladies importantes: La borréliose de Lyme et la fièvre récurre",
+     "text": "Les espèces du genre Borrelia sont responsables de deux maladies importantes: La borréliose de Lyme et la fièvre récurrente.\nVoie de transmission: La fièvre récurrente est déterminée par Borrelia recurentis et est transmise par les poux. La maladie de Lyme (maladie de l’érythème migrant) est causée par Borrelia burgdorferi et est transmise par les tiques du genre Ixodes.\nDiagnostic bactériologique: Le diagnostic est uniquement direct.\nPrélèvement: Examen direct à partir des maladies et de leurs lésions est possible, mais difficile. Le germe a pu être isolé sur des lésions cutanées, le sang, le LCR et le liquide articulaire.\nL’isolation peut se faire in vivo, en particulier sur les Arthtropodes vecteurs. In vivo, on a réussi à cultiver B.recurrentis sur des milieux complexes (Kelly, Dodge) et B.burgdorferi sur milieu Kelly modifié). Les bactéries se développent en microaérophilie à un pH de 7,2 et à la température de 28-30°C. La croissance est lente : 2 à 3 semaines.\nExamen microscopique: C’est la méthode de diagnostic la plus sensible pour la fièvre récurrente, les germes seront observés au cours de l’épisode fébrile et sur frottis de sang périphérique (coloration Giemsa ou Wright).\nPour la maladie de Lyme, on analysera le sédiment du LCR et le frottis sanguin en coloration acridine orange, Giemsa ou immunofluorescence directe."
+    },
+    {
+     "n": 14,
+     "title": "Identification: On observe de longues (5-25µm) spirochètes spiralées avec 3 à 20 tours, elles sont flexibles, très mobil",
+     "text": "Identification: On observe de longues (5-25µm) spirochètes spiralées avec 3 à 20 tours, elles sont flexibles, très mobiles, avec des mouvements de translation et de rotation. Les extrémités sont effilées.\nBorellia sp. (Coloration May-Grünwald-Giemsa)\nDiagnostic sérologique: La valeur du diagnostic sérologique est réduite, du fait de fréquentes mutations antigéniques dans une même souche durant l’infection à Borrelia recurrentis.\nDans le cas de la Borreliose de Lyme, les tests sérologiques sont très importants pour la confirmation du diagnostic clinique. Ils détectent les anticorps spécifiques anti-Borrelia de type IgM et IgG.\nOn procède à un test EIA (Enzyme ImmunoAssay) ou IFA, si le résultat est positif, on doit confirmer la suspicion de la maladie par un test Western Blot.\nSensibilité: Dans le cas de la fièvre récurrente, la Doxiciline est l’antibiotique de choix, mais est à éviter chez la femme enceinte et le jeune enfant. On préferera alors l’Erythromycine.\nDans le cas de la maladie de Lyme: Aminopénicilline (Ampicilline, Amoxicilline) ou des Cyclines (Minocycline, Doxycycline) et dans le stade tardif de la maladie: Ceftriaxone.\nLe genre Leptospira"
+    },
+    {
+     "n": 15,
+     "title": "Caractères généraux: Ce sont des bactéries en spirale (avec des spirales très minces et denses) avec une extrémité ou le",
+     "text": "Caractères généraux: Ce sont des bactéries en spirale (avec des spirales très minces et denses) avec une extrémité ou les deux en forme de crochet (se déplaçant à travers des tissus intacts), mobiles, strictement aérobies, gram-négatives, non encapsulées, non sporulées.\nConsidérations taxonomiques: Le genre Leptospira a deux espèces: L. interrogans et L. biflexa. Parmi les espèces de L. interrogans, il existe plus de 200 sérotypes pathogènes pour l'homme et les animaux, mais seuls quelques-uns sont associés à une maladie humaine. L'espèce L. biflexa réunit plus de 60 saprophytes, dont certains sont pathogènes.\nL`habitat: Les leptospires sont répandus dans le monde entier. Le réservoir d'infection humain est l'animal (le rat pour L. ictehaemorrhagiae, le chien pour L. canicola et le porc pour L. pomona). Les animaux infectés éliminent les germes par urine ou matières fécale, en contaminant l'environnement extérieur (rivières, étangs, lacs, sols, etc.). La transmission à l'homme se fait directement (par manipulation d'animaux infectés) ou indirectement (via de l'eau contaminée). Les leptospiroses sont souvent une maladie de nature professionnelle."
+    },
+    {
+     "n": 16,
+     "title": "La pathogénicité et signification clinique: La gravité et la forme clinique de la leptospirose varient: bénigne, atypiqu",
+     "text": "La pathogénicité et signification clinique: La gravité et la forme clinique de la leptospirose varient: bénigne, atypique, pseudo-grippale, anictérique, allant jusqu’à des formes ictériques, avec affectation hépatique, rénale, méningite et maladie de Weil (produite par L. interrogans sérovar icterohemoragiae).\nLe diagnostic de laboratoire: est bactériologique et sérologique. Il est effectué uniquement au niveau des laboratoires de référence.\nTraitement, prophylaxie: Le traitement est effectué avec de la pénicilline, de l’ampicilline, de la tétracycline / doxycycline ou du chloramphénicol, mais n’est efficace que s’il est institué à un stade précoce de la maladie. En tant que maladie à prédominance professionnelle, la prophylaxie n’est pas spécifique et fait référence à l’application de mesures d’hygiène individuelles et collectives au travail (port de bottes, de gants, etc.). La lutte contre les rongeurs, la dératisation, la vaccination des animaux (de ferme et domestiques – les chiens), le traitement étiologique des animaux malades et le drainage de l'eau contaminée aident à prévenir l'infection."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "courbes-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle enzyme protège H. pylori de l'acidité de l'estomac ?",
+   "o": [
+    "L'uréase",
+    "La coagulase",
+    "L'amylase",
+    "La lipase"
+   ],
+   "h": "Elle transforme l'urée en ammoniac.",
+   "e": "Uréase, base de plusieurs tests.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 8,
+    "quote": "Par la production de l'uréase"
+   }
+  },
+  {
+   "id": "courbes-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Où sont situés les flagelles de H. pylori ?",
+   "o": [
+    "À un seul pôle",
+    "Tout autour de la cellule",
+    "Aux deux pôles",
+    "Il n'en possède pas"
+   ],
+   "h": "Il en a 4 à 6.",
+   "e": "4 à 6 flagelles à un pôle.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 3,
+    "quote": "4-6 flagelles située à l’un des poles"
+   }
+  },
+  {
+   "id": "courbes-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel test sans endoscopie détecte H. pylori dans l'air expiré ?",
+   "o": [
+    "Le test à l'urée marquée",
+    "Le test de Elek",
+    "Le test à l'oxydase",
+    "Le test de coagulation"
+   ],
+   "h": "Le patient boit une solution.",
+   "e": "L'urée marquée devient ammoniac et gaz carbonique.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 7,
+    "quote": "Le test respiratoire à l'urée"
+   }
+  },
+  {
+   "id": "courbes-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "En quoi consiste la triple thérapie contre H. pylori ?",
+   "o": [
+    "Oméprazole et deux antibiotiques",
+    "Trois antibiotiques sans oméprazole",
+    "Un antibiotique et deux vaccins",
+    "Oméprazole et deux antiviraux"
+   ],
+   "h": "Il faut aussi réduire l'acidité.",
+   "e": "Oméprazole + amoxicilline + clarithromycine ou métronidazole.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 16,
+    "quote": "on utilize la triple thérapie"
+   }
+  },
+  {
+   "id": "courbes-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle forme a Campylobacter ?",
+   "o": [
+    "Une forme de lettre S",
+    "Une forme de grappe",
+    "Une forme de chaînette",
+    "Une forme de grain de café"
+   ],
+   "h": "Son nom veut dire « courbe ».",
+   "e": "Bacille Gram négatif spiralé ou en S.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 19,
+    "quote": "forme de la lettre S"
+   }
+  },
+  {
+   "id": "courbes-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle maladie donne le plus souvent C. jejuni ?",
+   "o": [
+    "Une gastro-entérite",
+    "Une pneumonie",
+    "Une méningite",
+    "Un ulcère gastrique"
+   ],
+   "h": "Aliments d'origine animale.",
+   "e": "Gastro-entérite, parfois sanglante.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 25,
+    "quote": "causées par C. jejuni sont gastro-entérites"
+   }
+  },
+  {
+   "id": "courbes-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle complication nerveuse est liée à C. jejuni ?",
+   "o": [
+    "Le syndrome de Guillain-Barré",
+    "La maladie de Creutzfeldt-Jakob",
+    "La panencéphalite sclérosante",
+    "La paralysie diphtérique"
+   ],
+   "h": "Paralysie du système nerveux périphérique.",
+   "e": "Guillain-Barré.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 26,
+    "quote": "syndrome de Guillain - Barré"
+   }
+  },
+  {
+   "id": "courbes-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle forme a Vibrio cholerae ?",
+   "o": [
+    "Une virgule",
+    "Une grappe de raisin",
+    "Un tire-bouchon",
+    "Une massue"
+   ],
+   "h": "Un signe de ponctuation.",
+   "e": "Bacille Gram négatif en virgule, oxydase positif.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 1,
+    "quote": "courbés en forme de virgule"
+   }
+  },
+  {
+   "id": "courbes-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel aspect ont les selles du choléra ?",
+   "o": [
+    "Aqueuses et riziformes",
+    "Sanglantes et purulentes",
+    "Noires et collantes",
+    "Dures et décolorées"
+   ],
+   "h": "Comme de l'eau de riz.",
+   "e": "Aspect riziforme, puis déshydratation intense.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 2,
+    "quote": "un aspect riziforme caractéristique"
+   }
+  },
+  {
+   "id": "courbes-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quel est le premier traitement du choléra ?",
+   "o": [
+    "La réhydratation massive",
+    "L'antitoxine en injection",
+    "La chirurgie digestive",
+    "La vaccination en urgence"
+   ],
+   "h": "Le malade perd beaucoup d'eau.",
+   "e": "Réhydratation, plus doxycycline ou cotrimoxazole.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 3,
+    "quote": "une réhydratation massive du patient"
+   }
+  },
+  {
+   "id": "courbes-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle maladie donne Treponema pallidum ?",
+   "o": [
+    "La syphilis",
+    "La maladie de Lyme",
+    "La leptospirose",
+    "Le typhus"
+   ],
+   "h": "Maladie sexuelle en trois phases.",
+   "e": "Syphilis.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 8,
+    "quote": "Treponema pallidum est l’agent étiologique de la syphilis"
+   }
+  },
+  {
+   "id": "courbes-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelle lésion marque la phase primaire de la syphilis ?",
+   "o": [
+    "Le chancre",
+    "La roséole",
+    "La gomme",
+    "Le bubon"
+   ],
+   "h": "Elle ne fait pas mal.",
+   "e": "Chancre indolore à base indurée ; guérit seul en 3 semaines.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 9,
+    "quote": "dont la lésion caractéristique est le chancre syphilitique"
+   }
+  },
+  {
+   "id": "courbes-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelle lésion marque la phase tertiaire de la syphilis ?",
+   "o": [
+    "La gomme",
+    "Le chancre",
+    "La roséole",
+    "L'érythème migrant"
+   ],
+   "h": "Lésion destructrice.",
+   "e": "Primaire : chancre ; secondaire : roséole ; tertiaire : gomme.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 10,
+    "quote": "gommes syphilitiques"
+   }
+  },
+  {
+   "id": "courbes-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel antibiotique traite la syphilis ?",
+   "o": [
+    "La pénicilline",
+    "La vancomycine",
+    "La rifampicine",
+    "La colistine"
+   ],
+   "h": "Aucune souche résistante selon le cours.",
+   "e": "Pénicilline.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 12,
+    "quote": "Le traitement est avec Pénicilline"
+   }
+  },
+  {
+   "id": "courbes-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel vecteur transmet la maladie de Lyme ?",
+   "o": [
+    "La tique",
+    "Le pou",
+    "La puce",
+    "Le moustique"
+   ],
+   "h": "Genre Ixodes.",
+   "e": "Borrelia burgdorferi, tique Ixodes.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 13,
+    "quote": "transmise par les tiques du genre Ixodes"
+   }
+  },
+  {
+   "id": "courbes-q016",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel vecteur transmet la fièvre récurrente ?",
+   "o": [
+    "Le pou",
+    "La tique",
+    "La puce",
+    "Le moustique"
+   ],
+   "h": "Germe : Borrelia recurrentis.",
+   "e": "Le pou selon le cours.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 13,
+    "quote": "est transmise par les poux"
+   }
+  },
+  {
+   "id": "courbes-q017",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel animal est le réservoir de L. icterohaemorrhagiae ?",
+   "o": [
+    "Le rat",
+    "Le chien",
+    "Le porc",
+    "Le chat"
+   ],
+   "h": "L'animal contamine l'eau par son urine.",
+   "e": "Rat ; chien pour L. canicola ; porc pour L. pomona.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 15,
+    "quote": "le rat pour L. ictehaemorrhagiae"
+   }
+  },
+  {
+   "id": "courbes-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelles maladies sont liées à H. pylori ?",
+   "o": [
+    "L'ulcère gastrique",
+    "La gastrite",
+    "Le cancer gastrique",
+    "La syphilis",
+    "Le choléra"
+   ],
+   "h": "Toutes touchent le même organe.",
+   "e": "Gastrite, ulcères, cancer gastrique.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 2,
+    "quote": "impliqués dans l'étiologie d’ulcers gastriques"
+   }
+  },
+  {
+   "id": "courbes-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelles conditions faut-il pour cultiver Campylobacter ?",
+   "o": [
+    "Une température de 42-43 °C",
+    "Peu d'oxygène",
+    "Une température de 4 °C",
+    "Un milieu sans eau"
+   ],
+   "h": "Il est microaérophile.",
+   "e": "42-43 °C, microaérophile, 48-72 h.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "courbes-b51",
+    "slide": 29,
+    "quote": "conditions microaérophiles, 48-72 heures"
+   }
+  },
+  {
+   "id": "courbes-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Décris le choléra : germe, signes, traitement.",
+   "a": [
+    "V. cholerae, bacille Gram négatif en virgule",
+    "Selles riziformes et déshydratation intense",
+    "Réhydratation massive et doxycycline"
+   ],
+   "h": "Virgule, riz, eau.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 2,
+    "quote": "suivies d'une déshydratation intense"
+   }
+  },
+  {
+   "id": "courbes-o002",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Décris les trois phases de la syphilis.",
+   "a": [
+    "Incubation d'environ 3 semaines",
+    "Primaire : chancre indolore",
+    "Secondaire : roséoles",
+    "Tertiaire : gommes"
+   ],
+   "h": "Chancre, roséole, gomme.",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 9,
+    "quote": "qui se développe en trois étapes successives"
+   }
+  },
+  {
+   "id": "courbes-o003",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Compare Borrelia et Leptospira.",
+   "a": [
+    "Borrelia burgdorferi : Lyme, tiques",
+    "Borrelia recurrentis : fièvre récurrente, poux",
+    "Leptospira : animaux et eau contaminée, forme grave de Weil avec atteinte du foie et du rein"
+   ],
+   "h": "Vecteurs ou eau ?",
+   "tags": [],
+   "source": {
+    "doc": "courbes-b6",
+    "slide": 16,
+    "quote": "maladie de Weil"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Helicobacter, Campylobacter, Vibrio et spirochètes",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Helicobacter pylori",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram −**, spiralé, **4-6 flagelles** à un pôle, oxydase +, catalase +, **uréase +++**. Vit dans l'**estomac** de l'homme."
+    },
+    {
+     "id": "b3",
+     "k": "clin",
+     "t": "**Gastrite, ulcère, cancer gastrique.** Transmission oro-orale ou féco-orale."
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Diagnostic : **biopsie** (test à l'uréase, histologie, culture) ou **test respiratoire à l'urée**, antigènes dans les selles, anticorps."
+    },
+    {
+     "id": "b5",
+     "k": "piege",
+     "t": "Triple thérapie : **oméprazole + amoxicilline + clarithromycine** (ou métronidazole)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Campylobacter",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Gram −** en **S**, un flagelle, **microaérophile**, pousse à **42-43 °C**, mouvement « en vol de mouches »."
+    },
+    {
+     "id": "b8",
+     "k": "clin",
+     "t": "**C. jejuni** : **gastro-entérite** (animaux, lait, viande mal cuite), puis parfois **Guillain-Barré**. **C. fetus** : septicémie, avortements."
+    },
+    {
+     "id": "b9",
+     "k": "piege",
+     "t": "Traitement : **érythromycine**."
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Vibrio cholerae",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Gram −** en **virgule**, très mobile, **oxydase +**, milieu **aquatique**."
+    },
+    {
+     "id": "b12",
+     "k": "clin",
+     "t": "**Choléra** : selles « **eau de riz** », **déshydratation** intense, choc."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Culture : eau peptonée alcaline ou **TCBS**."
+    },
+    {
+     "id": "b14",
+     "k": "piege",
+     "t": "Traitement : **réhydratation massive** + doxycycline."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "V. parahaemolyticus, V. vulnificus : gastro-entérite après des fruits de mer."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "4. Treponema pallidum",
+     "sec": 4
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "**Syphilis**, sexuelle ou de la mère au fœtus. Ne se cultive **pas**. Fond noir ou imprégnation **argentique**."
+    },
+    {
+     "id": "b18",
+     "k": "table",
+     "cap": "Les 3 phases",
+     "rows": [
+      [
+       "**Primaire** (3 semaines après le contact)",
+       "**Chancre** indolore, induré, guérit seul"
+      ],
+      [
+       "**Secondaire** (4-6 semaines après)",
+       "**Roséole**"
+      ],
+      [
+       "**Tertiaire** (environ 50 % des malades)",
+       "**Gomme** : nécrose, sclérose"
+      ]
+     ],
+     "head": [
+      "Phase",
+      "Lésion"
+     ]
+    },
+    {
+     "id": "b19",
+     "k": "def",
+     "t": "Sérologie : **VDRL** (sensible, peu spécifique), puis tests **tréponémiques** (spécifiques). Traitement : **pénicilline**."
+    },
+    {
+     "id": "b20",
+     "k": "h2",
+     "t": "5. Borrelia et Leptospira",
+     "sec": 5
+    },
+    {
+     "id": "b21",
+     "k": "table",
+     "cap": "Trois maladies",
+     "rows": [
+      [
+       "**Borrelia burgdorferi**",
+       "**Lyme** (érythème migrant)",
+       "**Tique**"
+      ],
+      [
+       "**Borrelia recurrentis**",
+       "**Fièvre récurrente**",
+       "**Pou**"
+      ],
+      [
+       "**Leptospira**",
+       "Leptospirose, forme grave = **Weil** (foie, rein)",
+       "**Rat**, chien, porc, eau souillée"
+      ]
+     ],
+     "head": [
+      "Germe",
+      "Maladie",
+      "Transmission"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Helicobacter, Campylobacter, Vibrio et spirochètes : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Helicobacter pylori",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram −**, spiralé, **4-6 flagelles** à un pôle, oxydase +, catalase +, **uréase +++**. Vit dans l'**estomac** de l'homme."
+    },
+    {
+     "id": "b3",
+     "k": "clin",
+     "t": "**Gastrite, ulcère, cancer gastrique.** Transmission oro-orale ou féco-orale."
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Diagnostic : **biopsie** (test à l'uréase, histologie, culture) ou **test respiratoire à l'urée**, antigènes dans les selles, anticorps."
+    },
+    {
+     "id": "b5",
+     "k": "piege",
+     "t": "Triple thérapie : **oméprazole + amoxicilline + clarithromycine** (ou métronidazole)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Campylobacter",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Gram −** en **S**, un flagelle, **microaérophile**, pousse à **42-43 °C**, mouvement « en vol de mouches »."
+    },
+    {
+     "id": "b8",
+     "k": "clin",
+     "t": "**C. jejuni** : **gastro-entérite** (animaux, lait, viande mal cuite), puis parfois **Guillain-Barré**. **C. fetus** : septicémie, avortements."
+    },
+    {
+     "id": "b9",
+     "k": "piege",
+     "t": "Traitement : **érythromycine**."
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Vibrio cholerae",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Gram −** en **virgule**, très mobile, **oxydase +**, milieu **aquatique**."
+    },
+    {
+     "id": "b12",
+     "k": "clin",
+     "t": "**Choléra** : selles « **eau de riz** », **déshydratation** intense, choc."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Culture : eau peptonée alcaline ou **TCBS**."
+    },
+    {
+     "id": "b14",
+     "k": "piege",
+     "t": "Traitement : **réhydratation massive** + doxycycline."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "4. Treponema pallidum",
+     "sec": 4
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Syphilis**, sexuelle ou de la mère au fœtus. Ne se cultive **pas**. Fond noir ou imprégnation **argentique**."
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "cap": "Les 3 phases",
+     "rows": [
+      [
+       "**Primaire** (3 semaines après le contact)",
+       "**Chancre** indolore, induré, guérit seul"
+      ],
+      [
+       "**Secondaire** (4-6 semaines après)",
+       "**Roséole**"
+      ],
+      [
+       "**Tertiaire** (environ 50 % des malades)",
+       "**Gomme** : nécrose, sclérose"
+      ]
+     ],
+     "head": [
+      "Phase",
+      "Lésion"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Sérologie : **VDRL** (sensible, peu spécifique), puis tests **tréponémiques** (spécifiques). Traitement : **pénicilline**."
+    },
+    {
+     "id": "b19",
+     "k": "h2",
+     "t": "5. Borrelia et Leptospira",
+     "sec": 5
+    },
+    {
+     "id": "b20",
+     "k": "table",
+     "cap": "Trois maladies",
+     "rows": [
+      [
+       "**Borrelia burgdorferi**",
+       "**Lyme** (érythème migrant)",
+       "**Tique**"
+      ],
+      [
+       "**Borrelia recurrentis**",
+       "**Fièvre récurrente**",
+       "**Pou**"
+      ],
+      [
+       "**Leptospira**",
+       "Leptospirose, forme grave = **Weil** (foie, rein)",
+       "**Rat**, chien, porc, eau souillée"
+      ]
+     ],
+     "head": [
+      "Germe",
+      "Maladie",
+      "Transmission"
+     ]
+    }
+   ]
+  }
+ }
+}

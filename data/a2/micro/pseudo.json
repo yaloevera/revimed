@@ -1,0 +1,686 @@
+{
+ "schema": 1,
+ "id": "pseudo",
+ "v": 1,
+ "title": "Examen final · Pseudomonas et Acinetobacter",
+ "h1": "Pseudomonas et Acinetobacter",
+ "lead": "Cours 4.2, l'essentiel pour l'examen final.",
+ "source": "Cours 4.2 « Bacilles à Gram négatif non-fermentatifs »",
+ "sections": [
+  "1. Généralités",
+  "2. Pseudomonas aeruginosa",
+  "3. Acinetobacter"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "pseudo-b42",
+   "name": "Cours 4.2 Bacilles non-fermentatifs (texte des images)",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 2,
+     "title": "Bacilles à Gram négatif non-fermentatifs",
+     "text": "En fonction de leur aptitude à fermenter le glucose, il existe des bacilles fermentatifs et non-fermentatifs.\nNon-fermentatifs : 15% de tous les Gram négatif."
+    },
+    {
+     "n": 3,
+     "title": "Facteurs de risque",
+     "text": "immunosuppression, traumatismes (chirurgie, brûlures, blessures), implants de corps étrangers (cathéters urinaires, prothèses), administration des liquides (de dialyse, irrigations salines)"
+    },
+    {
+     "n": 5,
+     "title": "Genre Pseudomonas",
+     "text": "Sont des bacilles à gram négatifs, aérobies, mobiles, oxidase + et catalase positives, poussent sur Mac Conkey"
+    },
+    {
+     "n": 6,
+     "title": "Habitat",
+     "text": "Sont des bacilles ubiquistes, fréquemment répandus dans l'environnement et dans l'hôpital ; préfère l'humidité\nIndividus sains porteurs : 6%, patients hospitalisés 38%, immunodéprimés non-hospitalisés 78%"
+    },
+    {
+     "n": 8,
+     "title": "Pseudomonas aeruginosa",
+     "text": "est l'espèce pathogène la plus importante du genre\nEst souvent présente dans l'hôpital où elle provoque des infections nosocomiales"
+    },
+    {
+     "n": 11,
+     "title": "L'exotoxine A",
+     "text": "provoque une nécrose tissulaire, bloque la synthèse protéique"
+    },
+    {
+     "n": 12,
+     "title": "Pathogénèse",
+     "text": "P. aeruginosa devient pathogène quand l'immunité de l'organisme est compromise\nLa bactérie s'attache, colonise la peau et les muqueuses, envahit les structures locales, dissémination systémique"
+    },
+    {
+     "n": 13,
+     "title": "Signification clinique : la bactériémie",
+     "text": "est plus fréquente chez les patients avec une neutropénie, diabète, brûlures étendues et troubles hématologiques malignes"
+    },
+    {
+     "n": 14,
+     "title": "Ectime gangreneux",
+     "text": "Lésion tégumentaire : vésicules oedémateuses et progressent en hémorragie, nécrose et ulcération"
+    },
+    {
+     "n": 16,
+     "title": "Infections pulmonaires",
+     "text": "Chez les patients atteints de fibrose kystique : pneumonies chroniques"
+    },
+    {
+     "n": 17,
+     "title": "Autres localisations",
+     "text": "L'endocardite se produit dans le cas de l'abus des drogues par voie intraveineuse. Infections de l'oreille. Infections des brûlures."
+    },
+    {
+     "n": 19,
+     "title": "Autres infections",
+     "text": "voies urinaires (en particulier chez les patients cathétérisés), cornées (chez ceux avec des lentilles de contact), ostéomyélite"
+    },
+    {
+     "n": 23,
+     "title": "Culture",
+     "text": "Sur gelose simple tourne le milieu en vert due à la sécrétion d'un pigment non-fluorescent bleu : piocianine\nAutres pigments : pioverdine (vert fluorescent), piorubine (rouge foncé), piomelanine (noir)\nLa culture a d'habitude l'odeur des fleurs d'acacia"
+    },
+    {
+     "n": 25,
+     "title": "Colonies",
+     "text": "Sur gelose au sang les colonies sont grandes, grises, hémolytiques, parfois un éclat métallique\nSur les milieux lactosés les colonies sont lactose-négatives"
+    },
+    {
+     "n": 26,
+     "title": "Identification",
+     "text": "oxydase positive, présence des pigments caractéristiques et la croissance à 42 °C"
+    },
+    {
+     "n": 27,
+     "title": "Traitement",
+     "text": "Antibiotiques actifs : aztreonam, imipenem, meropenem, fluoroquinolone, cefalosporines de III-ème et de IV-ème génération"
+    },
+    {
+     "n": 28,
+     "title": "Infections graves",
+     "text": "on associe une aminoglycoside (gentamicine, amikacine, tobramycine) avec une betalactamine"
+    },
+    {
+     "n": 29,
+     "title": "Épidémiologie. Contrôle",
+     "text": "colonise particulièrement les milieux humides"
+    },
+    {
+     "n": 32,
+     "title": "Genre Acinetobacter",
+     "text": "bacilles à gram négatif, avec forme cocique, bacillaire ou coco-bacilaire, aérobies et oxidase - négatifs\ntrès répandus dans la nature et dans les hôpitaux (ventilateurs, humidificateurs, cathéters)"
+    },
+    {
+     "n": 33,
+     "title": "Espèces",
+     "text": "A. baumannii est le représentant de type du genre"
+    },
+    {
+     "n": 34,
+     "title": "Infections",
+     "text": "Produit 1-3% de toutes les infections nosocomiales : voies urinaires, pneumonies, méningites, septicémies\nLa bactériémie a été presque toujours associée à des cathéters intraveineux"
+    },
+    {
+     "n": 35,
+     "title": "Sensibilité",
+     "text": "Sont résistants aux pénicillines et aux céphalosporines I et II génération\nSont sensibles à la gentamicine, amikacine, tobramicine et aux cefalosporines de III et IV generation"
+    },
+    {
+     "n": 36,
+     "title": "Résistance",
+     "text": "Les souches multi-résistantes montrent une résistance à plus de deux des 5 classes d'antibiotiques\nLes souches pan-résistantes : résistantes à toutes les classes d'antibiotiques"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "pseudo-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Que signifie « non-fermentatif » ?",
+   "o": [
+    "Qui ne fermente pas le glucose",
+    "Qui ne pousse pas à l'air",
+    "Qui ne fabrique pas de spores",
+    "Qui ne possède pas de flagelle"
+   ],
+   "h": "On les oppose aux entérobactéries.",
+   "e": "Pseudomonas et Acinetobacter ne fermentent pas le glucose.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 2,
+    "quote": "En fonction de leur aptitude à fermenter le glucose"
+   }
+  },
+  {
+   "id": "pseudo-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel milieu de vie Pseudomonas préfère-t-il ?",
+   "o": [
+    "Les endroits humides",
+    "Les endroits secs",
+    "Les endroits glacés",
+    "Les endroits très salés"
+   ],
+   "h": "Éviers, humidificateurs…",
+   "e": "Il est partout, surtout là où c'est humide.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 6,
+    "quote": "préfère l'humidité"
+   }
+  },
+  {
+   "id": "pseudo-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel pigment bleu produit Pseudomonas aeruginosa ?",
+   "o": [
+    "La piocianine",
+    "La pioverdine",
+    "La piorubine",
+    "La piomélanine"
+   ],
+   "h": "« Cyan » veut dire bleu.",
+   "e": "Piocianine bleue, pioverdine vert fluorescent.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 23,
+    "quote": "pigment non-fluorescent bleu : piocianine"
+   }
+  },
+  {
+   "id": "pseudo-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle odeur a sa culture ?",
+   "o": [
+    "Les fleurs d'acacia",
+    "Les œufs pourris",
+    "Les amandes amères",
+    "La viande avariée"
+   ],
+   "h": "Une odeur agréable.",
+   "e": "Odeur de fleurs d'acacia.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 23,
+    "quote": "l'odeur des fleurs d'acacia"
+   }
+  },
+  {
+   "id": "pseudo-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle infection donne-t-il dans la fibrose kystique ?",
+   "o": [
+    "Une pneumonie chronique",
+    "Une méningite aiguë",
+    "Une gastro-entérite",
+    "Une hépatite chronique"
+   ],
+   "h": "L'organe touché est le poumon.",
+   "e": "Pneumonies chroniques.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 16,
+    "quote": "Chez les patients atteints de fibrose kystique : pneumonies chroniques"
+   }
+  },
+  {
+   "id": "pseudo-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce que l'ectime gangreneux ?",
+   "o": [
+    "Une lésion de peau qui se nécrose",
+    "Une inflammation de la vessie",
+    "Une infection de la cornée",
+    "Une tumeur bénigne de l'os"
+   ],
+   "h": "Vésicules, hémorragie puis nécrose.",
+   "e": "Vésicules puis hémorragie, nécrose, ulcération.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 14,
+    "quote": "progressent en hémorragie, nécrose et ulcération"
+   }
+  },
+  {
+   "id": "pseudo-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Comment traite-t-on une infection grave à Pseudomonas ?",
+   "o": [
+    "Un aminoside avec une bêtalactamine",
+    "Une pénicilline G utilisée seule",
+    "Une tétracycline utilisée seule",
+    "Un macrolide avec un antiviral"
+   ],
+   "h": "On associe deux antibiotiques.",
+   "e": "Aminoglycoside + bêtalactamine.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 28,
+    "quote": "on associe une aminoglycoside"
+   }
+  },
+  {
+   "id": "pseudo-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel test distingue Acinetobacter de Pseudomonas ?",
+   "o": [
+    "L'oxydase, négative",
+    "La coloration de Gram, positive",
+    "La coagulase, positive",
+    "La sporulation, présente"
+   ],
+   "h": "Pseudomonas est positif.",
+   "e": "Acinetobacter : oxydase négatif.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 32,
+    "quote": "aérobies et oxidase - négatifs"
+   }
+  },
+  {
+   "id": "pseudo-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est l'espèce type d'Acinetobacter ?",
+   "o": [
+    "A. baumannii",
+    "A. aeruginosa",
+    "A. pneumoniae",
+    "A. mirabilis"
+   ],
+   "h": "Germe célèbre des réanimations.",
+   "e": "A. baumannii.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 33,
+    "quote": "A. baumannii est le représentant de type du genre"
+   }
+  },
+  {
+   "id": "pseudo-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'une souche pan-résistante ?",
+   "o": [
+    "Elle résiste à toutes les classes",
+    "Elle résiste à une seule classe",
+    "Elle résiste aux désinfectants",
+    "Elle résiste à la chaleur"
+   ],
+   "h": "« Pan » veut dire tout.",
+   "e": "Multi-résistante : plus de 2 des 5 classes ; pan : toutes.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 36,
+    "quote": "résistantes à toutes les classes d'antibiotiques"
+   }
+  },
+  {
+   "id": "pseudo-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "À quoi la bactériémie à Acinetobacter est-elle presque toujours liée ?",
+   "o": [
+    "Aux cathéters intraveineux",
+    "Aux aliments mal cuits",
+    "Aux piqûres d'insectes",
+    "Aux rapports sexuels"
+   ],
+   "h": "C'est un germe de l'hôpital.",
+   "e": "Cathéters intraveineux.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 34,
+    "quote": "associée à des cathéters intraveineux"
+   }
+  },
+  {
+   "id": "pseudo-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quels facteurs favorisent ces infections ?",
+   "o": [
+    "L'immunosuppression",
+    "Les brûlures",
+    "Un cathéter urinaire",
+    "La vaccination récente",
+    "Un régime sans sel"
+   ],
+   "h": "Le terrain est fragilisé.",
+   "e": "Immunosuppression, traumatismes, corps étrangers, liquides.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 3,
+    "quote": "implants de corps étrangers"
+   }
+  },
+  {
+   "id": "pseudo-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les caractères de Pseudomonas ?",
+   "o": [
+    "Bacille Gram négatif",
+    "Oxydase positive",
+    "Aérobie et mobile",
+    "Lactose positif",
+    "Sporulé"
+   ],
+   "h": "L'oxydase le sépare des entérobactéries.",
+   "e": "Aérobie, mobile, oxydase + et catalase +.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 5,
+    "quote": "oxidase + et catalase positives"
+   }
+  },
+  {
+   "id": "pseudo-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels caractères identifient Pseudomonas aeruginosa ?",
+   "o": [
+    "L'oxydase positive",
+    "Les pigments",
+    "La croissance à 42 °C",
+    "La coagulase positive",
+    "La fermentation du lactose"
+   ],
+   "h": "Trois critères dans le cours.",
+   "e": "Oxydase, pigments, 42 °C.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 26,
+    "quote": "la croissance à 42 °C"
+   }
+  },
+  {
+   "id": "pseudo-o001",
+   "type": "open",
+   "c": 2,
+   "t": 4,
+   "q": "Cite les principales infections à Pseudomonas aeruginosa.",
+   "a": [
+    "Poumon, surtout dans la fibrose kystique",
+    "Brûlures et peau, ectime gangreneux",
+    "Voies urinaires des patients sondés",
+    "Cornée avec lentilles de contact",
+    "Bactériémie, endocardite, os, oreille"
+   ],
+   "h": "Pense aux terrains fragiles.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 19,
+    "quote": "voies urinaires (en particulier chez les patients cathétérisés)"
+   }
+  },
+  {
+   "id": "pseudo-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Compare Pseudomonas et Acinetobacter.",
+   "a": [
+    "Pseudomonas : bacille mobile, oxydase positive, pigments",
+    "Acinetobacter : forme variable, oxydase négative",
+    "Les deux : aérobies, hôpital, très résistants"
+   ],
+   "h": "Forme, oxydase, pigments.",
+   "tags": [],
+   "source": {
+    "doc": "pseudo-b42",
+    "slide": 32,
+    "quote": "avec forme cocique, bacillaire ou coco-bacilaire"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Pseudomonas et Acinetobacter",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Généralités",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram −**, ne fermentent **pas** le glucose. Germes **opportunistes** de l'**hôpital**."
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Terrain : **immunosuppression**, brûlures, chirurgie, **cathéters**, prothèses."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Pseudomonas aeruginosa",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "**Bacille Gram −, aérobie, mobile, oxydase +, catalase +**. Aime l'**humidité**."
+    },
+    {
+     "id": "b6",
+     "k": "meca",
+     "t": "Il se reconnaît à : **pigments** (bleu, vert), **odeur d'acacia**, croissance à **42 °C**, lactose −."
+    },
+    {
+     "id": "b7",
+     "k": "val",
+     "t": "Porteurs : 6 % des sujets sains, 38 % des hospitalisés, 78 % des immunodéprimés."
+    },
+    {
+     "id": "b8",
+     "k": "clin",
+     "t": "Infections : **poumon** (**fibrose kystique**), **brûlures**, urines (sonde), cornée (lentilles), sang (neutropénie), **ectime gangreneux**."
+    },
+    {
+     "id": "b9",
+     "k": "piege",
+     "t": "Traitement grave : **aminoside + bêtalactamine**. Actifs aussi : imipénem, fluoroquinolones, C3G, C4G, aztréonam."
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Acinetobacter",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "**Forme**",
+       "Bacille mobile",
+       "Cocci, bacille ou coccobacille"
+      ],
+      [
+       "**Oxydase**",
+       "**+**",
+       "**−**"
+      ],
+      [
+       "**Espèce**",
+       "P. aeruginosa",
+       "**A. baumannii**"
+      ],
+      [
+       "**À retenir**",
+       "Pigments, odeur",
+       "**Cathéters**, ventilateurs, **multirésistant**"
+      ]
+     ],
+     "head": [
+      "",
+      "Pseudomonas",
+      "Acinetobacter"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**Multirésistant** : plus de 2 des 5 classes. **Pan-résistant** : toutes les classes."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Pseudomonas et Acinetobacter : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Généralités",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram −**, ne fermentent **pas** le glucose. Germes **opportunistes** de l'**hôpital**."
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Terrain : **immunosuppression**, brûlures, chirurgie, **cathéters**, prothèses."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Pseudomonas aeruginosa",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "**Bacille Gram −, aérobie, mobile, oxydase +, catalase +**. Aime l'**humidité**."
+    },
+    {
+     "id": "b6",
+     "k": "meca",
+     "t": "Il se reconnaît à : **pigments** (bleu, vert), **odeur d'acacia**, croissance à **42 °C**, lactose −."
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "Infections : **poumon** (**fibrose kystique**), **brûlures**, urines (sonde), cornée (lentilles), sang (neutropénie), **ectime gangreneux**."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Traitement grave : **aminoside + bêtalactamine**. Actifs aussi : imipénem, fluoroquinolones, C3G, C4G, aztréonam."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Acinetobacter",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "**Forme**",
+       "Bacille mobile",
+       "Cocci, bacille ou coccobacille"
+      ],
+      [
+       "**Oxydase**",
+       "**+**",
+       "**−**"
+      ],
+      [
+       "**Espèce**",
+       "P. aeruginosa",
+       "**A. baumannii**"
+      ],
+      [
+       "**À retenir**",
+       "Pigments, odeur",
+       "**Cathéters**, ventilateurs, **multirésistant**"
+      ]
+     ],
+     "head": [
+      "",
+      "Pseudomonas",
+      "Acinetobacter"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Multirésistant** : plus de 2 des 5 classes. **Pan-résistant** : toutes les classes."
+    }
+   ]
+  }
+ }
+}

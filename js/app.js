@@ -384,7 +384,7 @@
   /* Formulaire d'édition d'un bloc, à la place du bloc */
   function editBlock(i) {
     const f = curFiche(), b = f.blocks[i], el = app.querySelector(`.fiche [data-i="${i}"]`); if (!el) return;
-    const kinds = [["h2", "Titre"], ["h3", "Sous-titre"], ["def", "Définition"], ["val", "Valeur chiffrée"], ["meca", "Mécanisme"], ["clin", "Clinique"], ["piege", "Piège"], ["mnemo", "Mnémotechnique"], ["note", "À retenir"], ["list", "Liste"], ["table", "Tableau"], ["conflict", "Contradiction"]];
+    const kinds = [["h2", "Titre"], ["h3", "Sous-titre"], ["def", "Définition"], ["val", "Valeur chiffrée"], ["meca", "Mécanisme"], ["clin", "Clinique"], ["piege", "Piège"], ["mnemo", "Mnémotechnique"], ["note", "À retenir"], ["list", "Liste"], ["table", "Tableau"], ["conflict", "Contradiction"]].concat(b.k === "image" ? [["image", "Image"]] : []);
     const form = document.createElement("div"); form.className = "fe-form no-print";
     form.innerHTML = `<label>Type <select id="feK">${kinds.map(([k, n]) => `<option value="${k}"${k === b.k ? " selected" : ""}>${n}</option>`).join("")}</select></label>
       <label class="fe-hc"><input type="checkbox" id="feHc"${b.hc ? " checked" : ""}> hors cours</label>

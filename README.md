@@ -114,6 +114,7 @@ et des fichiers rangés dans `data/info/…` ou `data/eco/…`. Les cours import
 ```
 Types d'encadré et code couleur (identique partout, avec une étiquette texte et une bordure différente pour rester lisible en noir et blanc) :
 `def` définition (bleu) · `val` valeur chiffrée (violet) · `meca` mécanisme (vert) · `clin` clinique (rouge) · `piege` piège / à ne pas confondre (orange) · `mnemo` mnémotechnique (rose, `hc: true` = « hors cours ») · `note` à retenir (gris) · `conflict` contradiction entre cours (jaune).
+`image` : `{ "k": "image", "img": "oeil1", "t": "légende", "wide": true }` ; l'image est dans `images` à la racine du chapitre (`{ "oeil1": "data:image/jpeg;base64,…" }`), donc disponible hors connexion et dans l'export.
 `sec` sur un `h2` relie la partie de fiche aux cartes de la même partie (lien « Revoir ce point dans la fiche »). Mise en forme autorisée dans les textes : `**gras**` uniquement.
 
 ## Ajouter un cours à la main

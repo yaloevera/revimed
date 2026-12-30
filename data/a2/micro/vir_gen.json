@@ -1,0 +1,1166 @@
+{
+ "schema": 1,
+ "id": "vir_gen",
+ "v": 1,
+ "title": "Test 2 · Le virus",
+ "h1": "Le virus : structure et classification",
+ "lead": "Cours 8.1, l'essentiel pour le test 2 et l'examen final.",
+ "source": "Cours 8.1 « Virologie clinique »",
+ "sections": [
+  "1. Qu'est-ce qu'un virus",
+  "2. Capside et enveloppe",
+  "3. Génome",
+  "4. Classification",
+  "5. Virus défectifs, viroïdes, prions"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "vir_gen-v81",
+   "name": "Cours 8.1 Virologie clinique",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "VIROLOGIE – COURS 1",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "La virologie",
+     "text": "Le mot virus est issu du latin virus, qui signifie « poison ». Se terminant par un s, il ne prend pas de marque particulière au pluriel en français.\nLa virologie est la science qui étudie les virus. Elle est étudiée par des virologues ou virologistes.\nLe débat sur la nature des virus (vivants ou pas) repose sur des notions complexes et reste, ouvert. Ce pendant, selon certaines définitions courantes du vivant (entité matérielle réalisant les fonctions de relation, nutrition, reproduction), les virus ne seraient pas des êtres vivants. ?!!"
+    },
+    {
+     "n": 3,
+     "title": "Les virus: Definition",
+     "text": "Un virus est une entité biologique nécessitant un hôte, souvent une cellule, dont il utilise les constituants pour se répliquer. On le considère de plus en plus comme faisant partie des acaryotes*.\nLes virus existent sous une forme:\nextra-cellulaire (unité matérielle indépendante appelée alors virion) ou\nintra-cellulaire (virus intégré sous forme dormante ou détournant activement la machinerie cellulaire au profit de sa réplication).\nSous la forme intracellulaire (à l'intérieur de la cellule hôte), les virus sont des éléments génétiques qui, mais non indépendamment de la cellule hôte. peuvent se répliquer de façon indépendante par rapport au chromosome\n*Un acaryote ou acaryocyte est une cellule sans noyau. De façon plus large, le terme désigne également les organismes dépourvus de noyaux, d'organites et de métabolisme. Ils possèdent cependant une information génétique, sous forme d'ADN ou ARN et des transcriptases inverses permettant d'être exploité par une cellule (dans le cas d'un virus)."
+    },
+    {
+     "n": 4,
+     "title": "Structure générale d‘un virus",
+     "text": "Le virion ou particule virale mature est constitué de :\nDeux éléments constants :\nun acide nucléique ou génome entouré par une\nCapside - de proteines\nL'ensemble forme la Nucléocapside.\nUn élément inconstant = Enveloppe entourant la capside."
+    },
+    {
+     "n": 5,
+     "title": "Virus- La Decouverte",
+     "text": "Les maladies virales comme la rage, la fièvre jaune ou la variole affectent les humains depuis des siècles. Des hiéroglyphes mettent en évidence la poliomyélite dans l'Égypte antique ; des écrits de l’Antiquité gréco-romaine et d’Extrême-Orient décrivent certaines maladies virales.\nÀ la fin du XIXe siècle, la conception d’agents infectieux qui ne fussent - ni des bactéries, ni des champignons, ni des parasites, et qu'on ne pût déceler au microscope optique, était encore difficile.\nÀ cette époque, les scientifiques isolaient des agents infectieux à travers des filtres de porcelaine utilisés pour recueillir les bactéries. Entre 1887 et 1892, le botaniste russe Dimitri Ivanovski étudia une maladie végétale, la mosaïque du tabac, et montra que la sève des plantes malades contenait un agent infectieux qui n’était pas retenu par les filtres Chamberland conçus par le biologiste du même nom. Ivanovski pensait qu’il s’agissait d’une toxine ou bien d’une très petite bactérie.\nC’est le chimiste hollandais Martinus Beijerinck qui approfondit ces travaux et, en 1898, écarta non seulement l’hypothèse bactérienne mais aussi l'hypothèse toxinique : diluant la sève de plantes infectées il l'inocula à des plantes qui développèrent la maladie ; réitérant la manipulation il put transmettre la maladie de multiples fois et démontrer que la sève de la dernière plante infectée était aussi virulente que la première, effet qu'une toxine, après tant de dilutions n'aurait pu produire5. Beijerinck appela l'agent Contagium vivum fluidum (« germe vivant soluble »).\nÀ la même époque, le virus de la fièvre aphteuse est le premier virus identifié par Friedrich Löffler et Paul Frosch. Le virus de la fièvre jaune est le premier virus pathogène de l’Homme identifié entre 1900 et 1902. Pasteur les nomma « infrabactéries », d'autres les qualifièrent de « virus filtrants » ou « virus ultrafiltrants »."
+    },
+    {
+     "n": 6,
+     "title": "Virus - La decouverte 2.",
+     "text": "C’est pendant la Première Guerre mondiale que l’anglais Frederick Twort et le microbiologiste franco-canadien Félix d'Hérelle mettent en évidence le phénomène de « lyse transmissible » observable par la lyse des bactéries cultivées en milieu solide. Ce phénomène est dû à un virus de bactéries que Félix d'Hérelle baptisa bactériophage. Les virus des plantes, des animaux, de l’Homme et des bactéries étaient ainsi découverts et leurs listes ne cessèrent de s’allonger au cours du XXe siècle.\nVers 1925, un virus était défini comme un « agent responsable d'une maladie infectieuse, parasite, de nature particulaire et de taille comprise entre 0,01 et 0,3 micron. »\nL’apparition de la microscopie électronique dans les années 1930 permit l’observation des virus, mais on ne savait toujours pas à cette époque ce qu’ils étaient réellement. Le biochimiste américain Wendell Stanley cristallisa le virus de la mosaïque du tabac sous forme de cristal protéique en 1935. L'année suivante, des études complémentaires montrèrent que ce cristal contenait également de l’ARN. Les études ultérieures montrèrent que selon les virus étudiés, ceux-ci étaient composés soit de protéines et d’ARN, soit de protéines et d’ADN. C’est en 1957 qu'André Lwoff proposa une définition claire et moderne des virus.\nÀ partir des années 1960, le développement des cultures cellulaires, de la microscopie électronique, puis de la biologie moléculaire, permirent aux scientifiques de progresser dans la compréhension des mécanismes de réplication des virus, dans la réalisation de diagnostics fiables et dans l’élaboration de vaccins."
+    },
+    {
+     "n": 7,
+     "title": "Origine",
+     "text": "Tout être vivant peut être infecté par un virus. Il existe des virus de bactéries (les bactériophages), des virus d'Archaea, des virus d'algues (Phycodnaviridae), des virus de plantes, des virus fongiques, des virus d'animaux, parmi lesquels on trouve de nombreux agents pathogènes, et même des virus de virus.\nIl existe plusieurs hypothèses concernant l'origine et l'évolution des virus. Il est probable que tous les virus ne dérivent pas d'un ancêtre commun et les différents virus peuvent avoir des origines différentes.\nLes virus et les cellules ont pu apparaître dans la soupe primordiale en même temps et évoluer parallèlement. Dans ce scénario, au début de l’apparition de la vie, les plus anciens systèmes génétiques d'auto-réplication (probablement de l'ARN) sont devenus plus complexes et se sont enveloppés dans un sac lipidique pour aboutir au progénote à l'origine des cellules. Une autre forme réplicative aurait pu garder sa simplicité pour former des particules virales.\nLes virus pourraient dériver de cellules ayant subi une régression. D'après cette hypothèse, les ancêtres des virus auraient été des êtres vivants libres ou des micro-organismes devenus des prédateurs ou des parasites dépendants de leur hôte. Les relations de parasitisme entraînent la perte de nombreux gènes (notamment les gènes pour le métabolisme apportés par l'hôte). Cet organisme aurait co-évolué avec la cellule hôte et n'aurait conservé que sa capacité à répliquer son acide nucléique et le mécanisme de transfert de cellule à cellule. Cette hypothèse s'appuie notamment sur l'existence des rickettsies, petites bactéries ayant régressé à un tel point qu'elles ne peuvent survivre que dans une cellule hôte, et rappelant les virus.\nLes virus peuvent avoir pour origine des morceaux d'acides nucléiques qui se sont « échappés » du génome cellulaire pour devenir indépendants. Ce phénomène pourrait avoir eu lieu lors d’erreurs au cours de la réplication du matériel génétique. Les virus pourraient aussi avoir pour origine des plasmides (molécules d’ADN circulaires) ou des transposons (séquences d'ADN capables de se déplacer et de se multiplier dans un génome)."
+    },
+    {
+     "n": 8,
+     "title": "La Nature des virus 1.",
+     "text": "Il y a, encore, un débat sur la nature des virus.\nLes virus possèdent des constituants en commun avec les cellules vivantes, comme un acide nucléique (ADN ou ARN) et des protéines. Cependant, selon la définition du biochimiste Wendell Stanley, les virus sont de « simples » associations de molécules biologiques. Ils sont le fruit d’une auto-organisation de molécules organiques et ne sont donc pas vivants. François Jacob insiste aussi sur cette caractéristique des virus : « placés en suspension dans un milieu de culture, ils ne peuvent ni métaboliser, ni produire ou utiliser de l’énergie, ni croître, ni se multiplier, toutes fonctions communes aux êtres vivants ». Les virus ne peuvent se multiplier qu’en utilisant l’équipement enzymatique d’une cellule vivante.\nDe plus, les virus contiennent bien un acide nucléique, de l’ADN ou de l’ARN, mais pas les deux (sauf le mimivirus), à la différence des cellules vivantes.\nAu cours des dernières années, des entités intermédiaires ont été découvertes : le mimivirus, infectant une amibe, possède dans son génome 1 200 gènes (davantage que certaines bactéries). Certains de ces gènes participeraient à la synthèse protéique et à des mécanismes de réparation de l’ADN.\nIl existe chez le mimivirus une trentaine de gènes présents habituellement chez les organismes cellulaires mais absents chez les virus."
+    },
+    {
+     "n": 9,
+     "title": "Les archées ou Archaea",
+     "text": "Les archées, ou Archaea (du grec ancien ἀρχαῖος, « originel, primitif »), encore appelées archéobactéries, sont des microorganismes unicellulaires procaryotes, c'est-à-dire des êtres vivants constitués d'une cellule unique qui ne comprend ni noyau ni organites, à l'instar des bactéries."
+    },
+    {
+     "n": 10,
+     "title": "La Nature des virus 2.",
+     "text": "Les virus ont aussi un rôle dans l’évolution.\nPatrick Forterre avance même l’hypothèse que les virus seraient les premiers organismes à ADN.\nÀ l’origine de la vie, l’ARN dominait (hypothèse du monde à ARN) et assurait à la fois les fonctions de stockage et transmission de l’information génétique et de catalyse des réactions chimiques. Seules existaient des cellules dont le génome était codé par de l'ARN et dont le métabolisme était assuré par des ARN-enzymes qui ont progressivement été remplacés par des protéines-enzymes. Ces protéines, déjà complexes, auraient \"inventé\" l’ADN. L'ADN a été sélectionné en raison de sa plus grande stabilité.\nD’après Patrick Forterre, l'ADN conférerait au virus le pouvoir de résister à des enzymes dégradant les génomes à ARN, arme de défense probable des protocellules. On retrouve le même principe chez des virus actuels, qui altèrent leur ADN pour résister à des enzymes produites par des bactéries infectées."
+    },
+    {
+     "n": 11,
+     "title": "Caractéristiques",
+     "text": "Un virus se caractérise par son incapacité à se multiplier par division. Il a besoin pour cela d'infecter une cellule hôte pour utiliser sa machinerie : un virus est un parasite intracellulaire obligatoire.\nIl est composé d'une ou plusieurs molécules d'acide nucléique (soit d'ADN, soit d'ARN, simple ou double brin), entourées d'une coque de protéines appelée capside, parfois d'une enveloppe. Il ne possède en général aucune enzyme pouvant produire de l'énergie.\nLes virus étaient historiquement considérés comme des particules organiques de petite taille (inférieure à celle d'une bactérie), en règle générale moins de 250 nanomètres.\nToutefois de nouveaux virus récemment découverts, appartenant à la classe des « virus géants » ou « girus » et au groupe des NCLDV, comme mimivirus avec sa taille de 400 nm et la possession à la fois d'ADN et d'ARN, remettent en cause cette vision historique.\nDe nouveaux virus encore plus grands ont été découverts en 2013, les pandoravirus, avec une taille allant jusqu'à 1 000 nm."
+    },
+    {
+     "n": 12,
+     "title": "Enveloppe virale ou peplos",
+     "text": "Peplos = mot grec signifiant manteau\nC'est une structure glucido-lipido-protéique qui entoure la capside virale, pour les virus enveloppés. Elle est constituée :\n1.d'une double couche lipidique provenant du bourgeonnement du virus à travers l'une des membranes de la cellule infectée.\n2. de glycoprotéines d'origine virale ancrées à la face externe de la couche lipidique et formant des spicules à la surface de la particule virale. Ces spicules jouent un rôle très important pour les virus enveloppés : ils servent à la fixation du virus à la surface de la cellule hôte et sont très antigéniques.\nPour certains virus, la face interne de l'enveloppe est tapissée d'une couche protéique virale supplémentaire appelée matrice/matrix."
+    },
+    {
+     "n": 13,
+     "title": "Enveloppe virale",
+     "text": "On parle de virus nus pour ceux qui sont dépourvus d'enveloppe et\nde virus enveloppés pour ceux qui en possèdent une.\nL'enveloppe, du fait de sa constitution en partie lipidique, constitue un élément de FRAGILITE pour les virus enveloppés. Ceux-ci, contrairement aux virus nus :\nsont sensibles aux solvants des lipides (détergents, savon, alcool, pH acide).\nrésistent mal dans le tube digestif et le milieu extérieur et ne sont donc transmissibles que de façon directe par contacts rapprochés entre 2 individus.\nA l'opposé, les virus nus sont résistants et se transmettent donc de façon directe, mais aussi indirecte par l'intermédiaire de l'environnement contaminé"
+    },
+    {
+     "n": 14,
+     "title": "Capside virale",
+     "text": "(terme venant de capsa = mot grec signifiant boîte)\nLa capside est une coque qui entoure et protège l'acide nucléique viral.\nLa capside est constituée par l'assemblage de sous-unités protéiques appelées capsomères.\nL'ensemble de la capside et du génome est nommé nucléocapside.\nLa structure de la capside peut présenter plusieurs formes. On distingue en général deux groupes principaux de virus :\nles virus à symétrie cubique (ou à capside icosaédrique) et\nles virus à symétrie hélicoïdale.\nC'est une structure compacte de nature protéique, qui entoure le génome viral.\nElle a 2 rôles :\nC'est l'élément de protection du génome viral dans le milieu extracellulaire. En effet, la capside est une structure relativement résistante et très stable.\nElle intervient directement, pour les virus nus, dans la fixation du virus à la surface de la cellule hôte.\nD'autre part, du fait des capacités de codage réduites des génomes viraux, les capsides sont formées de l'assemblage d'une seule ou d'un petit nombre de sous-unités protéiques."
+    },
+    {
+     "n": 15,
+     "title": "Les capsomères",
+     "text": "Capside à structure hélicoïdale.\nLes capsomères (en gris) sont des protéines dont la partie N-terminale est en bleu et la C-terminale en rouge."
+    },
+    {
+     "n": 16,
+     "title": "Les types des capsides",
+     "text": "Selon le type d'assemblage, on distingue 3 principales catégories de capside :\nCapside icosaédrique à Symétrie cubique\nLa capside a la forme d'un icosaèdre. Celui-ci est constitué de triangles équilatéraux comportant 20 faces, 30 arêtes et 12 sommets. Les sous-unités protéiques de la capside s'assemblent en capsomères formés :\nsoit de 5 sous-unités ou pentons localisés au niveau des sommets de l'icosaèdre\nsoit de 6 unités ou hexons formant les faces et les arêtes\nCapside à symétrie hélicoïdale\nLes sous-unités protéiques s'assemblent pour former une hélice qui constitue un tube rigide dans lequel est enchassé l'acide nucléique viral.\nCapside à symétrie complexe\nPour un nombre limité de virus, la symétrie de la capside ne peut être déterminée et on parle alors de symétrie complexe. Ce cas se pose pour les virus ayant un nombre de gènes très important"
+    },
+    {
+     "n": 17,
+     "title": "Capside à symétrie hélicoïdale",
+     "text": "Les sous-unités protéiques s'assemblent pour former une hélice qui constitue un tube rigide dans lequel est enchassé l'acide nucléique viral"
+    },
+    {
+     "n": 18,
+     "title": "Images des virus à capside icosaedrique",
+     "text": "Figure 4 : Virus à capsid icosaédrique\nFigure 3 : Capside icosaédrique"
+    },
+    {
+     "n": 19,
+     "title": "Capside à symétrie complexe",
+     "text": "Pour un nombre limité de virus, la symétrie de la capside ne peut être déterminée et on parle alors de symétrie complexe. Ce cas se pose pour les virus ayant un nombre de gènes très important.\nFigure 6 : Capside à symétrie complexe"
+    },
+    {
+     "n": 20,
+     "title": "Structure basique d'un virus",
+     "text": "Structure basique des virus\nA. Virus non enveloppé,\nB. Virus enveloppé.\n* Envelope\nCapside\nAcide nucléique\nCapsomère\nNucléocapside\nVirion\nMembrane plasmique\nGlycocalyx (formation de glycoprotéine)\n*Certains virus sont capables de s’entourer d’une structure membranaire empruntée à la cellule hôte. Cette enveloppe membranaire est composée d’une bicouche lipidique qui peut posséder des protéines codées par le génome viral ou le génome de l’hôte. Cette enveloppe donne quelques avantages aux virions par rapport à ceux composés d’une capside seule, comme la protection vis-à-vis d’enzymes ou de composés chimiques. Les virus enveloppés sont par contre plus fragiles dans l'environnement extérieur, sensibles aux détergents et à la dessiccation. Les glycoprotéines de l‘enveloppe, formant des spicules, fonctionnent comme des récepteurs permettant de se fixer sur des cellules hôtes spécifiques.\nLe virus de la grippe (famille des Orthomyxoviridae), le VIH, virus du SIDA (famille des Retroviridae), sont des exemples de virus enveloppés."
+    },
+    {
+     "n": 21,
+     "title": "Le nucléocapside",
+     "text": "Le nucléocapside est l'ensemble formé de la capside du virus (présent chez les virus nus ou enveloppés (l'enveloppe ou péplos n'étant pas la capside, mais une enveloppe lipoprotéique entourant la capside) et du génome viral (ARN ou ADN).\nSelon les rapports géométriques que les capsomères présentent entre eux et avec le génome qu'ils recouvrent et protègent, on définit trois classes de nucléocapsides :\nLes nucléocapsides à symétrie hélicoïdale, telles que celles de la mosaïque du tabac\nLes nucléocapsides icosaédriques, qui présentent tout ou partie des éléments de symétrie des icosaèdres (on parle alors de symétrie icosaédrique, quelquefois on rencontre d'autres expressions de même sens mais moins rigoureuses telles que celle de « symétrie sphérique » ou même celle de « symétrie cubique ») et dont la structure est donc proche de celle des géodes\nLes nucléocapsides à symétrie mixte tel que les bactériophages qui ont une tête icosaédrique et une queue à symétrie hélicoïdale est l'ensemble formé de la capside du virus (présent chez les virus nus ou enveloppés (l'enveloppe ou péplos n'étant pas la capside, mais une enveloppe lipoprotéique entourant la capside) et du génome viral (ARN ou ADN)."
+    },
+    {
+     "n": 22,
+     "title": "Structure: Virion",
+     "text": "Une particule virale complète, appelée virion, est composée d’un filament d’acide nucléique, généralement stabilisé par des nucléoprotéines basiques, enfermé dans une coque protéique protectrice appelée capside.\nLa forme de la capside est à la base des différentes morphologies des virus.\nLa taille des virus se situe entre 10 et 400 nm.\nLes génomes des virus ne comportent que de quelques gènes à 1 200 gènes.\nLe plus petit virus connu est le virus delta, qui parasite lui-même celui de l'hépatite B. Il ne comporte qu'un seul gène.\nL'un des plus gros virus connus est le mimivirus, avec un diamètre qui atteint 400 nanomètres et un génome qui comporte 1 200 gènes.\nLe virus a une forme microscopique variable, si la représentation \"usuelle\" lui donne l'image du VIH, les différentes espèces ont des formes allant de la sphère à l'apparence insectoïde."
+    },
+    {
+     "n": 23,
+     "title": "La membrane plasmique",
+     "text": "Description:\nl'hémimembrane E (« E » pour exoplasmique) ; C'est la couche externe de la membrane.\nCe feuillet est parfois lui-même recouvert d'une structure finement fibrillaire dite glycocalix ou cell-coat. Sur cette face on trouve aussi fréquemment des glucides ou dérivés de glucides (sous forme d'acide sialique par exemple), dont toutes les fonctions ne sont pas encore comprises\nl'hémimembrane P, (« P » pour protoplasmique) ; C'est la couche interne de la membrane.\nCes feuillets sont formés de phospholipides et de glycolipides (uniquement du côté extracellulaire) qui se font face par leur pôle hydrophobe.\nEntre les molécules phospholipides se trouvent des molécules dites intrinsèques et du cholestérol (uniquement chez les eucaryotes et dans le monde animal .\nSur les faces externe et interne, constituées par les pôles hydrophiles des phospholipides membranaires, se fixent des protéines extrinsèques sur lesquelles s’accroche le cytosquelette ou les molécules de la substance (matrice) extracellulaire.\nCet assemblage non-covalent de lipides et de protéines, forme une structure souple permettant à presque tous ses éléments - dans une certaine mesure - de se déplacer latéralement.\nDes protéines spéciales assurent la perméabilité sélective de la membrane (pores), la reconnaissance de signaux chimiques ou portent des marqueurs (antigènes du CMH…)"
+    },
+    {
+     "n": 24,
+     "title": "Le génome viral",
+     "text": "Il est de type ADN ou ARN.\nC'est le support de l'information génétique du virus.\nSa taille est limitée : de 5 à 280 Kbases. Il en découle des capacités de codage très différentes.\nLe génome du virus de l'hépatite B est constitué de 4 gènes seulement alors que celui du virus herpes simplex contient plus de 80 gènes.\nLe génome viral code ainsi pour 3 à plus de 100 protéines différentes (structurales et non structurales) selon les virus.\nL'ADN viral est en général bicaténaire, linéaire.\nL'ARN viral est en général monocaténaire, linéaire ou segmenté."
+    },
+    {
+     "n": 25,
+     "title": "Acide nucléique viral",
+     "text": "Le filament d'acide nucléique peut être de l'ADN ou de l'ARN. Il représente le génome viral.\nIl peut être circulaire ou linéaire, bicaténaire (double brin) ou monocaténaire (simple brin).\nLe génome sous forme d'ADN est généralement bicaténaire.\nLe génome sous forme d'ARN est généralement monocaténaire et peut être à :\npolarité positive (dans le même sens qu'un ARN messager ou\npolarité négative (complémentaire d'un ARN messager).\nLe peloton central d'acide nucléique est dénommé nucléoïde."
+    },
+    {
+     "n": 26,
+     "title": "Schéma d‘un virus; un rappel",
+     "text": "Chez un virus, la capside est la structure qui entoure le génome, l'acide nucléique (ADN ou ARN). Elle est constituée de très nombreuses unités protéiques qui se regroupent pour former des ensembles structurels identiques appelés capsomères (en).\nLe nucléocapside est l'ensemble formé de la capside du virus (présent chez les virus nus ou enveloppés (l'enveloppe ou péplos n'étant pas la capside, mais une enveloppe lipoprotéique entourant la capside) et du génome viral (ARN ou ADN).\nSelon les rapports géométriques que les capsomères présentent entre eux et avec le génome qu'ils recouvrent et protègent, on définit trois classes de nucléocapsides:\nLes nucléocapsides à symétrie hélicoïdale, telles que celles de la mosaïque du tabac ;\nLes nucléocapsides icosaédriques, qui présentent tout ou partie des éléments de symétrie des icosaèdres (on parle alors de symétrie icosaédrique et dont la structure est donc proche de celle des géodes ;\nLes nucléocapsides à symétrie mixte tel que les bactériophages qui ont une tête icosaédrique et une queue à symétrie hélicoïdale"
+    },
+    {
+     "n": 27,
+     "title": "Classification d‘aprês: la forme de la capside virale",
+     "text": "Virions icosaédriques au microscope électronique.\nVirus icosaédriques\nvirions icosaédriques au microscope électronique.\nLa capside icosaédrique entraîne une apparence sphérique du virus. Les protomères sont organisés en capsomères, disposés de manières régulières et géométriques.\nUne capsomère est composée de cinq ou six protomères : appelées:\npentons - aux sommets et\nhexons - au niveau des faces et des arêtes.\nParmi les virus icosaédriques, les parvovirus ont une capside formée de 12 capsomères, les poliovirus 32 capsomères, les papillomavirus 72 capsomères tandis que la capside des adénovirus est constituée de 252 capsomères."
+    },
+    {
+     "n": 28,
+     "title": "Virus hélicoïdaux",
+     "text": "Virions icosaédriques au microscope électronique.\nVirus hélicoïdaux\nSchéma d’une capside hélicoïdale.\nCes virus sont de longs cylindres (300 à 400 nm), creux, composés d’un type de protomère enroulé en spirale hélicoïdale formant des anneaux appelés capsomères.\nIls peuvent être rigides ou flexibles. Le matériel génétique est logé à l’intérieur du tube.\nLe virus de la mosaïque du tabac est un exemple de virus hélicoïdal très étudié.\nSchéma d’une capside hélicoïdale."
+    },
+    {
+     "n": 29,
+     "title": "Virus enveloppés",
+     "text": "Virus enveloppés\nSchéma d’un virus enveloppé : le VIH.\nEn plus de la capside, certains virus sont capables de s’entourer d’une structure membranaire empruntée à la cellule hôte. Cette enveloppe membranaire est composée d’une bicouche lipidique qui peut posséder des protéines codées par le génome viral ou le génome de l’hôte.\nCette enveloppe donne quelques avantages aux virions par rapport à ceux composés d’une capside seule, comme la protection vis-à-vis d’enzymes ou de composés chimiques.\nLes virus enveloppés sont par contre plus fragiles dans l'environnement extérieur, sensibles aux détergents et à la dessiccation. Les glycoprotéines, formant des spicules, fonctionnent comme des récepteurs, permettant de se fixer sur des cellules hôtes spécifiques.\nLe virus de la grippe (famille des Orthomyxoviridae),\nle VIH, virus du SIDA (famille des Retroviridae), sont des exemples de virus enveloppés.\nSchéma d’un virus enveloppé : le VIH."
+    },
+    {
+     "n": 30,
+     "title": "Virus complexes",
+     "text": "Schéma d’un bactériophage.\nVirus complexes\nSchéma d’un bactériophage.\nCes virus possèdent une capside symétrique qui n’est ni hélicoïdale, ni vraiment icosaédrique.\nLes bactériophages comme le phage T4 d’Escherichia coli sont des virus complexes possédant une tête icosaédrique liée à une queue hélicoïdale à laquelle sont attachés des poils et des fibres caudales.\nLe poxvirus (variole, vaccine) est aussi un exemple de virus complexe. C'est le virus animal parmi les plus grands (250 à 350 nm de long sur 200 à 250 nm de large).\nCertains virus se présentent sous formes bacillaires. C'est le cas du virus de la rage (famille des Rhabdoviridae) et du virus Ebola."
+    },
+    {
+     "n": 31,
+     "title": "Réplication virale 1.",
+     "text": "La réplication virale est l'ensemble des processus biochimiques qui se déroulent dans la cellule infectée par un virus et qui ont pour effet de produire de nouvelles unités de ce virus (ou virions). Ce mode de multiplication parasitaire qui exploite le mécanisme de réplication de l'ADN est ce qui définit les virus.\nDéroulement de la replication: 6 étapes\nChaque virus possède des modes de réplication bien particuliers, notamment selon qu'il s’agit d’un virus à ADN ou d’un virus à ARN. La réplication virale n'est présentée ici que dans ses grandes lignes.\n1. L'attachement ou adsorption : au cours de cette étape, il y a liaison d’une protéine virale à un récepteur de la membrane cellulaire. Les récepteurs eucaryotes peuvent être soit des glycoprotéines, soit des glycosphingolipides. Les récepteurs des bactériophages sont des glycoprotéines ou des lipopolysaccharides. Les cellules végétales ne possèdent pas de récepteurs spécifiques aux virus.\n2. La pénétration : selon les virus, il existe plusieurs mécanismes de pénétration du virus à l’intérieur de la cellule.\nChez les bactériophages, seul le génome viral pénètre dans la cellule bactérienne.\nChez les virus animaux le virus peut pénétrer par plusieurs mécanismes. Le virus peut pénétrer par pinocytose : la nucléocapside virale, entourée de la membrane plasmique pénètre dans la cellule. C’est souvent le cas des virus nus.\nDans le cas des virus enveloppés, le virus peut pénétrer soit par fusion (il y a fusion de l’enveloppe virale et de la membrane plasmique cellulaire) soit par endocytose (il y a accumulation de particules virales dans des vésicules cytoplasmiques)."
+    },
+    {
+     "n": 32,
+     "title": "Réplication virale 2.",
+     "text": "3. La décapsidation après la pénétration (ou en même temps), il y a libération de l’acide nucléique qui est enveloppé dans une capside protéique. Selon les virus, la décapsidation peut avoir lieu dans le cytoplasme ou dans le noyau.\n4. La réplication ou multiplication virale (phase d'éclipse) : lors de cette phase, il y a réplication du génome, expression du génome sous forme d’ARNm (transcription) et traduction des ARNm en protéines par la machinerie cellulaire. Selon les types de virus et la nature de leur génome, le mécanisme de la multiplication virale peut être très différent. Pendant ce cycle, il est impossible d'isoler une particule virale.\n5. L'assemblage (phase de maturation) : il y a assemblage et maturation des virus dans les cellules infectées. Il y a encapsidation du génome. Les virus enveloppés acquièrent leur enveloppe par bourgeonnement, au détriment de la membrane plasmique ou de la membrane nucléaire de la cellule-hôte.\n6. La libération : les virions reconstitués sont libérés à l’extérieur de la cellule."
+    },
+    {
+     "n": 33,
+     "title": "Multiplication virale: un rappel",
+     "text": "Les virus ne peuvent se répliquer qu’au sein de cellules vivantes. C’est l’interaction du génome viral et de la cellule hôte qui aboutit à la production de nouvelles particules virales. L’infection d’une cellule par un virus, puis la multiplication du virus peuvent se résumer en différentes étapes.\nToutefois, après pénétration du virus dans la cellule, ces étapes peuvent différer selon la nature du virus en question et notamment selon qu’il s’agit d’un virus à ADN ou d’un virus à ARN.\nLes etapes:\nAdsorption du virus au contact de la membrane de la cellule infectée, grâce à des récepteurs spécifiques\nPénétration dans la cellule\nDécapsidation (libération de l'acide nucléique)\nRéplication du génome viral\nSynthèse de protéines virales\nAssemblage et encapsidation des particules virales produites\nLibération des virions hors de la cellule-hôte"
+    },
+    {
+     "n": 34,
+     "title": "Culture de virus",
+     "text": "Afin de mieux connaître leur biologie, leur multiplication, leur cycle et éventuellement afin de préparer des vaccins, il est nécessaire de cultiver les virus.\nCeux-ci peuvent se multiplier uniquement au sein de cellules vivantes. Les virus infectant les cellules eucaryotes sont cultivées sur des cultures de cellules obtenues à partir de tissus animaux ou végétaux. Les cellules sont cultivées dans un récipient en verre ou en plastique, puis sont infectées par le virus étudié.\nLes virus animaux peuvent aussi être cultivés sur œufs embryonnés et parfois chez l’animal, lorsque la culture in vitro est impossible. Les virus bactériens peuvent également être cultivés par inoculation d’une culture bactérienne sensible.\nLes virus peuvent ensuite être quantifiés de différentes manières.\nIls peuvent être comptés directement grâce à la microscopie électronique.\nDans le cas des virus bactériens, la technique des plaques (ou plages) est très utilisée pour évaluer le nombre de virus dans une suspension. Une dilution de suspension virale est ajouté à une suspension bactérienne, puis l’ensemble est réparti dans des boîtes de Petri. Après culture, des zones claires (plages) à la surface de la gélose sont la conséquence de la destruction d’une bactérie et des bactéries adjacentes par un virion.\nLes virus peuvent être purifiés grâce à diverses méthodes de biochimie (centrifugation différentielle, précipitation, dénaturation, digestion enzymatique).\nCulture de virus : technique des plages de lyse."
+    },
+    {
+     "n": 35,
+     "title": "Classification des virus",
+     "text": "La classification des virus ne peut être intégrée à celle réalisée pour les êtres vivants du fait que les virus ne sont pas considérés comme vivants, car ne pouvant se reproduire par leurs propres moyens. C'est ainsi qu'il a été nécessaire de mettre au point une classification particulière.\nIl en existe deux qui font autorité :\nla classification Baltimore, proposée par David Baltimore, lauréat du prix Nobel de médecine en 1975, qui est basée sur le type d'acide nucléique des virus (ADN ou ARN) et son mode d'expression\nla classification de l'International Committee on Taxonomy of Viruses (ICTV), qui utilise une méthode assez semblable à celle existant pour les êtres vivants où les virus sont rangés par: ordre, famille, sous-famille, genre et espèce.\nCes deux méthodes de classifications ne sont pas antagonistes et peuvent tout à fait s'intégrer l'une à l'autre, car la classification de l'ICTV reprend certains critères de la classification Baltimore.\nAucune des classifications n'est censée être phylogénétique, car les virus ne partagent pas d'origine commune."
+    },
+    {
+     "n": 36,
+     "title": "Nomenclature des virus: critères ICTV",
+     "text": "Ces critères permettent de regrouper les virus en:\n1. Familles (...viridae).\nD'autres critères, dont le type d'hôte, permettent de subdiviser les familles en\n2. Sous-familles (...virinae) et surtout en\n3. Genres et Espèces de virus (...virus).\nCertains genres ou espèces sont subdivisés en plus en\n4. Sérotypes (1,2,3...) qui correspondent à tous les virus réagissant aux mêmes anticorps.\n5. D'autres critères moléculaires comme l'homologie de la séquence nucléotidique, peuvent aussi être appliqués."
+    },
+    {
+     "n": 37,
+     "title": "La taxinomie des virus",
+     "text": "Les formes variées des virus résultent du fait que:\nl'un des deux brins d'ADN, dans lesquels toutes les formes de vie cellulaire conservent leur information génétique est redondant, et que par conséquent, les virus peuvent avoir des génomes: à simple ou double brin. De plus, le génome de certains virus est formé d'ARN plutôt que d'ADN. L'ARN est présent dans les cellules comme intermédiaire - lorsque les gènes sont traduits en protéines.\nLe génome des virus à ARN peut être codé dans deux directions différentes :\nSoit les gènes sont stockés dans la direction 5'→3' (polarité positive ou +), comme celle dans laquelle les gènes sont codés dans l'ARN messager des cellules,\nSoit ils sont stockés dans la direction opposée (polarité négative ou -).\nLa taxinomie des virus est similaire à celle des organismes cellulaires :\nOrdre (-virales)\nFamille (-viridae)\nSous-Famille (-virinae)\nGenre (-virus)\nEspèce"
+    },
+    {
+     "n": 38,
+     "title": "Classification par type de génome 1.",
+     "text": "Virus à ADN\nL'information génétique de ces virus est stockée sous forme d'ADN.\nGroupe I – Virus à ADN à double brin\nOrdre des Caudovirales (bactériophages à queue).\nFamille des Myoviridae - exemple phage T4\nFamille des Podoviridae\nFamille des Siphoviridae - exemple phage λ\nNon attribué\nFamille des Ascoviridae\nFamille des Adenoviridae - exemples kératites, angines ou diarrhées\nFamille des Asfiviridae\nFamille des Baculoviridae\nFamille des Corticoviridae\nFamille des Fuselloviridae\nFamille des Guttaviridae\nFamille des Herpesviridae - exemples les virus humains de l'herpès ou le VZV (virus varicelle-zona)\nFamille des Iridoviridae\nFamille des Lipothrixviridae\nFamille des Nimaviridae\nFamille des Papovaviridae - exemples Papillomavirus ou Polyomavirus (virus simien 40)\nFamille des Phycodnaviridae\nFamille des Plasmaviridae\nFamille des Poxviridae - exemples virus de la vaccine, virus de la variole\nFamille des Rudiviridae\nFamille des Tectiviridae\nGenres non classés\nMimivirus - exemple - Acanthamoeba polyphaga mimivirus"
+    },
+    {
+     "n": 39,
+     "title": "Classification par type de génome 2.",
+     "text": "Groupe II – Virus à ADN à simple brin\nBactériophages non classés\nFamille des Inoviridae\nFamille des Microviridae\nVirus non classés\nFamille des Geminiviridae\nFamille des Circoviridae\nFamille des Nanoviridae\nFamille des Parvoviridae - exemples virus de Norwalk ou Parvovirus B19 (qui dépend d'une co-infection à adénovirus pour la croissance)\nGenres non classés\nAnellovirus - exemple Torque teno virus"
+    },
+    {
+     "n": 40,
+     "title": "Virus à ARN",
+     "text": "Virus à ARN\nL'information génétique est stockée sous forme d'ARN.\nGroupe III – Virus à ARN à double brin:\nFamille des Birnaviridae\nFamille des Chrysoviridae\nFamille des Cystoviridae\nFamille des Hypoviridae\nFamille des Partitiviridae\nFamille des Reoviridae - exemples Rotavirus ou Orthoreovirus\nFamille des Totiviridae\nGenres non classés\nEndornavirus - exemple Vicia faba endornavirus"
+    },
+    {
+     "n": 41,
+     "title": "Groupe IV – Virus à ARN simple brin à polarité positive",
+     "text": "Groupe IV – Virus à ARN simple brin à polarité positive (Virus (+)ssARN ou de type ARN messager):\nOrdre des Nidovirales (Virus \"nidifiés\"):\nFamille des Arteriviridae\nFamille des Coronaviridae - exemple Coronavirus\nFamille des Roniviridae"
+    },
+    {
+     "n": 42,
+     "title": "Groupe IV Virus à ARN simple brin, à polarité positive (suite)",
+     "text": "Non attribué\nFamille des Astroviridae\nFamille des Barnaviridae\nFamille des Bromoviridae\nFamille des Caliciviridae - exemple virus de Norwalk\nFamille des Closteroviridae\nFamille des Comoviridae\nFamille des Dicistroviridae\nFamille des Flaviviridae - exemples virus de la fièvre jaune, virus du Nil occidental,\nvirus de l'hépatite C, virus de la Dengue\nFamille des Flexiviridae\nFamille des Hepeviridae - exemple virus de l'hépatite E\nFamille des Leviviridae\nFamille des Luteoviridae\nFamille des Marnaviridae\nFamille des Narnaviridae - virus à ARN nus\nFamille des Nodaviridae\nFamille des Picornaviridae - exemples virus de la Poliomyélite, Rhinovirus, virus de l'hépatite A, Coxsackie A virus et Coxsackie B virus"
+    },
+    {
+     "n": 43,
+     "title": "Non attribué",
+     "text": "Non attribué\nFamille des Potyviridae\nFamille des Sequiviridae\nFamille des Tetraviridae\nFamille des Togaviridae - exemple Rubivirus (virus de la rubéole)\nFamille des Tombusviridae\nFamille des Tymoviridae\nFamille des Virgaviridae, regroupant six genres :\nGenre Furovirus - espèce-type Soil-borne wheat mosaic virus\nGenre Hordeivirus - espèce-type Barley stripe mosaic virus\nGenre Pecluvirus - espèce-type Peanut clump virus\nGenre Pomovirus - espèce-type Virus de la fasciation de la pomme de terre (Potato mop-top virus)\nGenre Tobamovirus - espèce-type Virus de la mosaïque du tabac (Tobacco mosaic virus)\nGenre Tobravirus - espèce-type Tobacco rattle virus\nGroupe IV Virus à ARN simple brin, à polarité positive\n(Suite)"
+    },
+    {
+     "n": 44,
+     "title": "Famille des Virgaviridae, regroupant six genres :",
+     "text": "Genres non classés\nGenre Benyvirus - exemple Beet necrotic yellow vein virus\nGenre Cheravirus - exemple Cherry rasp leaf virus\nGenre Idaeovirus - exemple Raspberry bushy dwarf virus\nGenre Machlomovirus - exemple Maize chlorotic mottle virus\nGenre Ourmiavirus - exemple Ourmia melon virus\nGenre Sadwavirus - exemple Satsuma dwarf virus\nGenre Sobemovirus - exemple Southern bean mosaic virus, panachure jaune du riz\nGenre Umbravirus - exemple Carrot mottle virus"
+    },
+    {
+     "n": 45,
+     "title": "Groupe V – Virus à ARN simple brin à polarité négative",
+     "text": "Groupe V – Virus à ARN simple brin à polarité négative\nOrdre Mononegavirales (virus à polarité négative non-segmentés)\nFamille des Bornaviridae - Borna disease virus\nFamille des Filoviridae - exemple virus Ebola, virus de la Fièvre hémorragique de Marbourg\nFamille des Paramyxoviridae - exemples virus de la rougeole, virus des oreillons\nFamille des Rhabdoviridae - exemples virus de la rage\nVirus à polarité négative segmenté:\nFamille des Arenaviridae - exemples virus de la fièvre de Lassa, virus Junin (fièvres d'Amérique du Sud)\nFamille des Bunyaviridae - exemple Bunyavirus Phlebovirus Hantavirus\nFamille des Orthomyxoviridae - virus de l'influenza A, B, et C (virus de la grippe)"
+    },
+    {
+     "n": 46,
+     "title": "Groupe V – Virus à ARN simple brin à polarité négative",
+     "text": "Genres non classés\nGenre Deltavirus - exemple virus de l'Hépatite delta\nGenre Ophiovirus - exemple Citrus psorosis virus\nGenre Tenuivirus - exemple Rice stripe virus\nGenre Varicosaivirus - exemple Lettuce big-vein associated virus"
+    },
+    {
+     "n": 47,
+     "title": "Virus à ADN ou à ARN à transcription inverse",
+     "text": "Groupe VI – rétrovirus à ARN simple brin\nL'information génétique est codée sous forme d'ARN. Une enzyme associée au virus, la transcriptase inverse, crée de l'ADN à partir de l'ARN, pour assurer la réplication dans une cellule hôte.\nFamille Metaviridae\nFamille Pseudoviridae\nFamille Retroviridae - exemples VIH 1, HTLV (lymphome)"
+    },
+    {
+     "n": 48,
+     "title": "Groupe VII – Pararétrovirus à ADN double brin",
+     "text": "Groupe VII – Pararétrovirus à ADN double brin\nL'information génétique est codée sous forme d'ADN. La réplication se base sur l'ARNm.\nFamille Hepadnaviridae - exemple virus de l'Hépatite B\nFamille Caulimoviridae - exemple virus de la mosaïque du chou-fleur\nClassification par type de capside –VOIR LES COURS POUR RESIDENTS"
+    },
+    {
+     "n": 49,
+     "title": "Les virus et les maladies humaines",
+     "text": "Virus Ebola.\nLe rhume, la grippe, la varicelle, la rougeole, la mononucléose infectieuse sont des exemples de pathologies humaines relativement courantes d'origine virale.\nOn connaît d'autres exemples plus nocifs comme le SIDA, le SRAS, la grippe aviaire, la variole, ou les fièvres hémorragiques causées par le virus Ebola.\nQuelques exemples de virus pathogènes pour Homo sapiens :\nVIH, virus du SIDA\nRétrovirus\nCoxackie A virus\nVirus Ebola qui pose, maintenant, des grands problemes épidemiologiques\nVirus de la variole\nVirus de la grippe\nVirus de la fièvre jaune\nVirus du Nil Occidental\nCytomégalovirus\nRotavirus\nVirus de l'Hépatite C\nVirus simien 40 ou SV40"
+    },
+    {
+     "n": 50,
+     "title": "Autres agents infectieux rattachés aux virus",
+     "text": "Les virus défectifs\nLes viroïdes et les prions\nLes virus défectifs\nCes virus sont incapables de se multiplier seuls. Ils sont sous la dépendance de l'information génétique apportée par des virus auxiliaires.\nC'est le cas du virus de l'hépatite Delta qui ne peut se multiplier qu'en présence du virus de l'hépatite B. C'est le plus petit virus connu infectant l'homme : constitué d'un ARN qui code pour une seule protéine de capside = l'antigène Delta et entouré d'une enveloppe qui dérive du virus de l'hépatite B. Il en résulte que le virus de l'hépatite Delta se manifeste toujours associé au virus de l'hépatite B pour pouvoir infecter un individus."
+    },
+    {
+     "n": 51,
+     "title": "Les virus défectifs",
+     "text": ""
+    },
+    {
+     "n": 52,
+     "title": "Les viroïdes et les prions",
+     "text": "Ce sont des agents infectieux encore plus simples et plus petits que les virus, constitués soit d'acide nucléique seul, soit de protéines seules.\nLes viroïdes\nIls ne sont composés que d'un acide nucléique de type ARN qui se réplique, mais ne code aucune protéine.\nIls n'ont été observés jusqu'à présent que dans le monde végétal.\nLes prions\nLes prions seraient une protéine sans acide nucléique associé.\nIls sont la cause d'encéphalopathies spongiformes subaiguës, transmissibles et mortelles chez l'homme et l'animal (la maladie des vaches folles, la tremblante naturelle des moutons, le kuru chez l'homme, la maladie de Creutzfeld-Jakob également chez l'homme...).\nCes maladies sont caractérisées par une vacuolisation neuronale (spongiose), une perte neuronale et une gliose.\nLa protéine responsable se caractérise par sa résistance aux protéases et est appelée PrPres ou protéine du prion. Cette protéine est proche d'une protéine normalement trouvée dans le système nerveux, appelée PrPc ou protéine du prion cellulaire. En présence de PrPres, la protéine normale subirait une modification de sa conformation qui la transforme en protéine anormale : celle-ci devient à son tour - résistante à l'action des protéases d'où elle s'accumule dans les lysosomes qui éclatent. Les enzymes lysosomiales ainsi libérés - endommagent les neurones, créant des trous : le cerveau ressemble alors à une éponge- l´ éncephalopathie spongiforme- la maladie de la vaches folle, maladie Kuru, etc"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "vir_gen-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Comment définit-on un virus ?",
+   "o": [
+    "Un parasite intracellulaire obligatoire",
+    "Une petite bactérie sans paroi",
+    "Un champignon microscopique",
+    "Une cellule sans noyau ni ribosomes"
+   ],
+   "h": "Il ne peut pas se diviser seul.",
+   "e": "Il a besoin d'une cellule hôte pour se multiplier.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 11,
+    "quote": "un virus est un parasite intracellulaire obligatoire"
+   }
+  },
+  {
+   "id": "vir_gen-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Comment appelle-t-on la particule virale complète, hors de la cellule ?",
+   "o": [
+    "Le virion",
+    "Le provirus",
+    "Le prion",
+    "Le viroïde"
+   ],
+   "h": "C'est la forme extracellulaire.",
+   "e": "Virion = particule virale mature.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 3,
+    "quote": "appelée alors virion"
+   }
+  },
+  {
+   "id": "vir_gen-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel acide nucléique contient un virus ?",
+   "o": [
+    "De l'ADN ou de l'ARN, jamais les deux",
+    "Toujours de l'ADN, jamais de l'ARN",
+    "Toujours les deux à la fois",
+    "Toujours de l'ARN, jamais de l'ADN"
+   ],
+   "h": "Une exception dans le cours : le mimivirus.",
+   "e": "ADN ou ARN, pas les deux, sauf le mimivirus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 8,
+    "quote": "mais pas les deux (sauf le mimivirus)"
+   }
+  },
+  {
+   "id": "vir_gen-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Comment s'appellent les sous-unités de la capside ?",
+   "o": [
+    "Les capsomères",
+    "Les spicules",
+    "Les pentamères",
+    "Les chromosomes"
+   ],
+   "h": "Leur nom ressemble à celui de la capside.",
+   "e": "La capside est un assemblage de capsomères.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 14,
+    "quote": "sous-unités protéiques appelées capsomères"
+   }
+  },
+  {
+   "id": "vir_gen-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce que la nucléocapside ?",
+   "o": [
+    "L'ensemble capside et génome",
+    "L'ensemble enveloppe et spicules",
+    "La capside vide, sans génome",
+    "Le noyau de la cellule infectée"
+   ],
+   "h": "Le mot est composé de deux parties.",
+   "e": "Nucléocapside = capside + acide nucléique.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 14,
+    "quote": "L'ensemble de la capside et du génome est nommé nucléocapside"
+   }
+  },
+  {
+   "id": "vir_gen-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Combien de faces a un icosaèdre ?",
+   "o": [
+    "20",
+    "12",
+    "30",
+    "6"
+   ],
+   "h": "12 est le nombre de sommets.",
+   "e": "20 faces, 30 arêtes, 12 sommets.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 16,
+    "quote": "20 faces, 30 arêtes et 12 sommets"
+   }
+  },
+  {
+   "id": "vir_gen-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "D'où viennent les lipides de l'enveloppe virale ?",
+   "o": [
+    "De la membrane de la cellule infectée",
+    "D'une synthèse par le virus lui-même",
+    "Du sang de la personne infectée",
+    "De la capside virale transformée"
+   ],
+   "h": "Le virus la prend en bourgeonnant.",
+   "e": "La double couche lipidique vient du bourgeonnement à travers une membrane cellulaire.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 12,
+    "quote": "provenant du bourgeonnement du virus"
+   }
+  },
+  {
+   "id": "vir_gen-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "À quoi servent les spicules de l'enveloppe ?",
+   "o": [
+    "À fixer le virus sur la cellule",
+    "À produire de l'énergie",
+    "À copier le génome",
+    "À protéger de la chaleur"
+   ],
+   "h": "Ce sont des glycoprotéines de surface.",
+   "e": "Fixation à la cellule ; très antigéniques.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 12,
+    "quote": "ils servent à la fixation du virus"
+   }
+  },
+  {
+   "id": "vir_gen-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Pourquoi un virus enveloppé est-il fragile ?",
+   "o": [
+    "Son enveloppe contient des lipides",
+    "Son génome est trop court",
+    "Sa capside est absente",
+    "Ses spicules sont trop longues"
+   ],
+   "h": "Le savon et l'alcool le détruisent.",
+   "e": "Les lipides sont détruits par les détergents, l'alcool et l'acide.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 13,
+    "quote": "sont sensibles aux solvants des lipides"
+   }
+  },
+  {
+   "id": "vir_gen-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Comment est en général l'ADN viral ?",
+   "o": [
+    "Bicaténaire",
+    "Monocaténaire",
+    "Segmenté",
+    "Négatif"
+   ],
+   "h": "L'ARN viral, lui, est en général à un seul brin.",
+   "e": "ADN : bicaténaire ; ARN : monocaténaire.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 24,
+    "quote": "en général bicaténaire, linéaire"
+   }
+  },
+  {
+   "id": "vir_gen-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'un ARN de polarité positive ?",
+   "o": [
+    "Il a le même sens qu'un ARN messager",
+    "Il est complémentaire d'un ARN messager",
+    "Il possède toujours deux brins",
+    "Il porte une charge électrique positive"
+   ],
+   "h": "Il peut être lu directement.",
+   "e": "Positif = sens de l'ARNm ; négatif = complémentaire.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 25,
+    "quote": "dans le même sens qu'un ARN messager"
+   }
+  },
+  {
+   "id": "vir_gen-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Sur quoi se base la classification de Baltimore ?",
+   "o": [
+    "L'acide nucléique et son expression",
+    "La forme de la capside seulement",
+    "La maladie donnée par le virus",
+    "Le pays où le virus est découvert"
+   ],
+   "h": "ADN ou ARN ?",
+   "e": "Type d'acide nucléique et mode d'expression.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 35,
+    "quote": "qui est basée sur le type d'acide nucléique"
+   }
+  },
+  {
+   "id": "vir_gen-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quel suffixe désigne une famille de virus ?",
+   "o": [
+    "-viridae",
+    "-virinae",
+    "-virales",
+    "-virus"
+   ],
+   "h": "Exemple : Herpes…",
+   "e": "Ordre -virales, famille -viridae, sous-famille -virinae, genre -virus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 37,
+    "quote": "Famille (-viridae)"
+   }
+  },
+  {
+   "id": "vir_gen-q014",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "De quel virus dépend le virus de l'hépatite delta ?",
+   "o": [
+    "Le virus de l'hépatite B",
+    "Le virus de l'hépatite A",
+    "Le virus de l'hépatite C",
+    "Le virus de l'hépatite E"
+   ],
+   "h": "C'est un virus défectif.",
+   "e": "Il ne se multiplie qu'en présence du virus de l'hépatite B.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 50,
+    "quote": "qui ne peut se multiplier qu'en présence du virus de l'hépatite B"
+   }
+  },
+  {
+   "id": "vir_gen-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "De quoi est fait un prion ?",
+   "o": [
+    "D'une protéine seule",
+    "D'un ARN seul",
+    "D'un ADN seul",
+    "D'une capside vide"
+   ],
+   "h": "Le viroïde, lui, est un ARN seul.",
+   "e": "Prion : protéine sans acide nucléique.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 52,
+    "quote": "Les prions seraient une protéine sans acide nucléique"
+   }
+  },
+  {
+   "id": "vir_gen-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels éléments sont présents chez tous les virus ?",
+   "o": [
+    "Un acide nucléique",
+    "Une capside",
+    "Une enveloppe",
+    "Des ribosomes"
+   ],
+   "h": "L'un des autres n'existe que chez certains virus.",
+   "e": "Constants : génome et capside. Inconstant : enveloppe.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 4,
+    "quote": "Deux éléments constants"
+   }
+  },
+  {
+   "id": "vir_gen-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelles sont les trois symétries de la capside ?",
+   "o": [
+    "Icosaédrique",
+    "Hélicoïdale",
+    "Complexe",
+    "Radiaire",
+    "Bilatérale"
+   ],
+   "h": "La première est aussi appelée cubique.",
+   "e": "Icosaédrique (cubique), hélicoïdale, complexe.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 16,
+    "quote": "Capside à symétrie complexe"
+   }
+  },
+  {
+   "id": "vir_gen-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelles sont les caractéristiques d'un virus nu ?",
+   "o": [
+    "Il est résistant dans le milieu extérieur",
+    "Il se transmet aussi de façon indirecte",
+    "Il est détruit par le savon",
+    "Il possède des spicules lipidiques"
+   ],
+   "h": "Il n'a pas d'enveloppe.",
+   "e": "Nu = résistant, donc transmission directe et indirecte.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 13,
+    "quote": "les virus nus sont résistants"
+   }
+  },
+  {
+   "id": "vir_gen-m004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels virus sont enveloppés ?",
+   "o": [
+    "La grippe",
+    "Le VIH",
+    "Le poliovirus",
+    "Le rhinovirus"
+   ],
+   "h": "Le cours cite deux exemples.",
+   "e": "Orthomyxoviridae (grippe) et Retroviridae (VIH).",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 20,
+    "quote": "sont des exemples de virus enveloppés"
+   }
+  },
+  {
+   "id": "vir_gen-m005",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelles familles ont un génome à ADN ?",
+   "o": [
+    "Herpesviridae",
+    "Poxviridae",
+    "Paramyxoviridae",
+    "Picornaviridae",
+    "Orthomyxoviridae"
+   ],
+   "h": "Herpès et variole.",
+   "e": "Groupe I : Herpesviridae, Poxviridae, Adenoviridae…",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 38,
+    "quote": "Groupe I – Virus à ADN à double brin"
+   }
+  },
+  {
+   "id": "vir_gen-m006",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelles maladies sont dues à un prion ?",
+   "o": [
+    "La maladie de Creutzfeldt-Jakob",
+    "Le kuru",
+    "La poliomyélite",
+    "La rage"
+   ],
+   "h": "Ce sont des encéphalopathies spongiformes.",
+   "e": "Vache folle, tremblante, kuru, Creutzfeldt-Jakob.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 52,
+    "quote": "le kuru chez l'homme"
+   }
+  },
+  {
+   "id": "vir_gen-o001",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Définis un virus et donne ses constituants.",
+   "a": [
+    "Parasite intracellulaire obligatoire",
+    "Constants : acide nucléique et capside, soit la nucléocapside",
+    "Inconstant : enveloppe"
+   ],
+   "h": "Deux constants, un inconstant.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 4,
+    "quote": "L'ensemble forme la Nucléocapside"
+   }
+  },
+  {
+   "id": "vir_gen-o002",
+   "type": "open",
+   "c": 2,
+   "t": 4,
+   "q": "Compare virus nu et virus enveloppé.",
+   "a": [
+    "Enveloppé : fragile, sensible au savon et à l'alcool, transmission directe",
+    "Nu : résistant, transmission directe et indirecte"
+   ],
+   "h": "Résistance et transmission.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 13,
+    "quote": "on parle de virus nus"
+   }
+  },
+  {
+   "id": "vir_gen-o003",
+   "type": "open",
+   "c": 5,
+   "t": 1,
+   "q": "Compare virus défectif, viroïde et prion.",
+   "a": [
+    "Défectif : a besoin d'un virus auxiliaire, comme le delta",
+    "Viroïde : ARN seul, chez les plantes",
+    "Prion : protéine seule, encéphalopathies spongiformes"
+   ],
+   "h": "Virus aidé, ARN seul, protéine seule.",
+   "tags": [],
+   "source": {
+    "doc": "vir_gen-v81",
+    "slide": 52,
+    "quote": "Ils n'ont été observés jusqu'à présent que dans le monde végétal"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Le virus : structure et classification",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Qu'est-ce qu'un virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Parasite intracellulaire obligatoire** : il ne se multiplie que dans une cellule. **Virion** = particule complète, hors de la cellule."
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Toujours : **acide nucléique + capside** (= **nucléocapside**). Parfois : une **enveloppe**."
+    },
+    {
+     "id": "b4",
+     "k": "piege",
+     "t": "**ADN ou ARN**, pas les deux (sauf mimivirus)."
+    },
+    {
+     "id": "b5",
+     "k": "val",
+     "t": "Taille : 10 à 400 nm en général."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Capside et enveloppe",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Capside** = protéines, faite de **capsomères**. Rôles : protéger le génome et, chez les virus nus, se fixer à la cellule."
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "3 symétries : **icosaédrique** (20 faces), **hélicoïdale**, **complexe** (poxvirus, bactériophage)."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "**Enveloppe (peplos)** = lipides de la **cellule** + **spicules** du virus (fixation, antigènes)."
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "**Résistance**",
+       "Résistant",
+       "**Fragile** (savon, alcool, acide)"
+      ],
+      [
+       "**Transmission**",
+       "Directe et indirecte",
+       "Directe, contacts proches"
+      ],
+      [
+       "**Sortie de la cellule**",
+       "Éclatement",
+       "Bourgeonnement"
+      ]
+     ],
+     "head": [
+      "",
+      "Virus nu",
+      "Virus enveloppé"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "3. Génome",
+     "sec": 3
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**ADN** : en général **double brin**. **ARN** : en général **simple brin**."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "ARN **positif** = même sens que l'ARNm. ARN **négatif** = complémentaire de l'ARNm."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. Classification",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**Baltimore** : type d'acide nucléique et expression. **ICTV** : ordre (-virales), famille (**-viridae**), sous-famille (-virinae), genre (-virus)."
+    },
+    {
+     "id": "b16",
+     "k": "table",
+     "cap": "Les familles à connaître",
+     "rows": [
+      [
+       "**ADN double brin**",
+       "Herpesviridae, Poxviridae, Adenoviridae",
+       "Herpès, varicelle-zona, variole"
+      ],
+      [
+       "**ARN double brin**",
+       "Reoviridae",
+       "Rotavirus"
+      ],
+      [
+       "**ARN +**",
+       "Picornaviridae, Flaviviridae, Coronaviridae",
+       "Polio, hépatites A et C, dengue"
+      ],
+      [
+       "**ARN −**",
+       "Orthomyxoviridae, Paramyxoviridae, Rhabdoviridae, Filoviridae",
+       "Grippe, rougeole, rage, Ebola"
+      ],
+      [
+       "**Transcription inverse**",
+       "Retroviridae, Hepadnaviridae",
+       "VIH, hépatite B"
+      ]
+     ],
+     "head": [
+      "Génome",
+      "Famille",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "5. Virus défectifs, viroïdes, prions",
+     "sec": 5
+    },
+    {
+     "id": "b18",
+     "k": "table",
+     "cap": "Plus simples que les virus",
+     "rows": [
+      [
+       "**Virus défectif**",
+       "A besoin d'un autre virus",
+       "**Delta**, avec l'hépatite B"
+      ],
+      [
+       "**Viroïde**",
+       "**ARN** seul",
+       "Plantes"
+      ],
+      [
+       "**Prion**",
+       "**Protéine** seule",
+       "Creutzfeldt-Jakob, kuru, vache folle"
+      ]
+     ],
+     "head": [
+      "Agent",
+      "Fait de",
+      "Exemple"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Le virus : structure et classification : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Qu'est-ce qu'un virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Parasite intracellulaire obligatoire** : il ne se multiplie que dans une cellule. **Virion** = particule complète, hors de la cellule."
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Toujours : **acide nucléique + capside** (= **nucléocapside**). Parfois : une **enveloppe**."
+    },
+    {
+     "id": "b4",
+     "k": "piege",
+     "t": "**ADN ou ARN**, pas les deux (sauf mimivirus)."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Capside et enveloppe",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Capside** = protéines, faite de **capsomères**. Rôles : protéger le génome et, chez les virus nus, se fixer à la cellule."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "3 symétries : **icosaédrique** (20 faces), **hélicoïdale**, **complexe** (poxvirus, bactériophage)."
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "**Enveloppe (peplos)** = lipides de la **cellule** + **spicules** du virus (fixation, antigènes)."
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "À ne pas confondre",
+     "rows": [
+      [
+       "**Résistance**",
+       "Résistant",
+       "**Fragile** (savon, alcool, acide)"
+      ],
+      [
+       "**Transmission**",
+       "Directe et indirecte",
+       "Directe, contacts proches"
+      ],
+      [
+       "**Sortie de la cellule**",
+       "Éclatement",
+       "Bourgeonnement"
+      ]
+     ],
+     "head": [
+      "",
+      "Virus nu",
+      "Virus enveloppé"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Génome",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**ADN** : en général **double brin**. **ARN** : en général **simple brin**."
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "ARN **positif** = même sens que l'ARNm. ARN **négatif** = complémentaire de l'ARNm."
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. Classification",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "**Baltimore** : type d'acide nucléique et expression. **ICTV** : ordre (-virales), famille (**-viridae**), sous-famille (-virinae), genre (-virus)."
+    },
+    {
+     "id": "b15",
+     "k": "table",
+     "cap": "Les familles à connaître",
+     "rows": [
+      [
+       "**ADN double brin**",
+       "Herpesviridae, Poxviridae, Adenoviridae",
+       "Herpès, varicelle-zona, variole"
+      ],
+      [
+       "**ARN double brin**",
+       "Reoviridae",
+       "Rotavirus"
+      ],
+      [
+       "**ARN +**",
+       "Picornaviridae, Flaviviridae, Coronaviridae",
+       "Polio, hépatites A et C, dengue"
+      ],
+      [
+       "**ARN −**",
+       "Orthomyxoviridae, Paramyxoviridae, Rhabdoviridae, Filoviridae",
+       "Grippe, rougeole, rage, Ebola"
+      ],
+      [
+       "**Transcription inverse**",
+       "Retroviridae, Hepadnaviridae",
+       "VIH, hépatite B"
+      ]
+     ],
+     "head": [
+      "Génome",
+      "Famille",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "5. Virus défectifs, viroïdes, prions",
+     "sec": 5
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "cap": "Plus simples que les virus",
+     "rows": [
+      [
+       "**Virus défectif**",
+       "A besoin d'un autre virus",
+       "**Delta**, avec l'hépatite B"
+      ],
+      [
+       "**Viroïde**",
+       "**ARN** seul",
+       "Plantes"
+      ],
+      [
+       "**Prion**",
+       "**Protéine** seule",
+       "Creutzfeldt-Jakob, kuru, vache folle"
+      ]
+     ],
+     "head": [
+      "Agent",
+      "Fait de",
+      "Exemple"
+     ]
+    }
+   ]
+  }
+ }
+}

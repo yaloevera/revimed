@@ -1,0 +1,1042 @@
+{
+ "schema": 1,
+ "id": "tp_ident",
+ "v": 1,
+ "title": "Identification, réactions Ag-Ac et PCR",
+ "h1": "Identifier un germe",
+ "lead": "TP 5.1, 11.2 et 11.3, l'essentiel pour l'examen de TP.",
+ "source": "TP 5.1 « Les méthodes d'identification », TP 11.2 « Réaction antigène-anticorps » et TP 11.3 « Acides nucléiques »",
+ "sections": [
+  "1. Ordre de l'identification",
+  "2. Milieux et colonies",
+  "3. Tests biochimiques",
+  "4. Réactions antigène-anticorps",
+  "5. PCR"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "tp_ident-t51",
+   "name": "TP 5.1 Les méthodes d'identification des germes",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Les méthodes d’identification des germes",
+     "text": "Les méthodes d’identification des germes\nAprès l’isolation des bactéries en cultures pures, l’étape suivante du diagnostic bactériologique est l’identification, qui se fait seulement sur de jeunes cultures.\nL’identification préliminaire des bactéries d’importance médicale se base sur les caractères suivants :\n- Les caractères morpho-tinctoriaux sur frottis colorés à Gram.\n- Les caractères culturels.\n- Les caractères biochimiques et les tests de pathogénicité.\n- Les réactions Antigène-Anticorps (Ag-Ac).\nLes méthodes d’identification basées sur les caractéristiques\nmorpho-tinctoriales des frottis colorés à Gram\nElles consistent à effectuer des frottis à partir de cultures et de reconnaitre les bactéries grâce à leurs caractéristiques morphologiques (cocci, bacilles, coccobacilles, spirochètes) et tinctoriales (Gram positif/négatif).\nCette étape d’identification est importante car les caractères culturels sont souvent non concluants (la forme, la dimension des colonies, la pigmentogenèse, les propriétés hémolytiques modifiées, particulièrement dans les produits biologiques provenant des patients sous traitement antibiotique).\nLes méthodes d’identification basées sur les caractéristiques\nculturelles\nAprès l’incubation des cultures et l’identification sur base des caractères morpho-tinctoriaux, on regarde les caractères culturels."
+    },
+    {
+     "n": 2,
+     "title": "- Les caractères culturels en milieux liquides : Leur valeur diagnostique n’existe que si ce sont des milieux sélectifs ",
+     "text": "- Les caractères culturels en milieux liquides : Leur valeur diagnostique n’existe que si ce sont des milieux sélectifs pour une espèce donnée et/ou s’ils indiquent un caractère biochimique évident par modification de leurs caractéristiques.\n- Les caractères culturels sur milieux solides : On s’intéresse ici à la dimension des colonies, leur forme, les bords, le relief, l’opacité, l’aspect, la pigmentation, la consistance, le reflet, le type « S » ou « R », la modification du milieu.\nAspect des colonies à la surface du milieu de culture :\nGélose au sang\n- Entérobactéries: Colonies rondes, blanches, opaques, lisses, diamètre compris entre 2 et 3 mm.\n- Pseudomonas: Colonies rondes, vertes avec un pigment métallique, lisses, plutôt transparentes, diamètre compris entre 1 et 3 mm.\n- Staphylococcus: Colonies rondes, blanches/orange, opaques, lisses, diamètre compris entre 1 et 2 mm\n- Streptococcus: Colonies fines, diamètre allant de 0,5 à 1 mm, d'aspect variable. Les colonies peuvent se détacher sur un fond verdâtre (Streptococcus viridans).\n- Enterococcus: Colonies rondes, blanches, lisses, diamètre allant de 0,5 à 1 mm.\nMilieu Mac Conkey\nLes germes lactose-positif donnent des colonies roses ou rouges (précipité du colorant lors du changement du pH): Escherichia coli, Klebsiella.\nLes germes lactose-négatif donnent des colonies incolore: Proteus, Salmonella, Shigella.\nMilieu de CLED"
+    },
+    {
+     "n": 3,
+     "title": "- E. coli: Colonies lactose positif, jaune, opaque, centre légèrement plus foncé.",
+     "text": "- E. coli: Colonies lactose positif, jaune, opaque, centre légèrement plus foncé.\n- Klebsiella: Colonies lactose négatif, bleu, translucide.\n- Salmonella: Colonies lactose négatif, bleu, sans relief.\n- Pseudomonas aeruginosa: Colonies lactose négatif, surface mate typique.\nMilieu Sabouraud\n- Levures: Colonies avec un diamètre compris entre 1 et 2 mm, après 24 heures. De couleur blanche, elles sont mates, avec une odeur végétale (fruitée) après 48 heures.\nMilieu Chapman\nLe Staphylococcus aureus forme des colonies de 1 mm de diamètre, orange ou jaune-crème. En 48 heures elle atteignent 2 mm de diamètre et sont blanches ou pigmentées en jaune. Le changement de couleur, du rouge au jaune sur milieu solide Chapman signifie que les bactéries hydrolysent le mannitol (mannito-positive).\nGélose au sang avec VCN (vancomycine, colistine, nystatine)\n- Neisseria gonorrhoeae: Après 24 heures d'incubation, la taille des colonies est variable (entre 1 et 3 mm) selon le type. Les colonies sont grises, translucides. Après 48 heures elles sont plus opaques.\n- Neisseria meningitidis: Après 24 heures d'incubation, les colonies sont nettement visibles (2mm), opaques, blanchâtres, parfois jaunâtres.\nDes colonies muqueuses peuvent être rencontrées :\n- Haemophilus influenzae: Après 24 heures d'incubation, les colonies sont grises, de 1 à 2 mm."
+    },
+    {
+     "n": 4,
+     "title": "L’identification par les caractéristiques culturelles est souvent indicative et doit être confirmée par des tests plus p",
+     "text": "L’identification par les caractéristiques culturelles est souvent indicative et doit être confirmée par des tests plus précis.\nLes méthodes d’identification basées sur les tests biochimiques\net les tests de pathogénicité\n- La sécrétion d’enzymes (coagulase, catalase, oxydase, lectinase) qui peuvent être détectées par des tests simples.\n- La capacité de métaboliser les sucres, par mécanisme oxydatif ou fermentatif, est une des possibilités les plus utilisées pour identifier des bactéries.\nLa différence entre les bactéries fermentatives et non fermentatives c’est importante dans l’indentification des bactéries à Gram négatif (entérobactéries qui fermentent le glucose, et les bactéries dites « non-fermentatives » qui ne le ferment pas).\n- La production d’hydrogène sulfuré qui, en présence de certains métaux lourds dans le milieux, donne une couleur noire (Salmonella, Proteus, etc.).\nDans la pratique courante, on utilise des milieux multi-tests, comme par exemple, les galeries API, sur lesquelles on peut voir dans un même temps plusieurs réactions biochimiques.\nAprès l’inoculation manuelle, à partir de cultures bactériennes, les galeries, sont incube 24 heures à 37°C."
+    },
+    {
+     "n": 5,
+     "title": "On pourra ensuite lire et interpréter les résultats qui se présentent sous forme de code numérique, à comparer avec les ",
+     "text": "On pourra ensuite lire et interpréter les résultats qui se présentent sous forme de code numérique, à comparer avec les références se trouvant dans un tableau fournit par le producteur, permettant l’identification des bactéries.\nPlus récemment encore, on utilise des analyseurs automatisés et informatisés qui utilisent des cartes de réactions miniaturisées, la lecture automatique et une banque de données qui permet l’identification correcte des bactéries (analyseur Vitek, Microscan) ou spectromètre de masse MALDI-TOF.\nAnalyseur Vitek 2 Compact\nLes méthodes d’identification basées sur les tests moléculaires\nL’identification idéale serait l’identification se basant sur la structure de L’ADN bactérien, avec les tests de biologie moléculaire (PCR), mais pour l’instant, le prix étant très élevé, ces techniques ne rentrent pas dans la pratique courante, en laboratoire.\nIl est parfois nécessaire de démontrer la présence des facteurs de pathogénicité des bactéries identifiées, pour confirmer le diagnostic clinique (par exemple la sécrétion de certaines toxines)."
+    },
+    {
+     "n": 6,
+     "title": "Les tests biochimiques ne donnent pas toujours une identification satisfaisante, le diagnostic étant complété par réacti",
+     "text": "Les tests biochimiques ne donnent pas toujours une identification satisfaisante, le diagnostic étant complété par réaction immunologique antigène-anticorps (par agglutination, immunofluorescence, RIA, ELISA, etc.) Ainsi, dans le cas de Salmonella, les tests biochimiques nous conduisent seulement à l’identification du genre. L’identification du sérotype se fait en se basant sur la structure antigénique avec une agglutination du sérum (sur lame). À la fin de cette étape on pourra identifier la bactérie au niveau du genre et de l’espèce, dans certains cas, au niveau du groupe et du type."
+    }
+   ]
+  },
+  {
+   "id": "tp_ident-t112",
+   "name": "TP 11.2 Réaction antigène-anticorps",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Réaction antigène-anticorps",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "L'immunologie",
+     "text": "Est la branche de la biologie qui s'occupe de l'étude du système immunitaire.\nLes réactions de défense de l'organisme face à un organisme pathogène - quelle que soit la nature de celui-ci, virus, bactérie, champignon ou protozoaires, les maladies auto-immunes, les allergies et le rejet des greffes forment l'aspect médical de cette science."
+    },
+    {
+     "n": 3,
+     "title": "Antigène",
+     "text": "Un antigène est une macromolécule naturelle ou synthétique, reconnue par des anticorps ou des cellules du système immunitaire et capable d'engendrer une réponse immunitaire.\nsont généralement des protéines."
+    },
+    {
+     "n": 4,
+     "title": "Anticorps",
+     "text": "une protéine complexe utilisée par le système immunitaire pour détecter et neutraliser les antigènes de manière spécifique.\nsécrétés par des cellules dérivées des lymphocytes B les plasmocytes."
+    },
+    {
+     "n": 5,
+     "title": "Anticorps",
+     "text": "Les anticorps constituent l'immunoglobuline principale du sang\nDans le cas de maladies auto-immunes on parle d'auto-anticorps"
+    },
+    {
+     "n": 6,
+     "title": "Rôle des anticorps",
+     "text": "Au cours de la réponse immunitaire, les anticorps ont trois fonctions principales :\nse lier à l'antigène\nactiver le système du complément\nrecruter des cellules immunocompétentes"
+    },
+    {
+     "n": 7,
+     "title": "Les réactions antigène-anticorps",
+     "text": "Les réactions antigène-anticorps sont utilisées dans le laboratoire de Microbiologie\nsoit pour l’identification antigénique (à l’aide d’un sérum qui contient des anticorps connus)‏\nsoit pour le diagnostique sérologique pour la mise en évidence (qualitatif) ou pour le titrage (quantitatif) d’anticorps ( à l’aide d’un antigène connu)."
+    },
+    {
+     "n": 8,
+     "title": "Les réactions antigène-anticorps",
+     "text": ""
+    },
+    {
+     "n": 9,
+     "title": "Il existe de nombreuses techniques de détection des anticorps:",
+     "text": "Précipitation en milieu liquide ou en milieu solide\nAgglutination passive\nFixation du complément\nInhibition de l'hémagglutination\nNeutralisation (d'une propriété de l'antigène)\nImmunofluorescence\nImmuno-enzymologie (ELISA : Enzyme Linked Immunosorbent Assay)\nELISA indirect\nELISA sandwich\nELSA compétition\nWestern-blot\nRadio-immunologie (en particulier pour les dosages hormonaux)"
+    },
+    {
+     "n": 10,
+     "title": "Techniques",
+     "text": "La plupart de ces techniques utilisent les propriétés des anticorps monoclonaux.\nLeur affinité et leur spécificité de liaison à leur cible fait d'eux des outils incontournables de détection.\nIls permettent de déterminer la présence d'un épitope particulier dans un échantillon, permettant ainsi dans les techniques comme le western blot ou l'ELISA de détecter des protéines, ou des modifications particulières de protéine (phosphorylation, acétylation, etc.)."
+    },
+    {
+     "n": 11,
+     "title": "Les réactions antigène-anticorps",
+     "text": "La réaction d’agglutination = réaction r. Ag-Atc d’agrégation\nl’antigène est représenté par des cellules bactériennes en suspension\nLes immuns complexes Ag-Ac forment des réseaux tridimensionnels."
+    },
+    {
+     "n": 12,
+     "title": "Les réactions antigène-anticorps",
+     "text": "La réaction d’agglutination sur la lame donne\ndes relations d’ordre qualitatif\nd’orientation\ntout en mettant en évidence une correspondance entre le sérum utilisé (les anticorps) et l’antigène à identifier."
+    },
+    {
+     "n": 14,
+     "title": "La réaction d’agglutination dans les tubes",
+     "text": "L’agglutination O ou somatique est donnée par l’antigène O ou somatique qu’il se trouve dans la structure de la paroi cellulaire\nL’agglutination H ou flagellaire est donnée par l’antigène H de nature protéique (la flagelline) qu’il est présente chez les bactéries mobiles"
+    },
+    {
+     "n": 16,
+     "title": "La réaction d’agglutination en tubes sont:",
+     "text": "- La réaction de Widal pour le diagnostique dans les fièvres typho-paratyphïdiques\n- La réaction de Wright dans la brucellose\n- La réaction de Weil-Felix pour le diagnostique du typhose exanthématique."
+    },
+    {
+     "n": 17,
+     "title": "L’agglutination passive",
+     "text": "Ou l’agglutination sur un support, est utilisée quand l’antigène est une solution moléculaire et sa fixation sur un support particulé lui confère l’agglutinabilité dans la prédu sérum immun.\nOn peut utiliser des différentes particules: latex, le polystyrène, la bentonite, le collöde."
+    },
+    {
+     "n": 18,
+     "title": "Exemples de réactions d’agglutination passive",
+     "text": "Le test au latex est utilisé pour la mise en évidence des antigènes chez le Haemophylus, chez le pneumocoque et chez le méningocoque (en LCR, en sérum, dans la sécrétion pharyngienne)‏\nou pour la mise en évidence d’anticorps anti-ADN dans le dg. de lupus érythémateux disséminé (LED) où les particules de latex sont couvertes d’ADN"
+    },
+    {
+     "n": 19,
+     "title": "La réaction de précipitation",
+     "text": "r. Ag-Ac d’agrégation où l’antigène est représenté par les macromolécules en solution colloïdale\nLes complexes Ag-Ac précipitent quand leurs éléments participants ( l’antigène et l’anticorps spécifique ) se trouvent dans une proportion optimale."
+    },
+    {
+     "n": 20,
+     "title": "La réaction de précipitation en gel",
+     "text": "Un élément (l’Ag ou l’Ac) ou les deux éléments ( l’Ag et l’Ac ) peuvent diffuser dans le gel d’agar ou d’agarose.\nLa diffusion simple: où soit l’Ag ou soit l’Ac peut diffuser dans le gel d’agar et l’autre élément est introuit en gel."
+    },
+    {
+     "n": 22,
+     "title": "La diffusion en champ électrique",
+     "text": "L’immunoélectrophorèse – faire l’association entre le principe de l’électophorèse en gel d’agar et la diffusion en gel.\nOn prépare une plaque en verre avec le gel d’agar.Après sa solidification on fait une fosse centrale et deux godets périphériques.Les antigènes sont mis dans les godets. On mets en marche l’élecrophorèse et les antigènes complexes se séparent. Dans la 2-ème étape on met dans la fosse centrale le sérum qui contient les anticorps et on laisse les réactants pour diffuser.\nLa correspondance entre les antigènes et les anticorps fait apparaître les arcs de précipitation qu’ils sont éloignés l’un d’autre."
+    },
+    {
+     "n": 24,
+     "title": "La réaction de fixation du complément ( RFC)‏",
+     "text": "La RFC est une réaction antigène (Ag) – anticorps (Ac) avec la participation du Complément ( C‘ ).\nCette réaction peut être utilisée dans le diagnostique direct pour l’identification d’un microorganisme et dans le diagnostique sérologique pour la mise en évidence des anticorps spécifiques."
+    },
+    {
+     "n": 25,
+     "title": "La réaction de fixation du complément ( RFC)‏",
+     "text": "Dans le cas d’une réaction négative, les complexes Ag-Ac ne se réalisent pas et le C‘ libre se fixe sur le système hémolytique, en se produisant l’hémolyse."
+    },
+    {
+     "n": 28,
+     "title": "ELISA",
+     "text": "est l'acronyme d'un examen de laboratoire appelé (en anglais) Enzyme-Linked ImmunoSorbent Assay, littéralement « dosage d'immunosorption liée à enzyme », c'est-à-dire dosage immunoenzymatique sur support solide."
+    },
+    {
+     "n": 29,
+     "title": "ELISA",
+     "text": "L'ELISA est une technique biochimique, principalement utilisée en immunologie, mais pas uniquement, afin de détecter la présence d'un anticorps ou d'un antigène dans un échantillon."
+    },
+    {
+     "n": 30,
+     "title": "Applications d’ELISA",
+     "text": "La sérologie est la mise en évidence et éventuellement le dosage d'anticorps spécifiques.\nSérologies virales: VIH, VHB,VHD, VHC,VHA,CMV,rubéole, VEB etc.\nSérologies parasitaire: Toxoplasmose"
+    },
+    {
+     "n": 31,
+     "title": "La réaction d’immunoflorescence (RIF)‏",
+     "text": "Les colorants fluorescents en vert les plus connus sont des dérivés de la fluorescéine comme le FITC ( Fluorescéine Iso Thio Cyanite).\nRIF (la méthode directe) est une réaction où l’antigène se lit spécifiquement d’anticorps qu’ils sont préalablement couplés avec des substances fluorescentes (FITC) et il devient visible par l’examen microscopique dans la lumière ultraviolette."
+    },
+    {
+     "n": 32,
+     "title": "La réaction d’immunoflorescence",
+     "text": ""
+    },
+    {
+     "n": 33,
+     "title": "Le Radioimmunotest (RIT)‏",
+     "text": "RIT est une métode très sensible et spécifique, qui consiste dans le marqueage de l’Ag ou de l’Ac par une substance radioactive [ Iod(125), C(14), H(3) ], suivie d’une mesure de la radioactivité du complexe formé."
+    },
+    {
+     "n": 34,
+     "title": "Le Radioimmunotest (RIT)‏",
+     "text": "La réaction est utilisée pour la mise en évidence de l’entérotoxine staphylococcique\nla toxine botulinique de type A\ndu polysaccharide capsulaire chez les pneumocoques et chez le Pseudomonas aeruginosa et les infection virales ( le diagnostique d’infection grippale, d’infection avec le poxvirus, le diagnostique de l’hépatite B)."
+    },
+    {
+     "n": 35,
+     "title": "Western Blot",
+     "text": "Western blot ou immunoblot, est une méthode de protéomique, ayant recours à la biologie moléculaire, la biochimie et l'immunogénétique, pour détecter une protéine spécifique dans un échantillon donné d'extrait ou d'homogénat tissulaire.\nLa technique utilise l'électrophorèse sur gel de polyacrylamide pour séparer les protéines, préalablement dénaturées, selon leur masse.\nLes protéines sont ensuite transférées depuis le gel sur une membrane (nitrocellulose), où elles sont exposées à un anticorps spécifique de la protéine d'intérêt."
+    },
+    {
+     "n": 36,
+     "title": "Western Blot",
+     "text": "Il est possible grâce à cette technique\nde détecter la présence d'une protéine dans un tissu\nd'évaluer sa taille\nsa concentration\nles variations de cette concentration\neffectuer des comparaisons de concentrations entre différents groupes etc."
+    },
+    {
+     "n": 37,
+     "title": "Applications médicales en diagnostic",
+     "text": "Les tests VIH de confirmation emploient la méthode du buvardage de western afin de détecter un anticorps anti-HIV dans un échantillon de sérum.\nDes protéines de cellules que l'on sait infectées par le VIH sont séparées et transférées sur membrane comme décrit ci-dessus. Le sérum à tester est appliqué.\nL'étape d'incubation dans l'anticorps primaire ; les anticorps libres sont éliminés par rinçage de la membrane, et un anticorps dirigé contre les protéines humaines secondaires associé à une enzyme ou un chromophore est ajouté.\nLes bandes marquées indiquent ensuite les protéines contre lesquelles le sérum du patient contient des anticorps."
+    }
+   ]
+  },
+  {
+   "id": "tp_ident-t113",
+   "name": "TP 11.3 Identification des acides nucléiques",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Méthodes basées sur l’identification des acides nucléiques",
+     "text": "Méthodes basées sur l’identification des acides nucléiques\nLes méthodes de diagnostic moléculaire sont applicables pour une gamme extrêmement large d’infections virales, mais aussi bactériennes, fongiques, etc.\nÀ coté des nombreuses techniques immuno-enzymatiques qui détectent la présence d’anticorps spécifiques (diagnostic indirect), la biologie moléculaire offre la possibilité d’un diagnostic direct et l’identification de matériel génétique (ADN ou ARN) de l’agent pathogène.\nPCR, le cycle de réaction résumé:\nIl faut au préalable extraire les acides nucléiques du produit biologique, préparer le « mélange de réaction » contenant, entre autre, une polymérase, et ajouter des acides nucléiques permettant l’élongation des brins néoformés.\n1- Dénaturation à 94(quatre-vingt-quatorze) °C de l’ADN qui se sépare en deux brins d’ADN monocaténaire.\n2- Étape de recuisson, on reconstitue des portions d’ADN bi-caténaire grâce à la complémentarité des bases azotées (entre 54(cinquante-quatre) et 64(soixante-quatre)°C).\n3- Extension, à peu près à 72(soixante-douze)°C, la polymérisation, dans le mélange de réaction, catalyse la synthèse de deux nouveaux brins d’ADN à partir des premiers appariements des deux brins initiaux d’ADN, qui se sont séparés lors de la dénaturation."
+    },
+    {
+     "n": 2,
+     "title": "Par la répétition de 30-40(trente-quarante) cycles on obtient une amplification exponentielle, avec l’apparition de mill",
+     "text": "Par la répétition de 30-40(trente-quarante) cycles on obtient une amplification exponentielle, avec l’apparition de millions de copies d’acides nucléiques à partir de l’étape initiale.\nLa PCR est utilisée de plus en plus souvent dans le domaine des sciences biologiques et médicales.\nElle représente une méthode de diagnostic précise et extrêmement sensible qui peut mettre en évidence de très petites quantités d’ADN infectieux bactérien, viral ou parasitaire."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "tp_ident-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Sur quel type de culture fait-on l'identification ?",
+   "o": [
+    "Une culture jeune et pure",
+    "Une culture ancienne et mélangée",
+    "Une culture morte et séchée",
+    "Une culture congelée et colorée"
+   ],
+   "h": "Un seul germe, récent.",
+   "e": "Après isolement en culture pure.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 1,
+    "quote": "seulement sur de jeunes cultures"
+   }
+  },
+  {
+   "id": "tp_ident-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "De quelle couleur sont les colonies lactose positives sur Mac Conkey ?",
+   "o": [
+    "Roses ou rouges",
+    "Incolores",
+    "Noires",
+    "Bleues"
+   ],
+   "h": "E. coli et Klebsiella.",
+   "e": "Lactose négatif : incolore.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 2,
+    "quote": "colonies roses ou rouges"
+   }
+  },
+  {
+   "id": "tp_ident-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Que montre le passage du rouge au jaune sur milieu de Chapman ?",
+   "o": [
+    "L'utilisation du mannitol",
+    "La production de H2S",
+    "La destruction du lactose",
+    "La résistance à la vancomycine"
+   ],
+   "h": "Typique de Staphylococcus aureus.",
+   "e": "Mannitol positif = S. aureus.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 3,
+    "quote": "les bactéries hydrolysent le mannitol"
+   }
+  },
+  {
+   "id": "tp_ident-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Que cultive-t-on sur le milieu de Sabouraud ?",
+   "o": [
+    "Les levures",
+    "Les staphylocoques",
+    "Les mycobactéries",
+    "Les virus"
+   ],
+   "h": "Ce sont des champignons.",
+   "e": "Colonies blanches, mates, odeur fruitée.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 3,
+    "quote": "Milieu Sabouraud"
+   }
+  },
+  {
+   "id": "tp_ident-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "À quoi sert la gélose au sang avec VCN ?",
+   "o": [
+    "À isoler les Neisseria",
+    "À isoler les entérobactéries des selles",
+    "À isoler les levures du genre Candida",
+    "À isoler les tréponèmes"
+   ],
+   "h": "VCN : vancomycine, colistine, nystatine.",
+   "e": "Gonocoque et méningocoque.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 3,
+    "quote": "Gélose au sang avec VCN"
+   }
+  },
+  {
+   "id": "tp_ident-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle couleur donne la production de H2S dans le milieu ?",
+   "o": [
+    "Noire",
+    "Rose",
+    "Verte",
+    "Jaune"
+   ],
+   "h": "Salmonella et Proteus la donnent.",
+   "e": "H2S + métaux lourds = noir.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 4,
+    "quote": "donne une couleur noire"
+   }
+  },
+  {
+   "id": "tp_ident-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'une galerie API ?",
+   "o": [
+    "Un support avec plusieurs tests",
+    "Une seule réaction sur une lame",
+    "Un milieu pour cultiver les virus",
+    "Un appareil pour stériliser"
+   ],
+   "h": "On lit un code numérique.",
+   "e": "Incubation 24 h à 37 °C.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 4,
+    "quote": "les galeries API"
+   }
+  },
+  {
+   "id": "tp_ident-q008",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle cellule sécrète les anticorps ?",
+   "o": [
+    "Le plasmocyte",
+    "Le globule rouge",
+    "La plaquette",
+    "Le neutrophile"
+   ],
+   "h": "Il vient du lymphocyte B.",
+   "e": "Lymphocyte B → plasmocyte.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 4,
+    "quote": "lymphocytes B les plasmocytes"
+   }
+  },
+  {
+   "id": "tp_ident-q009",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle est la différence entre agglutination et précipitation ?",
+   "o": [
+    "L'antigène est une cellule ou une molécule",
+    "L'anticorps est vivant ou bien inactivé",
+    "La réaction se fait à chaud ou à froid",
+    "Le résultat est coloré ou fluorescent"
+   ],
+   "h": "Bactérie entière d'un côté, molécule soluble de l'autre.",
+   "e": "Agglutination : bactéries en suspension ; précipitation : macromolécules.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 11,
+    "quote": "l’antigène est représenté par des cellules bactériennes en suspension"
+   }
+  },
+  {
+   "id": "tp_ident-q010",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle réaction diagnostique la fièvre typhoïde ?",
+   "o": [
+    "Widal",
+    "Wright",
+    "Weil-Felix",
+    "VDRL"
+   ],
+   "h": "Wright sert pour la brucellose.",
+   "e": "Widal : typhoïde ; Wright : brucellose ; Weil-Felix : typhus.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 16,
+    "quote": "La réaction de Widal"
+   }
+  },
+  {
+   "id": "tp_ident-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle réaction diagnostique la brucellose ?",
+   "o": [
+    "Wright",
+    "Widal",
+    "Weil-Felix",
+    "Elek"
+   ],
+   "h": "Widal sert pour la typhoïde.",
+   "e": "Réaction de Wright.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 16,
+    "quote": "La réaction de Wright dans la brucellose"
+   }
+  },
+  {
+   "id": "tp_ident-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Dans la fixation du complément, que signifie l'hémolyse ?",
+   "o": [
+    "Une réaction négative",
+    "Une réaction positive",
+    "Une erreur de lecture",
+    "Une contamination"
+   ],
+   "h": "Le complément est resté libre.",
+   "e": "Pas de complexe Ag-Ac : le complément libre détruit les hématies.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 25,
+    "quote": "Dans le cas d’une réaction négative"
+   }
+  },
+  {
+   "id": "tp_ident-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Que contient le révélateur de l'ELISA ?",
+   "o": [
+    "Une enzyme",
+    "Un isotope radioactif",
+    "Un colorant fluorescent",
+    "Un globule rouge"
+   ],
+   "h": "C'est le « E » du nom.",
+   "e": "ELISA : enzyme ; immunofluorescence : FITC ; RIA : radioactif.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 9,
+    "quote": "Enzyme-Linked ImmunoSorbent Assay"
+   }
+  },
+  {
+   "id": "tp_ident-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel test confirme l'infection par le VIH ?",
+   "o": [
+    "Le Western blot",
+    "L'agglutination au latex",
+    "La précipitation en gel",
+    "La réaction de Widal"
+   ],
+   "h": "On sépare les protéines sur un gel.",
+   "e": "Western blot.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 37,
+    "quote": "Les tests VIH de confirmation"
+   }
+  },
+  {
+   "id": "tp_ident-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Dans quel ordre se déroulent les étapes de la PCR ?",
+   "o": [
+    "Dénaturation, recuisson, extension",
+    "Extension, dénaturation, recuisson",
+    "Recuisson, extension, dénaturation",
+    "Dénaturation, extension, recuisson"
+   ],
+   "h": "94 °C, puis 54-64 °C, puis 72 °C.",
+   "e": "Séparer, accrocher, copier.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t113",
+    "slide": 1,
+    "quote": "Dénaturation à 94"
+   }
+  },
+  {
+   "id": "tp_ident-q016",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Combien de cycles fait-on dans une PCR ?",
+   "o": [
+    "30 à 40",
+    "2 à 3",
+    "5 à 10",
+    "200 à 300"
+   ],
+   "h": "On obtient des millions de copies.",
+   "e": "30-40 cycles, amplification exponentielle.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t113",
+    "slide": 2,
+    "quote": "Par la répétition de 30-40"
+   }
+  },
+  {
+   "id": "tp_ident-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Que regarde-t-on sur un frottis coloré au Gram ?",
+   "o": [
+    "La forme des bactéries",
+    "La couleur des bactéries",
+    "Le nombre d'anticorps",
+    "L'odeur de la culture"
+   ],
+   "h": "On parle de caractères morpho-tinctoriaux.",
+   "e": "Forme et Gram positif ou négatif.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 1,
+    "quote": "morpho-tinctoriaux sur frottis colorés à Gram"
+   }
+  },
+  {
+   "id": "tp_ident-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels germes donnent des colonies incolores sur Mac Conkey ?",
+   "o": [
+    "Salmonella",
+    "Shigella",
+    "Proteus",
+    "Escherichia coli",
+    "Klebsiella"
+   ],
+   "h": "Ils ne fermentent pas le lactose.",
+   "e": "Lactose négatif.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_ident-t51",
+    "slide": 2,
+    "quote": "colonies incolore: Proteus, Salmonella, Shigella"
+   }
+  },
+  {
+   "id": "tp_ident-o001",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Explique le principe de la PCR et ses 3 étapes.",
+   "a": [
+    "But : amplifier l'ADN pour trouver un germe, même en petite quantité",
+    "Dénaturation à 94 °C",
+    "Recuisson à 54-64 °C",
+    "Extension à 72 °C par la polymérase",
+    "30 à 40 cycles"
+   ],
+   "h": "But, trois températures, nombre de cycles.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t113",
+    "slide": 2,
+    "quote": "amplification exponentielle"
+   }
+  },
+  {
+   "id": "tp_ident-o002",
+   "type": "open",
+   "c": 4,
+   "t": 2,
+   "q": "Cite les techniques antigène-anticorps et leur principe.",
+   "a": [
+    "Agglutination : bactéries",
+    "Précipitation : molécules",
+    "Fixation du complément : hémolyse si négatif",
+    "ELISA : enzyme",
+    "Immunofluorescence : colorant fluorescent",
+    "Western blot : protéines séparées sur gel"
+   ],
+   "h": "Cherche ce qui rend la réaction visible.",
+   "tags": [],
+   "source": {
+    "doc": "tp_ident-t112",
+    "slide": 9,
+    "quote": "Il existe de nombreuses techniques de détection des anticorps"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Identifier un germe",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Ordre de l'identification",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram** (forme, couleur) → **colonies** → **biochimie** → **antigènes**, sur une culture **jeune et pure**."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Milieux et colonies",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Le milieu et ce qu'on voit",
+     "rows": [
+      [
+       "**Mac Conkey**",
+       "E. coli, Klebsiella (lactose **+**)",
+       "**Roses**"
+      ],
+      [
+       "**Mac Conkey**",
+       "Salmonella, Shigella, Proteus (lactose **−**)",
+       "**Incolores**"
+      ],
+      [
+       "**Chapman**",
+       "**S. aureus** (mannitol +)",
+       "Rouge → **jaune**"
+      ],
+      [
+       "**Gélose au sang + VCN**",
+       "**Neisseria**",
+       "Grises ou blanchâtres"
+      ],
+      [
+       "**Sabouraud**",
+       "**Levures**",
+       "Blanches, mates"
+      ],
+      [
+       "**Gélose au sang**",
+       "Pseudomonas",
+       "Vertes, reflet métallique"
+      ]
+     ],
+     "head": [
+      "Milieu",
+      "Germe",
+      "Aspect"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "3. Tests biochimiques",
+     "sec": 3
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Enzymes : **catalase, coagulase, oxydase**. Sucres : fermentation ou non."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**H2S** = couleur **noire** (Salmonella, Proteus). **Galerie API** = plusieurs tests, 24 h à 37 °C, lus en code."
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Automates : Vitek, Microscan, MALDI-TOF."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "4. Réactions antigène-anticorps",
+     "sec": 4
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Antigène** = reconnu par l'immunité. **Anticorps** = protéine faite par les **plasmocytes** (lymphocytes B)."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Les techniques",
+     "rows": [
+      [
+       "**Agglutination**",
+       "Bactéries entières",
+       "**Widal** (typhoïde), **Wright** (brucellose), **Weil-Felix** (typhus)"
+      ],
+      [
+       "**Agglutination passive**",
+       "Antigène fixé sur **latex**",
+       "Méningocoque, pneumocoque"
+      ],
+      [
+       "**Précipitation**",
+       "Molécules solubles, gel",
+       "Immunoélectrophorèse"
+      ],
+      [
+       "**Fixation du complément**",
+       "**Hémolyse = négatif**",
+       "Sérologies"
+      ],
+      [
+       "**ELISA**",
+       "**Enzyme**",
+       "VIH, hépatites, CMV"
+      ],
+      [
+       "**Immunofluorescence**",
+       "Colorant **fluorescent** (FITC)",
+       "Antigènes"
+      ],
+      [
+       "**Radio-immunologie**",
+       "**Radioactif**",
+       "Hépatite B, toxines"
+      ],
+      [
+       "**Western blot**",
+       "Protéines sur gel puis membrane",
+       "**Confirmer le VIH**"
+      ]
+     ],
+     "head": [
+      "Technique",
+      "Principe",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "5. PCR",
+     "sec": 5
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Cherche l'**ADN** ou l'**ARN** du germe : diagnostic **direct**, très **sensible**."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Un cycle (répété 30 à 40 fois)",
+     "rows": [
+      [
+       "**1. Dénaturation** : séparer les 2 brins",
+       "**94 °C**"
+      ],
+      [
+       "**2. Recuisson** : les bases se réassocient",
+       "**54-64 °C**"
+      ],
+      [
+       "**3. Extension** : copier avec la polymérase",
+       "**72 °C**"
+      ]
+     ],
+     "head": [
+      "Étape",
+      "Température"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Identifier un germe : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Ordre de l'identification",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Gram** (forme, couleur) → **colonies** → **biochimie** → **antigènes**, sur une culture **jeune et pure**."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Milieux et colonies",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Le milieu et ce qu'on voit",
+     "rows": [
+      [
+       "**Mac Conkey**",
+       "E. coli, Klebsiella (lactose **+**)",
+       "**Roses**"
+      ],
+      [
+       "**Mac Conkey**",
+       "Salmonella, Shigella, Proteus (lactose **−**)",
+       "**Incolores**"
+      ],
+      [
+       "**Chapman**",
+       "**S. aureus** (mannitol +)",
+       "Rouge → **jaune**"
+      ],
+      [
+       "**Gélose au sang + VCN**",
+       "**Neisseria**",
+       "Grises ou blanchâtres"
+      ],
+      [
+       "**Sabouraud**",
+       "**Levures**",
+       "Blanches, mates"
+      ],
+      [
+       "**Gélose au sang**",
+       "Pseudomonas",
+       "Vertes, reflet métallique"
+      ]
+     ],
+     "head": [
+      "Milieu",
+      "Germe",
+      "Aspect"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "3. Tests biochimiques",
+     "sec": 3
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Enzymes : **catalase, coagulase, oxydase**. Sucres : fermentation ou non."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**H2S** = couleur **noire** (Salmonella, Proteus). **Galerie API** = plusieurs tests, 24 h à 37 °C, lus en code."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "4. Réactions antigène-anticorps",
+     "sec": 4
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "**Antigène** = reconnu par l'immunité. **Anticorps** = protéine faite par les **plasmocytes** (lymphocytes B)."
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Les techniques",
+     "rows": [
+      [
+       "**Agglutination**",
+       "Bactéries entières",
+       "**Widal** (typhoïde), **Wright** (brucellose), **Weil-Felix** (typhus)"
+      ],
+      [
+       "**Agglutination passive**",
+       "Antigène fixé sur **latex**",
+       "Méningocoque, pneumocoque"
+      ],
+      [
+       "**Précipitation**",
+       "Molécules solubles, gel",
+       "Immunoélectrophorèse"
+      ],
+      [
+       "**Fixation du complément**",
+       "**Hémolyse = négatif**",
+       "Sérologies"
+      ],
+      [
+       "**ELISA**",
+       "**Enzyme**",
+       "VIH, hépatites, CMV"
+      ],
+      [
+       "**Immunofluorescence**",
+       "Colorant **fluorescent** (FITC)",
+       "Antigènes"
+      ],
+      [
+       "**Radio-immunologie**",
+       "**Radioactif**",
+       "Hépatite B, toxines"
+      ],
+      [
+       "**Western blot**",
+       "Protéines sur gel puis membrane",
+       "**Confirmer le VIH**"
+      ]
+     ],
+     "head": [
+      "Technique",
+      "Principe",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "5. PCR",
+     "sec": 5
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Cherche l'**ADN** ou l'**ARN** du germe : diagnostic **direct**, très **sensible**."
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "cap": "Un cycle (répété 30 à 40 fois)",
+     "rows": [
+      [
+       "**1. Dénaturation** : séparer les 2 brins",
+       "**94 °C**"
+      ],
+      [
+       "**2. Recuisson** : les bases se réassocient",
+       "**54-64 °C**"
+      ],
+      [
+       "**3. Extension** : copier avec la polymérase",
+       "**72 °C**"
+      ]
+     ],
+     "head": [
+      "Étape",
+      "Température"
+     ]
+    }
+   ]
+  }
+ }
+}

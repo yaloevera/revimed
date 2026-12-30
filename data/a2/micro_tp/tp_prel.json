@@ -1,0 +1,861 @@
+{
+ "schema": 1,
+ "id": "tp_prel",
+ "v": 1,
+ "title": "Récolte et transport des prélèvements",
+ "h1": "Récolte et transport des prélèvements",
+ "lead": "TP 2.2 et 10.1, l'essentiel pour l'examen de TP.",
+ "source": "TP 2.2 « La récolte et transport des produits pathologiques » et TP 10.1 « Prélèvement virologique »",
+ "sections": [
+  "1. Règles générales",
+  "2. Sang",
+  "3. Urine",
+  "4. Voies respiratoires",
+  "5. Selles, pus, génital",
+  "6. Prélèvement pour un virus"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "tp_prel-t22",
+   "name": "TP 2.2 Récolte et transport",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LA RÉCOLTE ET TRANSPORT DES PRODUITES PATHOLOGIQUES",
+     "text": "LA RÉCOLTE ET TRANSPORT DES PRODUITES PATHOLOGIQUES\nLes produits pathologiques (preuve de laboratoire ou prélevât biologique) sont les secrétions, excrétions, les humeurs de l’organisme, fragments de organes ou des tissus obtenues par biopsie, eau, aliments, dont on peut trouver les microorganismes qui déterminent les maladies.\nLe diagnostic bactériologique représente l’isolation et identification des bactéries des produits pathologiques, et sa précision dépend essentiellement du quelques règles en ce qui concerne la modalité de récolter les produites pathologiques, les méthodes de conservation et la procédure de transport, du point de récolte jusqu’à le laboratoire. Dans ce sens, il faut connaitre et réaliser les suivantes conditions :\n-   quel est le produit pathologique qui doit se récolter, et dans lequel est possible de trouver les microorganismes pathogènes dans la phase respective de la maladie ; par exemple, dans la fièvre typhoïde, pendant les premiers jours on récolte du sang, et après 2-3 semaines d’évolution, des matières fécales, parce que là on va trouver les bacilles typhiques dans cette étape."
+    },
+    {
+     "n": 2,
+     "title": "-   quelle est la plus correcte méthode de récolte, par laquelle on peut éviter la contamination de l’extérieur du produ",
+     "text": "-   quelle est la plus correcte méthode de récolte, par laquelle on peut éviter la contamination de l’extérieur du produit pathologique respectif ; l’instrumentaire de récolte (aiguilles pour la ponction, seringues, sondes, tampons pharyngiennes, etc.), et aussi les récipients dans lesquelles on mit et on transporte les produis pathologiques vont être stériles, et celui qui fait la manouvre de récolte va respecter les règles d’asepsie et antisepsie spécifiques pour chaque procédure;\n-   quel est le moment optime pendant la journée, correspondant avec le moment dans lequel les germes se trouvent en quantité maxime dans le produit respectif ; par exemple, l’urine se récolte pendant le matin, parce que pendant la nuit on a produit une accumulation plus grande de bactéries, ou dans une septicémie, le sang pour l’hémoculture se récolte pendant le moment du frisson, si possible, ou au moins pendant plein frisson fébrile ;\n-   quelle est la quantité nécessaire de chaque produit ;\n-   comment il faut emballer le produit respectif pour protéger le personnel qui lui manipule, contre la contamination ;"
+    },
+    {
+     "n": 3,
+     "title": "-   le temps optime pour arriver au laboratoire pour pouvoir commencer lui tester; il varie chez chaque produit, et dépe",
+     "text": "-   le temps optime pour arriver au laboratoire pour pouvoir commencer lui tester; il varie chez chaque produit, et dépend de la bactérie qui va être isolée ; ainsi, l’urine peut être en général conservée dans le frigo, au + 4°C, pour 24 heures, pendant que le liquide céphalo-rachidien LCR récolté dans le cas d’une méningite, il faut lui travailler immédiatement, parce que les méningocoques s’auto-lysent dans l’environ externe très rapidement, et donnent un résultat faux négatif ;\n-   lorsque les produits pathologiques ne peuvent pas se transporter immédiatement chez le laboratoire, il faut connaitre leurs procédées de conservation.\n-   indifférent du type du produit pathologique, tous les instruments utilisés pour la récolte, et aussi les récipients, vont être stériles.\nN’importe quel produit pathologique va être obligatoirement accompagné par un bulletin d’analyse, qui va comporter les suivantes dates :\n-   le nom et prénom du patient, âge, domicile ou le numéro de la feuille d’observation et du salon d’hôpital, le diagnostic présomptif, des indications sur un éventuel traitement avec des antibiotiques, administré avant la récolte, le type et la provenance du produit la date de la maladie, la date et heure de la récolte.\nEnsuite on va présenter les méthodes de récolte pour les principales produites pathologiques :\nLa récolte du sang pour l’examen bactériologique."
+    },
+    {
+     "n": 4,
+     "title": "Hémoculture représente l’isolation dans des milieux de culture et l’identification des germes qui se trouvent dans le to",
+     "text": "Hémoculture représente l’isolation dans des milieux de culture et l’identification des germes qui se trouvent dans le torrent sanguin pendant les bactériémies et septicémies. Il faut souligner ici, que dans des conditions normales, le sang est stérile.\nLes principales indications pour effectuer une hémoculture, sont :\n1.  bactériémie\n2.  septicémie\n3.  choc postopératoire sans cause apparente\n4.  choc postopératoire après des manouvres sur le tract génito-urinaire\n5.  états fébriles de cause inconnue, avec la durée prolongée avec plusieurs jours\n6.  fièvre et frissons chez les patients avec : brûlures infectés, infection urinaire, infections tissulaires rapidement progressives, plaies postopératoires septiques les patients cathétérisés;\n7.  personnes tarâtes, sous traitement avec : antibiotiques, corticostéroïdes, immunodépressives, antimétaboles, ou alimentés parentéral.\nPour la précision du cet examen bactériologique, il faut respecter les suivantes règles, en ce qui concerne la technique de récolte :\n-   le moment de la récolte doit être en plein poussée fébrile, ou pendant le frisson, parce que il correspond à la multiplication maxime des bactéries ;\n-   l’aseptisation du tégument où on va faire la ponction veineuse se fait après le lavage avec eau et savon, avec un antiseptique de type de la teinture de iode ou la Bétadine (povidone-iodine);"
+    },
+    {
+     "n": 5,
+     "title": "-   la zone de la ponction veineuse s’isole avec des champs stériles ;",
+     "text": "-   la zone de la ponction veineuse s’isole avec des champs stériles ;\n-   la seringue et l’aguille pour la ponction veineuse vont être stérilisées par autoclavage ou ils vont être d’unique usance, ouvriers au du lit du malade, dans le moment de la ponction; usuellement, on utilise des seringues de 20ml; après la récolte, l’insémination va se faire immédiatement au lit du malade, dans trois ballons petites avec milieu de culture. L’orifice des ballons doit se nettoyer en préalable avec teinture de iode, se sèche et puis se peut nettoyer encore avec alcool 70%; le rapport optime sang/ milieu de culture est d’approximatif 1/50 – 1/100, normalement il faut récolter environ 5-8 ml de sang. Avant d’introduire le sang dans le milieu de culture, l’aguille suivit la procédure de flambage, et il ne va pas toucher les murs intérieurs des récipients.\n-   Un des ballons comporte un milieu pour les aérobies, un pour les anaérobies et un pour les aérobies qui s’incube dans atmosphère de CO₂; le ballon avec le milieu pour les anaérobies ne va pas s’agiter, parce que le lambeau d’isolation de la surface du milieu doit rester intact.\n-   Si on sait que le patient a suivi un traitement avec des antibiotiques avant la récolte, on peut introduire dans les milieux de culture quelques substances avec effet inhibitoire sur les antibiotiques respectives."
+    },
+    {
+     "n": 6,
+     "title": "-   tous les récipients s’étiquettent, en mentionnant le nom et prénom du malade, âge, la date, heure, numéro de la preu",
+     "text": "-   tous les récipients s’étiquettent, en mentionnant le nom et prénom du malade, âge, la date, heure, numéro de la preuve (qui correspond avec celui inscrit dans le registre d’analyses médicales), et n’importe quelles autres informations que le laboratoire sollicite.\nComme mesure générale de protection, toutes les prouves se considèrent comme potentiellement infectieuses, à cause de ça, leur manipulation se fait avec maximum d’attention, et est indiqué à utiliser les gommes de caoutchouc stériles.\nDans le laboratoire, les milieux de culture inséminés s’introduisent au le thermostat, au 37⁰, et se font des vérifications chaque jour. Dans le cas qu’après 3 jours, toutes les cultures, sous cultures et le frottis colorées Gram sont négatives, se peut donner un résultat provisoire négatif, en continuant avec l’incubation et les vérifications pour encore 7-14 jours, et ensuite, dans l’absence de la croissance microbienne, se peut donner un résultat final négatif.\nDans le cas du quelques cultures positives, on annonce le médecin clinicien immédiatement, pour pouvoir commencer le traitement spécifique le plus précoce. Les vérifications se peuvent faire aussi dans une manière automatisée, par des appareils de type Bactec, qui sont très sensibles et décèlent la croissance microbienne plus vite, et peuvent réduire beaucoup la durée de la technique."
+    },
+    {
+     "n": 7,
+     "title": "Des résultats faux négatifs se peuvent obtenir spécialement à cause de la contamination avec les germes tégumentaires.",
+     "text": "Des résultats faux négatifs se peuvent obtenir spécialement à cause de la contamination avec les germes tégumentaires.\nLa récolte du sang pour les examens sérologiques. Dans quelques affections ou dans quelques stages évolutifs de la maladie, le diagnostic direct bactériologique est difficile, et est plus convenable vérifier les anticorps spécifiques du sérum des malades, ce qu’on appelle en manière courant diagnostique sérologique ou indirect.\nPour ça, on récolte le sang intégral avec une seringue stérile qu’il faut se nettoyer avec sérum physiologique stérile, parce que les taches d’eau sur les murs de la seringue peuvent produire l’hémolyse. Le sang se laisse sur la surface de travaille à la température de la chambre, pour 1-2 heures, et ensuite, on décante le sérum.\nLa récolte pour la culture de l’urine.\nLes indications les plus fréquentes sont dans le cas des infections de l’appareil urinaire (reins, uretères, vessie urinaire, urètre), l’urine en étant un milieu de culture excellent pour la majorette des bactéries qui peuplent et infectent le tract urinaire.\n-   les infections urinaires sont une des plus communes infections bactériennes, avec une fréquence plus haute chez les femmes, en affectant, toutes les âges, avec des manifestations variées, en commençant avec des formes asymptomatiques, jusqu’au formes graves, systémiques."
+    },
+    {
+     "n": 8,
+     "title": "-   l’infection se produit normalement sur voie ascendante, de l’urètre.",
+     "text": "-   l’infection se produit normalement sur voie ascendante, de l’urètre.\n-   la fréquence plus haute des infections acutes chez les femmes s’explique par la longueur de l’urètre, qu’est plus réduite, en plus, une condition favorisante pour la transmission ascendante de l’infection.\n-   La technique de la récolte. On récolte la première urine pendant le matin, parce qu’elle concentre un numéro plus haut de germes. Les organes génitaux externes se lavent avec eau et savon, et ensuite avec sérum physiologique, le premier jet d’urine se laisse perdre, et on récolte le jet suivant, dans un récipient stérile. L’urine se peut obtenir aussi par sondage vésical ou par aspiration supra-pubienne (direct de la vessie), mais ces méthodes sont réservées pour les situations dont les mictions spontanées ne sont pas possibles. Il faut souligner le fait que n’importe quelle manière de sondage vésical, monte le risque de la contamination des voies urinaires sur voie ascendante. Le travail avec les preuves se fait immédiatement ou l’urine se peut préserver dans le frigo, au + 4^(o)C, 24 heures. Sur le bulletin d’analyse qu’accompagne la preuve, il faut spécifier si le patient a reçu traitement antibiotique ou des solutions diurétiques avant la récolte (dans ce cas, les résultats peuvent être faux négatives à cause de la dilution haute de l’urine)."
+    },
+    {
+     "n": 9,
+     "title": "-   L’interprétation des résultats. La culture de l’urine s’exprime quantitatif, par numéro de germes sur ml d’urine. On",
+     "text": "-   L’interprétation des résultats. La culture de l’urine s’exprime quantitatif, par numéro de germes sur ml d’urine. On considère que un numéro sous 10 000 germes / ml n’ont pas une signifiance pathologique, les bactéries en provenant d’une contamination externe pendant la récolte ; entre 10 000-100 000 germes/ ml, le résultat est douteux et se répète la preuve ; plus de 100 000 germes/ ml indique infection urinaire. L’association avec la bactériurie de la pyurie (la présence du pus dans l’urine) indiquent une infection urinaire.\nLa récolte des produits pathologiques du tract respiratoire. Pour le diagnostic des infections respiratoires, ils sont utiles : l’expectoration, l’exsudat pharyngien, les secrétions nasales et l’exsudat rhino-pharyngien.\nLa récolte de l’exsudat pharyngien est indiquée dans les suivantes situations :\n-   angines, pharyngite, possible d’étiologie bactérienne (le plus fréquent impliqué, Streptococcus pyogenes), ou mycosique (Candida albicans), amygdalites.\n-   l’origine du foyer d’infection dans la scarlatine, rhumatisme articulaire acut, glomérulonéphrite acute (complications post-streptococciques);\n-   la détection des personnes qui portent Streptococcus pyogenes, Neisseria meningitidis, Corynebacterium diphteriae, Staphilococcus aureus."
+    },
+    {
+     "n": 10,
+     "title": "La technique. La récolte se fait pendant le matin, sans la toilette préalable de la cavité buccale, le patient ne va pas",
+     "text": "La technique. La récolte se fait pendant le matin, sans la toilette préalable de la cavité buccale, le patient ne va pas manger, boire ou fumer avant la récolte. Se utilise des tampons pharyngiennes stériles, introduite dans des récipients spéciaux (des éprouvettes stériles) qui contiennent du sérum physiologique ou un environnement spécial de transport ; on peut utiliser aussi des récolteurs spéciaux similaires avec quelques éprouvettes avec bouchon qui les ferme hermétique et qui contiennent le milieu de transport dans lequel se décharge le tampon pharyngien avec lequel on a effectué la récolte. Le patient va ouvrir la bouche amplement, avec la tête légèrement incliné en arrière, et avec le tampon s’effacent les murs postérieurs du pharyngé, les amygdales, et toutes les zones qui présentent des inflammations, ou qui présentent des aspects pathologiques (secrétions, ulcérations, des membranes faux, etc.), il ne faut pas toucher la luette (déclenche le reflex de vomissement), des joues, langue et lèvres, et aussi la contamination avec salive. Si la preuve ne va pas se travailler dans l’heure suivante, elle se peut conserver dans le frigo.\nLa récolte des secrétions nasales est indiquée dans les leucémies acutes, les patients proposés pour des transplants, avec dialyse, et aussi dans les enquêtes épidémiologiques, pour établir l’origine du quelques épidémies."
+    },
+    {
+     "n": 11,
+     "title": "La technique utilise les mêmes tampons comme pour l’exsudat pharyngien, mais de dimensions plus petits, et représente l’",
+     "text": "La technique utilise les mêmes tampons comme pour l’exsudat pharyngien, mais de dimensions plus petits, et représente l’élimination des secrétions des fosses nasales, suivie pas la décharge sur les milieux de transport.\nLa récolte des secrétions nasales-féringiennes se fait correctement avec des sondes nasales flexibles qui présentent une extrémité entourée par un tampon d’ouate, et qui s’introduisent par une narine dans le nasopharynx.\nLes indications de la méthode sont:\n-   l’isolation de pneumocoques, méningocoques ou Haemophilus influenzae;\n-   dans la tousse convulsive pour l’isolation de l’agent étiologique Bordetella pertussis\n-   la détection des personnes qui portent Neisseria meningitidis, impliqué dans l’étiologie du quelques méningites.\nIl est préférable à travailler immédiatement avec la preuve.\nLa récolte de l’expectoration. C’est important communiquer avec les patients et leur expliquer que l’expectoration représente le produit provenu de la profondeur de l’arbre bronchique, et qu’il ne faut pas la confondre avec la salive ou avec les secrétions rhinopharyngiennes.\nIndications :\n-   pneumonies bactériennes, avec Mycoplasma, d’étiologie virale, ou mycosique\n-   tuberculose pulmonaire\n-   bronchite chronique\n-   bronchiectasie (la dilatation pathologique des bronches)"
+    },
+    {
+     "n": 12,
+     "title": "La technique. Le patient va tousse et va expectorer dans un récipient stérile, la quantité nécessaire en étant en généra",
+     "text": "La technique. Le patient va tousse et va expectorer dans un récipient stérile, la quantité nécessaire en étant en général 1-3 ml, avec l’exception de la suspicion de tuberculose, lorsque c’est nécessaire une quantité plus haute. Il faut s’envoyer chez le laboratoire et se travaille immédiatement ; on ne peut pas la conserver dans le frigo. Chez les malades avec tousse sèche, irritative, non productive, se peut stimuler la sécrétion de l’arbre bronchique par les aérosols avec des solutions hypertoniques chauffées.\nLa récolte des matières fécales pour la coproculture. Naturellement, dans l’excrément de personnes apparentement saines on peut trouver les suivants microorganismes: Candida albicans, Clostridia, Enterococcus, Escherichia coli, quelques espèces de Proteus, Pseudomonas aeruginosa, espèces de Salmonella, Staphilococcus. La présence du Candida albicans, dans une grande quantité, après des traitements avec des antibiotiques, est considérée pathologique ; la modification de la flore intestinale normale sous l’action des antibiotiques détermine fréquent la transformation du quelques microorganismes saprophytes en pathogènes."
+    },
+    {
+     "n": 13,
+     "title": "Les matières fécales représentent le produit pathologique avec la plus grande charge de bactéries, fungs, virus, en ce q",
+     "text": "Les matières fécales représentent le produit pathologique avec la plus grande charge de bactéries, fungs, virus, en ce qui concerne leur numéro et leur variété. En routine, la coproculture se réalise pour dépister les suivants agents pathogènes : Salmonella, Shigella, Campylobacter, Escherichia coli entéropathogène (chez les nouveau-nées) et les staphylocoques en culture pure. Normalement, une coproculture négative n’infirme pas le diagnostic d’infection bactérienne, à cause de ça, dans la présence des signes cliniques d’infection bactérienne se récoltent trois coprocultures, si les premiers deux ont été négatifs. Dans le cas des coprocultures positives, avec un but prophylactique, de prévention de la diffusion de l’infection, les contacts directs du malade et le malade convalescent doivent avoir trois coprocultures négatives.\nLa technique. Se récoltent les fécales spontanés, dans des récipients stériles, sans des traces d’urine. De ces récipients se passe une quantité petite, dans les coprorécolteurs spéciaux (récipients de forme cylindriques, qui présentent un bouchon avec cuillère), en incluant toutes les fragments avec aspect pathologique : traces de sang, mucus, pus, etc. Il est mieux les examiner après quelques heures après la récolte, ces produits se peuvent conserver dans des solutions salines avec glycérol."
+    },
+    {
+     "n": 14,
+     "title": "La récolte des secrétions et du pus des plaies infectées. Dans les plaies se peuvent trouver des espèces des suivants mi",
+     "text": "La récolte des secrétions et du pus des plaies infectées. Dans les plaies se peuvent trouver des espèces des suivants microorganismes, leur pathogénie en étant dépendante de leur numéro : Actinomyces, Bacteroides, Clostridium perfringens ou des autres espèces, Escherichia coli et autres enterobacteriaceae, Mycobacterium, Nocardia, Pseudomonas, Staphylococcus (surtout S. epidermidis), Streptococcus, plus fréquent les espèces faecalis et pyogenes. Il faut faire aussi attention aux espèces anaérobies, parce que leur présence dans les voies respiratoires supérieures, le tube digestif, les voies urinaires, d’où ils peuvent arriver facilement dans l’entier organisme, en déterminant des infections graves, des septicémies, souvent avec fin létal. Les suivants produits pathologiques contiennent le plus fréquent des agents pathogènes avec signifiance clinique spéciale :\n-   le pus des plaies profondes ou abscisses, spécialement lorsqu’ils sont accompagnées par une odeur fétide ;\n-   les tissus nécrosants de la gangrène gazeuse ;\n-   des secrétions provenues des plaies de la proximité du quelques membrane muqueuse ;\n-   le liquide drainé des plaies postopératoires ;\n-   le liquide ascitique ;"
+    },
+    {
+     "n": 15,
+     "title": "La technique. La récolte dans le cas du quelques collections ouvertes se fait par nettoyage avec quelques tampons stéril",
+     "text": "La technique. La récolte dans le cas du quelques collections ouvertes se fait par nettoyage avec quelques tampons stériles puis dans des récipients qui se ferment hermétique ; dans le cas des collections fermées, la récolte se fait par ponction et aspiration avec un aiguille épais, après la désinfection préalable des téguments avec teinture de iode ; le plus possible, se procède pour que le contact avec l’oxygène soit plus réduit (pour favoriser le développement des anaérobies). L’incubation se fait obligatoirement dans les conditions d’aérobiose et anaérobiose. Si la plaie est sèche, les tampons s’humidifient dans solution saline stérile.\nL’examen macroscopique du pus ou des exsudats récoltés, peut donner parfois des informations importantes :\n-   le pus d’étiologie streptococcique a un aspect séreux, il est fluet ;\n-   le pus staphylococcique est gélatineux ;\n-   la présence du bacille pyocyanique (Pseudomonas aeruginosa) donne une couleur vert-bleue ;\n-   dans l’actinomycose, le pus à un aspect granuleux, sulfureux ;\nLa récolte des secrétions conjonctivales se fait avec l’aide d’un tampon de ouate stérile, de l’angle interne de l’œil."
+    },
+    {
+     "n": 16,
+     "title": "La récolte des sécrétions urétrales. La plus fréquente indication est le diagnostic des urétrites spécifiques (urétrite ",
+     "text": "La récolte des sécrétions urétrales. La plus fréquente indication est le diagnostic des urétrites spécifiques (urétrite gonococcique, produite par Neisseria gonorrhoeae), et de ceux non spécifiques (avec chlamydia, bactériennes, virales, mycosiques, avec trichomonas).\nLa technique. Chez l’homme se fait la toilette des organes génitaux externes avec sérum physiologique stérile, et puis avec l’anse se prélève la sécrétion du niveau du méat urétral. La récolte se fait pendant le matin, avant l’urination.\nChez les femmes, se récolte les secrétions au niveau du col utérin avec un tampon d’ouate, ou avec l’anse bactériologique, de l’urètre, après la toilette locale ; la patiente va rester en position gynécologique. Aussi chez les femmes et chez les hommes, la récolte est suivie par le travail immédiatement (la réalisation des frottis, des inséminations).\nLes secrétions des chancres se récoltent avec un tampon d’ouate stérile, humidifié avec sérum physiologique, avec lequel doit se nettoyer premièrement la lésion, et puis s’exprime la sérosité entre les doigts et s’aspire avec une pipette Pasteur. Il faut faire immédiatement quelques frottis et s’examine aussi le préparât natif entre la lame et lamelle.\nQuelques produits pathologiques se récoltent plus fréquent dans l’activité de la médecine dentaire, avec le but d’un diagnostic étiologique, et un traitement antibiotique correct."
+    },
+    {
+     "n": 17,
+     "title": "La récolte du liquide de lavage de la cavité buccale a comme but la recherche de l’entière flore orale. La bouche se rin",
+     "text": "La récolte du liquide de lavage de la cavité buccale a comme but la recherche de l’entière flore orale. La bouche se rince énergiquement avec sérum physiologique stérile, après s’élimine dans un récipient stérile.\nLa flore bactérienne de la surface des dents se récolte en effectuant un brossage avec un brosse de dents stérile, qui puis d’introduit dans une éprouvette avec sérum physiologique et s’agite pour décharger les germes.\nLa récolte de la carie dentaire se réalise avec des fraises sphériques, par des mouvements rotatifs sur le fond de la cavité, après l’isolation préalable de la dent. Se décharge la dentine obtenue sur un tampon d’ouate ou directement dans le sérum physiologique.\nLa récolte du granulome dentaire se peut effectuer soir après l’extraction de la dent, en enlevant le granulome de la racine avec un ciseau chirurgical, ensuit s’introduit dans une boite Petri, ou après la mise en évidence du granulome par résection apicale, on pénètre le granulome et on aspire le contenu avec une pipette Pasteur.\nLe pus des sacs parodontaux se récolter avec des tampons d’ouate introduite direct dans le sac, ou par aspiration avec la pipete Pasteur."
+    }
+   ]
+  },
+  {
+   "id": "tp_prel-t101",
+   "name": "TP 10.1 Prélèvement virologique",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "TECHNIQUES DE COLLECTE ET DE TRANSPORT D'ÉCHANTILLONS BIOLOGIQUES/PRODUITS PATHOLOGIQUES LORS DE L'EXAMEN VIROLOGIQUE",
+     "text": "TECHNIQUES DE COLLECTE ET DE TRANSPORT D'ÉCHANTILLONS BIOLOGIQUES/PRODUITS PATHOLOGIQUES LORS DE L'EXAMEN VIROLOGIQUE\nDéfinition: PB/PP = sécrétions, excrétions, fragments de tissus obtenus par biopsie ou autopsie, eau, nourriture, s'ils sont contaminés par des microbes et provoquent des maladies."
+    },
+    {
+     "n": 2,
+     "title": "Pour l'examen virologique",
+     "text": "Pour l'examen virologique\n• Le produit biologique est immédiatement transporté dans des conteneurs hermétiquement fermés, sur glace\n• sera accompagné du document dûment complété\n• les échantillons seront analysés immédiatement, sinon ils doivent être congelés rapidement à -70ºC (certains virus sont labiles et perdent rapidement leur validité/infectiosité – par exemple CMV, v. varicelle-zona, v. virus respiratoire syncytial).\n• les produits pathologiques ne gèlent pas à -20ºC (les virus perdent leur viabilité)."
+    },
+    {
+     "n": 3,
+     "title": "Support de Transport Universel®",
+     "text": "Support de Transport Universel®\nUTM® est un système de collecte et de transport approuvé par la FDA, adapté à la collecte, au transport et à la conservation d'échantillons cliniques pour les tests de diagnostic moléculaire viral, notamment les organismes COVID-19, chlamydia, mycoplasmes ou uréeplasmes. Le milieu de transport maintient la viabilité de l'organisme pendant 48 heures à température ambiante ou réfrigérée.\nLa formulation unique du milieu comprend des antibiotiques pour inhiber la croissance bactérienne et fongique, sans affecter les virus, les chlamydia, les mycoplasmes ou l'uréeplasma.\nUn indicateur de pH rouge de phénol fournit une jauge visuelle de l'intégrité du UTM Universal Transport Medium® tout au long du stockage et de la durée de vie du produit."
+    },
+    {
+     "n": 4,
+     "title": "LE MOMENT DU PRÉLÈVEMENT EN DIAGNOSTIC VIROLOGIQUE",
+     "text": "OPTIMUM – les 2 à 3 premiers jours après le début de la maladie (diagnostic direct) !"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "tp_prel-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel document accompagne toujours un prélèvement ?",
+   "o": [
+    "Le bulletin d'analyse",
+    "L'ordonnance de sortie",
+    "Le carnet de vaccination",
+    "La radiographie"
+   ],
+   "h": "Nom, âge, diagnostic, antibiotiques reçus.",
+   "e": "Obligatoire pour tout produit.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 3,
+    "quote": "obligatoirement accompagné par un bulletin d’analyse"
+   }
+  },
+  {
+   "id": "tp_prel-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Comment doivent être les instruments et récipients de récolte ?",
+   "o": [
+    "Stériles",
+    "Simplement propres",
+    "Rincés à l'alcool",
+    "Chauffés à 37 °C"
+   ],
+   "h": "Il ne faut pas ajouter de germes.",
+   "e": "Toujours stériles.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 2,
+    "quote": "vont être stériles"
+   }
+  },
+  {
+   "id": "tp_prel-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "À quoi sert l'hémoculture ?",
+   "o": [
+    "À trouver des germes dans le sang",
+    "À compter les globules rouges",
+    "À doser les anticorps du sérum",
+    "À mesurer le temps de coagulation"
+   ],
+   "h": "Bactériémie et septicémie.",
+   "e": "Normalement, le sang est stérile.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 4,
+    "quote": "Hémoculture représente l’isolation"
+   }
+  },
+  {
+   "id": "tp_prel-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel est le meilleur moment pour prélever une hémoculture ?",
+   "o": [
+    "Pendant la fièvre ou le frisson",
+    "Après la baisse de la fièvre",
+    "Au milieu de la nuit",
+    "Une semaine après l'antibiotique"
+   ],
+   "h": "Les bactéries se multiplient alors au maximum.",
+   "e": "En pleine poussée fébrile.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 4,
+    "quote": "en plein poussée fébrile"
+   }
+  },
+  {
+   "id": "tp_prel-q005",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle urine faut-il prélever pour l'uroculture ?",
+   "o": [
+    "La première urine du matin",
+    "L'urine de fin de journée",
+    "L'urine après un grand verre d'eau",
+    "L'urine juste après le repas"
+   ],
+   "h": "Elle est la plus riche en germes.",
+   "e": "Après toilette, en éliminant le premier jet.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 8,
+    "quote": "la première urine pendant le matin"
+   }
+  },
+  {
+   "id": "tp_prel-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel résultat d'uroculture indique une infection urinaire ?",
+   "o": [
+    "Plus de 100 000 germes/ml",
+    "Moins de 1 000 germes/ml",
+    "Moins de 10 000 germes/ml",
+    "Entre 1 000 et 5 000 germes/ml"
+   ],
+   "h": "Le chiffre à connaître.",
+   "e": "Entre 10 000 et 100 000 : douteux, on recommence.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 9,
+    "quote": "plus de 100 000 germes/ ml indique infection urinaire"
+   }
+  },
+  {
+   "id": "tp_prel-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que faire si l'uroculture est entre 10 000 et 100 000 germes/ml ?",
+   "o": [
+    "Répéter l'examen",
+    "Conclure à une infection",
+    "Conclure à l'absence d'infection",
+    "Donner un antiviral"
+   ],
+   "h": "Le résultat est douteux.",
+   "e": "On refait le prélèvement.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 9,
+    "quote": "le résultat est douteux et se répète la preuve"
+   }
+  },
+  {
+   "id": "tp_prel-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Comment conserver l'urine avant l'analyse ?",
+   "o": [
+    "Au réfrigérateur à 4 °C",
+    "À l'étuve à 37 °C",
+    "Au congélateur à -70 °C",
+    "À température ambiante"
+   ],
+   "h": "Pendant 24 heures au plus.",
+   "e": "+4 °C, 24 heures.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 3,
+    "quote": "peut être en général conservée dans le frigo"
+   }
+  },
+  {
+   "id": "tp_prel-q009",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "D'où doit venir l'expectoration ?",
+   "o": [
+    "De la profondeur des bronches",
+    "De la bouche sous forme de salive",
+    "Du nez pendant un rhume",
+    "De l'estomac au réveil"
+   ],
+   "h": "À ne pas confondre avec la salive.",
+   "e": "1-3 ml en général, plus en cas de tuberculose.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 11,
+    "quote": "le produit provenu de la profondeur de l’arbre bronchique"
+   }
+  },
+  {
+   "id": "tp_prel-q010",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel germe est le plus souvent en cause dans l'angine bactérienne ?",
+   "o": [
+    "Streptococcus pyogenes",
+    "Escherichia coli",
+    "Vibrio cholerae",
+    "Listeria monocytogenes"
+   ],
+   "h": "Un streptocoque.",
+   "e": "C'est lui qu'on recherche dans la gorge.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 9,
+    "quote": "le plus fréquent impliqué, Streptococcus pyogenes"
+   }
+  },
+  {
+   "id": "tp_prel-q011",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelle couleur Pseudomonas aeruginosa donne-t-il au pus ?",
+   "o": [
+    "Vert-bleu",
+    "Rouge vif",
+    "Noir",
+    "Rouille"
+   ],
+   "h": "À cause de ses pigments.",
+   "e": "Vert-bleu.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 15,
+    "quote": "donne une couleur vert-bleue"
+   }
+  },
+  {
+   "id": "tp_prel-q012",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Comment prélève-t-on une collection de pus fermée ?",
+   "o": [
+    "Par ponction et aspiration",
+    "Avec un écouvillon posé sur la peau",
+    "Par lavage à l'eau du robinet",
+    "Par grattage de la peau"
+   ],
+   "h": "Il faut traverser la peau désinfectée.",
+   "e": "Aiguille épaisse, après désinfection.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 15,
+    "quote": "la récolte se fait par ponction et aspiration"
+   }
+  },
+  {
+   "id": "tp_prel-q013",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quel est le meilleur moment pour un prélèvement virologique ?",
+   "o": [
+    "Les 2 à 3 premiers jours",
+    "Trois semaines après le début",
+    "Une fois la fièvre disparue",
+    "Pendant la convalescence"
+   ],
+   "h": "Le virus est abondant au début.",
+   "e": "Pour le diagnostic direct.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t101",
+    "slide": 4,
+    "quote": "les 2 à 3 premiers jours après le début de la maladie"
+   }
+  },
+  {
+   "id": "tp_prel-q014",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "À quelle température congèle-t-on un prélèvement virologique non analysé ?",
+   "o": [
+    "-70 °C",
+    "-20 °C",
+    "0 °C",
+    "+4 °C"
+   ],
+   "h": "Un froid moyen ferait perdre les virus.",
+   "e": "Jamais à -20 °C.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t101",
+    "slide": 2,
+    "quote": "congelés rapidement à -70ºC"
+   }
+  },
+  {
+   "id": "tp_prel-m001",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Dans quelles conditions prélève-t-on la gorge ?",
+   "o": [
+    "Le matin",
+    "Sans avoir mangé ni bu",
+    "Après s'être brossé les dents",
+    "Après un bain de bouche"
+   ],
+   "h": "Il ne faut pas éliminer les germes.",
+   "e": "Le matin, sans toilette buccale, sans manger, boire ni fumer.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 10,
+    "quote": "sans la toilette préalable de la cavité buccale"
+   }
+  },
+  {
+   "id": "tp_prel-m002",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quels germes cherche-t-on en routine dans la coproculture ?",
+   "o": [
+    "Salmonella",
+    "Shigella",
+    "Campylobacter",
+    "Neisseria",
+    "Streptococcus pneumoniae"
+   ],
+   "h": "Pense aux diarrhées.",
+   "e": "Aussi E. coli entéropathogène.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 13,
+    "quote": "Salmonella, Shigella, Campylobacter"
+   }
+  },
+  {
+   "id": "tp_prel-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Explique l'uroculture : récolte et interprétation.",
+   "a": [
+    "Première urine du matin, après toilette, sans le premier jet",
+    "Moins de 10 000 germes/ml : pas d'infection",
+    "10 000 à 100 000 : douteux, à refaire",
+    "Plus de 100 000 : infection urinaire"
+   ],
+   "h": "Un geste et trois chiffres.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t22",
+    "slide": 9,
+    "quote": "La culture de l’urine s’exprime quantitatif"
+   }
+  },
+  {
+   "id": "tp_prel-o002",
+   "type": "open",
+   "c": 6,
+   "t": 4,
+   "q": "Donne les règles du prélèvement pour un virus.",
+   "a": [
+    "Dans les 2-3 premiers jours",
+    "Récipient fermé, sur glace",
+    "Analyse immédiate, sinon -70 °C",
+    "Jamais -20 °C"
+   ],
+   "h": "Moment, transport, froid.",
+   "tags": [],
+   "source": {
+    "doc": "tp_prel-t101",
+    "slide": 2,
+    "quote": "dans des conteneurs hermétiquement fermés, sur glace"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Récolte et transport des prélèvements",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Règles générales",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "piege",
+     "t": "Matériel **stérile**, bon produit, bon moment, transport rapide, **avant les antibiotiques**, avec un **bulletin d'analyse**."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Sang",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "**Hémoculture** = chercher un germe dans le **sang**, normalement stérile. Prélever pendant la **fièvre** ou le **frisson**."
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Flacons : **aérobie**, **anaérobie**, aérobie avec CO₂. Peau désinfectée à l'iode ou à la Bétadine."
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Résultat négatif seulement après plusieurs jours de contrôle à 37 °C."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Urine",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "**Première urine du matin**, après toilette, **sans le premier jet**. Conservation : **4 °C, 24 h**."
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Le résultat (germes/ml)",
+     "rows": [
+      [
+       "**< 10 000**",
+       "Contamination, pas d'infection"
+      ],
+      [
+       "**10 000 à 100 000**",
+       "**Douteux**, à refaire"
+      ],
+      [
+       "**> 100 000**",
+       "**Infection urinaire**"
+      ]
+     ],
+     "head": [
+      "Nombre",
+      "Conclusion"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "4. Voies respiratoires",
+     "sec": 4
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Trois prélèvements",
+     "rows": [
+      [
+       "**Gorge**",
+       "Le matin, **à jeun**, sans se laver les dents",
+       "**S. pyogenes**, C. diphteriae"
+      ],
+      [
+       "**Nez et rhinopharynx**",
+       "Sonde fine",
+       "Méningocoque, pneumocoque, **Bordetella pertussis**"
+      ],
+      [
+       "**Expectoration**",
+       "Vient des **bronches**, pas de la salive",
+       "Pneumonie, **tuberculose**"
+      ]
+     ],
+     "head": [
+      "Prélèvement",
+      "À retenir",
+      "On cherche"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "5. Selles, pus, génital",
+     "sec": 5
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "**Coproculture** : **Salmonella, Shigella, Campylobacter**, E. coli entéropathogène. Prendre le mucus, le sang ou le pus."
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "**Pus** : plaie ouverte = tampon après nettoyage. Collection fermée = **ponction**."
+    },
+    {
+     "id": "b15",
+     "k": "table",
+     "cap": "L'aspect du pus",
+     "rows": [
+      [
+       "Séreux, fluide",
+       "Streptocoque"
+      ],
+      [
+       "Gélatineux",
+       "Staphylocoque"
+      ],
+      [
+       "**Vert-bleu**",
+       "**Pseudomonas**"
+      ],
+      [
+       "Granuleux",
+       "Actinomyces"
+      ]
+     ],
+     "head": [
+      "Aspect",
+      "Germe"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Urétral** : le matin, avant d'uriner. **Femme** : col de l'utérus."
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "6. Prélèvement pour un virus",
+     "sec": 6
+    },
+    {
+     "id": "b18",
+     "k": "piege",
+     "t": "Dans les **2-3 premiers jours**, récipient fermé, **sur glace**. Sinon **-70 °C**, **jamais -20 °C**."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Récolte et transport des prélèvements : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Règles générales",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "piege",
+     "t": "Matériel **stérile**, bon produit, bon moment, transport rapide, **avant les antibiotiques**, avec un **bulletin d'analyse**."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Sang",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "**Hémoculture** = chercher un germe dans le **sang**, normalement stérile. Prélever pendant la **fièvre** ou le **frisson**."
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Flacons : **aérobie**, **anaérobie**, aérobie avec CO₂. Peau désinfectée à l'iode ou à la Bétadine."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "3. Urine",
+     "sec": 3
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "**Première urine du matin**, après toilette, **sans le premier jet**. Conservation : **4 °C, 24 h**."
+    },
+    {
+     "id": "b8",
+     "k": "table",
+     "cap": "Le résultat (germes/ml)",
+     "rows": [
+      [
+       "**< 10 000**",
+       "Contamination, pas d'infection"
+      ],
+      [
+       "**10 000 à 100 000**",
+       "**Douteux**, à refaire"
+      ],
+      [
+       "**> 100 000**",
+       "**Infection urinaire**"
+      ]
+     ],
+     "head": [
+      "Nombre",
+      "Conclusion"
+     ]
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "4. Voies respiratoires",
+     "sec": 4
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Trois prélèvements",
+     "rows": [
+      [
+       "**Gorge**",
+       "Le matin, **à jeun**, sans se laver les dents",
+       "**S. pyogenes**, C. diphteriae"
+      ],
+      [
+       "**Nez et rhinopharynx**",
+       "Sonde fine",
+       "Méningocoque, pneumocoque, **Bordetella pertussis**"
+      ],
+      [
+       "**Expectoration**",
+       "Vient des **bronches**, pas de la salive",
+       "Pneumonie, **tuberculose**"
+      ]
+     ],
+     "head": [
+      "Prélèvement",
+      "À retenir",
+      "On cherche"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "5. Selles, pus, génital",
+     "sec": 5
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**Coproculture** : **Salmonella, Shigella, Campylobacter**, E. coli entéropathogène. Prendre le mucus, le sang ou le pus."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "**Pus** : plaie ouverte = tampon après nettoyage. Collection fermée = **ponction**."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "L'aspect du pus",
+     "rows": [
+      [
+       "Séreux, fluide",
+       "Streptocoque"
+      ],
+      [
+       "Gélatineux",
+       "Staphylocoque"
+      ],
+      [
+       "**Vert-bleu**",
+       "**Pseudomonas**"
+      ],
+      [
+       "Granuleux",
+       "Actinomyces"
+      ]
+     ],
+     "head": [
+      "Aspect",
+      "Germe"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "**Urétral** : le matin, avant d'uriner. **Femme** : col de l'utérus."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "6. Prélèvement pour un virus",
+     "sec": 6
+    },
+    {
+     "id": "b17",
+     "k": "piege",
+     "t": "Dans les **2-3 premiers jours**, récipient fermé, **sur glace**. Sinon **-70 °C**, **jamais -20 °C**."
+    }
+   ]
+  }
+ }
+}

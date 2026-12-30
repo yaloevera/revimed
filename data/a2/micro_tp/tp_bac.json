@@ -1,0 +1,1033 @@
+{
+ "schema": 1,
+ "id": "tp_bac",
+ "v": 1,
+ "title": "Pseudomonas, syphilis, tuberculose, germes atypiques, grippe",
+ "h1": "Diagnostic des autres germes du TP",
+ "lead": "TP 8.1, 9.2, 9.3 et 12.1, l'essentiel pour l'examen de TP.",
+ "source": "TP 8.1, 9.2, 9.3 et 12.1",
+ "sections": [
+  "1. Pseudomonas et Acinetobacter",
+  "2. Treponema pallidum",
+  "3. Mycobacterium tuberculosis",
+  "4. Mycoplasmes",
+  "5. Rickettsia et Chlamydia",
+  "6. Diagnostic de la grippe"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "tp_bac-t81",
+   "name": "TP 8.1 Bacilles non-fermentatifs",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LE DIAGNOSTIC DE LABORATOIRE POUR LES BACILLES À GRAM NÉGATIF, NON-FERMENTATIFS",
+     "text": "LE DIAGNOSTIC DE LABORATOIRE POUR LES BACILLES À GRAM NÉGATIF, NON-FERMENTATIFS\nPseudomonas aeruginosa\nFamille: Pseudomonadaceae\nGenre: Pseudomonas, qui comprend des bacilles à Gram négatifs, strictement aérobies, non-fermentatifs, non-sporulés et sans disposition caractéristique. Ils sont mobiles, oxydase-positifs, lactose-négatifs et ne fermentent pas la glucose.\nCes germes représentent le pourcentage le plus élevé de non-fermentatifs isolés en laboratoire. Ils possèdent d’importants facteurs structurels et des toxines qui augmentent leur virulence.\nLocalisation: P.aeruginosa, aussi appelé « Bacille Pyocyanique », se trouve dans l’environnement (sol, eau, terre), dans les hôpitaux au niveau des endroits humides (pots de fleurs, équipements de respiration artificielle, etc.).\nLe portage permanent humain (téguments, intestins) est d’environ 6% chez les personnes saines, 38(trente-huit)% chez les personnes hospitalisées pour une période plus longue et 78(soixante-dix-huit)% chez les personnes immunodéficientes.\nPouvoir pathogène:\nP.aeruginosa est le germe pathogène “opportuniste” par excellence, produisant des infections nosocomiales sévères et difficiles à traiter, car il a à disposition une grande variété de facteurs de virulence (fimbriae, exopolysaccharides, lipopolysaccharide, elastase, protéase, phospholipase C, glycolipide, exotoxine A, exoenzyme S)."
+    },
+    {
+     "n": 2,
+     "title": "Il peut être impliqué dans des infections pulmonaires chez les sujets atteints de :",
+     "text": "Il peut être impliqué dans des infections pulmonaires chez les sujets atteints de :\n- Fibrose kystique, pneumonies chroniques, qui évoluent souvent vers la destruction totale des poumons,\n- Chez les patients immunodéprimés, il peut occasionner septicémies mortelles, mais aussi des bronchopneumonies bilatérales typiques avec la formation des micro-abcès et nécrose tissulaire,\n- Endocardite, dans le cas de prises des drogues par voie intraveineuse,\n- Infection de la cornée, de l’oreille (infection du canal externe de l’oreille, otite moyenne chronique),\n- Infections des brûlures, des plaies chirurgicales (risque de bactériémie),\n- Infections gastro-intestinales, des voies urinaires, méningites, etc.\nVoie de transmission: Introduction accidentelle dans un organe ou contamina-tion de la peau ou des muqueuses par les mains et objets du personnel soignant. Il peut aussi être transmis par la ventilation, les produits de nettoyage, etc.\nDiagnostic bactériologique:"
+    },
+    {
+     "n": 3,
+     "title": "Le diagnostic pour les infections au bacille pyocyanique est bactériologique. Isolement à partir d’un produit pathologiq",
+     "text": "Le diagnostic pour les infections au bacille pyocyanique est bactériologique. Isolement à partir d’un produit pathologique. Cependant, en dehors d’un contexte clinique correspondant, il n’est pas obligatoirement impliqué comme agent causal d’une infection. Donc il faut faire attention: si dans l’exsudat pharyngien d’un patient qui suit un traitement antibiotique, l’on isole P.aeruginosa, il serait une erreur de lui ajouter un traitement antibiotique supplémentaire, contre ce germe. Il a pu s’installer suite à la sélection produite par l’antibiothérapie antérieure, et se développer à cause du manque de flore normale concurrente.\nPrélèvement: en fonction de la localisation de l’infection.\nIsolement:\nLe bacille peut être isolé sur des milieu de culture habituels: gélose simple ou gélose sang. Mais le milieu se choisit en fonction du produit récolté:\n- Les produits normalement stériles s’ensemencent sur gélose-sang,\n-Le sang pour l’hémoculture sera ensemencé dans un flacon dont la composition favorise le développement de germes aérobies,\n- Les matières fécales s’ensemencent sur milieux sélectifs.\nIncubation en aérobie et à 42(quarante-deux)°C.\nIdentification:\nL’identification est basée sur des caractères morphologiques, culturels, la réaction de l’oxydase est positive, la croissance à 37-42(quarante-deux)°C."
+    },
+    {
+     "n": 4,
+     "title": "- Sur gélose simple, on notera la présence de pigments caractéristiques en fonction des souches: Piocianine (bleu), Piov",
+     "text": "- Sur gélose simple, on notera la présence de pigments caractéristiques en fonction des souches: Piocianine (bleu), Pioverdine (vert), Piorubine (rouge), Piomélanine (noir). La culture a d’habitude une odeur de fleurs d’acacia.\n- Sur gélose-sang, les colonies sont grandes, grises, hémolytique et peut parfois avoir un éclat métallique, qui représente les zones d’autolyse.\n- Sur les milieux lactosés, les colonies sont lactose-négatives.\nL'identification des souches achromogènes est basée sur les tests biochimiques.\nIl y en a un sur le marché grande variété de kits disponibles permettant l'identification basée sur des tests biochimiques:\n- manuel: API 20NE (Biomerieux),\n- Automatique: spectrométrie de masse Vitek2 GN, MicroScan, ou MALDITOF.\nPseudomonas aeruginosa (milieu nutrient agar)\nExamen microscopique: On observe des bacilles à Gram négatif, non-sporulés, non-capsulés, avec un flagelle polaire, mobiles et peuvent être isolés, en paire ou en courtes chaines.\nLa différenciation avec d’autres espèces se base sur les caractères biochimiques.\n[] []\nPseudomonas aeruginosa (coloration de Gram) Pseudomonas aeruginosa (microscopie électronique)\nSensibilité: Pseudomonas aeruginosa est redouté pour sa multi-résistance. La réalisation de l’antibiogramme est donc indispensable.\nLes antibiotiques actifs anti-Pseudomonas sont:\n- pénicillines antipseudomonas (ticarcilline, pipéracilline),"
+    },
+    {
+     "n": 5,
+     "title": "- carbapenemes: Imipenem, Méropenem,",
+     "text": "- carbapenemes: Imipenem, Méropenem,\n- céphalosporines de III-ème génération (cefoperazone, ceftazidim).\n- céphalosporines de IV-ème génération (cefepime, cefpirome).\n- aztreonam.\nP.aeruginosa est naturellement résistant aux Amino-pénicillines, à l’association Amoxicilline avec Acide Clavulanique et aux Céphalosporines de première et deuxième générations.\nDe plus en plus d'hôpitaux à travers le monde ont commencé à signaler une augmentation alarmante de la prévalence souches résistantes au carbapénème. Pour ces souches, la colistine semble être l'antibiotique réserve.\nLa résistance acquise aux béta-lactamines est liée à des gènes plasmidiques, transposables, de type pénicillinase. Pour les Aminosides la résistance est liée à des phénomènes d’imperméabilité, de mutation de la cible ribosomale ou de l’inactivation enzymatique. Pour les Fluoroquinolones, c’est la Ciprofloxacine qui présente la meilleure activité actuellement. Dans les infections graves on associe un Aminoglycoside avec une béta-lactamine.\nAcinetobacter baumanii\nLe Genre Acinetobacter comprend des bacilles Gram négatifs de forme coccique, bacillaire ou encore coco-bacillaire, aérobies et oxydase-négatifs. Les germes de ce genre sont immobiles, fréquemment encapsulés, et se développent bien sur la majorité des milieux de culture."
+    },
+    {
+     "n": 6,
+     "title": "Localisation: Ils sont largement répandus dans la nature (sol, eau, lait, aliments) et dans le milieu hospitalier (venti",
+     "text": "Localisation: Ils sont largement répandus dans la nature (sol, eau, lait, aliments) et dans le milieu hospitalier (ventilation, humidificateurs, cathéters).\nA.baumanii est le représentant typique du genre. Les infections causées par cette espèce sont associées à une mortalité et une morbidité élevées, du fait que sa virulence et sa résistance sont relativement hautes, en comparaison avec d’autres espèces.\nSignification clinique: Les problèmes engendrés par Acinetobacter, dans le milieu hospitalier, sont rencontrés chez les patients en état critique, dans les unités de thérapie intensives, et en particulier chez les patients avec des lésions cutanées ou des brûlures étendues (polytraumatismes). Il produit 1 à 3% de toutes les infections nosocomiales.\nOn peut retrouver Acinetobacter dans les pneumonies, infections des tissus mous, des plaies, de l’œil, du tract urinaire, péritonites et méningites secondaires à des septicémies.\nDiagnostic bactériologique:\nDe la même façon que pour le bacille pyocyanique, un simple isolement à partir d’un produit pathologique peut suffire, et sans contexte clinique correspondant, il n’est pas forcement impliqué en tant qu’agent causal d’une infection.\nLe prélèvement du produit pathologique se fait en fonction de la localisation de l’infection: expectorations, pus, urine, sang, LCR."
+    },
+    {
+     "n": 7,
+     "title": "L’examen direct du produit a une valeur indicative seulement si le produit récolté est théoriquement stérile. Sur les pr",
+     "text": "L’examen direct du produit a une valeur indicative seulement si le produit récolté est théoriquement stérile. Sur les préparations de Gram, on va observer des PMN et la présence de bacilles ou coco-bacilles à Gram négatifs.\nAcinetobacter baumanii (coloration de Gram)\nL’isolement peut se faire se faire sur tous les milieux car c’est un germe sans grandes exigences nutritives, avec des possibilités métaboliques illimités. La majorité des souches d’Acinetobacter peuvent être facilement cultivées sur des milieux simples, formant des colonies lisses, avec un diamètre d’environ 2mm, pouvant être pigmenté en jaune pâle, voire gris. L’incubation se fait à 37°C.\nL’identification se fait grâce aux caractères culturels. Les colonies du genre Acinetobacter sont de type S, mucoides, 1-2mm de diamètre, la plupart du temps sans pigment, sinon jaune-gris. Réaction oxydase-négative, ne fermentent pas le glucose, catalase-positifs et lactose-négatif.\nAcinetobacter baumanii (milieu Chromagar)\nPour la différenciation des espèces, l’identification se fait sur caractères culturels et biochimiques. Pour confirmation, des produits commerciaux tels que les systèmes automatiques microtest - API et Vitek sont utilisés, lesquels permettent une identification basée sur des tests biochimiques ou par spectrométrie de masse MALDI-TOF."
+    },
+    {
+     "n": 8,
+     "title": "Sensibilité: Acinetobacter est sensible à la aminoglycosides et céphalosporines de troisième et quatrième génération.",
+     "text": "Sensibilité: Acinetobacter est sensible à la aminoglycosides et céphalosporines de troisième et quatrième génération.\nEn revanche, les germes sont résistants aux pénicillines et aux céphalosporines de première et deuxième génération.\nLes infections à A.baumanii sont souvent sévères et difficiles à traiter, du fait du taux élevé de résistances aux principales classes d’antibiotiques.\nLe type multi-résistant (MDR) présente une résistance à plus de deux classes d’antibiotiques sur les 5 suivantes :\n- céphalosporines (ceftazidime ou cefepime),\n- carbapénèmes (imipénèm ou meropenem),\n- ampicilin/sulbactam,\n- fluoroquinolone (ciproflaxine ou levoflaxine),\n- aminoglycosides (gentamycine, tobramycine ou amikacine).\nLes souches extensiv-résistant (XDR) conserve la sensibilité à la Colistine, qui est l’antibiotique de réserve.\nLes souches pan-résistant, (PDR) sont résistant à toutes les classes d’antibiotique. Ils sont particulièrement isolés des sections soins intensifs."
+    }
+   ]
+  },
+  {
+   "id": "tp_bac-t92",
+   "name": "TP 9.2 Bactéries spiralées",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "LE DIAGNOSTIC DE LABORATOIRE POUR LES INFECTIONS PRODUITES PAR DES BACTÉRIES SPIRALÉES",
+     "text": "LE DIAGNOSTIC DE LABORATOIRE POUR LES INFECTIONS PRODUITES PAR DES BACTÉRIES SPIRALÉES\nLe genre Treponema\nTreponema pallidum est l’agent étiologique de la syphilis, maladie générique, spécifique humaine. Hors ce fait, il y a aussi des autres espèces d’intérêt médical qui donnent des maladies non vénériennes, constitues dans le si dénommé group de la syphilis tropical, et aussi des tréponèmes saprophytes localisées surtout au niveau de la muqueuse buccale et génitale.\nCaractères morphologiques:\n- Tr. Pallidum se peut mettre en évidence en stat de vie dans la sérosité du niveau du chancre, l’examen se fait au microscope avec le fond foncé; présente une forme hélicoïdale, avec extrémités effilâtes, très mobile, en présentant des mouvements des mouvements de rotatives, flexion, vissage, translation.\n- les préparâtes fixes se colorèrent par la méthode Fontana-Tribondeau d’imprégnation argentique, ou les tréponèmes sont argentées brillantes sur le fond obscur du préparât.\nTreponema pallidum (coloration Fontana-Tribondeau)\nCaractères culturales: Jusqu’au présent on n’a pas réussi à cultiver des tréponèmes pathogènes sur milieux de culture.\nLa résistance dans le milieu externe est très basse, les tréponèmes en perdant pratiquement la virulence hors l’organisme en approximatif 2 heures.\nLa structure antigénique est formée du:"
+    },
+    {
+     "n": 2,
+     "title": "-   l’antigène Wassermann, de nature lipidique, commun pour tous les tréponèmes (le cardiolipide);",
+     "text": "-   l’antigène Wassermann, de nature lipidique, commun pour tous les tréponèmes (le cardiolipide);\n-   un antigène protéique « de group », commun pour le genre Treponema;\n-   antigènes protéiques et antigènes polyosidiques spécifiques Tr. Pallidum.\nLe pouvoir pathogène: La syphilis est une maladie avec transmission sexuelle, qui se développe en trois étapes successives, après une période d’incubation d’approximativement 3 semaines depuis le contact infectant.\n-   la phase primaire, dont la lésion caractéristique est le chancre syphilitique (non douloureux, bien circonscris, avec une base d’induration), localisé prédominent au niveau de la muqueuse génitale, du quelle par pression s’élimine une sérosité riche en tréponèmes ; elle est accompagnée par adénopathie satellite. Le chancre primaire se guérit spontanément, même dans l’absence d’un traitement, en approximatif 3 semaines, sans cicatrices, en donnant au malade l’impression illusoire qu’il a guéri.\n-   la phase secondaire se produit au 4-6 semaines depuis l’apparition du chancre, par des lésions maculo-papuleuses, dénommées roséoles syphilitiques, répandues dans des diverses zones du corps, et qui aussi se guérissent spontanément ;"
+    },
+    {
+     "n": 3,
+     "title": "-   la phase tertiaire, se produit seulement au approximatif 50% des malades infectés, traduite par des lésions graves d",
+     "text": "-   la phase tertiaire, se produit seulement au approximatif 50% des malades infectés, traduite par des lésions graves de nécrose et sclérose destructives, connues sous le nom de gommes syphilitiques, avec des localisations muqueuses, cutanées, osseuses, vasculaires, viscérales; se produisent des lésions nerveuses avec paralysie généralisée progressive, l’affection de la moelle épinière (tabes), de l’aorte (anévrismes). En reste, 25% des cases se guérit spontané, et 25% ont une évolution lente, qui peut durer toute la vie (bien sûr, le passage d’une phase a une autre se passe dans l’absence d’un traitement adéquat).\nLa syphilis congénital résulte par la contamination transplacentaire du fœtus, d’habitude lorsque l’infection de la mère se passe dans la IIème moitié de la grossesse ; mais même comme ça, c’est possible avoir un enfant sain, avec sérologie positive, par transfère passif d’IgG. La contamination dans les premières mois de grossesse, ou si la mère est malade pendant la conception détermine l’avortement ou la naissance d’un fœtus mort.\nL’immunité.\n-   l’immunité humorale est donne par des anticorps qu’apparent encore depuis les premiers semaines de l’infection et se maintenant durant toute l’évolution de la maladie, dans l’absence d’un traitement correct, ou d’un administré tardif. Les principaux anticorps sont:\n-   de type Wasseramann"
+    },
+    {
+     "n": 4,
+     "title": "-   antitréponèmiques : imobilysines (apparent au 3-4 semaines après les anticorps de type Wassermann, mais aussi dispar",
+     "text": "-   antitréponèmiques : imobilysines (apparent au 3-4 semaines après les anticorps de type Wassermann, mais aussi disparait les derniers) anticorps d’immunofluorescence (sont les premiers qu’apparent) antipoétiques de groupe Reiter (sur le deuxième place dans l’ordre de l’apparition). Les anticorps élaborés dans syphilis ne confèrent pas protection.\n-   l’immunité de type cellulaire assure une protection plus efficiente que les anticorps.\nLe diagnostic de laboratoire se peut faire direct par la misse en évidence du Tr, pallidum dans la période primaire, et indirect, par l’évidence des anticorps, par des différentes réactions sérologiques.\n-   l’évidence directe dans la sérosité du chancre primaire, se peut faire par préparât natif entre lame et lamelle, examiné puis en champs obscur, ou par des préparâtes fixés et colorés (Giemsa, imprégnation argentique, etc.). Le test d’immunofluorescence directe met en évidence les tréponèmes directement dans le produit pathologique, et est d’une grande spécificité.\n-   le diagnostic sérologique est fondé sur deux groupes de tests:\n-   tests avec antigènes cardiolipidiques, obtenues du cœur de bœuf, qui mettent en évidence les anticorps antilipidiques, par :"
+    },
+    {
+     "n": 5,
+     "title": "-   réactions de floculation de type VDRL (Veneral Disease Research Laboratory), qui se positivent précoce, sont sensibl",
+     "text": "-   réactions de floculation de type VDRL (Veneral Disease Research Laboratory), qui se positivent précoce, sont sensibles, mais pas assez spécifiques, en pouvant donner des résultats false positives. On utilise avec succès comme tests de screening, de dépistage en masse.\n- réactions de fixage du complément, au chaud (la réaction Bordet-Wassermann RBW) et au froid, avec spécificité grande, mais moins sensibles. Il est recommandé que pour le diagnostic de la syphilis on fait concomitant une réaction de floculation et une RFC avec antigène cardiolipidique.\n-   tests avec antigènes tréponèmiques spécifiques: immunofluorescence indirecte, tests ELISA, et autres.\nLe traitement est avec Pénicilline, jusqu’au présent n’ont pas été sélectées des souches résistantes.\nEpidémiologie. La source d’infection est seulement l’homme malade de syphilis, la contagiosité en étant plus grande pendant les premières deux phases de la maladie. La transmission est principalement sexuelle."
+    }
+   ]
+  },
+  {
+   "id": "tp_bac-t93",
+   "name": "TP 9.3 Mycobacterium, Mycoplasma, Rickettsia, Chlamydia",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Bacilles alcoolo-acide résistants",
+     "text": "Bacilles alcoolo-acide résistants\nLA FAMILLE MYCOBACTERIACEAE\nLe genre Mycobacterium comporte un numéro grand d’espèces, entre quelles on mentionne :\n-   Mycobacterium tuberculosis, l’agent pathogène de la tuberculose chez l’homme, dénommé aussi le bacille Koch (bk), après le nom du celui qui a découvrit et cultivé en 1882 ce bacille ;\n-   Mycobacterim leprae, qui donne la lèpre chez l’homme;\n-   Mycobacterium bovis, pathogène pour les bovidés, accidentel aussi pour l’homme;\n-   Mycobacterium pseudotuberculosis, donne une entérite nécrosante chez les bovidés;\n-   Mycobacterium avium, chez les oiseaux, passe seulement accidentel chez l’homme ;\n-   Mycobactéries adipiques, sont en général saprophytes, mais peuvent donner tuberculose humaine.\nAprès la découverte du bacille par Robert Koch, entre les années 1908 et 1920, deux chercheurs, Calmette Guerrin ont traité une souche de Mycobacterium bovis par passages répétés sur le milieu de pomme de terre bilié et glycériné, et après 13 ans ont obtenu une souche vivante qui a perdu complètement la virulence, mais elle a conservé l’antigénicite ; ça c’est la souche qui reste à la base de la préparation du vaccine antituberculeux, dénommé après le nome de ceux deux, le vaccin avec bacille Calmette-Guerrin (BCG).\nMycobacterium tuberculosis\nCaractères morphologiques:"
+    },
+    {
+     "n": 2,
+     "title": "-   c’est un bacille immobile, avec des dimensions d’approximatif 2-4/ 0,2- 0,3 microns non capsulés et non sporulé. Sur",
+     "text": "-   c’est un bacille immobile, avec des dimensions d’approximatif 2-4/ 0,2- 0,3 microns non capsulés et non sporulé. Sur des frottis on peut colorer avec bleu de méthylène ou Gram, mais il présente une propriété tinctoriale spécifique pour les mycobactéries, c’est-à-dire se colore au chaud avec fuxine et retiennent le colorant même après décoloration avec alcool ou dans des acides. Cette propriété s’appelle acido-alcoolo résistance, et est mise en évidence par la coloration Ziehl-Neelsen, dans laquelle les bacilles apparent colorés en rouge sur le fond bleue du préparât. L’aspect sur le frottis est de bâtonnets avec des fins rondes disposées isolée ou dans des groupes, avec des granulations cytoplasmiques fréquentes, et sur les frottis faite des cultures, apparent des formes filamenteuses, ou ramifiées ; Ces aspects différentes sous lesquels il peut apparaitre Micobacterium tuberculosis sur les frottis, se décrit sous le nom de plésiomorphisme.\nMycobacterium tuberculosis (coloration Ziehl-Neelsen)\nLa composition chimique est complexe.\na. Les lipides représentent 20-45% du poids sèche du bacille, en quels 60% sont dans le mur bactérien, et ont le rôle démontrée dans la pathogénie. Les principaux lipides sont :\n-   les acides mycoliques, qui donnent l’acido-alcoolo résistance;\n-   les phospholipides;\n-   les glucolipides;"
+    },
+    {
+     "n": 3,
+     "title": "-   les peptidoglycolipides, nommées aussi la cire D, présente surtout dans les formes virulentes ;",
+     "text": "-   les peptidoglycolipides, nommées aussi la cire D, présente surtout dans les formes virulentes ;\nb.  Les protéines représentent le support de l’activité tuberculinique; ils peuvent se purifier et s’utilisent pour tester la résistance a l’infection tuberculeuse dans le préparât PPD.\nc.  Les glucides ont une structure complexe et se lient avec les lipides et protéines du bacille.\nCaractères culturales:\n-   c’est aérobie strict, se développe au 37˚C et pH de 6,7- 6, 9, nécessite ajoute de facteurs de croissance dans le milieu : glycérine, œuf, amidon, asparagine, sels minéraux.\n-   pour cultiver Mycobacterium tuberculosis le plus fréquent on utilise le milieu Lowenstien-Jensen, qui contient les éléments mentionnées, en plus malachite oxalate vert; le milieu est solide, opaque, du couleur verte. Sur ce milieu la croissance du bacille est caractéristique : il se développe lentement, les premiers colonies apparent après 15-30 jours, ont un aspect opaque, couleur jaune ; dans les journées prochaines ont une croissance eugonique, c’est-à-dire très riche, luxuriante, prend un aspect rugueux, séché, de la forme du chou-fleur, décrit comme « biscotte de pain »;\n-   cet aspect diffère de celui du Mycobacterium bovis où les premières colonies apparent après 30 jours, sont petits, lisses, disgoniques c’est-à-dire avec une croissance pauvre, colonies peux ;"
+    },
+    {
+     "n": 4,
+     "title": "-   le type aviaire se développe en 2-3 jours, et se développe aussi sur des milieux usuelles ;",
+     "text": "-   le type aviaire se développe en 2-3 jours, et se développe aussi sur des milieux usuelles ;\nMycobacterium tuberculosis (milieu Lowenstien-Jensen)\nLa résistance aux agents physiques et chimiques. Le bacille tuberculeux est sensible à la lumière solaire, des rayonnements X et U.V., mais résistant au froid. L’alcool de 90˚ le détruit en 5 minutes.\nLe pouvoir pathogène chez l’homme.\nDans l’ordre de la fréquence, les principales localisations de la tuberculose pour l’homme sont :\n-   pleuropulmonaire (90%)\n-   uro-génitale\n-   péritonéale\n-   osteo-articulaire\n-   de méningite (la méningite tbc)\n-   ganglionnaire;"
+    },
+    {
+     "n": 5,
+     "title": "La constitution des lésions initiales dans l’infection tbc. L’inhalation de bK a comme résultat le dépôt dans les alvéol",
+     "text": "La constitution des lésions initiales dans l’infection tbc. L’inhalation de bK a comme résultat le dépôt dans les alvéoles ou l’élimination par exhalation. Sur la surface alvéolaire les bacilles sont phagocytés par les macrophages alvéolaires, où ils se multiplient ou ils sont détruits (en fonction de la virulence des bacilles et la résistance de l’organisme). Normalement le bK se multiplie dans les macrophages, qui dans cette phase sont insuffisantes, et s’édifie graduellement un foyer pneumonique; les bacilles envahissent les ganglions locorégionaux, en donnant une adénite satellite. Un numéro de bacilles arrivent sur voie veineuse droite (du chaîne thoracique) dans les zones apicales apicale pulmonaires, ou sur la voie de la circulation systémique dans des différentes organes; en 6-8 semaines, l’organisme réagit par l’apparition de la réponse immune (qui corresponde à la transformation en positif du PPD): le numéro des lymphocytes et macrophages mont beaucoup dans toutes les zones où il y a des mycobactéries (le rôle des lymphocytes T activées par lymphokines), le pouvoir phagocytaire est très haute, et les mycobactéries sont détruites."
+    },
+    {
+     "n": 6,
+     "title": "-   le foyer pneumonique de type exsudatif (plusieurs bacilles et moins cellules inflammatoires) passe par un foyer de t",
+     "text": "-   le foyer pneumonique de type exsudatif (plusieurs bacilles et moins cellules inflammatoires) passe par un foyer de type granulomateux, fait par des nombreuses macrophages, des cellules épithélioides au milieu et des cellules géantes Langhans avec plusieurs noyaux au l’intérieur ; à l’extérieur le granulome tbc est entouré par une couronne de lymphocytes. En temps, le granulome se fibrose, les éventuelles zones caséifiées se calcifient. Concomitant les foyers qui coexistent sont éradiqués de tous les organes. Ainsi, le complexe primaire tuberculeux se caractérise par :\n-   guérison spontané;\n-   confère résistance à la réinfection;\n-   c’est inapparent clinique;\n-   détermine « le virage tuberculinique », c’est-à-dire la positivation de l’intradermoréaction au PPD.\nApproximatif 5% des personnes nouveau infectés ne peuvent pas arrêter la multiplication du bacille ; chez eux la primo-infection n’a pas l’évolution décrite, mais évolue dans les mois suivantes vers la maladie.\nLe diagnostic de laboratoire\n1.  La récolte des produits pathologiques en fonction de la localisation de la tuberculose :\n-   tbc pleuropulmonaire: expectoration, liquide pleural, aspiré bronchique, lavement bronchique;\n-   tbc uro-génitale: urine, fragmentes de biopsie d’endomètre;\n-   tbc ganglionnaire: ponction/biopsie ganglionnaire;\n-   tbc osteo-articulaire: liquide articulaire, fragmentes d’os;"
+    },
+    {
+     "n": 7,
+     "title": "-   tbc de méningite: LCR",
+     "text": "-   tbc de méningite: LCR\n1.  Ex. Direct des frottis faites des produits pathologiques, colorés Ziehl-Nielsen; le bK apparait coloré en rouge, sur le fond bleu du préparât ; consulté avec objectif avec immersion.\n2.  L’insémination sur les milieux spéciales, usuel sur le milieu Lowenstein Jensen, où les mycobactéries donnent les colonies caractéristiques décrites antérieur.\n3.  L’antibiogramme, est indiqué la répétition périodique à cause de la multichimiorésistance que des nombreux bacilles développent.\nLe test pour l’état de sensibilité à l’infection avec Mycobacterium tuberculosis se fait par l’intradermoréaction à la tuberculine (PPD).\n-   la réaction se lit après 72 heures; si à la place de l’inoculation il n’apparait aucune réaction, ça signifie que l’individu n’est jamais entré en contact avec Mycobacterium tuberculosis, donc il est sensible, donc il faut lui vacciner.\nSi à la place de l’inoculation il apparait un érythème avec le diamètre entre 10-15 mm, la réaction se considère positive, cet individu ne faut pas se vacciner, parce qu’il présente résistance a une nouvelle infection.\n-   Si l’érythème dépasse 15 mm, la signifiance est d’un processus infectieux évolutif, l’individu faut aller à la phtisiologie."
+    },
+    {
+     "n": 8,
+     "title": "La vaccination se fait avec une souche vivante atténuée et s’appelle le vaccin BCG (bacille Calmette-Guerrin); la premiè",
+     "text": "La vaccination se fait avec une souche vivante atténuée et s’appelle le vaccin BCG (bacille Calmette-Guerrin); la première vaccination se fait après 4 jours après la naissance, pour tous les nouveau-nées, sans test préalable ; après l’âge de 8 mois, on teste la sensibilité par IDR au PPD, et se vaccine seulement les personnes sensibles à l’infection.\nBactéries avec altération pariétale\nMycoplasma spp.\nLes Mycoplasmes constituent un groupe particulier de bactéries, encadrées dans la classe des Mollicutes et dans la famille Mycoplasmataceae. Cette famille comprend 69 espèces de Mycoplasma et 2 espèces de Ureaplasma.\nCe sont des bactéries ubiquitaires étant isolées chez l’homme, les animaux, les insectes, les plantes, le sol, l’eau, etc.\n- Mycoplasma pneumoniae: mycoplasme respiratoire ayant un fort pouvoir pathogène. Ne fait pas partie de la flore normale chez l’homme,\n- Ureaplasma urealycitum, Mycoplasma hominis, Mycoplasma genitalium sont des mycoplasmes génitaux.\n- Les espèces Mycoplasma fermentans et Mycoplasma penetrans ont été récemment trouvées chez des personnes atteintes de SIDA, mais leur rôle n'est pas encore bien défini.\nLocalisation: Les Mycoplasmes sont des bactéries commensales de l'humain et des animaux. Elles colonisent la surface muqueuse du tractus respiratoire ou génital, les yeux, les glandes mammaires et les articulations."
+    },
+    {
+     "n": 9,
+     "title": "Le pouvoir pathogène des Mycoplasmes dépend de chaque espèce. Les infections sont dans 30 à 70% des cas asymptomatiques.",
+     "text": "Le pouvoir pathogène des Mycoplasmes dépend de chaque espèce. Les infections sont dans 30 à 70% des cas asymptomatiques.\nMycoplasma pneumoniae: Cause majeure de pneumonies atypiques primaires.\n- Infections respiratoires aigues (bronchites),\n- Infections ORL,\n- Lésions cutanées,\n- Manifestations hématologiques, neurologiques, cardiaques, pancréatiques, articulaires.\nMycoplasma hominis :\n- Salpingites\n- Vaginites\n- Abcès des glandes de Bartholin\nUreaplasma urealycitum:\n- Urétrites\n- Cervicites\nLes Mycoplasmes génitaux provoquent des chorio-amniotites, des endométrites, des fièvres postpartum/postabortum et des infections néonatales. Ces agents colonisent le vagin des femmes qui ont des contacts avec beaucoup de partenaires.\nVoie de transmission: La transmission des Mycoplasmes est interhumaine et dépend de chaque espèce. Mycoplasma pneumoniae se transmet par contact prolongé avec des gouttelettes aéroportées provenant de personnes infectées par cette bactérie. La transmission des Mycoplasmes génitaux a, quant à elle, lieu lors des relations sexuelles.\nDiagnostic biologique:\nIl se base sur l’identification de mycoplasmes à partir d’un produit biologique, et la mise en évidence d’un taux d’anticorps spécifiques dans le sérum.\nLe prélèvement dépend de la localisation de l’infection (exsudat pharyngien, expectorations, sécrétions vaginales, cervicales, urétrales, urine, etc.)"
+    },
+    {
+     "n": 10,
+     "title": "Le diagnostic pour les Mycoplasmes génitaux est direct, par observation des cultures effectuées à partir d'un prélèvemen",
+     "text": "Le diagnostic pour les Mycoplasmes génitaux est direct, par observation des cultures effectuées à partir d'un prélèvement vaginal ou urétral.\nLe diagnostic pour Mycoplasma pneumoniae se fait par la mise en évidence du germe dans les prélèvements de gorge ou dans les lavages broncho-alvéolaires, quand il s'agit de formes sévères, et par la recherche d'anticorps sur les prélèvements sanguins.\nIsolation: L’ensemencement se fait sur des milieux spéciaux pour les mycoplasmes: liquides, solides, diphasiques.\nLeur culture nécessite des milieux complexes, avec des conditions précises de température, pH et humidité.\nLes milieux doivent contenir un milieu de base bouillon Martin dans lequel on ajoute des extraits de levures, du sérum sanguin, des facteurs de sélection (Pénicilline, bleu de méthylène) et de l’urée pour U.urealyticum. Les mycoplasmes peuvent se cultiver aussi sur des milieux cellulaires ou des œufs embryonnés.\nL’identification se fait sur des caractères culturaux : - Dans les milieux liquides, les mycoplasmes génèrent une turbidité caractéristique. - Sur les milieux solides les colonies sont rondes, avec un centre entouré d’une zone plus claire. Cet aspect est caractéristique.\nEn microscopie: Les Mycoplasmes sont de petites bactéries polymorphes, non colorables par la coloration de Gram et difficilement visibles au microscope optique."
+    },
+    {
+     "n": 11,
+     "title": "Elles ne possèdent pas de paroi et ont une extrémité effilée, structure filamenteuse spécialisée leur permettant d'adhér",
+     "text": "Elles ne possèdent pas de paroi et ont une extrémité effilée, structure filamenteuse spécialisée leur permettant d'adhérer aux cellules épithéliales et leur procurant leur pouvoir pathogène.\nL’examen morphologique ne permet pas leur identification mais plutôt une orientation. L’examen microscopique ne se fait que s’il existe la possibilité d’utiliser les techniques d’immunofluorescence directe IF.\nPour l’identification: On se basera sur des caractères biochimiques:\n-Métabolisation du glucose: M.pneumoniae\n-Métabolisation de l’arginine : M.hominis\n-Hydrolyse de l’urée : U.urealyticum\nM.pneumoniae réduit le bleu de méthylène, c’est un caractère spécifique de l’espèce.\nLe diagnostic sérologique s’effectue pour M.pneumoniae seulement :\n-Réaction de fixation du complément pour les IgG.\n-Réaction ELSIA pour les IgM.\nSensibilité:\nLe traitement se fait avec la Tétracycline ou l’Érythromycine, mais l’antibiotique de choix est la Clarithromycine.\nU.urealyticum est résistant à la Tétracycline et M.hominis est résistant à l’Érythromycine et parfois à la Tétracycline.\nDe plus, en raison de l'absence de paroi les mycoplasmes sont toujours résistants aux béta-lactamines.\nBactéries intracellulaires\nLA FAMILLE RICKETTSIACEAE\nLes genres Rickettsia et Chlamydia"
+    },
+    {
+     "n": 12,
+     "title": "Les rickettsioses réunissent des maladies diverses transmisses de l’animal a l’homme, par un vecteur, qui peut être le p",
+     "text": "Les rickettsioses réunissent des maladies diverses transmisses de l’animal a l’homme, par un vecteur, qui peut être le punaise, puce ou acarien. Les plus fréquentes sont les fièvres typho-exanthématiques, caractérisées par la présence d’un syndrome infectieux sévère et exanthème (éruption cutanée).\n-   les rickettsies se présentent dans la microscopie optique sous forme de coccus lisses Gram-négatifs ou bacilles avec disposition filamenteuse. Ils ne se cultivent pas sur les milieux usuels, mais dans le sachet vitellin de l’œuf embryon, ou sur des cultures cellulaires.\nLe diagnostic de laboratoire est en principal sérologique, de recherche des anticorps; les plus connues, sont la réaction Weil-Felix (d’agglutination, quantitative) et la réaction Kudicke-Steuer, d’agglutination sur lame, qualitative.\nLes chlamydias sont des germes petits, qui ne se colorent pas Gram, mais se colorent bien Giemsa; sont des parasites intracellulaires obligatoires. Ils présentent les mêmes caractères culturaux comme les rickettsies.\nLe pouvoir pathogène.\n-   l’ornithose et la psittacose humaine, transmise par les pigeons, respectif par des perroquets, produite par C. psittaci, se manifeste comme une broncho-pneumopathie acute."
+    },
+    {
+     "n": 13,
+     "title": "-   C. trachomatis produit chez l’homme des maladies oculaires et génitales : le trachome, donne cécité, différentes con",
+     "text": "-   C. trachomatis produit chez l’homme des maladies oculaires et génitales : le trachome, donne cécité, différentes conjonctivites, urétrite non gonococcique, plus répandue que les urétrites gonococciques, parfois peut suivre ou coïncider avec l’urétrite gonococcique, peut rendre le traitement plus difficile, lymphogranulomatose vénérienne.\nLe diagnostic de laboratoire se fait spécialement sur les réactions sérologiques.\nLe traitement se fait avec des antibiotiques avec spectre large, en fonction de l’antibiogramme."
+    }
+   ]
+  },
+  {
+   "id": "tp_bac-t121",
+   "name": "TP 12.1 Diagnostic de la grippe",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Famille Orthomyxoviridae",
+     "text": "Famille Orthomyxoviridae\nDiagnostic en laboratoire des infections grippales"
+    },
+    {
+     "n": 2,
+     "title": "Le diagnostic virologique de la grippe",
+     "text": "Le diagnostic virologique de la grippe\nLe diagnostic direct:\nIl est réalisé à partir des sécrétions nasales prélevées au tout début de l'évolution, par aspiration naso-pharyngée ou à défaut par écouvillonnage de la paroi nasale. Ces virus sont fragiles, d'où l'importance du milieu de transport.\n• L'inoculation pour isolement se fait sur culture cellulaire, mais pas sur n'importe quelle culture de cellules, par exemple sur cellules MDCK. Un autre système cellulaire utilisable est représenté par l'oeuf de poule embryonné, inoculé dans la cavité amniotique, c'est-à-dire dans la poche où débouchent les voies respiratoires de l'embryon.\nLa multiplication virale est décelée par l'apparition d'une hémagglutinine dans le liquide de culture, dans le liquide amniotique, et les virus influenza sont typés très facilement en inhibition de l'hémagglutination (IHA) ou par immunofluorescence."
+    },
+    {
+     "n": 3,
+     "title": "• Une autre façon de détecter le virus consiste à détecter des antigènes viraux. Il existe des méthodes d’immunocytodiag",
+     "text": "• Une autre façon de détecter le virus consiste à détecter des antigènes viraux. Il existe des méthodes d’immunocytodiagnostic rapide, consistant à rechercher dans les cellules desquamées du tractus respiratoire l’existence d'une fluorescence à l'aide d'immunsérums antivirus influenza A ou B conjugués à la fluorescéine.\n• On peut également recourir sur les sécrétions respiratoires à une technique immunoenzymatique, soit classique sur support solide (ELISA), soit ultrarapide sur une membrane filtrante (“savonnette”).\n• La détection d'acides nucléiques viraux, par RT-PCR par exemple, est une méthode très sensible mais encore réservée actuellement à des laboratoires très spécialisés."
+    },
+    {
+     "n": 4,
+     "title": "Le diagnostic sérologique indirect:",
+     "text": "Le diagnostic sérologique indirect:\nLe sérodiagnostic doit porter sur une paire de sérums, S1 prélevé le plus tôt possible la première fois où l'on voit le malade, et S2 prélevé trois semaines plus tard. Un délai de 2 semaines est insuffisant pour une maladie à incubation courte. On recherche une élévation du taux des anticorps d'au moins 1 à 4 - à l'examen simultané de deux sérums. Le résultat du sérodiagnostic parvient donc toujours au moment de la convalescence, d'où son absence d'intérêt pour le patient. Rappelons qu'un sérodiagnostic portant sur un seul sérum n'a aucune valeur diagnostique d'infection actuelle; il n'a d'intérêt qu'épidémiologique.\nDans le cas de la grippe il faut privilégier l'isolement et le diagnostic rapide."
+    },
+    {
+     "n": 5,
+     "title": "Les indications du diagnostic virologique de la grippe:",
+     "text": "Les indications du diagnostic virologique de la grippe:\nQuand est-il intéressant de faire un diagnostic virologique exact par examen de laboratoire, au cours de la grippe?\nD'abord dans toutes les formes graves. Mais aussi dans les formes banales il est nécessaire de procéder sur quelques cas à l'isolement du virus, cela dans une optique épidémiologique, pour étudier les modifications antigéniques éventuelles - au Centre National de la Grippe de l'Institut Pasteur de Paris ou celui, de Lyon et pour actualiser les vaccins. Enfin, quand les cliniciens font une étude particulière à visée cognitive, par exemple, l'étude de l'efficacité d'un vaccin antigrippal ou d'une chimiothérapie antivirale, il faut pour que les conclusions de telles études soient valables, que le diagnostic de grippe soit confirmé et seul le laboratoire peut apporter cette confirmation."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "tp_bac-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Qu'est-ce qui oppose Acinetobacter à Pseudomonas ?",
+   "o": [
+    "Il est oxydase négatif et immobile",
+    "Il est oxydase positif et mobile",
+    "Il est Gram positif et sporulé",
+    "Il est anaérobie strict et pigmenté"
+   ],
+   "h": "Deux caractères inversés.",
+   "e": "Acinetobacter : oxydase −, immobile.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t81",
+    "slide": 5,
+    "quote": "aérobies et oxydase-négatifs"
+   }
+  },
+  {
+   "id": "tp_bac-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel antibiotique de réserve garde-t-on pour les souches très résistantes ?",
+   "o": [
+    "La colistine",
+    "L'ampicilline",
+    "L'érythromycine",
+    "La pénicilline G"
+   ],
+   "h": "Utilisé pour les souches XDR.",
+   "e": "Colistine.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t81",
+    "slide": 8,
+    "quote": "la Colistine, qui est l’antibiotique de réserve"
+   }
+  },
+  {
+   "id": "tp_bac-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Comment observe-t-on Treponema pallidum vivant ?",
+   "o": [
+    "Au microscope à fond noir",
+    "Par coloration de Gram",
+    "Par culture sur gélose au sang",
+    "Par galerie API"
+   ],
+   "h": "Le germe brille sur fond sombre.",
+   "e": "Sérosité du chancre, fond noir.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t92",
+    "slide": 1,
+    "quote": "l’examen se fait au microscope avec le fond foncé"
+   }
+  },
+  {
+   "id": "tp_bac-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle coloration utilise-t-on pour le tréponème fixé ?",
+   "o": [
+    "L'imprégnation argentique",
+    "La coloration de Ziehl-Neelsen",
+    "La coloration de Gram",
+    "Le bleu de méthylène"
+   ],
+   "h": "Méthode de Fontana-Tribondeau.",
+   "e": "Tréponèmes argentés sur fond sombre.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t92",
+    "slide": 1,
+    "quote": "la méthode Fontana-Tribondeau d’imprégnation argentique"
+   }
+  },
+  {
+   "id": "tp_bac-q005",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle coloration montre le bacille de Koch ?",
+   "o": [
+    "Ziehl-Neelsen",
+    "Gram",
+    "Giemsa",
+    "Fontana-Tribondeau"
+   ],
+   "h": "Bacilles rouges sur fond bleu.",
+   "e": "Bacille acido-alcoolo-résistant.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 7,
+    "quote": "colorés Ziehl-Nielsen"
+   }
+  },
+  {
+   "id": "tp_bac-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Sur quel milieu cultive-t-on Mycobacterium tuberculosis ?",
+   "o": [
+    "Löwenstein-Jensen",
+    "Chapman",
+    "Mac Conkey",
+    "Sabouraud"
+   ],
+   "h": "Milieu solide de couleur verte.",
+   "e": "Colonies en chou-fleur.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 3,
+    "quote": "on utilise le milieu Lowenstien-Jensen"
+   }
+  },
+  {
+   "id": "tp_bac-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "En combien de temps apparaissent les colonies de M. tuberculosis ?",
+   "o": [
+    "15 à 30 jours",
+    "12 à 24 heures",
+    "2 à 3 jours",
+    "5 à 7 jours"
+   ],
+   "h": "Croissance lente.",
+   "e": "15-30 jours.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 3,
+    "quote": "les premiers colonies apparent après 15-30 jours"
+   }
+  },
+  {
+   "id": "tp_bac-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quand lit-on l'intradermoréaction à la tuberculine (PPD) ?",
+   "o": [
+    "Après 72 heures",
+    "Après 10 minutes",
+    "Après 6 heures",
+    "Après 3 semaines"
+   ],
+   "h": "Trois jours.",
+   "e": "72 heures.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 7,
+    "quote": "la réaction se lit après 72 heures"
+   }
+  },
+  {
+   "id": "tp_bac-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que signifie un érythème de plus de 15 mm au PPD ?",
+   "o": [
+    "Une infection évolutive probable",
+    "Un sujet jamais en contact",
+    "Une allergie au vaccin",
+    "Une erreur de technique"
+   ],
+   "h": "Il faut voir le spécialiste.",
+   "e": "0 : jamais en contact ; 10-15 mm : résistant ; > 15 mm : infection évolutive.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 7,
+    "quote": "Si l’érythème dépasse 15 mm"
+   }
+  },
+  {
+   "id": "tp_bac-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quel type de vaccin est le BCG ?",
+   "o": [
+    "Vivant atténué",
+    "Inactivé",
+    "Sous-unitaire",
+    "À base d'anatoxine"
+   ],
+   "h": "Fait à partir de Mycobacterium bovis.",
+   "e": "Donné dès le 4e jour après la naissance.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 8,
+    "quote": "une souche vivante atténuée"
+   }
+  },
+  {
+   "id": "tp_bac-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Pourquoi les mycoplasmes résistent-ils aux bêta-lactamines ?",
+   "o": [
+    "Ils n'ont pas de paroi",
+    "Ils ont une double capsule",
+    "Ils forment des spores",
+    "Ils vivent sans ribosomes"
+   ],
+   "h": "La cible de ces antibiotiques manque.",
+   "e": "Pas de paroi, donc pas de cible.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 11,
+    "quote": "en raison de l'absence de paroi"
+   }
+  },
+  {
+   "id": "tp_bac-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quelle maladie donne surtout Mycoplasma pneumoniae ?",
+   "o": [
+    "La pneumonie atypique",
+    "La pneumonie lobaire franche",
+    "La tuberculose",
+    "La coqueluche"
+   ],
+   "h": "Le mot est l'inverse de « typique ».",
+   "e": "Pneumonie atypique primaire.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 9,
+    "quote": "Cause majeure de pneumonies atypiques primaires"
+   }
+  },
+  {
+   "id": "tp_bac-q013",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle réaction sert au diagnostic des rickettsioses ?",
+   "o": [
+    "Weil-Felix",
+    "Widal",
+    "Wright",
+    "Elek"
+   ],
+   "h": "Elle utilise des souches de Proteus.",
+   "e": "Weil-Felix.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 12,
+    "quote": "la réaction Weil-Felix"
+   }
+  },
+  {
+   "id": "tp_bac-q014",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quel est le délai entre les deux sérums pour la sérologie de la grippe ?",
+   "o": [
+    "3 semaines",
+    "3 jours",
+    "1 semaine",
+    "6 mois"
+   ],
+   "h": "Deux semaines ne suffisent pas.",
+   "e": "S1 au début, S2 trois semaines après.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t121",
+    "slide": 4,
+    "quote": "S2 prélevé trois semaines plus tard"
+   }
+  },
+  {
+   "id": "tp_bac-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels caractères identifient Pseudomonas aeruginosa au laboratoire ?",
+   "o": [
+    "L'oxydase positive",
+    "Un pigment bleu ou vert",
+    "Une odeur de fleurs d'acacia",
+    "Des colonies lactose positives",
+    "Une coagulase positive"
+   ],
+   "h": "Vue, odeur, enzyme.",
+   "e": "Aussi la croissance à 42 °C.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_bac-t81",
+    "slide": 3,
+    "quote": "la réaction de l’oxydase est positive"
+   }
+  },
+  {
+   "id": "tp_bac-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Que peut-on dire du VDRL ?",
+   "o": [
+    "Il est précoce et sensible",
+    "Il peut donner de faux positifs",
+    "Il est très spécifique du tréponème",
+    "Il recherche le germe vivant"
+   ],
+   "h": "Son antigène est un lipide de cœur de bœuf.",
+   "e": "À confirmer par un test tréponémique.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_bac-t92",
+    "slide": 5,
+    "quote": "mais pas assez spécifiques"
+   }
+  },
+  {
+   "id": "tp_bac-m003",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Que donne Chlamydia trachomatis ?",
+   "o": [
+    "Le trachome",
+    "L'urétrite non gonococcique",
+    "La psittacose",
+    "Le typhus"
+   ],
+   "h": "Œil et organes génitaux.",
+   "e": "C. psittaci donne la psittacose.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 13,
+    "quote": "le trachome, donne cécité"
+   }
+  },
+  {
+   "id": "tp_bac-m004",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quelles méthodes directes cherchent le virus de la grippe ?",
+   "o": [
+    "La culture sur cellules",
+    "L'immunofluorescence",
+    "La RT-PCR",
+    "La coloration de Gram",
+    "La galerie API"
+   ],
+   "h": "Les deux autres sont pour les bactéries.",
+   "e": "Culture MDCK ou œuf, IF, ELISA, RT-PCR.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "tp_bac-t121",
+    "slide": 3,
+    "quote": "par RT-PCR par exemple"
+   }
+  },
+  {
+   "id": "tp_bac-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Décris le diagnostic de la tuberculose au laboratoire.",
+   "a": [
+    "Prélèvement, surtout expectoration",
+    "Ziehl-Neelsen : bacilles rouges sur fond bleu",
+    "Culture sur Löwenstein-Jensen, 15 à 30 jours",
+    "Antibiogramme"
+   ],
+   "h": "Microscope, culture, sensibilité.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 7,
+    "quote": "le bK apparait coloré en rouge"
+   }
+  },
+  {
+   "id": "tp_bac-o002",
+   "type": "open",
+   "c": 3,
+   "t": 4,
+   "q": "Interprète l'intradermoréaction au PPD.",
+   "a": [
+    "Lecture à 72 heures",
+    "Aucune réaction : jamais en contact, à vacciner",
+    "10 à 15 mm : résistance, pas de vaccin",
+    "Plus de 15 mm : infection évolutive"
+   ],
+   "h": "Trois résultats possibles.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t93",
+    "slide": 7,
+    "quote": "intradermoréaction à la tuberculine"
+   }
+  },
+  {
+   "id": "tp_bac-o003",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Comment fait-on le diagnostic de la syphilis ?",
+   "a": [
+    "Direct : sérosité du chancre au fond noir ou imprégnation argentique",
+    "Tests à cardiolipide comme le VDRL : sensibles, peu spécifiques",
+    "Tests tréponémiques : spécifiques",
+    "Pas de culture possible"
+   ],
+   "h": "Direct puis indirect.",
+   "tags": [],
+   "source": {
+    "doc": "tp_bac-t92",
+    "slide": 4,
+    "quote": "le diagnostic sérologique est fondé sur deux groupes de tests"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Diagnostic des autres germes du TP",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Pseudomonas et Acinetobacter",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "Les reconnaître",
+     "rows": [
+      [
+       "**Oxydase**",
+       "**+**",
+       "**−**"
+      ],
+      [
+       "**Mobilité**",
+       "Mobile",
+       "**Immobile**"
+      ],
+      [
+       "**À voir**",
+       "**Pigments**, odeur d'**acacia**, 42 °C",
+       "Cocci ou coccobacilles"
+      ]
+     ],
+     "head": [
+      "",
+      "Pseudomonas aeruginosa",
+      "Acinetobacter baumannii"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "piege",
+     "t": "Germes d'hôpital très résistants : **antibiogramme** indispensable. Réserve : **colistine**."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Treponema pallidum",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Ne se cultive **pas**. Direct : sérosité du **chancre**, **fond noir** ou imprégnation **argentique**."
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Indirect : **VDRL** (précoce, sensible, **faux positifs**), puis tests **tréponémiques** (spécifiques)."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Mycobacterium tuberculosis",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Bacille **acido-alcoolo-résistant**, aérobie strict. **Ziehl-Neelsen** : **rouge sur fond bleu**."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Milieu **Löwenstein-Jensen** (vert), **15-30 jours**, colonies en **chou-fleur**."
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Lecture du PPD (**72 heures**)",
+     "rows": [
+      [
+       "**Rien**",
+       "Jamais en contact : vacciner"
+      ],
+      [
+       "**10-15 mm**",
+       "Positif, résistant : ne pas vacciner"
+      ],
+      [
+       "**> 15 mm**",
+       "**Infection évolutive** : spécialiste"
+      ]
+     ],
+     "head": [
+      "Résultat",
+      "Sens"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**BCG** : vaccin **vivant atténué**, dès le 4e jour de vie."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. Mycoplasmes",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "**Pas de paroi** : ne prennent pas le Gram, **résistent aux bêta-lactamines**. Traitement : **clarithromycine**."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Trois espèces",
+     "rows": [
+      [
+       "**M. pneumoniae**",
+       "**Pneumonie atypique**",
+       "Glucose"
+      ],
+      [
+       "**M. hominis**",
+       "Salpingite, vaginite",
+       "Arginine"
+      ],
+      [
+       "**U. urealyticum**",
+       "Urétrite",
+       "Urée"
+      ]
+     ],
+     "head": [
+      "Espèce",
+      "Maladie",
+      "Utilise"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "5. Rickettsia et Chlamydia",
+     "sec": 5
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Intracellulaires** : pas de culture sur milieu usuel (œuf ou cellules)."
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "**Rickettsia** : transmise par un **vecteur**, typhus. Diagnostic : **Weil-Felix**."
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "**C. trachomatis** : **trachome** (cécité), **urétrite**. **C. psittaci** : psittacose (oiseaux)."
+    },
+    {
+     "id": "b19",
+     "k": "h2",
+     "t": "6. Diagnostic de la grippe",
+     "sec": 6
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "Direct : **sécrétions nasales** au tout début. **Culture** (cellules MDCK, œuf), immunofluorescence, ELISA, **RT-PCR**."
+    },
+    {
+     "id": "b21",
+     "k": "def",
+     "t": "Indirect : **2 sérums**, à **3 semaines** d'écart."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Diagnostic des autres germes du TP : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Pseudomonas et Acinetobacter",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "Les reconnaître",
+     "rows": [
+      [
+       "**Oxydase**",
+       "**+**",
+       "**−**"
+      ],
+      [
+       "**Mobilité**",
+       "Mobile",
+       "**Immobile**"
+      ],
+      [
+       "**À voir**",
+       "**Pigments**, odeur d'**acacia**, 42 °C",
+       "Cocci ou coccobacilles"
+      ]
+     ],
+     "head": [
+      "",
+      "Pseudomonas aeruginosa",
+      "Acinetobacter baumannii"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "piege",
+     "t": "Germes d'hôpital très résistants : **antibiogramme** indispensable. Réserve : **colistine**."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Treponema pallidum",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Ne se cultive **pas**. Direct : sérosité du **chancre**, **fond noir** ou imprégnation **argentique**."
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Indirect : **VDRL** (précoce, sensible, **faux positifs**), puis tests **tréponémiques** (spécifiques)."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Mycobacterium tuberculosis",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Bacille **acido-alcoolo-résistant**, aérobie strict. **Ziehl-Neelsen** : **rouge sur fond bleu**."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Milieu **Löwenstein-Jensen** (vert), **15-30 jours**, colonies en **chou-fleur**."
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Lecture du PPD (**72 heures**)",
+     "rows": [
+      [
+       "**Rien**",
+       "Jamais en contact : vacciner"
+      ],
+      [
+       "**10-15 mm**",
+       "Positif, résistant : ne pas vacciner"
+      ],
+      [
+       "**> 15 mm**",
+       "**Infection évolutive** : spécialiste"
+      ]
+     ],
+     "head": [
+      "Résultat",
+      "Sens"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**BCG** : vaccin **vivant atténué**, dès le 4e jour de vie."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. Mycoplasmes",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "**Pas de paroi** : ne prennent pas le Gram, **résistent aux bêta-lactamines**. Traitement : **clarithromycine**."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Trois espèces",
+     "rows": [
+      [
+       "**M. pneumoniae**",
+       "**Pneumonie atypique**",
+       "Glucose"
+      ],
+      [
+       "**M. hominis**",
+       "Salpingite, vaginite",
+       "Arginine"
+      ],
+      [
+       "**U. urealyticum**",
+       "Urétrite",
+       "Urée"
+      ]
+     ],
+     "head": [
+      "Espèce",
+      "Maladie",
+      "Utilise"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "5. Rickettsia et Chlamydia",
+     "sec": 5
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**Intracellulaires** : pas de culture sur milieu usuel (œuf ou cellules)."
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "**Rickettsia** : transmise par un **vecteur**, typhus. Diagnostic : **Weil-Felix**."
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "**C. trachomatis** : **trachome** (cécité), **urétrite**. **C. psittaci** : psittacose (oiseaux)."
+    },
+    {
+     "id": "b19",
+     "k": "h2",
+     "t": "6. Diagnostic de la grippe",
+     "sec": 6
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "Direct : **sécrétions nasales** au tout début. **Culture** (cellules MDCK, œuf), immunofluorescence, ELISA, **RT-PCR**."
+    },
+    {
+     "id": "b21",
+     "k": "def",
+     "t": "Indirect : **2 sérums**, à **3 semaines** d'écart."
+    }
+   ]
+  }
+ }
+}

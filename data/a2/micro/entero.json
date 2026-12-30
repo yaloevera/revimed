@@ -1,0 +1,1270 @@
+{
+ "schema": 1,
+ "id": "entero",
+ "v": 1,
+ "title": "Examen final · Entérobactéries",
+ "h1": "Les entérobactéries",
+ "lead": "Cours 4.1, l'essentiel pour l'examen final.",
+ "source": "Cours 4.1 « Entérobactéries »",
+ "sections": [
+  "1. Caractères communs",
+  "2. Salmonella",
+  "3. Shigella",
+  "4. Yersinia",
+  "5. Escherichia coli",
+  "6. Klebsiella et Proteus"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "entero-b41",
+   "name": "Cours 4.1 Entérobactéries",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Bacilles aérobies à Gram négatif, anaérobies facultatifs :",
+     "text": "Bacilles aérobies à Gram négatif, anaérobies facultatifs :\nEntérobactéries pathogènes et conditionnellement pathogènes"
+    },
+    {
+     "n": 2,
+     "title": "Bacilles Gram négatif d’intérêt médical",
+     "text": "Bacilles Gram négatif d’intérêt médical\nFamille des Entérobactéries"
+    },
+    {
+     "n": 3,
+     "title": "Taxonomie",
+     "text": "Taxonomie\nLa famille des Enterobacteriaceae comprend au moins 27 genres et 127 espèces, auxquels s'ajoutent 8 groupes entériques. Controversée, la taxonomie de la famille des Enterobacteriaceae est en constante évolution.\nHabitat\nLes entérobactéries sont des germes omniprésents : elles sont isolées du sol, de l'eau, des plantes, des intestins humains et animaux. La plupart (Escherichia coli, Klebsiella pneumoniae, Proteus mirabilis…) font partie de la flore normale de l'organisme et peuvent provoquer des infections opportunistes. Certaines espèces, par exemple Salmonella typhi - ont un habitat exclusivement humain (porteur malade ou sain).\nDu point de vue de la pathogénicité, ils se répartissent en :\nhautement pathogène (Salmonella, Shigella, Yersinia),\nconditionnellement pathogène(E.coli, Klebsiella, Enterobacter, Proteus, Serratia, Citrobacter)\nou sans importance en pathologie humaine."
+    },
+    {
+     "n": 4,
+     "title": "Résistance aux facteurs physiques et chimiques",
+     "text": "Résistance aux facteurs physiques et chimiques\nils sont résistants au milieu extérieur.\nIls dureront 5 à 6 mois dans une eau polluée par des matières fécales (le genre Shigella ne dure que 2 à 6 semaines).\nIls survivent et se multiplient à température ambiante dans des milieux humides, dans les aliments, dans les solutions pour perfusion.\nD'où les larges possibilités de propagation dans les communautés et dans les hôpitaux (les entérobactéries sont fréquemment isolées des infections nosocomiales).\nils sont détruits par la chaleur (en 30' à 55-60 C et instantanément dès l'ébullition), les antiseptiques et les désinfectants.\nde plus en plus d'espèces sont résistantes à de nombreux antibiotiques, notamment par transfert de plasmide."
+    },
+    {
+     "n": 5,
+     "title": "Morphologie, caractères culturels",
+     "text": "Morphologie, caractères culturels\nBacilles à Gram négatif de taille moyenne aux extrémités arrondies, de disposition généralement peu caractéristique.\nils peuvent être mobiles (cils péritriches) ou immobiles.\nanaérobie facultative, ne sporule pas.\nla plupart des entérobactéries ne sont pas encapsulées. Certains peuvent avoir une capsule saillante (Klebsiella) et d'autres (Salmonella, E.coli) peuvent être enveloppés par un matériau capsulaire.\nce sont des bactéries sans prétention nutritif\nIl se développe facilement aussi bien sur les milieux habituels (bouillon, gélose, gélose-sang),\nainsi que sur des milieux sélectifs au lactose (Mac Conkey, AABTL, ADCL, XLD, Istrati-Meitert), sur lesquels on peut différencier les entérobactéries lactose-positives de celles lactose-négatives.\nRemuez uniformément le milieu liquide (bouillon).\nSur milieu solide, elles se développent sous forme de colonies S ou R. Entre les deux types, il peut exister des formes intermédiaires ou parfois des colonies muqueuses de type M (Klebsiella, E.coli).\nProteus montre le phénomène d'invasion sur certains milieux solides (agar, agar-sang)."
+    },
+    {
+     "n": 6,
+     "title": "Leur classification repose sur l'étude de caractères biochimiques, critères importants pour l'identification du genre et",
+     "text": "Leur classification repose sur l'étude de caractères biochimiques, critères importants pour l'identification du genre et de l'espèce.\ncaractères biochimiques communs qui permettent de les inclure dans la famille des Enterobacteriaceae:\nfermenter le glucose\nréduire les nitrates en nitrites\nils sont catalase-positifs\nils sont oxydase-négatifs (le test à l'oxydase permet de différencier les entérobactéries des autres bacilles gram-négatifs).\nCertaines bactéries fermentent le lactose (lactose positif,\net d'autres non (lactose-négatifs), la fermentation étant un critère de différenciation préliminaire pratique. L'utilisation de milieux sélectifs au lactose, comme le milieu Mac Conkey, permet de différencier les germes lactose-positifs qui forment des colonies rouges sur ce milieu, des germes lactose-négatifs qui forment des colonies transparentes."
+    },
+    {
+     "n": 7,
+     "title": "Structure antigénique",
+     "text": "Structure antigénique\nL'antigène somatique O (polysaccharide O) fait partie de la structure lipopolysaccharide (LPZ) de la paroi cellulaire. Ce sont des antigènes spécifiques à un groupe – ils divisent le genre en groupes. Avec les anticorps homologues, il s'agglutine de manière granulaire (petits grumeaux qui ne disparaissent pas lorsqu'on les secoue).\nb) Les antigènes flagellaires H, présents chez les bactéries mobiles, sont de nature protéique, ils peuvent présenter des variations. La variation des antigènes H est connue sous le nom de variation de phase. Deux phases sont ainsi décrites pour les antigènes H : spécifique (H1) et non spécifique (H2).\n- Ce sont des antigènes avec une spécificité de type qui divisent les groupes en types. Avec les anticorps homologues, ils forment des agglutinations floculantes qui disparaissent sous agitation."
+    },
+    {
+     "n": 8,
+     "title": "c) L'antigène capsulaire K est de nature polysaccharidique ou protéique et n'est présent que chez certaines entérobactér",
+     "text": "c) L'antigène capsulaire K est de nature polysaccharidique ou protéique et n'est présent que chez certaines entérobactéries (Klebsiella).\n- Chez Salmonella typhi, Salmonella paratyphi C cet antigène de surface est appelé AgVi.\nL'étude antigénique basée sur le dosage des antigènes somatiques O, capsulaires K et flagellaires H permet de classer les bactéries appartenant à un genre en espèces ou sérotypes.\nLe typage sérologique est généralement effectué lors de la réaction d’agglutination sur lame. Dans un premier temps, la réaction d'agglutination est réalisée avec des sérums polyvalents, puis avec des sérums monovalents."
+    },
+    {
+     "n": 9,
+     "title": "Pathogénicité",
+     "text": "Pathogénicité\nLes principaux facteurs de virulence des entérobactéries sont:\n L'endotoxine ou lipopolysaccharide (LPZ) fait partie de la structure de la paroi cellulaire et n'est libérée dans l'environnement qu'après la destruction de la cellule. Ses effets ne sont pas spécifiques à l’espèce, mais sont identiques pour toutes les bactéries à Gram négatif:\nde petites doses produisent des « réactions d’alarme » bénéfiques pour l’organisme, qui augmentent la résistance anti-infectieuse;\ndes doses élevées produisent des effets nocifs sur l'organisme, avec choc endotoxique, hypotension, CID.\nLa capsule, présente dans les entérobactéries encapsulées, est un facteur de virulence: elle assure la résistance à la phagocytose.\nSynthèse d'exotoxines\n-Des entérotoxines thermolabiles ont été mises en évidence dans E.coli et occasionnellement dans Klebsiella, Salmonella.\n-Des entérotoxines thermostables ont été mises en évidence dans E.coli et occasionnellement dans Yersinia enterocolitica et Citrobacter freundii. Les deux types d’entérotoxines sont responsables de la survenue de selles diarrhéiques. Shigella dysenteriae produit une exotoxine ayant un effet neurotoxique, entérotoxique et cytotoxique."
+    },
+    {
+     "n": 10,
+     "title": "Les fimbriae sont des facteurs de pénétration et d’adhésion.",
+     "text": "Les fimbriae sont des facteurs de pénétration et d’adhésion.\n Survie et multiplication intracellulaires - protège la bactérie contre de nombreux antibiotiques et la réponse immunitaire de l'hôte. Ainsi, Salmonella, Shigella, E.coli entéroinvasive et Yersinia sont des germes à habitat intracellulaire facultatif. Leur survie dans diverses cellules et notamment dans les phagocytes favorise leur dissémination dans l'organisme.\nRésistance au pouvoir bactéricide du sérum. Bien que la plupart des bactéries puissent être rapidement éliminées du flux circulatoire, il existe également des micro-organismes virulents capables de produire des infections systémiques car résistants au pouvoir bactéricide du sérum.\n Résistance aux antibiotiques – se produit principalement par le transfert de plasmides. Le transfert de plasmides entre différentes espèces, genres et familles a ainsi été décrit."
+    },
+    {
+     "n": 11,
+     "title": "Signification clinique",
+     "text": "Signification clinique\nLes entérobactéries sont des germes responsables de la production de nombreuses infections intestinales et extra-intestinales. Très rarement, des infections généralisées peuvent survenir dans un contexte de faible résistance corporelle.\nLes entérobactéries représentent 80 % de tous les bacilles Gram négatifs isolés et plus de 50 % de tous les germes isolés - impliquées dans l'étiologie de la septicémie, dans plus de 70 % des infections urinaires et dans la plupart des cas.\nintoxication alimentaire. Ils sont la cause fréquente d'infections nosocomiales\nLa source des germes est représentée par un réservoir animal (infections à Salmonella), un porteur humain (Shigella, Salmonella typhi) ou la flore opportuniste de l'organisme (E.coli, etc.).\n- la présence de germes dans des échantillons naturellement stériles ou dans des zones autres que leur habitat normal, permet leur implication étiologique. Dans le cas de produits normalement contaminés, le nombre de bactéries observées, l'importance de la réaction cellulaire inflammatoire et le caractère pathogène du germe sont pris en compte. L'isolement des entérobactéries hautement pathogènes (Salmonella, Shigella, Yersinia pestis) à partir de produits pathologiques. a toujours une signification pathologique (patient ou porteur sain)."
+    },
+    {
+     "n": 12,
+     "title": "Réponse immunitaire, prophylaxie et traitement",
+     "text": "Réponse immunitaire, prophylaxie et traitement\nLa réponse immunitaire est généralement faible car les infections sont localisées au niveau de la porte d’entrée. Dans la fièvre typhoïde, qui est une infection généralisée, la réponse immunitaire est très forte.\nLa prophylaxie n'est pas spécifique, mais il existe également des situations dans lesquelles une prophylaxie spécifique est réalisée :\nvaccination contre la typhoïde, chez certaines personnes travaillant dans le secteur de l'alimentation ou de l'eau\nvaccination anti-dysentérique avec vaccin atténué, notamment en communauté\nvaccination contre la peste - avec des germes inactivés dans le formol, pour les personnes se rendant dans des zones d'endémie.\nLe traitement anti-infectieux se fait selon l'antibiogramme, car de nombreuses souches et notamment celles isolées d'infections nosocomiales ont acquis des multi-résistances, notamment par transfert de plasmide."
+    },
+    {
+     "n": 13,
+     "title": "Le genre",
+     "text": "Le genre\nSalmonella\nClasificare"
+    },
+    {
+     "n": 14,
+     "title": "Classification",
+     "text": "Classification\nD'un point de vue pathogénétique, ils se répartissent en deux grandes catégories :\n- agents des fièvres typhoïdes: S.typhi, S.paratyphi A, B, C, qui ont un habitat exclusivement humain,\n- agents d'intoxication alimentaire (salmonellose): S. typhimurium, S. enteritidis, S. choleraesuis, etc., qui vivent dans l'intestin des animaux.\nTous les types sérologiques sont actuellement inclus dans le schéma Kaufmann-White. Les principales espèces importantes en pathologie humaine comprennent toutes les espèces répertoriées précédemment. S. enteritidis est sous-classé en plus de 1 700 sérotypes en fonction de leur structure antigénique."
+    },
+    {
+     "n": 15,
+     "title": "Tableau 1: Schéma Kaufmann White",
+     "text": ""
+    },
+    {
+     "n": 16,
+     "title": "Habitat",
+     "text": "Habitat\nIls sont très répandus dans la nature. L'habitat naturel des salmonelles est l'intestin des animaux (en particulier des oiseaux) et des humains.\nSalmonella typhi a un habitat humain exclusif, l'homme malade ou porteur sain étant le réservoir des bacilles typhoïdes. Ils ne sont jamais considérés comme faisant partie de la flore intestinale normale. L'isolement des salmonelles de l'intestin humain a toujours une signification pathologique.\nPropriétés générales\n-Ne fermente pas le lactose sur gélose MacConkey\n-Produire des gaz par fermentation du glucose (sauf S.typhi)\n-Produire du H2S à partir du thiosulfate (sauf S.typhi)"
+    },
+    {
+     "n": 17,
+     "title": "Pathogénicité",
+     "text": "Pathogénicité\na. Endotoxine. La paroi cellulaire des espèces de Salmonella contient du LPS avec un antigène polysaccharidique (l'antigène O). Celui-ci joue un rôle important dans la virulence des germes, étant les principaux médiateurs du choc septique.\nb. Les invasines, protéines qui assurent l'adhésion et la pénétration dans les cellules épithéliales intestinales, sont des déterminants importants du pouvoir pathogène des espèces de Salmonella.\nc. Les facteurs impliqués dans la résistance à la phagocytose permettent aux bactéries de survivre à l'intérieur des cellules phagocytaires. (Salmonella est un exemple classique de micro-organisme intracellulaire facultatif)\n(1) Certains de ces facteurs (par exemple la catalase, la superoxyde dismutase) neutralisent les radicaux actifs de l'oxygène.\n(2) D'autres facteurs neutralisent les défensines, petites protéines cationiques qui facilitent la destruction des bactéries par les phagolysosomes."
+    },
+    {
+     "n": 18,
+     "title": "d.Les facteurs impliqués dans la résistance au pH acide peuvent contribuer à la capacité des salmonelles à survivre à l'",
+     "text": "d.Les facteurs impliqués dans la résistance au pH acide peuvent contribuer à la capacité des salmonelles à survivre à l'acidité de l'estomac et des phagolysosomes.\ne. L'antigène (Vi) de « virulence », un polysaccharide capsulaire spécial de S. typhi, possède des propriétés antiphagocytaires ; cependant, son rôle précis en tant que facteur de virulence n'est pas clair."
+    },
+    {
+     "n": 19,
+     "title": "Pathogénèse.",
+     "text": "Pathogénèse.\nLa porte d'entrée (épithélium de l'intestin grêle) est commune à toutes les espèces. Toutes les espèces virulentes peuvent apparemment survivre à l'acidité gastrique et pénétrer dans l'épithélium et le sous-épithélium intestinaux, mais seul S. typhi est systémiquement invasif.\n(1) La pénétration de la muqueuse est médiée par les invasines de salmonelles et est suivie d'une inflammation aiguë et d'une ulcération de la muqueuse.\n(2) L'inflammation de la muqueuse induit la synthèse de Pg, activant l'adényl cyclase et conduisant à une perte hydroélectrolytique.\nDans la fièvre typhoïde, les stades pathogènes de la maladie sont les suivants :\naprès pénétration dans le tube digestif,\nles germes traversent les entérocytes et,\nsans produire de lésions, elle se multiplie à ce niveau.\nCertains germes passent dans le sang (bactériémie),\net l'autre côté libère l'endotoxine, qui va se propager par la circulation sanguine jusqu'aux centres neuro-végétatifs ventriculaires, ce qui explique les symptômes sévères de la maladie, hémorragies digestives ou perforations intestinales."
+    },
+    {
+     "n": 20,
+     "title": "Signification clinique. Différentes espèces et sérotypes de Salmonella provoquent différentes maladies.",
+     "text": "Signification clinique. Différentes espèces et sérotypes de Salmonella provoquent différentes maladies.\nL'entérocolite (salmonellose) est le plus souvent causée par S. enteritidis et S. typhimurium. Elle se présente généralement sous la forme d'une intoxication alimentaire suite à l'absorption d'aliments contaminés (œufs crus ou insuffisamment cuits, mayonnaise, pâtés, viande, etc.).\nLes symptômes caractéristiques (diarrhée, fièvre, douleurs abdominales) apparaissent après une période d'incubation de 18 à 24 heures et sont généralement spontanément résolutifs avec une durée de 2 à 5 jours.\nComplications. Déshydratation et déséquilibre électrolytique - chez les patients très jeunes, chez les personnes âgées, immunodéprimés (personnes atteintes du SIDA), ainsi que, conduisant à une évolution sévère de la maladie, parfois même jusqu'à la mort. Tous les sérotypes peuvent être responsables de la production de septicémies d’origine digestive."
+    },
+    {
+     "n": 21,
+     "title": "2. Fièvre typhoïde – infection systémique produite par S.typhi, S.paratyphi A, S.paratyhi B, C) qui affecte uniquement l",
+     "text": "2. Fièvre typhoïde – infection systémique produite par S.typhi, S.paratyphi A, S.paratyhi B, C) qui affecte uniquement les humains.\nSymptômes caractéristiques :\nLa contamination est orale.\nAprès une période d'incubation d'env. 14 jours début :\nléthargie, altération de l'état général, fièvre et douleurs généralisées (symptômes au cours de la première semaine). La constipation est une règle pendant toute cette période.\nAu cours de la deuxième semaine, le micro-organisme réintègre la circulation (bactériémie) provoquant une forte fièvre, un abdomen sensible et éventuellement des taches roses sur la peau abdominale. La diarrhée commence à la fin de la deuxième semaine ou au début de la troisième semaine.\nComplications: des complications sévères sont possibles (perforation intestinale, hémorragies sévères dues à une coagulation intravasculaire disséminée, thrombophlébite, cholécystite, troubles cardiovasculaires, pneumonie, abcès)."
+    },
+    {
+     "n": 22,
+     "title": "Épidémiologie",
+     "text": "Épidémiologie\na. La salmonellose est le plus souvent provoquée par des agents pathogènes animaux qui se transmettent facilement à l'homme par des aliments contaminés (viande, lait, œufs).\nb. Fièvre typhoïde (fièvre entérique).\n- La fièvre typhoïde s'acquiert par transmission fécale-orale, par de l'eau contaminée (suite à des tremblements de terre ou des inondations) ou par des aliments préparés par des porteurs chroniques asymptomatiques (généralement des femmes âgées atteintes de maladies de la vésicule biliaire chez lesquelles le micro-organisme est présent longtemps dans des calculs ou des cicatrices du tissu biliaire et il est sécrété en très grande quantité par les selles).\n- La fièvre entérique peut également être provoquée par S. paratyphi."
+    },
+    {
+     "n": 24,
+     "title": "Prophylaxie,",
+     "text": "Prophylaxie,\nLa salmonellose est principalement évitée par:\nUn assainissement adéquat et la vaccination des animaux domestiques élevés pour la consommation humaine.\nContrôle de la viande dans les abattoirs, bonne préparation thermique des produits carnés\nÉviter l’usage aveugle d’antibiotiques (nécessité de favoriser la croissance des volailles ou des bovins), pour prévenir l’émergence de souches résistantes.\nDétecter les porteurs sains de germes (notamment ceux qui travaillent dans le secteur alimentaire), mais ne remplace pas les mesures d'hygiène locales.\nb. La fièvre typhoïde est contrôlée par des mesures d'assainissement et d'hygiène personnelle. Une tentative a été faite pour obtenir un vaccin efficace. Deux types de vaccins sont aujourd’hui en cours d’évaluation, tous deux efficaces."
+    },
+    {
+     "n": 25,
+     "title": "Traitement",
+     "text": "Traitement\na. La salmonellose est généralement traitée de manière symptomatique.\nb. Fièvre typhoïde\nPatients atteints de fièvre typhoïde :\nLe chloramphénicol est traditionnellement l'antibiotique de choix pour les patients atteints de fièvre typhoïde, malgré le risque de dyscrasie sanguine associé à son utilisation.\nL'ampicilline et le triméthoprime-sulfaméthoxazole sont des alternatives présentant moins d'effets secondaires.\nDes études récentes suggèrent que les quinolones (norfloxacine, ciprofloxacine) et les céphalosporines III sont aussi efficaces et entraînent moins d'effets secondaires que le chloramphénicol pour le traitement des patients atteints de typhoïde et des porteurs chroniques, et que ces antibiotiques ont"
+    },
+    {
+     "n": 26,
+     "title": "Le genre Shigella",
+     "text": "Le genre Shigella"
+    },
+    {
+     "n": 27,
+     "title": "Propriétés générales",
+     "text": "Propriétés générales\n-Immobile; ne montre pas l'antigène flagellaire \"H\"\n-Ne fermente pas le lactose du milieu gélose MacConkey (une exception est S. sonnei qui fermente le lactose tardivement)\n- Ils ne produisent pas de gaz en fermentant les glucides\n- Ils ne produisent pas de H2S à partir du thiosulfate\nClassification\nLes espèces du genre Shigella ont été classées selon la structure de l'antigène somatique O\na. Le groupe A (S. dysenteriae avec 10 sérotypes): tipul1(Sh.shiga), tipul2 (Sh.schmitzi), tipurile 3-7 (S.Large-Sachs), tipurile 8,9,10.\nb. Le groupe B (S. flexneri avec 6 sérotypes): tipul1(1a,1b), 2(2a,2b), 3(3a,3b,3c), 4(4a,4b),5,6,7, x, y.\nc. Le groupe C (S. boydii avec 15 sérotypes)\nd. Le groupe D (S. sonnei avec un seul sérotype)"
+    },
+    {
+     "n": 28,
+     "title": "Habitat",
+     "text": "Habitat\nCe sont des bactéries hautement pathogènes spécifiques du tube digestif humain. On ne les trouve pas chez d'autres espèces animales. Ce sont des agents de la dysenterie bactérienne. La transmission s'effectue par voie fécale-orale, la source d'infection étant représentée par les malades et les porteurs sains des germes.\nPathogenèse et signification clinique\nFacteurs de virulence\nAntigènes plasmidiques d'invasion - assurent l'attachement et la pénétration dans les cellules épithéliales de la muqueuse, évasion des vésicules phagocytaires\nProtéines de diffusion intracellulaire - assurent l'attachement des protéines au cytosquelette, facilitent le transport des bactéries vers les cellules adjacentes à travers les saillies membranaires\nLa toxine Shiga (exotoxine thermolabile et cytotoxique produite par S. dysenteriae 1 et seulement en quantités infimes par les autres espèces) - inactive la sous-unité ribosomale 60S des ribosomes des cellules de mammifères, inhibant ainsi la synthèse des protéines. Il produit un effet neurotoxique, avec paralysie due à des troubles vasculaires cérébraux, effet entérotoxique avec perte d'eau et d'électrolytes."
+    },
+    {
+     "n": 29,
+     "title": "Pathogenèse - complexe, avec de nombreux facteurs impliqués :",
+     "text": "Pathogenèse - complexe, avec de nombreux facteurs impliqués :\nLPS bactérien,\ntoxines aux propriétés neuro, entéro et cytotoxiques\nLe pouvoir invasif des souches au niveau des cellules épithéliales de la muqueuse colique est responsable des troubles digestifs rapportés chez les patients.\nla contamination est orale, après multiplication intestinale et colonisation de l'épithélium colique, les germes pénètrent à l'intérieur des cellules par phagocytose dirigée - permettant d'échapper aux facteurs humoraux\nL'infection est limitée à la muqueuse et à la sous-muqueuse du côlon, les shigelles restant localisées au niveau intestinal.\nIl envahit l'épithélium intestinal, provoquant une réponse inflammatoire intense (présence de neutrophiles et de macrophages, avec formation de microabcès et d'ulcères) qui détermine l'aspect mucopurulent et sanglant des matières fécales (diarrhée sanglante et mucopurulente).\nL’invasion systémique, via le système circulatoire, est très rare (chez les patients immunodéprimés et les nourrissons)."
+    },
+    {
+     "n": 30,
+     "title": "Clinique:",
+     "text": "Clinique:\ncrampes abdominales sévères et passage fréquent et douloureux d'un petit volume de matières fécales contenant du sang et du mucus, ténesme, syndrome infectieux sévère, signes neurologiques, les hémocultures restent généralement négatives. Dans les formes sévères, une déshydratation sévère est observée.\nLa production de shigatoxines est limitée à S. dysenteriae de type 1, qui provoque les infections les plus graves. La toxine, qui n'est libérée qu'après la mort cellulaire, provoque le syndrome hémolytique-urémique (anémie hémolytique + thrombocytopénie + insuffisance rénale aiguë) en induisant des lésions de l'endothélium vasculaire aggravées par l'endotoxine absorbée en quantités supérieures à celles pouvant être inactivées par les macrophages.\nIl a été démontré que S. sonnei et S. flexneri produisent de petites quantités d'entérotoxines, et que toutes les autres espèces de Shigella provoquent des maladies moins graves."
+    },
+    {
+     "n": 31,
+     "title": "Épidémiologie",
+     "text": "Épidémiologie\npathogène humain - il n'y a pas de réservoir animal\nShigella se transmet par voie fécale-orale de personne à personne par contact direct (y compris contact sexuel) ou par de l'eau et des aliments contaminés. L'incidence de la maladie est élevée chez les personnes institutionnalisées et affaiblies.\nLa dysenterie bactérienne a parfois pris la forme de grandes épidémies d'importance historique, qui peuvent encore se manifester sous des formes endémiques-épidémiques dans les régions du globe où existent des carences en matière d'hygiène.\nDifférentes espèces de Shigella prédominent dans différentes régions du monde. Sh.flexner prédomine ici, suivi de Sh.boydi."
+    },
+    {
+     "n": 34,
+     "title": "Prévention, contrôle et traitement",
+     "text": "Prévention, contrôle et traitement\na. Thérapie: une thérapie symptomatique, incluant un rééquilibrage hydro-électrolytique, est essentielle pour les patients atteints de shigellose (en particulier lorsqu'elle est associée à une diarrhée aqueuse).\nb. Les antibiotiques peuvent être administrés, en particulier aux patients jeunes, car ils raccourcissent la durée de la maladie et le statut de porteur, limitant ainsi les rechutes (l'ampicilline et l'amoxicilline sont les choix, bien que des souches résistantes apparaissent relativement fréquemment); si la sensibilité aux antibiotiques de la souche infectante est inconnue, l'association triméthoprime-sulfaméthoxazole peut être préférée, car la résistance à cet antibiotique est moins courante.\nc. L'assainissement et l'hygiène personnelle sont les méthodes les plus efficaces pour contrôler les épidémies de Shigella, car elles interfèrent avec la chaîne de transmission fécale-orale."
+    },
+    {
+     "n": 35,
+     "title": "Le genre Yersinia",
+     "text": "Le genre Yersinia"
+    },
+    {
+     "n": 36,
+     "title": "- contient 11 espèces dont 3 seulement présentent un intérêt médical:",
+     "text": "- contient 11 espèces dont 3 seulement présentent un intérêt médical:\nYersinia pestis est à l'origine de la peste, une maladie infectieuse et contagieuse qui a décimé l'Europe à plusieurs reprises dans le passé. Aujourd'hui, elle n'est endémique que dans certaines régions du monde.\nC'est un pathogène des rongeurs (rats, cobayes, etc.) et se transmet à l'homme par la puce du rat.\nDepuis le site de la piqûre, les germes atteignent les ganglions lymphatiques régionaux (notamment inguinaux et axillaires), formant les bubons pestos (inflammation, nécrose, fistulisation). L'incubation dure environ 7 jours.\nClinique: fièvre et douleur locale avec lymphadénite et adénopathie satellite régionale. En l'absence de traitement adéquat (tétracycline), des formes septicémiques apparaissent avec des lésions parenchymateuses hémorragiques généralisées dans divers tissus et organes (rate, foie, peau et muqueuses). La mortalité dépasse 60 à 75 %."
+    },
+    {
+     "n": 37,
+     "title": "La transmission interhumaine est inhabituelle (lors d'épidémies - aéroportées, les malades deviennent des éliminateurs d",
+     "text": "La transmission interhumaine est inhabituelle (lors d'épidémies - aéroportées, les malades deviennent des éliminateurs de bacilles). Il existe une peste pulmonaire qui se manifeste par une pneumonie à évolution mortelle.\nL'immunité après la maladie est durable.\nLes foyers naturels d’infection se sont désormais propagés à l’Asie, à l’Afrique et aux Amériques, avec des flambées épidémiques limitées et occasionnelles.\n2. Y. pseudotubeculosis est un pathogène animal qui provoque des infections entériques chez l'homme avec une lymphadénite primaire, avec atteinte de l'iléon précæcal et de l'appendice et, rarement, une septicémie. Elle se transmet par les aliments contaminés.\n3. Y. enterocolitica provoque une maladie diarrhéique, une iléite terminale et une adénite mésentérique. Il s'agit d'un pathogène intestinal fréquemment isolé dans les pays nordiques d'Europe, au Canada et aux États-Unis. Seules certaines souches sont pathogènes et sécrètent une entérotoxine thermostable similaire à celle produite par E.coli. L'atteinte ganglionnaire régionale peut ressembler à une appendicite aiguë. Ils sont moins souvent impliqués dans la production de septicémies à localisation secondaire comme l'arthrite ou la péritonite."
+    },
+    {
+     "n": 38,
+     "title": "Le genre Escherichia",
+     "text": "Le genre Escherichia"
+    },
+    {
+     "n": 39,
+     "title": "- est le genre type de la famille des Enterobacteriaceae. Le nom du genre a été donné d'après le nom du chercheur Th. Es",
+     "text": "- est le genre type de la famille des Enterobacteriaceae. Le nom du genre a été donné d'après le nom du chercheur Th. Escherich qui a isolé l'espèce type E.coli, la seule d'intérêt médical parmi les cinq espèces du genre.\nHabitat\nLes colibacilles sont très répandus dans l'environnement, tout comme le contenu intestinal des humains et des animaux.\nLe nombre de ces germes par unité de volume - dans l'eau et les aliments - représente l'indice coli, qui est un critère permettant d'évaluer le degré de pollution de l'eau, de l'environnement et des aliments par des matières fécales. Les valeurs de l'indice coli qui permettent à une source d'eau d'être considérée comme potable ou bonne à la consommation sont fournies dans les normes de l'État.\nE.coli fait partie de la flore intestinale normale chez l'homme et l'animal. Elle constitue environ 80 % de la flore résidente du côlon, participe à la synthèse de certaines vitamines des groupes B et K et contribue au maintien d'un équilibre de biocénose."
+    },
+    {
+     "n": 40,
+     "title": "Le nouveau-né sera inséminé lors de la naissance, par contact avec la flore périnéale maternelle (mais aussi après conta",
+     "text": "Le nouveau-né sera inséminé lors de la naissance, par contact avec la flore périnéale maternelle (mais aussi après contact avec le personnel médical). E. coli se retrouve également dans la flore de sa cavité buccale, d'où la colonisation rapide du tube digestif.\nMorphologie, caractères culturels et biochimiques\nCe sont des bacilles à Gram négatif, courts, aux extrémités arrondies, non sporulés, non encapsulés (rarement certaines souches peuvent avoir une pseudocapsule), généralement mobiles (à cils péritriches).\nCe sont des germes aérobies, anaérobies facultatifs, peu exigeants en nutriments.\nElle se développe sur les milieux habituels et sur les milieux lactose sélectifs sur lesquels elle forme des colonies lactose positives (dans la proportion de 95%) de type S, et les souches pseudocapsulées forment des colonies d'aspect muqueux.\nIl montre les caractères communs aux entérobactéries. Les caractères biochimiques sont recherchés sur l'ensemble des tests biochimiques qui permettent l'identification du genre."
+    },
+    {
+     "n": 44,
+     "title": "Facteurs de virulence",
+     "text": "Facteurs de virulence\nIl sécrète diverses substances biologiquement actives, telles que:\ndes entérotoxines, des hémolysines, des enzymes qui assurent la résistance aux antibiotiques,\nLPS ou endotoxine, responsable de l'augmentation de la synthèse du TNF des macrophages, à l'origine du choc septique; rôle dans la lutte contre les mécanismes de défense non spécifiques,\nla capsule (antigène K1) - de nature polysaccharidique, a un rôle antiphagocytaire, réalisant un véritable camouflage immunologique de la bactérie, car elle possède des déterminants antigéniques que l'on retrouve à la surface des cellules eucaryotes.\nStructure antigénique\nLa structure antigénique d'E.coli est complexe, avec 165 antigènes O (sur la base desquels les bacilles sont divisés en groupes sérologiques), 54 H (les groupes sont divisés en types) et 103 antigènes K décrits."
+    },
+    {
+     "n": 45,
+     "title": "Signification clinique et pathogénicité",
+     "text": "Signification clinique et pathogénicité\nCe sont des germes conditionnellement pathogènes (les plus isolés en laboratoire de bactériologie). Dans certaines conditions, notamment lorsque la résistance locale ou générale de l'organisme diminue ou si elles atteignent des zones normalement stériles, elles produisent des infections de localisation et de gravité différentes regroupées en :\ninfections entériques\ninfections extra-entériques.\nLe potentiel pathogène des colibacilles est très varié. E.coli est pathogène par multiplication et toxogenèse.\nentérotoxine thermostable,\nentérotoxine thermolabile\nOutre l'entérotoxine, d'autres sécrétions toxiques ont été mises en évidence : une exotoxine à effet neurotoxique pour les animaux de laboratoire\net une endotoxine ayant le rôle d'hémolysine."
+    },
+    {
+     "n": 46,
+     "title": "Les infections entériques sont causées par 5 groupes d’E.coli:",
+     "text": "Les infections entériques sont causées par 5 groupes d’E.coli:\nE.coli entérotoxinogène (ETEC) - sécrète des entérotoxines thermolabiles ou thermostables codées par des plasmides - a la capacité de coloniser l'intestin grêle par l'intermédiaire de pili d'adhésion. ETEC produit des formes bénignes d'entérite ou un syndrome diarrhéique colérique.\nE.coli entéroinvasive (EIEC) - pénètre, comme la shigelle, dans les entérocytes du côlon où ils se multiplient et les détruisent, provoquant un syndrome diarrhéique dysentérique, avec des selles mucopurulentes et sanglantes.\nE.coli entéropathogène (EPEC) - est le principal agent étiologique du syndrome diarrhéique chez les jeunes enfants, qui provoque une vaccination précoce. C'est pourquoi les maladies EPEC à un âge supérieur à 2 ans sont rarement signalées. Les facteurs de pathogénicité sont des pili d'adhésion et une toxine de type Shiga produite par conversion lysogène. Cela provoque la destruction des entérocytes de l’intestin grêle."
+    },
+    {
+     "n": 47,
+     "title": "E.coli entérohémorragique (EHEC) - produit deux toxines de type Shiga, appelées vérotoxines car elles produisent un effe",
+     "text": "E.coli entérohémorragique (EHEC) - produit deux toxines de type Shiga, appelées vérotoxines car elles produisent un effet cytopathique sur la lignée cellulaire Vero. Au début, il y a une diarrhée aqueuse qui devient hémorragique, et la muqueuse du rectum et du côlon sigmoïde devient friable et saigne. La fièvre est faible ou absente. La colite hémorragique est souvent compliquée d'un syndrome hémolytique et urémique. La maladie survient principalement pendant la saison chaude et chez les enfants de moins de 5 ans, à cause de la consommation de bœuf insuffisamment cuit et de lait non pasteurisé. Environ la moitié des EHEC appartiennent au sérotype O157 : H7.\nE.coli entéro-adhérent, désormais appelé « E.coli entéro-agrégatif » (EAggEC), est considéré comme une cause de diarrhée persistante chez les enfants des pays sous-développés.\nLe réservoir d'infection des souches EIEC, ETEC, EPEC est humain, et celui d'EHEC est bovin."
+    },
+    {
+     "n": 48,
+     "title": "b) Infections extra-entériques:",
+     "text": "b) Infections extra-entériques:\n-infections des voies urinaires (IVU) - sont à l'origine de 50 à 90 % des infections urinaires.\nLes sérotypes O4, O6 et O75 les plus fréquemment isolés.\nLa source de l'infection est le plus souvent entérale (dans les infections ascendantes), ce qui est favorisé par l'anatomie du tractus génital féminin (urètre court), ainsi que par la présence de relations sexuelles.\nLes souches qui sont à l'origine des infections des voies urinaires supérieures possèdent des structures fibrillaires qui permettent aux bactéries de s'attacher aux cellules des voies urinaires (ces souches sont visualisables par immunofluorescence).\nLe trajet descendant est plus rare et est dû à des disséminations septiques secondaires.\nUne autre possibilité de contamination fréquemment rencontrée en milieu hospitalier est celle iatrogène (via des sondes, des cathéters, etc.). Les germes nosocomiaux sont généralement particulièrement résistants aux agents antimicrobiens."
+    },
+    {
+     "n": 49,
+     "title": "septicémie - E.coli est le bacille Gram négatif le plus fréquemment isolé de la septicémie. La dissémination hématogène ",
+     "text": "septicémie - E.coli est le bacille Gram négatif le plus fréquemment isolé de la septicémie. La dissémination hématogène se produit généralement à partir d'un foyer infectieux urinaire ou gastro-intestinal.\nméningite néonatale - 75% des souches d'E.coli isolées possèdent l'antigène capsulaire K1.\ninfections biliaires\ninfections respiratoires\nInfections ORL\nsurinfections des plaies et des brûlures\ninfections génitales\nles infections nosocomiales (souvent les infections répertoriées: infections urinaires, des plaies chirurgicales, etc. peuvent devenir nosocomiales)"
+    },
+    {
+     "n": 50,
+     "title": "Épidémiologie",
+     "text": "Épidémiologie\nLes infections extra-intestinaux sont généralement endogènes, avec des souches appartenant à la flore intestinale normale.\nDans les infections entériques, l'isolement et la quantification de la présence d'E.coli dans les aliments, l'eau, est le principal test pour mettre en évidence une contamination fécale. Leur prévention fait référence au respect des mesures d'hygiène.\nLa transmission iatrogène des infections nosocomiales se produit par contact direct avec des mains ou des instruments contaminés, et la prophylaxie fait référence à l'amélioration de la qualité des soins médicaux dans les hôpitaux.\nRéponse immunitaire, prophylaxie et traitement\nLa réponse immunitaire est généralement faible, insignifiante. La prophylaxie n'est pas spécifique.\nLe traitement se fait en fonction du résultat de l'antibiogramme et de la localisation de l'antigène pathogène."
+    },
+    {
+     "n": 51,
+     "title": "En ce sens on distingue:",
+     "text": "En ce sens on distingue:\nun phénotype sensible (sauvage), caractérisé par une relative sensibilité aux bêta-lactamines (environ 2/3 des souches),\nun phénotype producteur de pénicillinase (PAZA), caractérisé par une résistance aux amino et aux carboxypénicillines (environ 10 % des souches),\nun phénotype producteur de céphalosporinase (CAZA) (2-6%), implique une résistance à l'association amoxicilline/clavulanate, ainsi qu'aux céphalosporines I,\nl'association des deux derniers phénotypes (PACA) suppose uniquement une sensibilité aux céphalosporines III,\nle phénotype producteur de bêta-lactamase à spectre étendu (BLSE) est retrouvé parmi les souches hospitalières, il implique des résistances notamment aux céphalosporines III, avec une relative sensibilité aux fluoroquinolones."
+    },
+    {
+     "n": 52,
+     "title": "Le genre Klebsiella",
+     "text": "Le genre Klebsiella"
+    },
+    {
+     "n": 53,
+     "title": "Sur les 7 espèces du genre, 4 sont importantes en pathologie humaine: K.pneumoniae, K.oxytoca, K.ozenae şi K.rhinosclero",
+     "text": "Sur les 7 espèces du genre, 4 sont importantes en pathologie humaine: K.pneumoniae, K.oxytoca, K.ozenae şi K.rhinoscleromatis.\nHabitat\nCe sont des germes conditionnellement pathogènes. Ils font partie de la flore intestinale de l'homme et de l'animal et se trouvent en petit nombre dans la membrane muqueuse des voies respiratoires. Ils peuvent être isolés de l'eau, du sol, des plantes.\nMorphologie, Caractères culturels, Caractères biochimiques\nCe sont des bacilles à Gram négatif, courts, aux extrémités arrondies, immobiles, non sporulés, encapsulés, disposés en diplo dans le sens de la longueur (rarement isolés, ou en courtes chaînes de 2-3 bacilles entourés d'une capsule commune).\nCe sont des germes aérobies, anaérobies facultatifs, sans prétention nutritionnelle."
+    },
+    {
+     "n": 54,
+     "title": "Klebsiella oxytoca",
+     "text": "Klebsiella oxytoca"
+    },
+    {
+     "n": 56,
+     "title": "Sur milieu solide, ils forment de grandes colonies muqueuses et confluentes.",
+     "text": "Sur milieu solide, ils forment de grandes colonies muqueuses et confluentes.\nSur milieux sélectifs au lactose, les colonies sont initialement lactose-positives, qui deviennent au bout de 24 heures « lactose-négatives » du fait du « phénomène de caméléonage » par alcalinisation du milieu.\nIl présente les caractères biochimiques communs aux entérobactéries. Il fermente le lactose. Sur la base de tests biochimiques, le genre et l'espèce sont mis en évidence.\nStructure antigénique\nLa structure antigénique comprend les antigènes somatiques O et les antigènes capsulaires K. Plus de 80 sérotypes ont été décrits selon les antigènes K.\nLes souches pathogènes appartiennent généralement aux types 1, 2 et 3."
+    },
+    {
+     "n": 57,
+     "title": "Signification clinique et pathogénicité",
+     "text": "Signification clinique et pathogénicité\nCe sont des germes conditionnellement pathogènes. Le pouvoir pathogène est donné par:\nla présence de la capsule qui assure la résistance à la phagocytose, d'endotoxine et d'une entérotoxine thermostable mise en évidence dans certaines souches isolées des selles d'enfants atteints d'entérite.\nLes infections à Klebsiella surviennent lorsque la résistance anti-infectieuse de l'organisme diminue. On l'isole des infections urinaires et respiratoires, des septicémies, des méningites (surtout néonatales).\nKlebsiella est l'agent étiologique important de certaines infections nosocomiales.\nK.rhinosleromatis est associé au rhinosclérome - rhinite hypertrophique chronique avec lésions granulomateuses.\nK.ozenae est associé à l'ozena - une maladie inflammatoire chronique caractérisée par des suppurations muqueuses et fétides accompagnées d'une atrophie de la muqueuse nasale pouvant entraîner une perte de l'odorat. Les deux infections sont plus fréquentes dans les régions tropicales."
+    },
+    {
+     "n": 58,
+     "title": "Réponse immunitaire, prophylaxie et traitement",
+     "text": "Réponse immunitaire, prophylaxie et traitement\nLa réponse immunitaire humorale est faible et la prophylaxie non spécifique.\nLe phénotype sauvage se caractérise par un faible niveau de résistance aux amino et carboxypénicillines (activité restaurée par les inhibiteurs de bêta-lactamase), au chloramphénicol, à la tétracycline, à la streptomycine, au biseptol.\nLes mécanismes d’acquisition de cette résistance peuvent être multiples.\nOn distingue ainsi un phénotype PAZA (environ 12% des souches hospitalières), caractérisé par : une résistance accrue aux amino, carboxy et uréidopénicillines (y compris en association avec des inhibiteurs de bêta-lactamase), aux céphalosporines I.\nLe phénotype producteur de BLSE a été décrit pour la première fois en 1985 en milieu hospitalier et se caractérise par un niveau accru de résistance aux: amino, carboxy, uréidopénicillines, céphalosporines I, II, avec une diminution de la sensibilité aux céphalosporines III et à l'aztréonam et une préservation de la sensibilité à la céfoxitine. , céfotétan, latamoxef (test de synergie-bouchon de champagne)."
+    },
+    {
+     "n": 59,
+     "title": "Le genre Proteus",
+     "text": "Le genre Proteus"
+    },
+    {
+     "n": 60,
+     "title": "Le genre Proteus comprend 4 espèces: P.vulgaris, P.mirabilis, P.penneri şi P.mixofaciens. En pathologie humaine, seules ",
+     "text": "Le genre Proteus comprend 4 espèces: P.vulgaris, P.mirabilis, P.penneri şi P.mixofaciens. En pathologie humaine, seules les deux premières sont rencontrées.\nHabitat\nLes germes du genre Proteus sont très répandus dans la nature, surtout là où se trouvent des matières organiques en décomposition (déchets, terre, eaux usées, viande avariée) car ils participent aux processus de putréfaction. Chez l'homme et l'animal, il fait partie de la flore normale du tube digestif.\nMorphologie: Ce sont des bacilles à Gram négatif courts, aux extrémités arrondies, au polymorphisme prononcé, très mobiles (ils ont des cils péritriches), non sporulés, non encapsulés.\nCaractères biochimiques: définissent le genre et différencient les espèces Proteus les unes des autres. Ce sont des germes lactose-négatifs, produisent du H2S, de l'urate et sécrètent du FAD. Élabore des enzymes protéolytiques (participe au processus de putréfaction)."
+    },
+    {
+     "n": 61,
+     "title": "Caractères culturels",
+     "text": "Caractères culturels\nCe sont des germes aérobies, conditionnellement anaérobies et sans prétention - ils se développent facilement sur des milieux de culture.\nSur le bouillon, il perturbe uniformément le milieu, forme un film en surface et dégage une odeur de putréfaction.\nSur la gélatine, la gelée sanguine se développe même sur les portions non ensemencées sous forme d'ondes concentriques qui envahissent toute la surface du milieu de culture (phénomène d'invasion).\nLe phénomène de grimpe apparaît sur verre incliné (le semis se fait à la base de l'éprouvette, et la culture envahit la surface du milieu) - du fait de la mobilité accrue des germes.\nDifférentes souches semées sur le même milieu ne se mélangent pas ; une ligne de démarcation de 2-3 mm apparaît au point de rencontre des ondes d'expansion (phénomène de ligne de démarcation de Diène). Si les souches appartiennent au même sérotype, les vagues d’invasion se chevauchent."
+    },
+    {
+     "n": 62,
+     "title": "Le phénomène de ligne de démarcation est utilisé à des fins épidémiologiques pour établir la source de l’infection et po",
+     "text": "Le phénomène de ligne de démarcation est utilisé à des fins épidémiologiques pour établir la source de l’infection et pour la filiation des cas.\nLe phénomène d'invasion peut être inhibé en incorporant certaines substances dans le milieu de culture (milieux sélectifs)\nSur milieux sélectifs au lactose, ils se développent sous forme de colonies lactose négatives de la couleur du milieu avec un centre noir du fait de la production d'H2S.\nStructure antigénique\nLes antigènes déterminants du Protéus sont les antigènes somatiques O et les antigènes flagellaires H.\nD'un point de vue antigénique, il est divisé en sérotypes définis par 35 AgO et 31 AgH.\nCertains sérotypes de Proteus OX2, OX19, OXK présentent des relations antigéniques avec les rickettsies. Ils peuvent être utilisés pour le sérodiagnostic des rickettsioses (typhus exanthématique, fièvre tsutsughamushi) par la réaction d'agglutination de Weil-Felix."
+    },
+    {
+     "n": 63,
+     "title": "Signification clinique et pathogénicité",
+     "text": "Signification clinique et pathogénicité\nCe sont des germes conditionnellement pathogènes. Les caractéristiques pathogènes se manifestent par la multiplication et l'endotoxine.\nLes infections urinaires sont les maladies les plus courantes causées par ce genre - la majorité étant provoquées par P. mirabilis et moins souvent par P. vulgaris. Parce qu'il produit une grande quantité d'urée qui décompose l'urée en CO2 et NH3 qui augmentent le pH urinaire, le protéus peut conduire à la formation et à la croissance de calculs urinaires coraliformes. L'augmentation du pH urinaire est également toxique pour l'uroépithélium (effet nécrosant).\nLes germes du genre Proteus peuvent également être isolés d'infections ORL, d'infections respiratoires, d'infections de plaies et de brûlures, de septicémies et de méningites chez les nouveau-nés et les nourrissons, moins souvent d'infections digestives.\nProteus est l’un des germes hospitaliers les plus importants responsables d’infections nosocomiales difficiles à traiter en raison de la multirésistance aux antibiotiques."
+    },
+    {
+     "n": 64,
+     "title": "Réponse immunitaire, prophylaxie et traitement",
+     "text": "Réponse immunitaire, prophylaxie et traitement\nLa réponse immunitaire humorale est faible. De nombreuses souches présentant une multirésistance aux antibiotiques, notamment celles isolées d’infections nosocomiales, un traitement ciblé est rarement possible en l’absence d’antibiogramme."
+    },
+    {
+     "n": 65,
+     "title": "Le genre Morganella et Providencia",
+     "text": "Le genre Morganella et Providencia"
+    },
+    {
+     "n": 66,
+     "title": "Pendant longtemps, la classification des germes du genre Proteus a été controversée, puis le genre a été divisé en fonct",
+     "text": "Pendant longtemps, la classification des germes du genre Proteus a été controversée, puis le genre a été divisé en fonction de ses propriétés biochimiques en 3 genres :\ngenre Protéus,\ngenre Morganella avec une espèce (Morganella morganii)\net le genre Providencia avec 5 espèces. Les germes des deux genres sont pathogènes sous certaines conditions et peuvent être isolés des excréments humains et animaux ainsi que de l'eau ou des aliments contaminés.\nAprès avoir été longtemps considérées comme non pathogènes, leur implication dans les infections urinaires, notamment chez les patients cathétérisés, ainsi que dans d'autres infections nosocomiales a été retrouvée.\nLe traitement est difficile car les souches ont acquis un degré élevé de résistance."
+    },
+    {
+     "n": 67,
+     "title": "Le genre Enterobacter, Citrobacter, Serratia et Arizona",
+     "text": "Le genre Enterobacter, Citrobacter, Serratia et Arizona"
+    },
+    {
+     "n": 68,
+     "title": "Ils contiennent des germes qui font partie de la flore intestinale normale des humains et des animaux et peuvent contami",
+     "text": "Ils contiennent des germes qui font partie de la flore intestinale normale des humains et des animaux et peuvent contaminer le sol, l'eau, les plantes avec l'élimination des matières fécales.\nLe genre Enterobacter comprend 5 espèces différenciées selon des tests biochimiques: E.aerogenes, E.agglomerans, E.cloacae, E.intermedius et E.sakazakii. E.cloacae, espèce type du genre, sécrète une entérotoxine qui détermine son potentiel pathogène. (il provoque principalement des infections des voies urinaires chez les patients cathétérisés).\nLe genre Citrobacter comprend 3 espèces : C.amalonaticus, C.diversus, C.freundii qui se différencient par des caractères biochimiques. Le nom de genre est donné par la propriété de ces bactéries d’utiliser le citrate d’ammonium comme seule source de carbone."
+    },
+    {
+     "n": 69,
+     "title": "Le genre Serratia a subi de nombreux changements taxonomiques.",
+     "text": "Le genre Serratia a subi de nombreux changements taxonomiques.\nInitialement, une seule espèce était reconnue au sein du genre - S. marcescens, de sorte qu'il comprend aujourd'hui 10 espèces qui diffèrent biochimiquement.\n- Sur les milieux de culture, après une incubation de 3 à 5 jours à 25-30°C, apparaissent des colonies rougeâtres pâles caractéristiques car l'espèce est pigmentogène (elle produit un pigment rouge non diffusible dans le milieu).\nLes germes de ces genres sont rarement à l’origine d’infections primaires chez les personnes ayant une immunité normale. Ils sont fréquemment impliqués dans l’étiologie des infections nosocomiales chez les patients immunodéprimés.\nLe genre Arizona représente en fait l'ancien groupe Salmonella-Arizona, qui a subi des changements taxonomiques et a été séparé en un genre distinct. Ce sont des germes rarement isolés en laboratoire de bactériologie.\nLe traitement antibiotique se fait selon l'antibiogramme en raison de la multi-résistance à la chimiothérapie de ces germes et notamment des espèces Enterobacter."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "entero-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel test distingue les entérobactéries des autres bacilles Gram négatif ?",
+   "o": [
+    "L'oxydase",
+    "La coagulase",
+    "La catalase",
+    "L'optochine"
+   ],
+   "h": "Elles sont négatives à ce test.",
+   "e": "Entérobactéries = oxydase négative.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 6,
+    "quote": "le test à l'oxydase permet de différencier les entérobactéries"
+   }
+  },
+  {
+   "id": "entero-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quel antigène fait partie du lipopolysaccharide de la paroi ?",
+   "o": [
+    "L'antigène O",
+    "L'antigène H",
+    "L'antigène K",
+    "L'antigène Vi"
+   ],
+   "h": "Il est dit « somatique ».",
+   "e": "O = paroi, H = flagelle, K = capsule.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 7,
+    "quote": "L'antigène somatique O"
+   }
+  },
+  {
+   "id": "entero-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle bactérie donne la fièvre typhoïde ?",
+   "o": [
+    "Salmonella typhi",
+    "Salmonella enteritidis",
+    "Shigella sonnei",
+    "Escherichia coli"
+   ],
+   "h": "Son réservoir est uniquement humain.",
+   "e": "S. typhi et S. paratyphi A, B, C.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 14,
+    "quote": "agents des fièvres typhoïdes: S.typhi"
+   }
+  },
+  {
+   "id": "entero-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle est la durée d'incubation de la fièvre typhoïde ?",
+   "o": [
+    "Environ 14 jours",
+    "Environ 24 heures",
+    "Environ 3 jours",
+    "Environ 3 mois"
+   ],
+   "h": "La salmonellose, elle, commence en moins d'un jour.",
+   "e": "14 jours ; salmonellose : 18 à 24 heures.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 21,
+    "quote": "Après une période d'incubation d'env. 14 jours"
+   }
+  },
+  {
+   "id": "entero-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Comment attrape-t-on la salmonellose ?",
+   "o": [
+    "Par des aliments contaminés",
+    "Par la piqûre d'une puce",
+    "Par voie respiratoire",
+    "Par contact sexuel"
+   ],
+   "h": "Œufs, viande, lait.",
+   "e": "Origine animale, intoxication alimentaire.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 22,
+    "quote": "par des aliments contaminés (viande, lait, œufs)"
+   }
+  },
+  {
+   "id": "entero-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel traitement donne-t-on en général pour une salmonellose ?",
+   "o": [
+    "Un traitement des symptômes",
+    "Du chloramphénicol pendant un mois",
+    "De la pénicilline en injection",
+    "Une antitoxine en urgence"
+   ],
+   "h": "Elle guérit seule en quelques jours.",
+   "e": "Symptomatique ; la typhoïde, elle, demande un antibiotique.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 25,
+    "quote": "La salmonellose est généralement traitée de manière symptomatique"
+   }
+  },
+  {
+   "id": "entero-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelle maladie est due à Shigella ?",
+   "o": [
+    "La dysenterie bactérienne",
+    "La fièvre typhoïde",
+    "La peste bubonique",
+    "Le choléra"
+   ],
+   "h": "Diarrhée avec sang et mucus.",
+   "e": "Dysenterie bactérienne.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 28,
+    "quote": "Ce sont des agents de la dysenterie bactérienne"
+   }
+  },
+  {
+   "id": "entero-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle espèce produit surtout la toxine Shiga ?",
+   "o": [
+    "S. dysenteriae type 1",
+    "S. sonnei groupe D",
+    "S. boydii groupe C",
+    "S. flexneri groupe B"
+   ],
+   "h": "C'est la forme la plus grave.",
+   "e": "Elle peut donner un syndrome hémolytique-urémique.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 30,
+    "quote": "limitée à S. dysenteriae de type 1"
+   }
+  },
+  {
+   "id": "entero-q009",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Comment la peste se transmet-elle à l'homme ?",
+   "o": [
+    "Par la puce du rat",
+    "Par la tique",
+    "Par le moustique",
+    "Par l'eau salée"
+   ],
+   "h": "Yersinia pestis vit chez les rongeurs.",
+   "e": "Puce du rat ; signe : le bubon.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 36,
+    "quote": "se transmet à l'homme par la puce du rat"
+   }
+  },
+  {
+   "id": "entero-q010",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel signe caractérise la peste après la piqûre ?",
+   "o": [
+    "Le bubon",
+    "Le chancre",
+    "La gomme",
+    "La roséole"
+   ],
+   "h": "C'est un ganglion enflammé.",
+   "e": "Ganglions inguinaux et axillaires.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 36,
+    "quote": "formant les bubons"
+   }
+  },
+  {
+   "id": "entero-q011",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Que mesure l'indice coli ?",
+   "o": [
+    "La pollution fécale de l'eau",
+    "La résistance aux antibiotiques",
+    "La gravité d'une septicémie",
+    "L'acidité de l'intestin"
+   ],
+   "h": "On compte les E. coli.",
+   "e": "Il juge la contamination par des matières fécales.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 39,
+    "quote": "représente l'indice coli"
+   }
+  },
+  {
+   "id": "entero-q012",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel E. coli donne une diarrhée sanglante et un syndrome hémolytique-urémique ?",
+   "o": [
+    "EHEC",
+    "ETEC",
+    "EPEC",
+    "EAggEC"
+   ],
+   "h": "Son réservoir est bovin.",
+   "e": "Entérohémorragique, avec vérotoxines.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 47,
+    "quote": "E.coli entérohémorragique (EHEC)"
+   }
+  },
+  {
+   "id": "entero-q013",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel E. coli touche surtout les jeunes enfants de moins de 2 ans ?",
+   "o": [
+    "EPEC",
+    "EHEC",
+    "EIEC",
+    "ETEC"
+   ],
+   "h": "P comme « petit ».",
+   "e": "Entéropathogène.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 46,
+    "quote": "principal agent étiologique du syndrome diarrhéique chez les jeunes enfants"
+   }
+  },
+  {
+   "id": "entero-q014",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quel aspect ont les colonies de Klebsiella ?",
+   "o": [
+    "Grandes et muqueuses",
+    "Petites et sèches",
+    "Noires et fines",
+    "Vertes et métalliques"
+   ],
+   "h": "La capsule en est responsable.",
+   "e": "Bacille immobile, encapsulé, colonies muqueuses.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 56,
+    "quote": "ils forment de grandes colonies muqueuses"
+   }
+  },
+  {
+   "id": "entero-q015",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quel phénomène est typique de Proteus sur gélose ?",
+   "o": [
+    "L'invasion du milieu en ondes",
+    "L'éclat métallique des colonies",
+    "La coloration du milieu en vert",
+    "L'hémolyse complète du sang"
+   ],
+   "h": "Il est très mobile.",
+   "e": "Phénomène d'invasion ; il produit aussi du H2S.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 61,
+    "quote": "sous forme d'ondes concentriques"
+   }
+  },
+  {
+   "id": "entero-q016",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Quelle réaction utilise Proteus pour le diagnostic des rickettsioses ?",
+   "o": [
+    "Weil-Felix",
+    "Bordet-Wassermann",
+    "Elek",
+    "Widal"
+   ],
+   "h": "Elle utilise les souches OX2, OX19 et OXK.",
+   "e": "Agglutination de Weil-Felix.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 62,
+    "quote": "la réaction d'agglutination de Weil-Felix"
+   }
+  },
+  {
+   "id": "entero-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels caractères sont communs à toutes les entérobactéries ?",
+   "o": [
+    "Fermenter le glucose",
+    "Être oxydase négatives",
+    "Être catalase positives",
+    "Fermenter le lactose",
+    "Être Gram positif"
+   ],
+   "h": "Le lactose, lui, varie selon le genre.",
+   "e": "Glucose +, nitrates réduits, catalase +, oxydase −.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 6,
+    "quote": "fermenter le glucose"
+   }
+  },
+  {
+   "id": "entero-m002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quels genres sont hautement pathogènes ?",
+   "o": [
+    "Salmonella",
+    "Shigella",
+    "Yersinia",
+    "Klebsiella",
+    "Proteus"
+   ],
+   "h": "Les autres sont conditionnellement pathogènes.",
+   "e": "Salmonella, Shigella, Yersinia.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 3,
+    "quote": "hautement pathogène (Salmonella, Shigella, Yersinia)"
+   }
+  },
+  {
+   "id": "entero-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles affirmations sur Shigella sont exactes ?",
+   "o": [
+    "Elle est immobile",
+    "Son réservoir est humain",
+    "Elle fabrique du gaz",
+    "Elle passe souvent dans le sang"
+   ],
+   "h": "Elle reste dans le côlon.",
+   "e": "Immobile, sans gaz ni H2S, sans réservoir animal.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 31,
+    "quote": "il n'y a pas de réservoir animal"
+   }
+  },
+  {
+   "id": "entero-m004",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelles infections extra-intestinales E. coli donne-t-il souvent ?",
+   "o": [
+    "L'infection urinaire",
+    "La septicémie",
+    "La méningite néonatale",
+    "La syphilis",
+    "La diphtérie"
+   ],
+   "h": "La première est de loin la plus fréquente.",
+   "e": "50 à 90 % des infections urinaires.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 48,
+    "quote": "sont à l'origine de 50 à 90 % des infections urinaires"
+   }
+  },
+  {
+   "id": "entero-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Donne les caractères communs des entérobactéries.",
+   "a": [
+    "Bacilles Gram négatif, non sporulés",
+    "Aéro-anaérobies facultatifs",
+    "Glucose fermenté",
+    "Oxydase négative, catalase positive",
+    "Nitrates réduits en nitrites"
+   ],
+   "h": "Forme, respiration, trois tests.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 6,
+    "quote": "réduire les nitrates en nitrites"
+   }
+  },
+  {
+   "id": "entero-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Compare salmonellose et fièvre typhoïde.",
+   "a": [
+    "Salmonellose : origine animale, incubation 18-24 h, diarrhée, guérit seule",
+    "Typhoïde : S. typhi, réservoir humain, 14 jours, infection générale, antibiotique"
+   ],
+   "h": "Réservoir, incubation, gravité.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 21,
+    "quote": "Fièvre typhoïde – infection systémique"
+   }
+  },
+  {
+   "id": "entero-o003",
+   "type": "open",
+   "c": 5,
+   "t": 2,
+   "q": "Cite les 5 groupes d'E. coli des infections intestinales.",
+   "a": [
+    "ETEC : entérotoxines, syndrome cholérique",
+    "EIEC : dysenterie, comme Shigella",
+    "EPEC : jeunes enfants",
+    "EHEC : colite hémorragique",
+    "EAggEC : diarrhée persistante"
+   ],
+   "h": "T, I, P, H, Agg.",
+   "tags": [],
+   "source": {
+    "doc": "entero-b41",
+    "slide": 46,
+    "quote": "Les infections entériques sont causées par 5 groupes"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Les entérobactéries",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Caractères communs",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Bacilles Gram −**, non sporulés, aéro-anaérobies facultatifs. Vivent dans l'intestin, le sol, l'eau."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "**Glucose +, catalase +, oxydase −**, nitrates → nitrites."
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Antigènes : **O** = paroi (LPS), **H** = flagelle, **K** = capsule."
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "Lactose (Mac Conkey)",
+     "rows": [
+      [
+       "**E. coli, Klebsiella**",
+       "**Salmonella, Shigella, Proteus**"
+      ]
+     ],
+     "head": [
+      "Lactose + (colonies roses)",
+      "Lactose −"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Hautement pathogènes** : Salmonella, Shigella, Yersinia. Les autres : pathogènes si l'immunité baisse."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "Traitement : toujours selon l'**antibiogramme**."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "2. Salmonella",
+     "sec": 2
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Deux maladies",
+     "rows": [
+      [
+       "**Germe**",
+       "S. enteritidis, S. typhimurium",
+       "**S. typhi**, S. paratyphi"
+      ],
+      [
+       "**Réservoir**",
+       "**Animal** : œufs, viande, lait",
+       "**Humain** : malade ou porteur"
+      ],
+      [
+       "**Incubation**",
+       "18-24 h",
+       "**14 jours**"
+      ],
+      [
+       "**Signes**",
+       "Diarrhée, fièvre, 2-5 jours",
+       "Infection **générale** ; constipation puis diarrhée, taches roses"
+      ],
+      [
+       "**Traitement**",
+       "Symptômes",
+       "**Chloramphénicol**, quinolones, C3G"
+      ]
+     ],
+     "head": [
+      "",
+      "Salmonellose",
+      "Fièvre typhoïde"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Shigella",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Dysenterie** : selles avec **sang et mucus**. **Immobile**, réservoir **humain**, reste dans le **côlon**."
+    },
+    {
+     "id": "b12",
+     "k": "val",
+     "t": "La plus grave : **S. dysenteriae 1** (toxine **Shiga**, syndrome hémolytique-urémique)."
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. Yersinia",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "**Y. pestis** = **peste** : rongeurs, **puce du rat**, **bubon**. Forme pulmonaire mortelle. Traitement : tétracycline."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Y. enterocolitica et Y. pseudotuberculosis : diarrhée, ressemble à une appendicite."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "5. Escherichia coli",
+     "sec": 5
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "Flore normale du **côlon** (80 %). **Indice coli** = pollution fécale de l'eau."
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Hors intestin : **infection urinaire** (1re cause), septicémie, **méningite du nouveau-né** (K1)."
+    },
+    {
+     "id": "b19",
+     "k": "table",
+     "cap": "Les 5 E. coli intestinaux",
+     "rows": [
+      [
+       "**ETEC** (toxine)",
+       "Diarrhée aqueuse, comme le choléra"
+      ],
+      [
+       "**EIEC** (invasif)",
+       "Dysenterie, comme Shigella"
+      ],
+      [
+       "**EPEC** (« petit »)",
+       "Diarrhée du **jeune enfant**"
+      ],
+      [
+       "**EHEC** (hémorragique)",
+       "**Colite hémorragique**, syndrome hémolytique-urémique, bovins"
+      ],
+      [
+       "**EAggEC**",
+       "Diarrhée **persistante**"
+      ]
+     ],
+     "head": [
+      "Groupe",
+      "Ce qu'il donne"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "h2",
+     "t": "6. Klebsiella et Proteus",
+     "sec": 6
+    },
+    {
+     "id": "b21",
+     "k": "table",
+     "cap": "Deux germes d'hôpital",
+     "rows": [
+      [
+       "**Mobilité**",
+       "**Immobile**",
+       "**Très mobile** : invasion de la gélose"
+      ],
+      [
+       "**À voir**",
+       "**Capsule**, colonies **muqueuses**",
+       "Colonies à centre **noir** (**H2S**), odeur de putréfaction"
+      ],
+      [
+       "**Lactose**",
+       "+",
+       "−"
+      ],
+      [
+       "**Infections**",
+       "Urinaires, respiratoires, septicémies",
+       "Urinaires (P. mirabilis)"
+      ]
+     ],
+     "head": [
+      "",
+      "Klebsiella",
+      "Proteus"
+     ]
+    },
+    {
+     "id": "b22",
+     "k": "def",
+     "t": "Souches OX de Proteus : réaction de **Weil-Felix** (rickettsies)."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Les entérobactéries : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Caractères communs",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Bacilles Gram −**, non sporulés, aéro-anaérobies facultatifs. Vivent dans l'intestin, le sol, l'eau."
+    },
+    {
+     "id": "b3",
+     "k": "meca",
+     "t": "**Glucose +, catalase +, oxydase −**, nitrates → nitrites."
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Antigènes : **O** = paroi (LPS), **H** = flagelle, **K** = capsule."
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "cap": "Lactose (Mac Conkey)",
+     "rows": [
+      [
+       "**E. coli, Klebsiella**",
+       "**Salmonella, Shigella, Proteus**"
+      ]
+     ],
+     "head": [
+      "Lactose + (colonies roses)",
+      "Lactose −"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "**Hautement pathogènes** : Salmonella, Shigella, Yersinia. Les autres : pathogènes si l'immunité baisse."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "Traitement : toujours selon l'**antibiogramme**."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "2. Salmonella",
+     "sec": 2
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "cap": "Deux maladies",
+     "rows": [
+      [
+       "**Germe**",
+       "S. enteritidis, S. typhimurium",
+       "**S. typhi**, S. paratyphi"
+      ],
+      [
+       "**Réservoir**",
+       "**Animal** : œufs, viande, lait",
+       "**Humain** : malade ou porteur"
+      ],
+      [
+       "**Incubation**",
+       "18-24 h",
+       "**14 jours**"
+      ],
+      [
+       "**Signes**",
+       "Diarrhée, fièvre, 2-5 jours",
+       "Infection **générale** ; constipation puis diarrhée, taches roses"
+      ],
+      [
+       "**Traitement**",
+       "Symptômes",
+       "**Chloramphénicol**, quinolones, C3G"
+      ]
+     ],
+     "head": [
+      "",
+      "Salmonellose",
+      "Fièvre typhoïde"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Shigella",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**Dysenterie** : selles avec **sang et mucus**. **Immobile**, réservoir **humain**, reste dans le **côlon**."
+    },
+    {
+     "id": "b12",
+     "k": "val",
+     "t": "La plus grave : **S. dysenteriae 1** (toxine **Shiga**, syndrome hémolytique-urémique)."
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. Yersinia",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "**Y. pestis** = **peste** : rongeurs, **puce du rat**, **bubon**. Forme pulmonaire mortelle. Traitement : tétracycline."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "5. Escherichia coli",
+     "sec": 5
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Flore normale du **côlon** (80 %). **Indice coli** = pollution fécale de l'eau."
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "Hors intestin : **infection urinaire** (1re cause), septicémie, **méningite du nouveau-né** (K1)."
+    },
+    {
+     "id": "b18",
+     "k": "table",
+     "cap": "Les 5 E. coli intestinaux",
+     "rows": [
+      [
+       "**ETEC** (toxine)",
+       "Diarrhée aqueuse, comme le choléra"
+      ],
+      [
+       "**EIEC** (invasif)",
+       "Dysenterie, comme Shigella"
+      ],
+      [
+       "**EPEC** (« petit »)",
+       "Diarrhée du **jeune enfant**"
+      ],
+      [
+       "**EHEC** (hémorragique)",
+       "**Colite hémorragique**, syndrome hémolytique-urémique, bovins"
+      ],
+      [
+       "**EAggEC**",
+       "Diarrhée **persistante**"
+      ]
+     ],
+     "head": [
+      "Groupe",
+      "Ce qu'il donne"
+     ]
+    },
+    {
+     "id": "b19",
+     "k": "h2",
+     "t": "6. Klebsiella et Proteus",
+     "sec": 6
+    },
+    {
+     "id": "b20",
+     "k": "table",
+     "cap": "Deux germes d'hôpital",
+     "rows": [
+      [
+       "**Mobilité**",
+       "**Immobile**",
+       "**Très mobile** : invasion de la gélose"
+      ],
+      [
+       "**À voir**",
+       "**Capsule**, colonies **muqueuses**",
+       "Colonies à centre **noir** (**H2S**), odeur de putréfaction"
+      ],
+      [
+       "**Lactose**",
+       "+",
+       "−"
+      ],
+      [
+       "**Infections**",
+       "Urinaires, respiratoires, septicémies",
+       "Urinaires (P. mirabilis)"
+      ]
+     ],
+     "head": [
+      "",
+      "Klebsiella",
+      "Proteus"
+     ]
+    }
+   ]
+  }
+ }
+}

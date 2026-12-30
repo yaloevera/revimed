@@ -1,0 +1,1286 @@
+{
+ "schema": 1,
+ "id": "vir_fam",
+ "v": 1,
+ "title": "Test 2 · Grippe, paramyxovirus, poxvirus",
+ "h1": "Orthomyxoviridae, Paramyxoviridae et Poxviridae",
+ "lead": "Cours 10.1, 10.2 et 10.3, l'essentiel pour le test 2 et l'examen final.",
+ "source": "Cours 10.1 « Orthomyxoviridae », 10.2 « Paramyxoviridae » et 10.3 « Poxviridae »",
+ "sections": [
+  "1. La grippe : le virus",
+  "2. La grippe : la maladie",
+  "3. Paramyxoviridae",
+  "4. Poxviridae"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "vir_fam-v101",
+   "name": "Cours 10.1 Famille Orthomyxoviridae",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Famille Orthomyxoviridae",
+     "text": "Famille Orthomyxoviridae"
+    },
+    {
+     "n": 2,
+     "title": "La grippe est une infection virale souvent bénigne et très fréquente. La plupart des sujets font plusieurs fois la gripp",
+     "text": "La grippe est une infection virale souvent bénigne et très fréquente. La plupart des sujets font plusieurs fois la grippe dans leur vie. Cependant la grippe peut tuer: l'épidémie de 1918 a fait 100 millions de morts, soit 1% de la population mondiale et 5 fois plus de victimes que la première guerre mondiale."
+    },
+    {
+     "n": 6,
+     "title": "❑ Les virions ont une forme sphériques ou oblongues, d'un diamètre de 100 à 200 nm, fourni avec enveloppe.",
+     "text": "❑ Les virions ont une forme sphériques ou oblongues, d'un diamètre de 100 à 200 nm, fourni avec enveloppe.\n❑ Sont caractérisés par pleomorfisme, donc parfois - forme filamenteuse avec des longueurs allant jusqu'à 1000 nm."
+    },
+    {
+     "n": 9,
+     "title": "Morphologie des virus influenzae",
+     "text": "Morphologie des virus influenzae\nLes virus influenza appartiennent à la famille des orthomyxoviridae.\n• Les virus de la grippe ont une enveloppe dérivée de la membrane cytoplasmique. L’enveloppe porte deux sortes de spicules, qui sont des glycoprotéines virales: les spicules d'hémagglutinine, en abrégé HA, et des spicules de neuraminidase, en abrégé NA. Ce sont des antigènes viraux. Ces structures jouent un rôle dans la multiplication virale.\n• L'hémagglutinine, au niveau de l'attachement du virus sur la membrane cytoplasmique des cellules à infecter et au niveau de la fusion de l’enveloppe à la membrane cytoplasmique.\n• La neuramidase joue un rôle au moment du détachement des bourgeons lors de la formation des nouveaux virus et d'autre part elle lyse le mucus bronchique qui a des propriétés antivirales. On décrit plusieurs sous types d’HA ou de NA selon les virus, à ce jour 15 sous types d’HA et 9 sous types de NA sont connus."
+    },
+    {
+     "n": 10,
+     "title": "• La face interne de l’enveloppe est tapissée d’une membrane interne composée de deux protéines de membrane M1 et M2.",
+     "text": "• La face interne de l’enveloppe est tapissée d’une membrane interne composée de deux protéines de membrane M1 et M2.\n• La nucléocapside à symétrie hélicoïdale est composée de 8 segments distincts d’ARN associées à des sous-unités protéiques, la fragmentation du génome viral favorise les réassortiments génétiques qui vont produire des mutants viraux.\nIl existe trois types de virus grippaux distincts par leurs protéines de capside: les virus influenza A, les virus influenza B et les virus influenza C (ces derniers pour mémoire, car ils ne donnent pratiquement que des infections inapparentes). La nomenclature des souches est la suivante: les souches sont donc appelées A ou B, l’hôte d’origine est indiqué pour les souches d’origine non humaine, puis l’origine géographique, le numéro de la souche, l’année d’isolement et le sous type d’HA et de NA. Exemples d’une souche humaine A/Singapore/1/57 (H2N2), d’une souche aviaire: A/Hav/Hong-Kong/"
+    },
+    {
+     "n": 12,
+     "title": "Les antigènes grippaux: L'hémagglutinine est très immunogène et provoque l’élaboration d’anticorps neutralisants; elle v",
+     "text": "Les antigènes grippaux: L'hémagglutinine est très immunogène et provoque l’élaboration d’anticorps neutralisants; elle va donner le pouvoir infectieux du virus. Ces anticorps protecteurs sont spécifiques de sous-types et de variants. Les anticorps se maintiennent pendant des années. Lors des réinfections par des virus apparentés, on observe une réponse immunitaire de type rappel.\nLa neuraminidase est moins immunogène que l’HA. Elle induit des anticorps non neutralisants mais qui protégent contre les manifestations cliniques de la grippe sans inhiber l’infection biologique."
+    },
+    {
+     "n": 13,
+     "title": "Les glissements et les sauts antigéniques:",
+     "text": "Les glissements et les sauts antigéniques:\nAprès une épidémie de grippe, l'hiver suivant, la plupart des sujets ont des anticorps anti-HA ou anti-NA. Cela crée dans la population humaine une barrière immunitaire vis-à-vis du virus de l'épidémie précédente. C'est alors que les virus influenza démontrent leur faculté d'adaptation, surtout les virus influenza A. Quelque part dans le monde, en Chine Centrale le plus souvent, il apparaît un mutant, un virus influenza A nouveau, qui va pouvoir surmonter la barrière immunitaire, grâce à une modification antigénique de la neuraminidase ou de l'hémagglutinine.\nCes modifications par mutation comportent deux degrés, des mutations radicales qui changent complètement la constitution antigénique de la neuraminidase ou de l'hémagglutinine et des modifications plus légères."
+    },
+    {
+     "n": 14,
+     "title": "1. Les modifications radicales sont ce qu'on appelle une \"cassure\" ou “ saut ” antigénique. Ainsi les premiers virus inf",
+     "text": "1. Les modifications radicales sont ce qu'on appelle une \"cassure\" ou “ saut ” antigénique. Ainsi les premiers virus influenza A isolés en 1933 avaient une hémagglutinine H0, une neuramidase N0. En 1947, est apparu un virus influenza A H1, N1. En 1957, un virus influenza A H2, N2 (grippe asiatique). En 1968, un virus influenza A H3, N2 (grippe de Hong Kong).\nCes modifications antigéniques majeures de la neuraminidase ou de l'hémagglutinine ne concerne que les virus de type A, et ont fait apparaître, à l'intérieur des virus de type A autant de sous-types différents, chaque sous-type nouveau remplaçant dans la population le sous-type précédent et créant une pandémie (épidémie de toute ou quasiment toute la population mondiale), puisque le virus est radicalement nouveau pour la population mondiale. Ainsi la dernière pandémie a été celle de Hong Kong en 1968."
+    },
+    {
+     "n": 15,
+     "title": "2. D'autre part entre chaque saut antigénique se produit un deuxième type de modification antigénique, qui modifie légèr",
+     "text": "2. D'autre part entre chaque saut antigénique se produit un deuxième type de modification antigénique, qui modifie légèrement la neuraminidase N ou l'hémagglutinine H. C'est un glissement antigénique survenant tous les ans ou tous les deux ans. Ces modifications antigéniques mineures donnent, non pas des pandémies mais tous les ans ou tous les deux ans, des épidémies limitées touchant une fraction seulement de la population. Ce glissement antigénique aboutit tout de même au fait que la souche de grippe H3 N2 de l'hiver 94-95 par exemple, est notablement différente de la souche H3 N2 initiale apparue en 1968. Le glissement antigénique concerne le virus influenza A et le virus influenza B. Le glissement antigénique détermine l'apparition de nouveaux variants,alors que les sauts donnent de nouveaux sous-types."
+    },
+    {
+     "n": 16,
+     "title": "L’origine des modifications antigéniques des virus grippaux:",
+     "text": "L’origine des modifications antigéniques des virus grippaux:\nLes glissements antigéniques, modifications mineures sont favorisées par l'instabilité génétique du RNA (par opposition au DNA) et le caractère infidèle des RNA polymérases virales (pas de mécanisme de relecture - ni de correction d'erreur). Ils résultent du changement ponctuel de quelques bases nucléiques dans le gène correspondant àl'hémagglutinine ou/et le gène correspondant à la neuraminidase. Par glissement apparaissent à l'intérieur du même sous-type, H3N2 par exemple, toute une série de variants qui s'éloignent progressivement de la souche d'origine : les variants H3 N2 actuels sont très différents de la souche H3 N2 initiale apparue en 1968."
+    },
+    {
+     "n": 17,
+     "title": "Les cassures antigéniques ou sauts correspondent à des remaniements génétiques beaucoup plus importants que des mutation",
+     "text": "Les cassures antigéniques ou sauts correspondent à des remaniements génétiques beaucoup plus importants que des mutations ponctuelles. Ce sont des \"réassortiments\" génétiques, c'est à dire des échanges complets de gènes entiers. Ces échanges portant sur les gènes de l'hémagglutinine et/ou de la neuraminidase se font avec des virus influenza animaux, des porcs, des chevaux, des oiseaux aquatiques (canards). Les sauts aboutissent à l'apparition de nouveaux sous-types à l'intérieur du type A. Le réservoir des virus influenza A est constitué par les oiseaux aquatiques. Le porc, qui a des récepteurs, à la fois pour les virus influenza A aviaires et pour les virus influenza A humains, est un hôte intermédiaire - où se font les réassortiments génétiques. Sont produites de nouveaux sous-type A et donc, des nouvelles pandémies qui naissent généralement en Chine rurale où - voisinent à l'étroit hommes, cochons et canards. Cependant, des passages directs de souches aviaires à l'homme sont possibles (grippe du poulet à Hong Kong en 1997 puis 1999) mais ne donnent pas d’épidémie importante car ils restent mal adaptés à l’homme.\nIl n'y a pas de virus influenza B animaux et donc pas de sauts pour les virus influenza B humains qui ne font que glisser."
+    },
+    {
+     "n": 18,
+     "title": "Une grande question à 2 volets: à quand la prochaine pandémie inévitable et quelle en sera la gravité (comme en 1918 ou ",
+     "text": "Une grande question à 2 volets: à quand la prochaine pandémie inévitable et quelle en sera la gravité (comme en 1918 ou comme en 1968 seulement ?). La grippe du poulet à virus A H5N2 qui en 1997 a donné quelques cas d’infections humaines mortelles à Hong-Kong a fait très peur au début. Mais, ses capacités épidémiologiques chez l’homme se sont en fait révélées - très limitées."
+    },
+    {
+     "n": 19,
+     "title": "La physiopathologie de l’infection grippale",
+     "text": "La physiopathologie de l’infection grippale\nLe virus pénètre par le nez et la gorge par inhalation de gouttelettes en suspension dans l’air et se multiplie aussitôt dans l'arbre respiratoire cilié, qui va du nez jusqu'aux bronchioles.\nL'infection ne va pas au-delà, dans les formes habituelles. Le virus ne se multiplie pas dans l'alvéole. En profondeur il ne dépasse pas la membrane basale alvéolaire.\nSauf exception, il n'y a pas de virémie. Donc la multiplication virale reste localisée à la porte d'entrée du virus dans l'organisme. D'où la brièveté de l'incubation, 1 à 3 jours. Cette multiplication locale donne une nécrose de l'épithélium respiratoire cilié, donc des lésions intenses, mais réversibles."
+    },
+    {
+     "n": 20,
+     "title": "Cette nécrose s'accompagne d'hypersécrétion de mucus bronchique et d'une hypertension modérée dans la petite circulation",
+     "text": "Cette nécrose s'accompagne d'hypersécrétion de mucus bronchique et d'une hypertension modérée dans la petite circulation.\nCette nécrose explique la toux, l'épistaxis inconstante, et les signes généraux intenses. Il est habituel qu'une nécrose tissulaire donne de la fièvre et de plus ici, les protéines virales par elles-mêmes sont pyrogènes. Mais dans tout cela, il n'y a pas de diffusion du virus, la grippe est le type même des maladies virales locales. On pense que fièvre et myalgies sont dues à la sécrétion de cytokines: d'interféron (l'administration médicale d'interféron donne de fait une fièvre brutale et des myalgies pseudogrippales) et d’interleukine 6."
+    },
+    {
+     "n": 22,
+     "title": "Les symptômes de la grippe",
+     "text": "Les symptômes de la grippe\nA noter que l’infection par les virus grippaux est fréquemment asymptomatique.\nA. La grippe non compliquée\nC'est une maladie qui sévit l'hiver. Chaque hiver survient une épidémie de grippe avec tous les 10 ans, environ une épidémie d'une étendue très inhabituelle qui touche pratiquement toute la population mondiale : on parle alors de pandémie. Il en était ainsi en 1947, en 1957 et en 1968. Le mot influenza, d'origine italienne, rappelle qu'autrefois on croyait que la grippe survenait sous l'influence des astres."
+    },
+    {
+     "n": 23,
+     "title": "Le mot grippe vient d'agrippé et suggère une maladie brutale. De fait, après une incubation de 1 à 2 jours c'est une fiè",
+     "text": "Le mot grippe vient d'agrippé et suggère une maladie brutale. De fait, après une incubation de 1 à 2 jours c'est une fièvre brutale à 40°C, accompagnée de douleurs diffuses, de céphalées, de rachialgies, de myalgies.\nIl existe des signes respiratoires, mais ils sont discrets : un écoulement nasal, une toux sèche, parfois des douleurs pharyngées, laryngées, trachéales, ou un saignement de nez (une épistaxis).\nChez le jeune enfant une fièvre de cette intensité peut déclencher une crise convulsive hyperpyrétique."
+    },
+    {
+     "n": 24,
+     "title": "L'examen physique est habituellement négatif, contrastant avec l'intensité des signes généraux. L'auscultation pulmonair",
+     "text": "L'examen physique est habituellement négatif, contrastant avec l'intensité des signes généraux. L'auscultation pulmonaire est le plus souvent normale. La radiographie pulmonaire - également. On ne trouve de foyer pulmonaire que dans 10 % des cas. Il ne faut donc pas compter sur la radiographie pulmonaire pour confirmer un diagnostic de grippe. 3 à 4 jours plus tard tout est rentré dans l'ordre, la fièvre a disparu, du moins dans les formes simples."
+    },
+    {
+     "n": 25,
+     "title": "Donc la grippe donne un syndrome fébrile de durée limitée qui ressemble à la phase d'invasion de bon nombre de maladies ",
+     "text": "Donc la grippe donne un syndrome fébrile de durée limitée qui ressemble à la phase d'invasion de bon nombre de maladies infectieuses.\nComment faire le diagnostic de grippe en pratique?\nEn effet, les signes cliniques sont non spécifiques.\nLe diagnostic clinique de la grippe repose sur des arguments épidémiologiques très simples: c'est l'hiver, et l'on a appris par les médias qu'il y avait une épidémie de grippe, épidémie apparue en général en Orient (Chine), et qui, à un endroit donné, dure en moyenne 6 semaines. On sait en effet cela - grâce à un réseau de surveillance de la grippe, placé sous l'égide de l'O.M.S., avec comme relais local le Centre National de la Grippe de l'Institut Pasteur de Paris, pour le Nord de la France, celui de Lyon pour le Sud. Il s'appuie sur un réseau-sentinelle mobilisant des volontaires Pédiatres et Généralistes surveillant particulièrement les collectivités d'enfants qui ont un rôle d'amplificateur pour la propagation des virus de la grippe."
+    },
+    {
+     "n": 27,
+     "title": "Les complications de la grippe",
+     "text": "Les complications de la grippe\nLa grippe est responsable d’un excès de morbidité et d’une surmortalité. On estime la mortalité moyenne de la grippe à 0,1 %.\nCette surmorbidité et surmortalité sont liées:"
+    },
+    {
+     "n": 28,
+     "title": "La surinfection bactérienne:",
+     "text": "La surinfection bactérienne:\nLa grippe se complique fréquemment d’infections ORL en particulier d’otite moyenne aiguë chez l’enfant.\nLa grippe peut se compliquer d’une pneumopathie bactérienne. En effet, la nécrose de l'épithélium respiratoire cilié et l'hypersécrétion de mucus font de l'arbre respiratoire l'équivalent d'un tube de culture pour bactéries, d'autant plus que les macrophages infectés par les virus grippaux ont un pouvoir phagocytaire diminué. D'où la possibilité de surinfection à Haemophilus influenza, Staphylococcus aureus, Streptococcus pneumoniae, Neisseria, c'est-à-dire des bactéries commensales de l'arbre respiratoire supérieur qui profitent de la grippe pour \"faire une descente\" dans l’arbre respiratoire inférieur, normalement stérile."
+    },
+    {
+     "n": 29,
+     "title": "C'est en cas de surinfection bactérienne que l'on voit le classique V grippal de la courbe thermique et une hyperleucocy",
+     "text": "C'est en cas de surinfection bactérienne que l'on voit le classique V grippal de la courbe thermique et une hyperleucocytose à polynucléaires.\nLa pneumonie à Staphylococcus aureus est la surinfection la plus grave (mortalité de 30 à 50 %). Cette surinfection bactérienne, qui est difficile à prévoir, n'explique qu'une proportion des morts par grippe."
+    },
+    {
+     "n": 30,
+     "title": "La pneumopathie virale maligne, qui associe à la nécrose de la muqueuse respiratoire ciliée, un œdème hémorragique massi",
+     "text": "La pneumopathie virale maligne, qui associe à la nécrose de la muqueuse respiratoire ciliée, un œdème hémorragique massif qui remplit complètement les alvéoles, distend les poumons: les poumons sont véritablement noyés. On connaît des circonstances qui favorisent l'apparition de cette pneumonie grippale maligne: ce sont tous les états d'insuffisance cardiaque ou respiratoire: les bronchites chroniques de l'adulte, la dilatation des bronches ou la mucoviscidose de l'enfant, les cardiopathies du sujet âgé ou les malformations cardiaques congénitales de l'enfant. Ces sujets fragiles situés aux deux extrêmes de la vie supportent mal l'hypersécrétion bronchique et la surcharge modérée de la petite circulation qui accompagnent l'infection grippale."
+    },
+    {
+     "n": 31,
+     "title": "La sécrétion inappropriée de cytokines est également tenue pour responsable de la grippe maligne.",
+     "text": "La sécrétion inappropriée de cytokines est également tenue pour responsable de la grippe maligne.\nUn autre groupe de sujets risque plus que les autres la grippe maligne: ce sont les femmes enceintes qui ont à l'état physiologique en cours de grossesse, une surcharge de la petite circulation. Il reste que bon nombre de pneumonies grippales mortelles surviennent sans cause favorisante connue, chez des sujets en pleine force de l'âge, sans explication."
+    },
+    {
+     "n": 32,
+     "title": "Le diagnostic virologique de la grippe",
+     "text": "Le diagnostic virologique de la grippe\nLe diagnostic direct:\nIl est réalisé à partir des sécrétions nasales prélevées au tout début de l'évolution, par aspiration naso-pharyngée ou à défaut par écouvillonnage de la paroi nasale. Ces virus sont fragiles, d'où l'importance du milieu de transport.\n• L'inoculation pour isolement se fait sur culture cellulaire, mais pas sur n'importe quelle culture de cellules, par exemple sur cellules MDCK. Un autre système cellulaire utilisable est représenté par l'oeuf de poule embryonné, inoculé dans la cavité amniotique, c'est-à-dire dans la poche où débouchent les voies respiratoires de l'embryon.\nLa multiplication virale est décelée par l'apparition d'une hémagglutinine dans le liquide de culture, dans le liquide amniotique, et les virus influenza sont typés très facilement en inhibition de l'hémagglutination (IHA) ou par immunofluorescence."
+    },
+    {
+     "n": 33,
+     "title": "• Une autre façon de détecter le virus consiste à détecter des antigènes viraux. Il existe des méthodes d’immunocytodiag",
+     "text": "• Une autre façon de détecter le virus consiste à détecter des antigènes viraux. Il existe des méthodes d’immunocytodiagnostic rapide, consistant à rechercher dans les cellules desquamées du tractus respiratoire l’existence d'une fluorescence à l'aide d'immunsérums antivirus influenza A ou B conjugués à la fluorescéine.\n• On peut également recourir sur les sécrétions respiratoires à une technique immunoenzymatique, soit classique sur support solide (ELISA), soit ultrarapide sur une membrane filtrante (“savonnette”).\n• La détection d'acides nucléiques viraux, par RT-PCR par exemple, est une méthode très sensible mais encore réservée actuellement à des laboratoires très spécialisés."
+    },
+    {
+     "n": 34,
+     "title": "Le diagnostic sérologique indirect:",
+     "text": "Le diagnostic sérologique indirect:\nLe sérodiagnostic doit porter sur une paire de sérums, S1 prélevé le plus tôt possible la première fois où l'on voit le malade, et S2 prélevé trois semaines plus tard. Un délai de 2 semaines est insuffisant pour une maladie à incubation courte. On recherche une élévation du taux des anticorps d'au moins 1 à 4 - à l'examen simultané de deux sérums. Le résultat du sérodiagnostic parvient donc toujours au moment de la convalescence, d'où son absence d'intérêt pour le patient. Rappelons qu'un sérodiagnostic portant sur un seul sérum n'a aucune valeur diagnostique d'infection actuelle; il n'a d'intérêt qu'épidémiologique.\nDans le cas de la grippe il faut privilégier l'isolement et le diagnostic rapide."
+    },
+    {
+     "n": 35,
+     "title": "Les indications du diagnostic virologique de la grippe:",
+     "text": "Les indications du diagnostic virologique de la grippe:\nQuand est-il intéressant de faire un diagnostic virologique exact par examen de laboratoire, au cours de la grippe?\nD'abord dans toutes les formes graves. Mais aussi dans les formes banales il est nécessaire de procéder sur quelques cas à l'isolement du virus, cela dans une optique épidémiologique, pour étudier les modifications antigéniques éventuelles - au Centre National de la Grippe de l'Institut Pasteur de Paris ou celui, de Lyon et pour actualiser les vaccins. Enfin, quand les cliniciens font une étude particulière à visée cognitive, par exemple, l'étude de l'efficacité d'un vaccin antigrippal ou d'une chimiothérapie antivirale, il faut pour que les conclusions de telles études soient valables, que le diagnostic de grippe soit confirmé et seul le laboratoire peut apporter cette confirmation."
+    },
+    {
+     "n": 36,
+     "title": "Le traitement de la grippe",
+     "text": "Le traitement de la grippe\nA. le traitement préventif: la vaccination\n- Les composants du vaccin\nDepuis 1977 circulent, en France et ailleurs, simultanément 3 sortes de souches de virus grippaux.\n• des souches de grippe A, H3N2, variants très éloignés de la souche d'origine de 1968\n• des souches de grippe A H1N1 qui, comme les souches H3N2, “glissent” tous les ans ou tous les 2 ans.\n• des souches de grippe B, qui “glissent” plus lentement."
+    },
+    {
+     "n": 37,
+     "title": "Il faut donc que les vaccins grippaux soient trivalents. On dispose donc d'un vaccin tué qui contient les deux variants ",
+     "text": "Il faut donc que les vaccins grippaux soient trivalents. On dispose donc d'un vaccin tué qui contient les deux variants récents de virus grippal A (H1N1 et H3N2 en 1995) et une souche récente de virus grippal B. Pour la fabrication des vaccins, c'est-à-dire pour se protéger d'une épidémie, il faudrait que la souche de virus contenue dans le vaccin soit la souche de l'épidémie, mais c'est difficile en pratique car on n'a souvent pas le temps au cours de l'hiver d'isoler la souche épidémique, de l'identifier, de préparer le vaccin, de le contrôler et de le diffuser à toute la population susceptible d'être atteinte. Ces opérations mènent généralement au mois de Mars et l'épidémie est passée. Pendant l'année du saut on est en manque de vaccin efficace.\nEn pratique le vaccin contient la souche de l'épidémie précédente qui protège partiellement pour l'hiver suivant, à condition qu'il n'y ait pas eu entre-temps de saut antigénique. En cas de saut antigénique, les vaccins dont on dispose sont complètement périmés."
+    },
+    {
+     "n": 38,
+     "title": "L’efficacité de la vaccination",
+     "text": "L’efficacité de la vaccination\nLa vaccination n'est pas parfaite. Son taux de protection a été évalué entre 40 et 80 %, ce qui n'est pas à négliger. Son efficacité est limitée (bien que réelle) pour deux raisons. Le vaccin se trouve toujours \"en retard d'une mutation\" et si cette mutation donne une cassure, le vaccin disponible ne vaut plus rien.\nD'autre part, c'est un vaccin qui, injecté, par voie sous-cutanée ou IM, suscite surtout des anticorps dans le sang, et peu d'IgA dans les sécrétions respiratoires. Donc il protège mal la seule zone où les virus grippaux se multiplient, c'est-à-dire l'épithélium respiratoire cilié. Enfin, il faut recommencer la vaccination tous les ans, car la protection apportée est brève, et de toutes façons le virus change tous les deux ans."
+    },
+    {
+     "n": 39,
+     "title": "Le protocole de vaccination",
+     "text": "Le protocole de vaccination\nLa vaccination anti-grippale n'est pas obligatoire. Elle est cependant conseillée chez des sujets à risque que sont les insuffisants cardiaques et les insuffisants respiratoires chroniques de tous âges (le jeune enfant atteint de mucoviscidose comme le sujet d'âge mûr atteint d'emphysème, le jeune atteint de cardiopathie congénitale comme l'adulte atteint de cardiopathie dégénérative), les sujets fragiles (transplantés, dialysés …), les vieillards, et les femmes enceintes... et tous ceux qui la demandent pour tenter d’éviter la grippe. La vaccination des personnels soignant des sujets fragiles est tout à fait recommandée dans l'intérêt de ces derniers, il a été montré qu’une telle vaccination du personnel diminuait la mortalité par grippe des sujets fragiles dans certaines communautés (maison de retraite, hôpital).\nL'avenir de la vaccination est peut-être dans des préparations antigéniques élaborées pour administration par voie nasale. Un vaccin vivant par souche atténuée après passages en culture de cellules à 25°C (souche adaptée au froid) est à l'essai en administration par voie nasale."
+    },
+    {
+     "n": 40,
+     "title": "Le traitement curatif: les anti-viraux",
+     "text": "Le traitement curatif: les anti-viraux\nLa Rimantadine\nC'est une substance antivirale qui agit sur la pénétration et la décapsidation des virus, par voie orale. Sa cible est la protéine de matrice M2 qui tapisse intérieurement l'enveloppe virale. Elle est active sur les souches de grippe A mais non de grippe B et surtout à titrepréventif. Ce produit peut donner des syndromes dépressifs et des troubles du sommeil et des troubles de la marche, en particulier chez les personnes âgées..\nLes virus de la grippe A, en raison du manque de fidélité de la RNA polymérase virale sélectionnent aisément des mutants résistants à la rimantadine. Cela joint aux effets secondaires et à des ventes modestes a fait arrêter la commercialisation du produit."
+    },
+    {
+     "n": 41,
+     "title": "Le Zanamivir et l’Oseltamivir",
+     "text": "Le Zanamivir et l’Oseltamivir\nCe sont des inhibiteurs de la neuraminidase des virus de la grippe A comme de la grippe B. Le Zanamivir est administré en pulvérisation par voie et l'Oseltamivir per os.\nCes inhibiteurs de la neuraminidase réduisent la durée de la grippe et l’acuité des symptômes si elles sont administrées dans les 24-48 premières heures de la maladie et sont actives en traitement prophylactique. Dans ce cas le traitement se fait en cas de contage ou tant que dure la vague épidémique.\nCes molécules sont très bien tolérés en dehors d’un risque de bronchospasme pour le Zanamivir chez les personnes asthmatiques). Il n’y a pas de résistances cliniques décrites après plus de trois années d’utilisation.\nL’utilisation des inhibiteurs de la neuraminidase serait particulièrement intéressante dans le cas d’apparition d’un variant pandémique non reconnu par les vaccins."
+    },
+    {
+     "n": 42,
+     "title": "Points importants",
+     "text": "Points importants\n• La grippe A et la grippe B sont dûes à des virus à RNA segmenté, chaque segment correspond à un gène. Ils sont enveloppés et portent deux sortes de spicules glycoprotéiques, l'hémagglutinine et la neuraminidase qui toutes deux suscitent des anticorps protecteurs.\n• La grippe est une infection virale localisée à l'épithélium respiratoire cilié, peu accessible à la vaccination.\n• D'autant que les virus grippaux sont sujets à des variations antigéniques : sauts pour les virus influenza A et glissements pour les virus influenza A et B.\n• Les sauts ont pour origine des réassortiments de gènes entre souches de virus influenza A humains et animaux.\n• Les réseaux de surveillance épidémiologique de la grippe pour isolement et caractérisation des nouvelles souches sont indispensables à la préparation de vaccins actualisés.\n• Ceux-ci sont trivalents (AH3N2, AH1N1 et B), à administrer tous les ans aux sujets fragiles."
+    }
+   ]
+  },
+  {
+   "id": "vir_fam-v102",
+   "name": "Cours 10.2 Famille Paramyxoviridae",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Famille Paramyxoviridae",
+     "text": "Famille Paramyxoviridae"
+    },
+    {
+     "n": 4,
+     "title": "Morphologie et Structure",
+     "text": "Morphologie et Structure\n❑ Les virions sont enveloppes, ayant des différentes formes (filamenteuses ou sphériques) avec des tailles comprises entre 150-300 nm.\n❑ La structure est similaire, une des différences essentielles entre les genres étant lié à la présence ou absence de la neuraminidase.\n❑ - Enveloppe est de nature lipoprotéique, présente des spiculs glycoprotéiques, impliquées dans l'attachement du virion à la cellule cible.\n❑ - Le génome est ARN monocatenaire, avec polarité négative."
+    },
+    {
+     "n": 6,
+     "title": "Replication",
+     "text": "Replication\n▪ La pénétration du virion dans la cellule est réalisée par fusion de l'enveloppe avec la membrane cytoplasmique externe de la cellule cible, le génome est ensuite libérée dans le cytoplasme.\n▪ Les protéines virales sont synthétisées à partir des molécules d'ARNm qui semblent être monocistroniques (chaque protéine est codée par une espèce d'ARNm).\n▪ La libération des virions de la cellule est réalisée par bourgeonnement sur la membrane plasmique."
+    },
+    {
+     "n": 7,
+     "title": "Virus paragrippales 1, 2, 3, 4",
+     "text": "Virus paragrippales 1, 2, 3, 4\nPathogenèse\n❑ Provoque des infections des voies respiratoires avec évolution endémique-épidémique.\n❑ Pour l’adulte immunocompétent, les infections peuvent se développer asymptomatiquement ou avec des symptômes respiratoires mineurs.\n❑ Chez les nourrissons et les jeunes enfants peuvent provoquer une bronchite et pneumonie en étendant l’infection dans l'arbre respiratoire inférieur.\n❑ L’immunité après l’infection est de courte durée."
+    },
+    {
+     "n": 8,
+     "title": "Diagnostic de laboratoire",
+     "text": "Diagnostic de laboratoire\n➢ Examen direct. - est l'identification d'antigènes viraux dans les produits pathologiques (sécrétion du nasopharynx, expectoration) par:\n▪ Immunofluorescence\n▪ ELISA\n▪ RIA\n➢ Cultivation\n▪ Elle est réalisée dans des cultures cellulaires primaires ou on observe l'effet cytopathique due a la protéine F qui médie la fusion des cellules infectées qui forment les syncytias avec aspect caractéristique.\n▪ L'identification du type de paramyxovirus est réalisée par immunofluorescence avec des anticorps monoclonaux."
+    },
+    {
+     "n": 9,
+     "title": "➢ Sérologie",
+     "text": "➢ Sérologie\nLe diagnostic se fait en testant en dynamique des anticorps spécifiques par:\n- hemaglutino-inhibation\n- fixation du complément\n- ELISA\n- RIA"
+    },
+    {
+     "n": 10,
+     "title": "Virus urlian",
+     "text": "Virus urlian\nPathogenèse\n❑ Le virus pénètre dans l'organisme par voies respiratoires. L'infection se transmet par la salive et les sécrétions de tractus respiratoire. La période d'incubation est de 2-3 semaines.\n❑ Après la multiplication, activite à la porte d'entrée et dans les ganglions régionaux, suivis par une phase de virémie avec des visceralisations ultérieures au niveau des organes cibles: glandes salivaires, testicules, pancréas, ovaires.\n❑ L’infectiosité maximale des personnes infectées est dans la periode d'apparition des premiers symptômes, quand le virus est éliminé par la salive et les sécrétions de tract respiratoire mais aussi par l’urine et les fèces."
+    },
+    {
+     "n": 11,
+     "title": "❑ Parmi les organes cibles les plus souvent touchées sont la glande parotide (parotidite urlienne) et le testicule (orch",
+     "text": "❑ Parmi les organes cibles les plus souvent touchées sont la glande parotide (parotidite urlienne) et le testicule (orchite urlienne).\n❑ Dans environ 50% des cas l’infection intéresse le système nerveux central (méningite urlienne) comme suite de l’infection des mononucléaires.\n❑ L’infection des testicules ou des ovaires i peut conduire à la stérilité."
+    },
+    {
+     "n": 12,
+     "title": "Diagnostic de laboratoire",
+     "text": "Diagnostic de laboratoire\n➢ Cultivation\n se réalise dans des cultures cellulaires primaires de d'origine humaine ou simienne.\n Pour l'identification est utilisé:\n- Hémagglutino-inhibition\n- Immunofluorescence avec des anticorps monoclonaux.\nInoculation dans la membrane corio-alantoide des œufs embryonnés provoque la haemagglutination des liquides amniotique.\n➢ Serologie\n Le diagnostic repose sur la détection d'IgM spécifiques:\n- fixation du complément\n- ELISA\n- RIA"
+    },
+    {
+     "n": 13,
+     "title": "Prophylaxie",
+     "text": "Prophylaxie\n- Mesures générales de l'isolement des patients ne sont pas efficaces en raison du grand nombre d'infections inapparentes.\n- La prophylaxie active avec l’administration des vaccins vivants atténués a prouvé son efficience dans le monde entier.\n- Il y a des prépares\n➢ monovalents,\n➢ bivalents (anti-urlian+anti-rougeole)\n➢ ou trivalent (anti-rougeole+ anti-urlian+ anti-rubéole)."
+    },
+    {
+     "n": 14,
+     "title": "Virus de la rougeole",
+     "text": "Virus de la rougeole\nPathogenèse\n❑ Voie d'entrée du virus dans le corps est celle respiratoire.\n❑ Après une réplication active dans l'épithélium des voies respiratoires supérieures (tropisme épithélial), le virus est transporté par les macrophages et va atteindre les ganglions régionaux. Par les lymphocytes infectés (tropisme lymphocytaire) il va atteindre le sang, ce qui provoque une virémie primaire, avec une infection ultérieure des viscères (poumon, rate).\n❑ Le caractéristique dans cette étape de virémie primaire est l‘apparition des cellules géantes réticuloendothéliales, multinucléées (jusqu'à 100 noyaux) dans les tissus lymphoïdes des amygdales, ganglions, rate, appendix."
+    },
+    {
+     "n": 15,
+     "title": "❑ Ensuite une virémie secondaire comance, avec la diffusion de l'infection dans tous les tissus lymphoïdes et épithélial",
+     "text": "❑ Ensuite une virémie secondaire comance, avec la diffusion de l'infection dans tous les tissus lymphoïdes et épithéliales. A ce stade, les caractéristiques histologiques sont des cellules épithéliales géants qui sont observés dans l’épithélium de la peau, des muqueuses, conjonctivales, respiratoires, digestifs.\n❑ La hemograme semble comme une leucopénie importante, en raison de la destruction des leucocytes infectés."
+    },
+    {
+     "n": 16,
+     "title": "Symptômes cliniques",
+     "text": "Symptômes cliniques\n période prodromique: fièvre, catarrhe oculo-nasal, toux.\n la période d'etat: éruption maculo-papuleuse du visage initialement, puis avec une expansion sur le tronc et les membres, enantem bucale (le signe Koplik).\n◼ L'éruption est causée par la reaction des lymphocytes T cytotoxiques contre les cellules épithéliales tegumentaires infectées.\n◼ L'éruption est réellement la preuve d'une réponse immunitaire adéquate, tandis que les formes sans éruption montre une déficience du système immunitaire et ont un mauvais pronostic."
+    },
+    {
+     "n": 17,
+     "title": "Complications",
+     "text": "Complications\n➢ Immédiate\n- Encéphalomyélite aiguë (probablement autoimmune)\n- Encéphalite infectieuse aiguë\n- Pneumonie à cellules géantes\n➢ Tardives\n- Panencéphalite sclérosante subaiguë - à 2-10 ans de l’infection aiguë."
+    },
+    {
+     "n": 18,
+     "title": "Diagnostic de laboratoire",
+     "text": "Diagnostic de laboratoire\n❑ Examen direct\n▪ La mise en évidence des cellules géantes multinucléés dans la muqueuse nasale\n▪ Immunofluorescence – la mise en evidence d'antigènes viraux\n❑ Cultivation\n▪ Est effectuée sur des cultures cellulaires primaires d'origine humaine ou simienne. Le diagnostic est basé sur l'observation de l'effet cytopathique directe (cellules géantes multinucléées) ou sur des testes de hémagglutination."
+    },
+    {
+     "n": 19,
+     "title": "❑ Serologie",
+     "text": "❑ Serologie\n➢ Le diagnostic consiste à tester en dynamique des anticorps spécifiques (positif =augmentation 4 fois du titre) par:\n▪ Hémagglutino-inhibation\n▪ Fixation du complément\n▪ ELISA\n▪ RIA"
+    },
+    {
+     "n": 20,
+     "title": "Prophylaxie",
+     "text": "Prophylaxie\n❑ Est faite avec un vaccin vivant atténué qui est donné dès l'âge de 9 mois, son administration étant indiquée chez tous les individus sensibles (qui n’ont pas passés par l'infection), indépendent de l'âge.\n❑ Pour renforcer l'immunité il est recommandé de faire des doses supplémentaires (rappels)."
+    },
+    {
+     "n": 21,
+     "title": "Virus respiratoire syncytial",
+     "text": "Virus respiratoire syncytial\nProvoque une insuffisance respiratoire aiguë chez les nourrissons et les jeunes enfants (25% de pneumonie et 50% de bronchiolite); avant l'âge de 6 mois, l'infection est grave.\nIncubation de 4 à 5 jours;\nPathogénèse: - v. se multiplie dans l'épithélium des voies respiratoires supérieures (nécrose), puis se diffuse aux bronches et au parenchyme pulmonaire\nImmunité: rôle important des IgA sécrétoires et de l'immunité cellulaire."
+    },
+    {
+     "n": 22,
+     "title": "VRS",
+     "text": "VRS"
+    },
+    {
+     "n": 23,
+     "title": "Diagnostic de laboratoire:",
+     "text": "Diagnostic de laboratoire:\n- examen direct: IF, ELISA, RT-PCR\n- isolement/identification: effet cytopathique caractéristique; détection par IF ou ELISA\ndiagnostic sérologique: augmentation dynamique de Ac (x4) par ELISA, RFC <SN\nCultivation:\n- cultures cellulaires: diploïdes humains, lignes continues (Hep2); effet syncytial avec inclusions cytoplasmiques éosinophiles\n- animaux: chimpanzés (infection expérimentale)\nÉpidémiologie:\n- les épidémies chez les nourrissons et les jeunes enfants pendant la saison froide; foyers dans les communautés."
+    }
+   ]
+  },
+  {
+   "id": "vir_fam-v103",
+   "name": "Cours 10.3 Famille Poxviridae",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Famille Poxviridae",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "Les Poxviridae : généralités",
+     "text": "famille de virus atteignant l'homme et l'animal\nL'intérêt est lié à la menace des agents infectieux émergeants et ré-émergents\nRegroupe plusieurs genres de virus pouvant atteindre l'homme et l'animal\nCe sont les plus gros virus impliqués en pathologie"
+    },
+    {
+     "n": 3,
+     "title": "Poxviridae : classification",
+     "text": "Sous-famille Chordopoxvirinae\n1) Orthopoxvirus : Variola virus (strictement humain). Autres : Vaccinia virus, monkeypox, cowpox\n2) Parapoxvirus : Orf virus\n3) Molluscipoxvirus (strictement humain) : molluscum contagiosum virus"
+    },
+    {
+     "n": 4,
+     "title": "Poxviridae : structure",
+     "text": "virus pléomorphes, surtout ovoïde ou en brique, capside à symétrie complexe et comprend deux structures : la surface et le core\nLa surface : succession d'enveloppes virale et cellulaire protégeant le core\nLe core : formé d'une paroi de morphologie biconcave contenant de nombreuses protéines virales et entourant la nucléocapside, le génome est un ADN double brin"
+    },
+    {
+     "n": 5,
+     "title": "Les Poxviridae : réplication",
+     "text": "CYTOPLASMIQUE !\nAprès pénétration par fusion des membranes le génome est resté dans le core (décapsidation partielle), la réplication se fait en 3 phases : précoce, intermédiaire, tardive"
+    },
+    {
+     "n": 6,
+     "title": "Pouvoir pathogène : la variole (éradiquée en 1980)",
+     "text": "Maladie à transmission respiratoire (très contagieuse) connue depuis l'antiquité, les survivants avaient des complications fonctionnelles (cécité) et des cicatrices indélébiles très invalidantes\nLa mortalité était de 30%-50% ; risque bioterroriste majeur"
+    },
+    {
+     "n": 7,
+     "title": "La variole, forme clinique majeure",
+     "text": "Incubation 12 jours\nInvasion : fièvre élevée, syndrome pseudogrippal, céphalées\nPhase d'état : baisse de la fièvre et apparition de l'éruption qui débute au visage et évolue de manière centrifuge : macules, papules, vésicules, pustules, croûtes"
+    },
+    {
+     "n": 8,
+     "title": "Le molluscum contagiosum",
+     "text": "Maladie strictement humaine, cutanée, à transmission par contact épidermique étroit : enfants, IST\nL'incubation est variable d'1 semaine à 1 mois\nLes lésions sont caractéristiques : papule ferme OMBILIQUÉE de 1-10 mm de diamètre\nLe grattage entraîne une extension des lésions (phénomène de Koebner = autoinoculation)\nLes immunodéprimés souffrent de formes très florissantes"
+    },
+    {
+     "n": 9,
+     "title": "Poxvirus : diagnostic",
+     "text": "Prélèvements : pus des pustules, croûtes, biopsie cutanée, sang pour PCR et sérologie\nTechniques : IFD, PCR, hybridation in situ, microscopie électronique (morphologie caractéristique)\nculture cellulaire et inoculation à l'animal (oeufs embryonnés de poulet)"
+    },
+    {
+     "n": 10,
+     "title": "Prévention",
+     "text": "Vaccination antivariolique en cas de réémergence"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "vir_fam-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel est le rôle de l'hémagglutinine ?",
+   "o": [
+    "Attacher le virus à la cellule",
+    "Détacher les nouveaux virus",
+    "Copier l'ARN du virus",
+    "Tapisser l'intérieur de l'enveloppe"
+   ],
+   "h": "Elle sert au début du cycle.",
+   "e": "Attachement et fusion. Elle provoque les anticorps neutralisants.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 9,
+    "quote": "au niveau de l'attachement du virus"
+   }
+  },
+  {
+   "id": "vir_fam-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel est le rôle de la neuraminidase ?",
+   "o": [
+    "Détacher les nouveaux virus",
+    "Attacher le virus à la cellule",
+    "Former la capside du virus",
+    "Copier l'ARN du virus"
+   ],
+   "h": "Elle sert à la fin du cycle.",
+   "e": "Elle détache les bourgeons et lyse le mucus bronchique.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 9,
+    "quote": "joue un rôle au moment du détachement des bourgeons"
+   }
+  },
+  {
+   "id": "vir_fam-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Comment est le génome du virus de la grippe ?",
+   "o": [
+    "ARN en 8 segments",
+    "ADN en 8 segments",
+    "ARN en un seul brin entier",
+    "ADN circulaire en un morceau"
+   ],
+   "h": "La segmentation permet les réassortiments.",
+   "e": "8 segments d'ARN, nucléocapside hélicoïdale.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 10,
+    "quote": "8 segments distincts d’ARN"
+   }
+  },
+  {
+   "id": "vir_fam-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce qu'un glissement antigénique ?",
+   "o": [
+    "De petites mutations de HA ou NA",
+    "Un échange complet de gènes entiers",
+    "La perte totale de l'enveloppe",
+    "Le passage du virus dans le sang"
+   ],
+   "h": "Il donne des épidémies limitées.",
+   "e": "Modification mineure, tous les ans ou deux ans.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 16,
+    "quote": "les glissements antigéniques, modifications mineures"
+   }
+  },
+  {
+   "id": "vir_fam-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Que provoque un saut (cassure) antigénique ?",
+   "o": [
+    "Une pandémie",
+    "Une épidémie limitée",
+    "Une infection latente",
+    "Une guérison plus rapide"
+   ],
+   "h": "Le virus devient radicalement nouveau.",
+   "e": "Réassortiment, nouveau sous-type, pandémie.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 14,
+    "quote": "et créant une pandémie"
+   }
+  },
+  {
+   "id": "vir_fam-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel type de virus grippal fait des sauts antigéniques ?",
+   "o": [
+    "Le type A",
+    "Le type B",
+    "Le type C",
+    "Les trois types"
+   ],
+   "h": "Il existe aussi chez les animaux.",
+   "e": "Seul A ; le type B ne fait que glisser.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 14,
+    "quote": "ne concerne que les virus de type A"
+   }
+  },
+  {
+   "id": "vir_fam-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Où se multiplie le virus de la grippe ?",
+   "o": [
+    "Dans l'épithélium respiratoire cilié",
+    "Dans les alvéoles pulmonaires",
+    "Dans les ganglions nerveux",
+    "Dans les cellules du foie"
+   ],
+   "h": "L'infection reste locale, sans virémie.",
+   "e": "Du nez aux bronchioles.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 19,
+    "quote": "se multiplie aussitôt dans l'arbre respiratoire cilié"
+   }
+  },
+  {
+   "id": "vir_fam-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle surinfection bactérienne de la grippe est la plus grave ?",
+   "o": [
+    "La pneumonie à Staphylococcus aureus",
+    "L'otite à Escherichia coli",
+    "La méningite à Neisseria meningitidis",
+    "La cystite à Proteus mirabilis"
+   ],
+   "h": "Mortalité de 30 à 50 %.",
+   "e": "Pneumonie à S. aureus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 29,
+    "quote": "La pneumonie à Staphylococcus aureus est la surinfection la plus grave"
+   }
+  },
+  {
+   "id": "vir_fam-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel prélèvement faire pour le diagnostic direct de la grippe ?",
+   "o": [
+    "Des sécrétions nasales",
+    "Du liquide céphalo-rachidien",
+    "Des selles",
+    "Du sang"
+   ],
+   "h": "Le virus est dans les voies respiratoires.",
+   "e": "Aspiration naso-pharyngée, au tout début.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 32,
+    "quote": "Il est réalisé à partir des sécrétions nasales"
+   }
+  },
+  {
+   "id": "vir_fam-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Comment est le génome des Paramyxoviridae ?",
+   "o": [
+    "ARN simple brin négatif",
+    "ARN simple brin positif",
+    "ADN double brin linéaire",
+    "ARN en 8 segments"
+   ],
+   "h": "Comme la grippe, mais non segmenté dans le cours.",
+   "e": "ARN monocaténaire, polarité négative, virus enveloppé.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 4,
+    "quote": "avec polarité négative"
+   }
+  },
+  {
+   "id": "vir_fam-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Que provoquent les virus paragrippaux chez le nourrisson ?",
+   "o": [
+    "Une bronchite et une pneumonie",
+    "Une orchite et une parotidite",
+    "Une hépatite et une jaunisse",
+    "Une éruption et une conjonctivite"
+   ],
+   "h": "Chez l'adulte, c'est souvent sans signe.",
+   "e": "L'infection s'étend aux voies respiratoires inférieures.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 7,
+    "quote": "peuvent provoquer une bronchite et pneumonie"
+   }
+  },
+  {
+   "id": "vir_fam-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quel signe de la rougeole se voit dans la bouche ?",
+   "o": [
+    "Le signe de Koplik",
+    "Le signe de Babinski",
+    "Le signe de Kernig",
+    "Le signe de Koebner"
+   ],
+   "h": "C'est un énanthème.",
+   "e": "Koplik = énanthème buccal.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 16,
+    "quote": "le signe Koplik"
+   }
+  },
+  {
+   "id": "vir_fam-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Où commence l'éruption de la rougeole ?",
+   "o": [
+    "Au visage",
+    "Aux pieds",
+    "Au tronc",
+    "Aux mains"
+   ],
+   "h": "Elle descend ensuite.",
+   "e": "Visage, puis tronc et membres.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 16,
+    "quote": "éruption maculo-papuleuse du visage initialement"
+   }
+  },
+  {
+   "id": "vir_fam-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la complication tardive de la rougeole ?",
+   "o": [
+    "La panencéphalite sclérosante subaiguë",
+    "La pneumonie à cellules géantes",
+    "La stérilité par orchite",
+    "La bronchiolite du nourrisson"
+   ],
+   "h": "Elle vient 2 à 10 ans après.",
+   "e": "PESS, à 2-10 ans.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 17,
+    "quote": "Panencéphalite sclérosante subaiguë"
+   }
+  },
+  {
+   "id": "vir_fam-q015",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle maladie le VRS donne-t-il surtout au nourrisson ?",
+   "o": [
+    "La bronchiolite",
+    "La parotidite",
+    "La méningite",
+    "La variole"
+   ],
+   "h": "Elle est grave avant 6 mois.",
+   "e": "VRS : 50 % des bronchiolites.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 21,
+    "quote": "50% de bronchiolite"
+   }
+  },
+  {
+   "id": "vir_fam-q016",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Dans quel ordre évolue l'éruption de la variole ?",
+   "o": [
+    "Macules, papules, vésicules, pustules, croûtes",
+    "Vésicules, macules, croûtes, papules, pustules",
+    "Pustules, croûtes, macules, vésicules, papules",
+    "Papules, pustules, macules, croûtes, vésicules"
+   ],
+   "h": "Du plat vers la croûte.",
+   "e": "Elle débute au visage.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v103",
+    "slide": 7,
+    "quote": "macules, papules, vésicules, pustules, croûtes"
+   }
+  },
+  {
+   "id": "vir_fam-q017",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "À quoi ressemble la lésion du molluscum contagiosum ?",
+   "o": [
+    "Une papule ferme ombiliquée",
+    "Une grande bulle remplie de sang",
+    "Une plaque rouge sans relief",
+    "Une ulcération noire et profonde"
+   ],
+   "h": "Elle a un petit creux au centre.",
+   "e": "Papule ombiliquée de 1 à 10 mm.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v103",
+    "slide": 8,
+    "quote": "papule ferme OMBILIQUÉE"
+   }
+  },
+  {
+   "id": "vir_fam-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels spicules porte l'enveloppe du virus de la grippe ?",
+   "o": [
+    "L'hémagglutinine",
+    "La neuraminidase",
+    "La gp120",
+    "La transcriptase inverse"
+   ],
+   "h": "On les abrège HA et NA.",
+   "e": "HA et NA.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 9,
+    "quote": "les spicules d'hémagglutinine, en abrégé HA"
+   }
+  },
+  {
+   "id": "vir_fam-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels signes évoquent une grippe non compliquée ?",
+   "o": [
+    "Une fièvre brutale à 40 °C",
+    "Des myalgies",
+    "Des céphalées",
+    "Une éruption vésiculeuse",
+    "Une jaunisse"
+   ],
+   "h": "Début brutal, signes généraux.",
+   "e": "Fièvre brutale, douleurs diffuses, signes respiratoires discrets.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 23,
+    "quote": "c'est une fièvre brutale"
+   }
+  },
+  {
+   "id": "vir_fam-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quels virus sont des Paramyxoviridae ?",
+   "o": [
+    "La rougeole",
+    "Les oreillons",
+    "Le virus respiratoire syncytial",
+    "La rubéole",
+    "La variole"
+   ],
+   "h": "Le virus urlien en fait partie.",
+   "e": "Parainfluenza, oreillons (urlien), rougeole, VRS.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 21,
+    "quote": "Virus respiratoire syncytial"
+   }
+  },
+  {
+   "id": "vir_fam-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelles sont les cibles les plus fréquentes du virus des oreillons ?",
+   "o": [
+    "La parotide",
+    "Le testicule",
+    "Le foie",
+    "La peau"
+   ],
+   "h": "Le malade a les joues gonflées.",
+   "e": "Parotidite et orchite, parfois méningite.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 11,
+    "quote": "la glande parotide (parotidite urlienne)"
+   }
+  },
+  {
+   "id": "vir_fam-m005",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Qu'est-ce qui caractérise les Poxviridae ?",
+   "o": [
+    "Ce sont les plus gros virus",
+    "Ils se répliquent dans le cytoplasme",
+    "Leur capside a une symétrie complexe",
+    "Leur génome est un ARN négatif",
+    "Leur génome est segmenté"
+   ],
+   "h": "C'est un ADN double brin.",
+   "e": "Gros, ADN double brin, symétrie complexe, cytoplasme.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_fam-v103",
+    "slide": 2,
+    "quote": "Ce sont les plus gros virus impliqués en pathologie"
+   }
+  },
+  {
+   "id": "vir_fam-o001",
+   "type": "open",
+   "c": 1,
+   "t": 3,
+   "q": "Compare glissement et saut antigénique de la grippe.",
+   "a": [
+    "Glissement : petites mutations, types A et B, épidémies limitées",
+    "Saut : réassortiment de gènes entiers, type A seulement, pandémie"
+   ],
+   "h": "Mineur ou radical.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v101",
+    "slide": 13,
+    "quote": "Les glissements et les sauts antigéniques"
+   }
+  },
+  {
+   "id": "vir_fam-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Décris la rougeole : signes et prévention.",
+   "a": [
+    "Prodromes : fièvre, catarrhe oculo-nasal, toux",
+    "Éruption maculo-papuleuse qui débute au visage",
+    "Signe de Koplik",
+    "Vaccin vivant atténué dès 9 mois"
+   ],
+   "h": "Avant, pendant, prévention.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v102",
+    "slide": 16,
+    "quote": "période prodromique"
+   }
+  },
+  {
+   "id": "vir_fam-o003",
+   "type": "open",
+   "c": 4,
+   "t": 1,
+   "q": "Décris la variole.",
+   "a": [
+    "Transmission respiratoire, très contagieuse",
+    "Incubation 12 jours, puis fièvre élevée",
+    "Éruption du visage vers le reste du corps, jusqu'aux croûtes",
+    "Éradiquée grâce à la vaccination"
+   ],
+   "h": "Transmission, incubation, éruption.",
+   "tags": [],
+   "source": {
+    "doc": "vir_fam-v103",
+    "slide": 6,
+    "quote": "Maladie à transmission respiratoire"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Orthomyxoviridae, Paramyxoviridae et Poxviridae",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. La grippe : le virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Orthomyxoviridae** : enveloppé, **ARN négatif en 8 segments**, nucléocapside hélicoïdale. Types **A**, **B**, C."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Les deux spicules",
+     "rows": [
+      [
+       "**Hémagglutinine (HA)**",
+       "**Attacher** et fusionner",
+       "**Neutralisants**"
+      ],
+      [
+       "**Neuraminidase (NA)**",
+       "**Détacher** les nouveaux virus, lyser le mucus",
+       "Non neutralisants"
+      ]
+     ],
+     "head": [
+      "Spicule",
+      "Rôle",
+      "Anticorps"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Glissement ou saut ?",
+     "rows": [
+      [
+       "**Cause**",
+       "Petites **mutations**",
+       "**Réassortiment** de gènes entiers"
+      ],
+      [
+       "**Types**",
+       "A et B",
+       "**A seulement**"
+      ],
+      [
+       "**Résultat**",
+       "**Épidémie** limitée",
+       "**Pandémie**"
+      ]
+     ],
+     "head": [
+      "",
+      "Glissement",
+      "Saut (cassure)"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. La grippe : la maladie",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "val",
+     "t": "Incubation **1 à 3 jours**. Infection **locale**, sans virémie."
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "**Fièvre brutale à 40 °C**, céphalées, myalgies, toux sèche. L'auscultation est souvent normale."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Complications : **surinfection bactérienne** (la pire : **S. aureus**), pneumonie virale maligne."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Diagnostic : **sécrétions nasales** au début : culture, immunofluorescence, ELISA, **RT-PCR**."
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "Prévention : vaccin chaque année. Traitement : inhibiteurs de la **neuraminidase**."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "3. Paramyxoviridae",
+     "sec": 3
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Enveloppés, **ARN négatif**, entrée par **fusion**."
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "cap": "Quatre virus",
+     "rows": [
+      [
+       "**Paragrippaux 1-4**",
+       "Bronchite, pneumonie de l'enfant",
+       "Adulte : peu de signes"
+      ],
+      [
+       "**Oreillons** (urlien)",
+       "**Parotidite**, **orchite**, méningite",
+       "Salive ; incubation 2-3 semaines ; risque de stérilité"
+      ],
+      [
+       "**Rougeole**",
+       "Fièvre, toux, éruption du **visage** au reste",
+       "**Koplik** ; tardif : **panencéphalite sclérosante**"
+      ],
+      [
+       "**VRS**",
+       "**Bronchiolite** du nourrisson",
+       "Grave avant 6 mois ; saison froide"
+      ]
+     ],
+     "head": [
+      "Virus",
+      "Maladie",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Vaccin vivant atténué : rougeole, oreillons (ROR)."
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Rougeole : **cellules géantes multinucléées** et leucopénie."
+    },
+    {
+     "id": "b16",
+     "k": "h2",
+     "t": "4. Poxviridae",
+     "sec": 4
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "Les **plus gros virus** : **ADN double brin**, symétrie **complexe**, réplication dans le **cytoplasme**."
+    },
+    {
+     "id": "b18",
+     "k": "table",
+     "cap": "Deux maladies",
+     "rows": [
+      [
+       "**Transmission**",
+       "**Respiratoire**, très contagieuse",
+       "Contact de peau, IST"
+      ],
+      [
+       "**Lésion**",
+       "Macule → papule → vésicule → pustule → croûte",
+       "Papule ferme **ombiliquée**"
+      ],
+      [
+       "**À retenir**",
+       "**Éradiquée** ; mortalité 30-50 %",
+       "Grattage = **autoinoculation** (Koebner)"
+      ]
+     ],
+     "head": [
+      "",
+      "Variole",
+      "Molluscum contagiosum"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Orthomyxoviridae, Paramyxoviridae et Poxviridae : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. La grippe : le virus",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "**Orthomyxoviridae** : enveloppé, **ARN négatif en 8 segments**, nucléocapside hélicoïdale. Types **A**, **B**, C."
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Les deux spicules",
+     "rows": [
+      [
+       "**Hémagglutinine (HA)**",
+       "**Attacher** et fusionner",
+       "**Neutralisants**"
+      ],
+      [
+       "**Neuraminidase (NA)**",
+       "**Détacher** les nouveaux virus, lyser le mucus",
+       "Non neutralisants"
+      ]
+     ],
+     "head": [
+      "Spicule",
+      "Rôle",
+      "Anticorps"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "cap": "Glissement ou saut ?",
+     "rows": [
+      [
+       "**Cause**",
+       "Petites **mutations**",
+       "**Réassortiment** de gènes entiers"
+      ],
+      [
+       "**Types**",
+       "A et B",
+       "**A seulement**"
+      ],
+      [
+       "**Résultat**",
+       "**Épidémie** limitée",
+       "**Pandémie**"
+      ]
+     ],
+     "head": [
+      "",
+      "Glissement",
+      "Saut (cassure)"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. La grippe : la maladie",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "val",
+     "t": "Incubation **1 à 3 jours**. Infection **locale**, sans virémie."
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "**Fièvre brutale à 40 °C**, céphalées, myalgies, toux sèche. L'auscultation est souvent normale."
+    },
+    {
+     "id": "b8",
+     "k": "piege",
+     "t": "Complications : **surinfection bactérienne** (la pire : **S. aureus**), pneumonie virale maligne."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Diagnostic : **sécrétions nasales** au début : culture, immunofluorescence, ELISA, **RT-PCR**."
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "Prévention : vaccin chaque année. Traitement : inhibiteurs de la **neuraminidase**."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "3. Paramyxoviridae",
+     "sec": 3
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Enveloppés, **ARN négatif**, entrée par **fusion**."
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "cap": "Quatre virus",
+     "rows": [
+      [
+       "**Paragrippaux 1-4**",
+       "Bronchite, pneumonie de l'enfant",
+       "Adulte : peu de signes"
+      ],
+      [
+       "**Oreillons** (urlien)",
+       "**Parotidite**, **orchite**, méningite",
+       "Salive ; incubation 2-3 semaines ; risque de stérilité"
+      ],
+      [
+       "**Rougeole**",
+       "Fièvre, toux, éruption du **visage** au reste",
+       "**Koplik** ; tardif : **panencéphalite sclérosante**"
+      ],
+      [
+       "**VRS**",
+       "**Bronchiolite** du nourrisson",
+       "Grave avant 6 mois ; saison froide"
+      ]
+     ],
+     "head": [
+      "Virus",
+      "Maladie",
+      "À retenir"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Vaccin vivant atténué : rougeole, oreillons (ROR)."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "4. Poxviridae",
+     "sec": 4
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Les **plus gros virus** : **ADN double brin**, symétrie **complexe**, réplication dans le **cytoplasme**."
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "cap": "Deux maladies",
+     "rows": [
+      [
+       "**Transmission**",
+       "**Respiratoire**, très contagieuse",
+       "Contact de peau, IST"
+      ],
+      [
+       "**Lésion**",
+       "Macule → papule → vésicule → pustule → croûte",
+       "Papule ferme **ombiliquée**"
+      ],
+      [
+       "**À retenir**",
+       "**Éradiquée** ; mortalité 30-50 %",
+       "Grattage = **autoinoculation** (Koebner)"
+      ]
+     ],
+     "head": [
+      "",
+      "Variole",
+      "Molluscum contagiosum"
+     ]
+    }
+   ]
+  }
+ }
+}

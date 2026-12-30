@@ -1,0 +1,1235 @@
+{
+ "schema": 1,
+ "id": "vir_mult",
+ "v": 1,
+ "title": "Test 2 · Multiplication et variation",
+ "h1": "Multiplication et variation génétique des virus",
+ "lead": "Cours 8.2 et 8.3, l'essentiel pour le test 2 et l'examen final.",
+ "source": "Cours 8.2 « La multiplication virale » et 8.3 « Variation génétique des virus »",
+ "sections": [
+  "1. Les 6 étapes",
+  "2. Réplication selon le génome",
+  "3. Mutations",
+  "4. Échanges entre virus"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Mécanisme",
+  "À savoir pour l'examen"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "vir_mult-v82",
+   "name": "Cours 8.2 La multiplication virale",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "La multiplication virale",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "LA MULTIPLICATION VIRALE",
+     "text": "Les étapes :\n1.L’ATTACHEMENT\n2.LA PENETRATION\n3.LA DECAPSIDATION\n4.LA REPLICATION\n4-1.La multiplication des virus à ADN\n4-2. La multiplication des virus à ARN\n5. L’ASSEMBLAGE ET LA MATURATION\n6. LA LIBERATION DES VIRUS"
+    },
+    {
+     "n": 3,
+     "title": "La multiplication virale",
+     "text": "La multiplication virale est un phénomène complexe au cours duquel le virus va détourner la machinerie cellulaire à son profit. En effet, du fait de leur simplicité extrême, les virus ne peuvent pas se multiplier, du moins se multiplier par eux-mêmes. Connaître et bien comprendre les différentes étapes du cycle de multiplication virale est un objectif majeur pour le développement de molécules antivirales. Certaines étapes sont spécifiques du virus et constitue une cible idéale pour une molécule antivirale.\nLa multiplication d'un virus consiste en l'introduction du génome viral dans une cellule et c'est elle qui va fabriquer de nouveaux virus selon un procédé de biosynthèse que l'on appelle réplication.\nLe temps du cycle viral peut varier d’un virus à l’autre en fonction de la taille du génome et de la complexité du cycle viral (4 à 8 heures pour le poliovirus, plus de 40 heures pour les Herpesviridae)."
+    },
+    {
+     "n": 4,
+     "title": "LA MULTIPLICATION D'UN VIRUS COMPORTE SIX ETAPES :",
+     "text": ""
+    },
+    {
+     "n": 5,
+     "title": "1. L'ATTACHEMENT",
+     "text": "1. L'ATTACHEMENT\nLa première étape est l'entrée en contact du virus et de la cellule. C'est l'attachement de la surface virale sur la surface cellulaire. Cet attachement se fait:\npar une structure de la capside pour les virus nus,\npar des glycoprotéines d’enveloppe pour les virus enveloppés. Ces protéines ou glycoprotéines s’attachent à des récepteurs situés sur la membrane cytoplasmique de lacellule hôte.\nCe besoin de récepteurs cellulaires de la membrane cytoplasmique pour les virus explique qu'un virus donné ne peut infecter qu'un nombre restreint d'espèces animales (tropisme d’hôte) avec des tropismes tissulaires et cellulaires précis. La sensibilité d’une cellule pour un virus définit sa capacité à pouvoir être infectée par un virus donné. L’ensemble des cellules sensibles à un virus définit son spectre d’hôtes. Ce dernier est variable selon les virus, certains peuvent infecter de nombreuses cellules, d’autres sont spécifiques d’un type cellulaire pour un animal donné."
+    },
+    {
+     "n": 6,
+     "title": "L'ATTACHEMENT. 2.",
+     "text": "Ainsi, les poliovirus n'infectent que l'homme et, expérimentalement, les singes supérieurs, mais pas les oiseaux, ni les poulets car les poliovirus ne trouvent de récepteurs pour leur attachement que sur les cellules de primates et non sur les cellules de poulet.\nLes virus de l'immunodéficience humaine (HIV) infectent principalement les lymphocytes T CD4+ car leur enveloppe peut s'attacher sur la molécule CD4, récepteur spécifique de ces virus. La structure d'attachement de l'HIV est la glycoprotéine de surface de l'enveloppe, la gp120 (glycoprotéine de 120 000 daltons, 120 kDa de poids moléculaire).\nLes virus de la grippe infectent principalement les cellules de l’arbre respiratoire car leur enveloppe se fixe sur les acides sialiques (récepteurs présents à la surface de ces cellules)."
+    },
+    {
+     "n": 7,
+     "title": "2. LA PÉNÉTRATION du virus",
+     "text": "2. LA PÉNÉTRATION\nOn distingue trois mécanismes permettant l’entrée du virus à l'intérieur de la cellule:\nle plus souvent par microphagocytose pour les virus nus (ex : poliovirus) et, pour les virus enveloppés,\npar fusion de l'enveloppe virale et de la membrane cytoplasmique en une membrane unique, fusion suivie de lyse, par formation d'un pore (trou) qui s'élargit et laisse passer la capside dans le cytoplasme (ex : virus VIH).\nUn troisième mécanisme associe l’endocytose et la fusion.\nAprès attachement sur son récepteur cellulaire, le virus est internalisé au sein d’une vésicule ou endosome.\nUne acidification du virus au sein de l’endosome est induite par une pompe à protons (ex : protéine M2 pour le virus influenza type A). Cela induit une modification conformationelle des protéines d’enveloppe virale libérant des régions protéiques hydrophobes habituellement cachées qui réagissent avec les lipides membranaires de l’endosome.\nIl s’ensuit une fusion des membranes et une libération de la capside virale dans le cytoplasme de la cellule. Ce mécanisme concerne de nombreux virus enveloppés (Orthomyxoviridae, Rhabdoviridae..)."
+    },
+    {
+     "n": 8,
+     "title": "3.LA DÉCAPSIDATION",
+     "text": "Les structures virales vont ensuite être dégradées, à l'exception du génome qui, débarrassé de la capside, se trouve libéré. Il est nécessaire que la capside soit détruite pour que le génome, décortiqué, puisse fonctionner, livrer son information génétique à la machinerie cellulaire.\nEn général cette étape se fait à l’aide de décapsidases cellulaires exception faite du poxvirus qui possède sa propre décapsidase.\nAprès ces étapes d'initiation de l'infection prend place la phase de réplication et d'expression du génome viral."
+    },
+    {
+     "n": 9,
+     "title": "4. LA RÉPLICATION",
+     "text": "Le génome viral doit être transcrit, traduit et répliqué.\nPour cela, le génome viral libéré prend la direction des synthèses, dans la cellule. Il se substitue en totalité ou en partie au génome cellulaire qui jusqu'alors organisait les synthèses cellulaires. Désormais dirigée par le génome viral, la cellule va détourner la machinerie cellulaire au profit du virus et va ainsi produire des virus,entrainant dans certains cas, une inhibition des synthèses d’ARN et d’ADN cellulaires.\nPlus précisément, la cellule va faire des copies, (répliques) du génome viral, des répliques de protéines virales, protéines de capside et glycoprotéines d’enveloppe."
+    },
+    {
+     "n": 10,
+     "title": "4. LA RÉPLICATION, 2.",
+     "text": "La stratégie de multiplication est dépendante de la nature et de la structure du matériel génétique :\nADN ou ARN,\ngénome bicaténaire ou monocaténaire,\nsegmenté ou non,\ncirculaire ou linéaire.\nSelon le type de virus, la réplication sera plus ou moins complexe.\nSeuls les virus à ADN dont la réplication est intranucléaire, peuvent utiliser les enzymes cellulaires pour la transcription.\nLes autres virus doivent posséder leurs propres enzymes (ex : poxvirus qui ont une réplication cytoplasmique, virus à ARN)."
+    },
+    {
+     "n": 11,
+     "title": "4-1. La multiplication des virus à ADN",
+     "text": "Les virus à ADN double brin suivent des mécanismes de multiplication qui se rapprochent de ceux observés pour les gènes cellulaires. Le cycle viral peut être divisé en 2 phases sauf pour les Herpesviridae chez lesquels on distingue 3 phases :\n• une phase précoce, où une petite partie du génome est transcrite grâce à une ARN polymérase-ADN dépendante cellulaire. Les ARN messagers précoces migrent dans le cytoplasme cellulaire pour être traduits par les ribosomes de la cellule en protéines régulatrices non structurales ou en enzymes impliquées dans la synthèse de l’ADN.\nIl y a ensuite réplication de l’ADN viral par l’ADN polymérase cellulaire ou virale aboutissant en un grand nombre de copies d’ADN viral.\n• une phase tardive où les ADN néoformés vont servir de matrices pour une deuxième transcription aboutissant à la formation d’ARN messagers tardifs qui, après traduction, vont former des protéines de structure (capside, enveloppe)."
+    },
+    {
+     "n": 12,
+     "title": "Quelques exemples :",
+     "text": "Les Papillomaviridae, Polyomaviridae, Adenoviridae et Herpesviridae se multiplient dans le noyau. Ils interragissent largement avec les composants cellulaires les détournant pour assurer leur propre transcription virale.\nExemple du cycle de multiplication des Herpesviridae :"
+    },
+    {
+     "n": 13,
+     "title": "Les protéines virales",
+     "text": "Les protéines virales sont synthétisées en trois phases :\ntrès précoce (protéines a),\nprécoce (protéines b) et\ntardive (protéines g).\nGrâce à la protéine virale VP16 amenée par le virus dans la cellule, la transcription des gènes très précoces est initiée.\nLes protéines a synthétisées ont des fonctions de contrôle sur la transcription des gènes précoces et tardifs alors qu’elles inhibent par un phénomène d’autorégulation la transcription des gènes très précoces.\nLes protéines précoces b sont des enzymes impliquées dans la réplication de l’ADN viral. Elles activent également la transcription des gènes tardifs aboutissant à la synthèse de protéines structurales g.\nPar contre, les Poxviridae se multiplient exclusivement dans le cytoplasme. Ils possèdent donc la plupart des facteurs nécessaires à leur réplication et sont indépendants de la machinerie cellulaire."
+    },
+    {
+     "n": 14,
+     "title": "4-2. La multiplication des virus à ARN",
+     "text": "Le génome des virus à ARN peut prendre différentes configurations : segmenté ou non, bicaténaire ou monocaténaire, de polarité positive ou négative.\nSuivant les virus, l'élaboration des messagers viraux ou transcription est une opération plus ou moins complexe.\nPour les virus à ARN de polarité positive tels que les poliovirus, tout est simple : le génome est un ARN qui sert tel quel de messager; il est immédiatement traduit par les ribosomes cellulaires en protéines de capside (et enzymes viro-induites).\nPour les poliovirus, il n'y a pas de transcription.\nPar contre pour les virus à ARN de polarité négative tels que les orthomyxovirus ou les rhabdovirus, il faut passer par un ARN messager de polarité positive. Cette étape de transcription sera réalisée par une enzyme virale."
+    },
+    {
+     "n": 15,
+     "title": "La multiplication des virus à ARN. (suite)",
+     "text": "De même, la réplication du génome des virus à ARN nécessite l’apport d’enzymes spécifiques : ARN polymérase-ARN dépendante virale qui n’existe pas dans la machinerie cellulaire.\nEn effet dans la cellule normale, une telle opération et une telle enzyme n'ont pas de raison d'être et n'existent pas : les RNA cellulaires, qu'il s'agisse des RNA messagers, ribosomiques ou de transfert, sont synthétisés par des RNA polymérases DNA-dépendantes, travaillant sur une matrice de DNA, le génome cellulaire.\nDonc, pour se multiplier dans une cellule, un poliovirus et d’une façon générale tous les virus à RNA doit faire fabriquer à la cellule infectée une RNA réplicase, enzyme nouvelle, viro-induite, absente de la cellule normale, inutile au fonctionnement normal de la cellule, mais nécessaire à la multiplication virale.\nLa transcriptase inverse (TI) ou rétrotranscriptase (RT) des rétrovirus est également - une enzyme viro-induite."
+    },
+    {
+     "n": 16,
+     "title": "Exemple du cycle de multiplication du poliovirus :",
+     "text": "A. Virus à ARN simple brin de polarité positive :\nExemple du cycle de multiplication du poliovirus :"
+    },
+    {
+     "n": 17,
+     "title": "La synthése d´un virus à ARN simple brin de polarité positive :",
+     "text": ""
+    },
+    {
+     "n": 18,
+     "title": "Les explications de la Figure, ci-dessous",
+     "text": "Le génome de polarité positive est traduit directement en une grande polyprotéine qui est ensuite clivée pour donner naissance à trois protéines P1, P2 et P3. La maturation de ces protéines virales fait intervenir plusieurs clivages en cascade. La région P1 contient l’information génétique codant pour les protéines de capside. Les régions P2 et P3 codent pour des protéines non structurales dont l’ARN polymérase-ARN dépendante ou réplicase. La réplicase va synthétiser un brin (-) pour aboutir à la forme réplicative constituée d’un brin (-) et d’un brin (+) appariés en double hélice. Le brin (-) va servir à la synthèse de nouveaux brins (+) toujours grâce à la réplicase dans un complexe appelé « intermédiaire de réplication ». Ces nouveaux brins (+) vont être encapsidés afin de former de nouveaux virions."
+    },
+    {
+     "n": 19,
+     "title": "B. Virus à ARN simple brin de polarité négative :",
+     "text": "Ils comprennent des virus\nà génome segmenté (Orthomyxoviridae, Bunyaviridae) ou:\nnon segmenté (Bornaviridae, Filoviridae, Paramyxoviridae et Rhabdoviridae).\nCes génomes de polarité négative ne sont pas infectieux. L’infection nécessite une ARN polymérase associée au virion pour la transcription en ARN messager."
+    },
+    {
+     "n": 20,
+     "title": "Exemple du cycle de multiplication des rhabdovirus :",
+     "text": "Il s’agit d’un virus non segmenté. Le génome est constitué de gènes séparés par des séquences intergéniques situées entre chaque gène. Ces séquences contiennent un signal de polyadénylation, de terminaison et d’initiation pour la transcription du gène suivant. La transcription des gènes est réalisée par l’ARN polymérase associée au virion. La quantité de messagers synthétisés varie selon la localisation des gènes (diminution de 3’ en 5’). Les ARN messagers sont traduits en protéines. Lorsque la concentration de nucléoprotéines (protéine N) atteint un certain seuil, celles ci se fixent sur l’ARN(+) nouvellement synthétisé et permettent à l’ARN polymérase de copier les jonctions intergéniques sans s’arrêter afin d’obtenir un ARN génomique entier."
+    },
+    {
+     "n": 21,
+     "title": "C. La multiplication des virus utilisant la transcriptase inverse pour leur réplication",
+     "text": "Une autre propriété spécifique de certains virus est la capacité de reproduire une molécule d’ADN à partir d’ARN (+) qu’il s’agisse\nd’ARN génomique pour les Retroviridae ou\nd’un produit de transcription pour les Hepadnaviridae (virus de l’hépatite B).\nCette étape indispensable est rendue possible par la présence d’une enzyme virale, la transcriptase inverse (reverse transcriptase : RT)."
+    },
+    {
+     "n": 22,
+     "title": "Exemple du cycle de multiplication du virus de l’hépatite B :",
+     "text": "Contrairement aux autres virus à ADN infectant l’homme, le HBV se caractérise par un intermédiaire de réplication qui est une molécule d’ARN pré-génomique. C’est donc un virus à ADN (partiellement double brin, 1 brin négatif long, 1 brin positif court) qui se rapproche des rétrovirus par sa polymérase qui possède une activité de transcription inverse.\nL’attachement du virus sur la cellule-cible (les hépatocytes) se ferait par interaction entre l’antigène préS1 côté virus et par l’albumine humaine polymérisé côté hépatocyte. La nature du récepteur de l'HBV n'est toutefois pas encore définie. Après migration des nucléocapsides dans le noyau, le génome viral y est libéré. Il acquiert une configuration circulaire superenroulée. Les ARN transcrits sont traduits en protéines dans le cytoplasme de l’hépatocyte (capside, protéines de surface, protéine X, polymérase virale). Un ARN viral prégénomique est également synthétisé puis encapsidé par 240 molécules de capside associée à la polymérase. La polymérase virale synthétise par son activité de transcription inverse le brin complémentaire négatif d’ADN (brin long). Après dégradation du brin d’ARN par son activité RNAseH, l’enzyme grâce à son activité ADN polymérase-ADN dépendante synthétise le brin + court pour aboutir à l’ADN circulaire partiellement double brin qui constitue le génome du virus.\nLe HBV représente pour les virus à ADN un modèle en miroir des rétrovirus. Toutefois l’intégration de l’ADN viral dans le chromosome de la cellule n’est pas indispensable au cycle viral, elle peut cependant survenir au cours de l’infection chronique."
+    },
+    {
+     "n": 23,
+     "title": "Exemple du cycle de multiplication du virus de l’immunodéficience humaine (VIH) :",
+     "text": "suite>>>"
+    },
+    {
+     "n": 24,
+     "title": "Exemple du cycle de multiplication du virus de l’immunodéficience humaine (VIH) :",
+     "text": "Une fois entré dans la cellule, l'ARN viral va être rétrotranscrit dans le cytoplasme en ADN par la transcriptase inverse virale (TI). La TI dégrade l'ARN viral puis copie l'ADN viral monocaténaire en ADN double brin qui passe dans le noyau de la cellule. Grâce à l'intégrase virale, l'ADN chromosomique est clivé et l'ADN viral s'intègre dans cet ADN chromosomique au sein du noyau de la cellule infectée, sous le nom d'ADN proviral. Une fois intégré et si il y a activation de la cellule, l'ADN proviral est transcrit en ARN messagers et en ARN génomique par l'appareillage de transcription de la cellule. La traduction d'ARN messagers peu ou pas épissés donne naissance à des polyprotéines virales correspondant d'une part aux gènes gag et pol et d'autre part au gène env. La polyprotéine env va être clivée par une protéase cellulaire en deux protéines d'enveloppe qui seront glycosylées par les enzymes de la cellule. L'assemblage des protéines virales et de 2 molécules d'ARN viral se fait au niveau de la membrane cellulaire. Quant à la polyprotéine Gag-Pol, c'est au moment du bourgeonnement du virus hors de la cellule qu'elle va être clivée par la protéase virale pour donner les protéines constitutives internes du virus et ses 3 enzymes. Cette dernière étape s'appelle la maturation et est indispensable à la production de virus infectieux capables d'infecter d'autres cellules."
+    },
+    {
+     "n": 25,
+     "title": "5. L'ASSEMBLAGE ET LA MATURATION",
+     "text": "Les nouveaux génomes fabriqués par la cellule s'entourent de nouvelles protéines virales fabriquées par la cellule. C'est l'encapsidation des génomes qui aboutit à la formation de nouveaux virus. Les mécanimes peuvent être simples avec auto-assemblage des protéines de capside et encapsidation du génome. Ils peuvent être plus complexes avec l’intervention de protéines virales spécifiques."
+    },
+    {
+     "n": 26,
+     "title": "6.LA LIBÉRATION DES VIRUS",
+     "text": "Ces nouveaux virus sortent de la cellule:\npar éclatement - pour les virus nus,\npar bourgeonnement - pour les virus enveloppés.\nC'est lors du bourgeonnement que les virus à enveloppe constituent leur enveloppe qui est une bicouche lipidique cellulaire hérissée de spicules glycoprotéiques.\nCertains virus comme les Herpesvirus s’entourent d’une enveloppe provenant de la membrane nucléaire de la cellule infectée,\nd’autres comme les Rétrovirus s’entourent d’une enveloppe provenant de la membrane cytoplasmique de la cellule.\nUne cellule produit de l’ordre de 100 à 1000 virus"
+    }
+   ]
+  },
+  {
+   "id": "vir_mult-v83",
+   "name": "Cours 8.3 Variation génétique des virus",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Variation génétique des virus",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "GÉNÉRALITÉS",
+     "text": "Les virus se répliquent rapidement, et normalement il y a un grand nombre de particules virales produites à partir d’une cellule infectée. Les virus ont donc un plus grand potentiel que les organismes cellulaires à générer des mutations dans un laps de temps court .\nLes génomes viraux peuvent être modifiés par la mutation ou par la recombinaison.\nLa nature du matériel génétique (ARN ou ADN, segmenté ou monocaténaire) joue un rôle important dans la génétique des virus, et la fréquence relative de la mutation et de la recombinaison."
+    },
+    {
+     "n": 3,
+     "title": "Mutations",
+     "text": "Dans toute chaîne d’acides nucléiques, des erreurs peuvent survenir lors de la transcription, entraînant un changement de l’information génétique (mutation). Ce phénomène ne survient donc que chez des virus en réplication.\nDe façon générale, la survenue de ces mutations est plus fréquente chez les virus à ARN. Les polymérases auxquelles ils font appel (polymérases ARN-dépendantes) n’ont en effet pas de mécanismes correcteurs (activité exonucléase 3’-5’) à la différence des polymérases ADN-dépendantes qui doivent assurer la pérennité du code génétique.\nSi une mutation est neutre ou même favorable, elle peut persister.\nLorsqu'un nucléotide est substitué par un autre, on parle d’une mutation ponctuelle. Celle-ci peut être silencieuse lorsqu’elle n’entraîne pas de modifications au niveau de la chaîne d’acides aminés et n’affecte pas une séquence ou une structure des acides nucléiques importante à la réplication."
+    },
+    {
+     "n": 4,
+     "title": "Evolutions des mutantes et les «quasi-espèce ».",
+     "text": "Lorsqu’une mutation d’une région codante se traduit par un changement d’acide aminé, celui-ci peut être délétère, conférer un avantage au virus ou encore ne pas avoir d’incidence. Si la mutation favorise le virus parce qu’il est mieux adapté aux circonstances extérieures, le mutant va progressivement prendre le dessus sur le virus d’origine.\nLes facteurs externes qui entraînent une sélection peuvent être le système immunitaire, le changement de milieu qu'engendre un nouvel hôte ou des médicaments antiviraux. Lorsqu'à l’intérieur d’un même hôte se développe une population variée de différents virus mutants, on parle de « quasi-espèce »."
+    },
+    {
+     "n": 5,
+     "title": "Distinguer les différents mutants,",
+     "text": "Pour distinguer les différents mutants, on peut avoir recours au clonage, qui permet de les individualiser. Si on fait un séquençage nucléotidique global, on obtiendra une séquence consensus, qui est constituée d’un mélange des différentes séquences dominantes dans la population virale.\nLe phénomène de quasi-espèce permet au virus de s’adapter rapidement à des circonstances changeantes. C’est ainsi que dans l’infection par le virus du SIDA (HIV/VIH) ou le virus de l’hépatite C, le virus parviendra à échapper continuellement au système immunitaire et à établir une infection chronique.\nL’existence de quasi-espèce dans le cas du VIH entraîne une grande plasticité du virus, qui échappe rapidement au traitement lorsque celui-ci présente des défaillances."
+    },
+    {
+     "n": 6,
+     "title": "Le virus influenza: le drift antigénique",
+     "text": "Au niveau de la population mondiale, on voit que ces évolutions progressives entraînent des ensembles de virus qu’on peut différencier du point de vue génétique sous forme de différents génotypes, éventuellement regroupés en génogroupes.\nUn phénomène particulier est celui observé avec le virus de la grippe chez l’homme (influenza). Sous la pression immunitaire de la population humaine mondiale, le virus évolue en accumulant progressivement des mutations, ce qui entraîne un glissement antigénique ou « drift ». Cela lui permettra de retrouver périodiquement une population humaine non immunisée contre le virus mutant présent. C’est la raison pour laquelle les vaccins contre le virus de la grippe doivent être adaptés chaque année."
+    },
+    {
+     "n": 7,
+     "title": "VIRUS MUTANTS; Origine des Mutations",
+     "text": "Mutations spontanées\nCe type de mutation se produit lors de la réplication virale, par exemple à cause des erreurs de copies introduites par la polymérase responsable de la réplication du génome, ou par l’incorporation de tautomères des bases nucléotidiques.\nLes virus à ADN ont tendance à plus de stabilité génétique que les virus à ARN ou des rétrovirus. Il existe des mécanismes de correction d’erreurs pour la réparation de l’ADN chez la cellule hôte, mais pas de système comparable pour l’ARN."
+    },
+    {
+     "n": 8,
+     "title": "La stabilité génétique d’un virus",
+     "text": "Certains virus à ARN ont des génomes remarquablement stables. Il est probable que ces virus subissent le même taux de mutation que d’autres virus à ARN, mais qu’ils sont tellement bien adaptés pour maximiser leur transmission et réplication, que même l’incorporation d’un faible nombre de mutations rendrait les virus mutants moins efficace que le virus sauvage (wild-type, ou WT).\nDans ce cas, on peut considérer que la stabilité génétique d’un virus à ARN est un résultat de son adaptation à un hôte possédant un grand génome en ADN, qui reste constante à l’échelle de temps de la réplication virale."
+    },
+    {
+     "n": 9,
+     "title": "Mutations induites",
+     "text": "Des traitements chimiques et physiques peuvent induire des mutations dans des acides nucléiques\nMutagènes chimiques\nComposés agissant directement sur les bases nucléotidiques - par exemple, l’acide nitreux, ou les espèces actives dérivées d’oxygène (EADO).\nComposés avec une action indirecte – par exemple, les analogues des bases nucléotidiques, comme le 5-bromouracile, qui peuvent s’insérer dans l’ADN ou l’ARN et qui s’apparient plus facilement avec une base incorrecte.\nMutagènes physiques\nLes rayonnements UV ou les rayons-X.\nIl est important de noter, par contre, que la plupart des effets mutagènes des rayons-X est une conséquence de la génération des EADO à proximité de l’ADN."
+    },
+    {
+     "n": 10,
+     "title": "Types de Mutation",
+     "text": "Les mutations peuvent être ponctuelles (une base remplacée par une autre) ou des insertions/délétions de un ou de plusieurs nucléotides.\nExemples de phénotypes \"mutants\" chez les virus\nPhénotype = propriétés observables d’un organisme\nMutants \"Conditional Lethal\"\nCes mutants se répliquent sous certaines conditions, mais pas sous d’autres. En contraste, la virus sauvage se réplique sous les deux conditions.\n1) Mutants thermosensibles (ts) – le virus mutant se réplique chez des cellules cultivées à basse température (exemple 31°C) mais pas chez des cellules cultivées à haute température (exemple 39°C). La souche sauvage se réplique à 39°C et 31°C. Dans ce cas, il semble que la protéine virale touchée par la mutation est incapable de maintenir une conformation fonctionnelle à la température élevée.\n2) Spectre d’hôte – le virus mutant est capable de se répliquer uniquement chez une partie des types cellulaires qui supportent la réplication du virus sauvage. Ce type de mutant est utile dans la recherche sur le rôle des facteurs de l’hôte dans la réplication virale."
+    },
+    {
+     "n": 11,
+     "title": "Mutants de taille de plage de lyse",
+     "text": "Les plages de lyse formées par le virus mutant ont une taille anormale – elles sont soit plus grandes, soit plus petites que les plages de lyses formées par le virus sauvage.\nLa pathogénicité de ce type de mutant est parfois modifiée – un virus mutant qui se réplique moins bien produira des petites plages de lyse, et peut s’avérer moins virulent."
+    },
+    {
+     "n": 12,
+     "title": "Les mutations de substitution et les nucléotides",
+     "text": "1.1. Mutation de substitution\nLa mutation de substitution est le remplacement d’un nucléotide par un autre. Ces mutations peuvent être 1) des transitions, où une purine remplace une purine (A ou G) ou une pyrimidine une pyrimidine (C ou T/U), ou 2) des transversions où l’échange se passe entre purine et pyrimidine. Ces dernières surviennent moins souvent.\nAcide aminé\nLorsqu’une mutation se produit dans une partie codante du génome, il n’y a pas toujours un changement correspondant d’acide aminé.\nLe code génétique donne des combinaisons de trois nucléotides (= codon) codant pour un acide aminé.\nComme il y a 4 nucléotides différents, cela offre 64 combinaisons possibles, mais il n’y a que 20 acides aminés naturels.\nPour le même acide aminé il y a donc différents codons possibles (jusqu’à 6). Lors d’un changement du troisième nucléotide dans un triplet, il y a peu de chances de changement d’acide aminé, alors que les changements du premier ou deuxième nucléotide entraînent presque toujours une modification."
+    },
+    {
+     "n": 13,
+     "title": "Les mutations de substitution .2.",
+     "text": "En cliquant les lettres successives d'un triplet du code génétique, faites apparaître l'acide aminé concerné. Ensuite la modification d'une des bases vous permet de voir si cela entraîne une modification d'acide aminé correspondant.\nLe Code génétique :\nSéquençage viral d'un mélange\nLorsque nous avons à faire à une quasi-espèce, nous sommes en présence d’un nuage de mutants, c.à.d. composé de virus aux codes génétiques différents.\nUn séquençage (la définition de la séquence des nucléotides) global nous donnera une idée fausse des mutants présents ou ne nous permettra pas de conclure.\nSoit les différents variants sont présents en quantité trop faible (moins de 20%) et nous ne les détecterons pas, soit il y aura confusion sur les codons."
+    },
+    {
+     "n": 14,
+     "title": "Séquençage viral d'un mélange",
+     "text": "Supposons qu’un séquençage global nous indique qu’il y a un mélange, par exemple : T, T ou G, T ou G. Les codons possibles sont TTT (codant pour la phénylalanine), TGG (tryptophane), TTG (leucine), TGT (cystéine), sans que nous puissions savoir ce qui est réellement présent.\nPour définir clairement la population on analysera séparément les différents mutants en les clonant (en introduisant les gènes viraux dans des bactéries, par l’intermédiaire de phages ou de plasmides, on parvient à séparer les génomes en séparant les bactéries qui les contiennent)."
+    },
+    {
+     "n": 15,
+     "title": "2. Recombinaison et réassortiment",
+     "text": "Des virus semblables peuvent échanger des régions génétiques homologues (et parfois non homologues) lors de l’infection d’une même cellule.\nLa polymérase passera d’un brin à l’autre au cours de la réplication. Cela peut être favorisé, par exemple par la présence simultanée de deux exemplaires du génome comme on l’observe dans le VIH (virus diploïde). Ce phénomène permet au virus de se modifier rapidement.\nLe VIH a au cours de son évolution donné lieu à de nombreux sous-types. Dans les populations humaines où il y a une forte transmission de ce virus, les infections mixtes avec plusieurs sous-types ne sont pas rares et des formes recombinantes avec des caractéristiques de deux virus « parents » ont émergé."
+    },
+    {
+     "n": 16,
+     "title": "Le réassortiment génétique",
+     "text": "Une forme particulière est le réassortiment, qui peut survenir lorsque le génome du virus est segmenté, comme cela est le cas dans le virus de la grippe, influenza.\nLe virus influenza A est à l’origine un virus d’oiseaux aquatiques et dans ces espèces de nombreux types différents de ce virus sont présents. Dans de rares cas, des infections mixtes peuvent survenir en impliquant par exemple un virus d’oiseau et un virus humain. Lorsque cela survient, les segments des virus, qui sont au nombre de huit, peuvent se mélanger et donner lieu à de nombreux variants.\nLes virus issus de ces infections mixtes présentent des combinaisons variées de segments provenant des deux virus d’origine (voir figure)(théoriquement 28 = 256 possibilités de combinaisons). Il est possible qu’un de ces nouveaux virus soit particulièrement adapté à l’hôte humain et donne lieu à ce qu’on appelle une pandémie grippale, c.à.d. une expansion rapide du virus dans la population humaine non immune à ce nouveau virus.\nDes réassortiments avec des conséquences moins importantes existent également : récemment on a décrit un virus influenza A H1N2 (hémagglutinine 1, neuraminidase 2) qui est un virus réassorti à partir des deux types circulant d’influenza A, H1N1 et H3N2."
+    },
+    {
+     "n": 17,
+     "title": "Réassortiment génétique des virus",
+     "text": "Le réassortiment\nSi un virus possède un génome segmenté, et si deux variantes de ce virus infectent la même cellule , les particules virales libérées par la cellule infectée peuvent comporter un génome mosaïque, certains segments venant de l'un des virus parents, d’autres segments venant de l’autre virus.\nIl s'agit d'un processus efficace - mais il est limitée à des virus dont le génome est segmenté - jusqu'ici les seuls virus humains caractérisés avec des génomes segmentés sont des virus à ARN, en particulier les Orthomyxoviridae, les Reoviridae, les Arenaviridae, et les Bunyaviridae"
+    },
+    {
+     "n": 18,
+     "title": "Le réassortiment",
+     "text": "Le réassortiment joue un rôle important dans la nature dans l’émergnece de nouveaux virus réassortants. Il est également utile dans des expériences au laboratoire (figure 3), par exemple, dans l'attribution des fonctions aux différents segments du génome.\nPar exemple, dans un virus réassortant, si un segment provient de virus A et le reste de virus B, si le virus réassortant possède le même sérotype que le virus A, on pourra conclure que le segment provenant du virus A code pour une protéine immunogène à la surface du virus – soit une glycoprotéine de surface, soit une protéine de capside, dans le cas d’un virus nu.\nLe réassortiment est un mécanisme non-classique de la recombinaison qui n’impliquer pas de cassure de l’acide nucléique du génome viral."
+    },
+    {
+     "n": 19,
+     "title": "Fig. 3. Réassortiment des génes chez les virus à génome segmenté",
+     "text": ""
+    },
+    {
+     "n": 20,
+     "title": "Fig. 4. Réassortiment des génes entre une souche atténuée du virus de la grippe et une nouvelle souche virulente lors de l'élaboration d'un vaccin atténué contre la grippe.",
+     "text": ""
+    },
+    {
+     "n": 21,
+     "title": "Mutants de taille de plage de lyse",
+     "text": "Mutants de taille de plage de lyse\nLes plages de lyse formées par le virus mutant ont une taille anormale – elles sont soit plus grandes, soit plus petites que les plages de lyses formées par le virus sauvage.\nLa pathogénicité de ce type de mutant est parfois modifiée – un virus mutant qui se réplique moins bien produira des petites plages de lyse, et peut s’avérer moins virulent.\nRésistance aux antiviraux\nLa réplication du virus mutant n’est plus inhibée par des médicaments antiviraux. La sélection de ce type de mutant au cours de la thérapie antivirale est une possibilité qui doit être prise en compte en clinique."
+    },
+    {
+     "n": 22,
+     "title": "Mutants déficients en une enzyme virale",
+     "text": "Parmi les différentes enzymes virales, certaines ne sont pas toujours essentielles à la réplication virale.\nPar exemple, chez le virus Herpes simplex 1, la thymidine kinase n’est pas nécessaire à la réplication du virus en culture cellulaire, mais elle est importante pour l’infection des neurones in vivo.\nIl est donc possible d’isoler des virus déficients en thymidine kinase en culture cellulaire."
+    },
+    {
+     "n": 23,
+     "title": "Mutants \"chauds“& Mutants atténués",
+     "text": "Mutants \"chauds\"\nCes mutants se répliquent mieux que le virus sauvage à température élevée. Les mutants \"chauds\" peuvent s’avérer plus pathogènes que le virus sauvage, car la réplication d’un mutant \"chaud\" ne sera pas inhibée par la fièvre chez l’hôte.\nMutants atténués\nTous les mutants qui provoquent des symptômes moins sévères que le virus sauvage, ou qui résultent en une infection asymptomatique sont des mutants atténués.\nPlusieurs vaccins sont des virus atténués, et l’étude des mutations responsables de l’atténuation des symptômes aide à comprendre les mécanismes de pathogénèse chez le virus sauvage."
+    },
+    {
+     "n": 24,
+     "title": "ECHANGE DU MATÉRIEL GÉNÉTIQUE",
+     "text": "Les virus ne se reproduisent pas par voie sexuée, et les acides nucléiques de deux particules virales ne peuvent pas être échangés directement (à la manière de la conjugaison bactérienne).\nNéanmoins, les échanges génétiques entre virus peuvent avoir lieu, dans le cas où plusieurs particules virales infectent la même cellule.\nAu sein de cette cellule infectée, les génomes des différents virus peuvent se rencontrer, et éventuellement se mélanger, en employant deux mécanismes distincts :"
+    },
+    {
+     "n": 25,
+     "title": "La recombinaison classique",
+     "text": "La recombinaison classique\nLa recombinaison implique la cassure d’un brin d’acide nucléique, l’échange d’acide nucléique entre deux génomes viraux, et la religation de la cassure du brin d’acide nucléique.\nCe mécanisme \"cassure-soudure\" de recombinaison est fréquent chez les virus à ADN et chez les rétrovirus. Il est facilité par la présence d’enzymes de l’hôte capables d’effectuer la recombinaison de l’ADN.\nPar contre, ce type de recombinaison est très rare chez les virus à ARN, car il n’existe pas d’enzymes cytoplasmiques de l’hôte capables de catalyser la recombinaison de l’ARN.\nChez les Picornaviridae, une forme de recombinaison à faible efficacité a lieu. Le mécanisme semble consister en un changement de matrice en cours de la transcription de l’ARN génomique par l’ARN polymérase virale (mécanisme dit \"copy choice\", Figure 1.)"
+    },
+    {
+     "n": 26,
+     "title": "Le “copy choice”",
+     "text": "Fig. 1. Recombinaison par \"copy choice\""
+    },
+    {
+     "n": 27,
+     "title": "La recombinaison génétique",
+     "text": "La recombinaison génétique est fréquente chez les Coronaviridae , qui comme les Picornaviridae ont un génome en ARN brin (+).\nEncore une fois, le mécanisme de recombinaison dépend de l’ARN polymérase virale, et n’est pas semblable au mécanisme de recombinaison de l’ADN.\nJusqu’à présent il n’y a pas d’indication que la recombinaison génétique se produit chez les virus à ARN brin (-). Chez ces virus, l’ARN génomique reste associé à la nucléocapside pendant la réplication du génome. Il n’est donc pas disponible pour l’appariement de bases, qui est nécessaire à la recombinaison.\nLa recombinaison permet aux virus d’assimiler de l’information génétique des virus du même genre ou famille, et parfois d’un virus totalement différent. Il est également possible (notamment chez les Retroviridae) pour un virus d’incorporer de l’ADN venant du génome de la cellule hôte."
+    },
+    {
+     "n": 28,
+     "title": "Exploitation technique de la recombinaison",
+     "text": "a) Cartographie génétique – plus la distance entre deux gènes est grande, plus la recombinaison sera fréquente entre eux.\nb) Le génome d’un virus mutant peut être \"réparé\" par recombinaison avec des fragments d’ADN provenant d’un virus sauvage. Ce processus conduit à la transformation d’un virus avec un phénotype mutant en un virus sauvage, et permet d’associer le phénotype du mutant avec une région du génome viral.\nCette technique s’appelle \"marker rescue\" (littéralement, secours, ou récupération de trait) car en quelque sorte le virus mutant est \"secouru\" par l’ADN d Applications de la génétique virale"
+    },
+    {
+     "n": 29,
+     "title": "La technique de \"marker rescue« = secours, ou récupération de trait",
+     "text": ""
+    },
+    {
+     "n": 30,
+     "title": "Exploitation technique de la recombinaison. 2.",
+     "text": "L’un des vaccins contre la grippe, le FluMist (autorisé aux Etats-Unis depuis 2003, depuis 2011 en Europe) a été élaboré en exploitant certains des principes évoqués ci-dessus. Le vaccin est trivalent, c’est-à-dire qu’il contient trois souches de virus de la grippe (deux souches grippe A, et une souche de grippe B).\nChacun des trois souches qui composent le vaccin est un virus réassortant entre un virus mutant adapté au froid, et un virus sauvage.\nLes segments géniques codant pour les protéines de surface du virus de la grippe (HA - hémagglutinine et NA - neuraminidase) proviennent du virus sauvage, et les six autres segments génomiques proviennent du virus adapté au froid."
+    },
+    {
+     "n": 31,
+     "title": "Les applications vaccinales",
+     "text": "Les souches vaccinales possèdent donc les propriétés antigéniques des virus sauvages, mais en sont beaucoup moins pathogènes, car leur réplication est optimale à 25 °C, plutôt qu’à 37°C. Ainsi ils peuvent se développer dans les voies respiratoires supérieures, où il fait plus frais, mais se répliquent mal dans le tractus respiratoire inférieur, qui est plus chaud.\nL’adaptation au froid est dû à de multiples modifications dans les différents segments du génome (en dehors des segments codant pour la HA et la NA), et la réversion vers un phénotype virulent est donc peu probable.\nLe FluMist est un vaccin \"vivant\" attenué administré par voie intranasale sous forme de pulvérisation qui est capable d’induire une immunité mucosale et systémique.\nDeux vaccins réassortant \"vivant\" atténués sont actuellement disponibles pour les rotavirus (RotaTeq de Merck, et Rotarix de GSK)"
+    },
+    {
+     "n": 32,
+     "title": "La complémentation",
+     "text": "Complémentation\nLa complémentation d’un phénotype mutant indique une interaction au niveau fonctionnel, et non pas une échange au niveau des acides nucléiques. Par exemple, si nous prenons deux mutants avec une lésion ts (sensible à la température) dans des gènes différents, aucun des deux ne pourra se répliquer à une température non-permissive (par exemple 39°C).\nSi nous infectons la même cellule avec les deux virus mutants, chaque mutant peut assurer la fonction manquante de l'autre et le cycle de réplication virale pourra s’accomplir.\nNéanmoins, en l’absence de recombinaison génétique, les virions libérés par la cellule doublement infectée contiendront encore des génomes mutants ts et seront encore sensible à la température"
+    },
+    {
+     "n": 33,
+     "title": "La complémentation. 2.",
+     "text": "Il est possible d'utiliser la complémentation afin de regrouper et cartographier des mutants ts, car mutants deux mutants ts dans le même gène ne seront généralement pas en mesure de se compléter mutuellement.\nC'est un outil de base en génétique pour déterminer si les mutations se trouvent au sein d'un même gène, ou chez des gènes différents, et de déterminer le nombre minimum de gènes distinctes qui contribuent à une fonction précise."
+    },
+    {
+     "n": 34,
+     "title": "Réactivation à forte MOI",
+     "text": "Si un virus à ADN double brin est inactivé par irradiation ultraviolette, le virus peut se \"réactiver\" si l'on infecte des cellules avec le virus inactivé à une très forte multiplicité d'infection (MOI). Dans ce cas, un grand nombre de particules virales par cellule rentrent dans chaque cellule infectée, ce qui permet aux différents génomes inactivés de coopérer d'une certaine manière.\nDans un premier temps, il est probable que la complémentation permette au virus de se développer, puisque les gènes inactivés dans une particule virale peuvent être encore fonctionnels dans l'un des autres.\nLa forte MOI permet de rassembler à l'intérieur d'une même cellule, un génome complet à partir de plusieurs génomes défectueux. Comme le nombre de copies des génomes viraux augmente à cause de la réplication virale, la recombinaison peut se produire, entraînant de nouvelles permutations des différents génotypes mutés, et ce processus permet, parfois, de régénérer le virus sauvage."
+    },
+    {
+     "n": 35,
+     "title": "Les Virus Défectueux",
+     "text": "Les virus défectueux ne possèdent pas la totalité des gènes nécessaires à un cycle infectieux complet (en effet, beaucoup de virus défectueux ont incorporés des délétions dans leur génome) - et ils ont donc besoin d'un deuxième virus pour assurer les fonctions manquantes. Ce second virus est appelé un virus auxiliaire.\nLe génome d'un virus défectueux doit comprendre au minimum :\n1) les séquences qui permettent une polymérase (virale ou cellulaire) de répliquer le génome défectueux, et\n2) une séquence d’empaquetage qui permet l'incorporation du génome à l'intérieur de la particule virale. Certains virus défectueux sont capables d'assurer plus de fonctions de façon autonome."
+    },
+    {
+     "n": 36,
+     "title": "Quelques exemples de virus défectueux:",
+     "text": "Certains rétrovirus ont incorporé des séquences provenant de la cellule hôte dans leur génome au dépens des gènes viraux nécessaires pour leur réplication. Ces virus ont besoin d'un virus étroitement apparentés, qui conserve ces fonctions, comme virus auxiliaire.\nCertains virus qui sont incapables de se répliquer de façon autonome peuvent utiliser des virus non-apparentés comme virus auxiliaires.\nPar exemple, le virus de l'hépatite delta (un virus à ARN) ne code pas pour sa propre protéine d'enveloppe, mais utilise celle du virus de l'hépatite B (un virus à ADN). Dans de tels cas, le virus \"non-autonome\" est le plus souvent considéré comme un virus satellite, plutôt qu'un virus défectueux."
+    },
+    {
+     "n": 37,
+     "title": "Particules \"Défectueuse à Interférence\" (DI)",
+     "text": "La réplication du virus auxiliaire peut être moins efficace en présence du virus défectueux qu'en son absence.\nEn effet, à l'intérieur de la cellule infectée, le génome du virus défectueux est en concurrence avec celui du virus auxiliaire.\nCe phénomène est appelé \"interférence\", et les particules défectueuses responsables de ce phénomène sont connus comme des particules \"défectueux\" à interférence (DI)."
+    },
+    {
+     "n": 38,
+     "title": "Les particules DI .2.",
+     "text": "Tous les virus défectueux ne provoquent pas de l'interférence interfèrent, mais il s'agit néanmoins d'un phénomène fréquent chez les virus défectueux.\nNotez qu'il est possible que les particules DI puissent moduler la pathologie des infections naturelles. Par exemple, chez les virus des plantes, la co-infection par un virus satellite est le plus souvent associée avec phytopathologie atténuée, par rapport avec une infection par le virus auxiliaire tout seul.\nEn revanche, la co-infection par le virus de l'hépatite delta à tendance à exacerber la pathologie des infections par le virus de l'hépatite B."
+    },
+    {
+     "n": 39,
+     "title": "Le mélange phénotypique",
+     "text": "Si deux virus différents infectent la même cellule, les virus descendants peuvent contenir des composants d'enveloppe ou de capside provenant de deux virus parents. C'est ce qu'on appelle le mélange phénotypique (figure 5).\nElle n'entraîne pas de modification dans le matériel génétique, et la descendance de ces virions sera déterminée par le génome à l'intérieure de la particule virale, et non par la nature de l'enveloppe ou de la capside à l'extérieur de la particule."
+    },
+    {
+     "n": 40,
+     "title": "Le mélange phénotypique.2.",
+     "text": "Un mélange phénotypique peut se produire entre des virus apparentés, par exemple deux membres différents de la famille des Picornaviridae, ou entre des virus génétiquement distinctes, par exemple, entre un rhabdovirus et un paramyxovirus.\nDans ce dernier cas, les deux virus impliqués sont généralement enveloppés, car il semble que les contraintes moléculaires impliquées dans l'empaquetage de la nucléocapside d'un virus dans l'enveloppe d'un autre soient moins stringentes que lorsque le génome d'un virus est empaqueté dans la capside icosaédrique d'un autre virus.\nIl est également possible de produire des particules chez lesquelles l'enveloppe est entièrement dérivée d'un autre virus. Par exemple, la nucléocapside d'un rétrovirus peut être associée avec l'enveloppe d'un rhabdovirus.\nCe genre de mélange phénotypique est souvent appelé un pseudotype, et de telles particules sont désignées de pseudovirions (figure 6)."
+    },
+    {
+     "n": 41,
+     "title": "Le pseudotype décrit ci-dessus possèdent les caractéristiques d'antigénicité, d'adsorption et de pénétration du rhabdovi",
+     "text": "Le pseudotype décrit ci-dessus possèdent les caractéristiques d'antigénicité, d'adsorption et de pénétration du rhabdovirus, et ensuite, lors des étapes intracellulaires du cycle de réplication, il se comportera comme un rétrovirus.\nLes particules libérées à la fin du cycle de réplication seront des rétrovirus \"normaux\", sans l'apport de l'enveloppe du rhabdovirus.\nIl en résulte que les pseudotypes sont dotés d'un tropisme hôte modifié de façon temporaire, qui dure uniquement pendant le premier cycle de réplication. Si le génome rétroviral ne code pas pour une glycoprotéine d'enveloppe, le virus pseudotypé ne pourra assurer qu'un seul cycle de réplication.pour un virus sauvage."
+    },
+    {
+     "n": 42,
+     "title": "Le mélange phénotypique - image",
+     "text": ""
+    },
+    {
+     "n": 43,
+     "title": "La résistance aux antiviraux des virus mutants",
+     "text": "La réplication du virus mutant n’est plus inhibée par des médicaments antiviraux. La sélection de ce type de mutant au cours de la thérapie antivirale est une possibilité qui doit être prise en compte en clinique."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "vir_mult-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle est la première étape de la multiplication virale ?",
+   "o": [
+    "L'attachement",
+    "La pénétration",
+    "La décapsidation",
+    "La libération"
+   ],
+   "h": "Le virus touche d'abord la cellule.",
+   "e": "Attachement, pénétration, décapsidation, réplication, assemblage, libération.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 5,
+    "quote": "La première étape est l'entrée en contact du virus et de la cellule"
+   }
+  },
+  {
+   "id": "vir_mult-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Par quoi un virus enveloppé s'attache-t-il à la cellule ?",
+   "o": [
+    "Par ses glycoprotéines d'enveloppe",
+    "Par son acide nucléique viral",
+    "Par les protéines de sa matrice",
+    "Par les ribosomes de la cellule"
+   ],
+   "h": "Un virus nu utilise sa capside.",
+   "e": "Enveloppé : glycoprotéines ; nu : capside.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 5,
+    "quote": "pour les virus enveloppés"
+   }
+  },
+  {
+   "id": "vir_mult-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le récepteur du VIH ?",
+   "o": [
+    "La molécule CD4",
+    "L'acide sialique",
+    "Le cholestérol",
+    "L'albumine"
+   ],
+   "h": "Il donne son nom à des lymphocytes T.",
+   "e": "CD4, reconnu par la gp120 du virus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 6,
+    "quote": "récepteur spécifique de ces virus"
+   }
+  },
+  {
+   "id": "vir_mult-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le récepteur du virus de la grippe ?",
+   "o": [
+    "L'acide sialique",
+    "La molécule CD4",
+    "L'hémoglobine",
+    "La gp120"
+   ],
+   "h": "Il est présent sur les cellules respiratoires.",
+   "e": "Acides sialiques de l'arbre respiratoire.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 6,
+    "quote": "leur enveloppe se fixe sur les acides sialiques"
+   }
+  },
+  {
+   "id": "vir_mult-q005",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Que se passe-t-il pendant la décapsidation ?",
+   "o": [
+    "Le génome est libéré",
+    "La capside se forme",
+    "Le virus sort de la cellule",
+    "L'enveloppe est acquise"
+   ],
+   "h": "La capside est détruite.",
+   "e": "La capside est dégradée et le génome devient libre.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 8,
+    "quote": "débarrassé de la capside, se trouve libéré"
+   }
+  },
+  {
+   "id": "vir_mult-q006",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Comment sortent les virus enveloppés ?",
+   "o": [
+    "Par bourgeonnement",
+    "Par éclatement",
+    "Par division",
+    "Par phagocytose"
+   ],
+   "h": "Ils gagnent leur enveloppe à ce moment.",
+   "e": "Nus : éclatement ; enveloppés : bourgeonnement.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 26,
+    "quote": "par bourgeonnement - pour les virus enveloppés"
+   }
+  },
+  {
+   "id": "vir_mult-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Où se multiplient les Poxviridae ?",
+   "o": [
+    "Dans le cytoplasme",
+    "Dans le noyau",
+    "Dans la mitochondrie",
+    "Dans le milieu extérieur"
+   ],
+   "h": "C'est une exception chez les virus à ADN.",
+   "e": "Cytoplasme : ils ont leurs propres enzymes.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 13,
+    "quote": "les Poxviridae se multiplient exclusivement dans le cytoplasme"
+   }
+  },
+  {
+   "id": "vir_mult-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que fait un ARN de polarité positive dans la cellule ?",
+   "o": [
+    "Il sert directement de messager",
+    "Il est d'abord copié en ADN",
+    "Il s'intègre dans le chromosome",
+    "Il est détruit puis reconstruit"
+   ],
+   "h": "Exemple : le poliovirus.",
+   "e": "Il est immédiatement traduit en protéines.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 14,
+    "quote": "le génome est un ARN qui sert tel quel de messager"
+   }
+  },
+  {
+   "id": "vir_mult-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "De quoi a besoin un virus à ARN négatif pour se multiplier ?",
+   "o": [
+    "D'une ARN polymérase virale",
+    "D'une ADN polymérase cellulaire",
+    "D'une intégrase cellulaire",
+    "D'une protéase bactérienne"
+   ],
+   "h": "Son génome seul n'est pas infectieux.",
+   "e": "La polymérase est apportée dans le virion pour fabriquer l'ARNm.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 19,
+    "quote": "L'infection nécessite une ARN polymérase associée au virion"
+   }
+  },
+  {
+   "id": "vir_mult-q010",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Que fait la transcriptase inverse ?",
+   "o": [
+    "Elle copie l'ARN en ADN",
+    "Elle copie l'ADN en ARN",
+    "Elle coupe les protéines",
+    "Elle fusionne les membranes"
+   ],
+   "h": "C'est l'inverse du sens habituel.",
+   "e": "ARN → ADN.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 21,
+    "quote": "capacité de reproduire une molécule d'ADN à partir d'ARN"
+   }
+  },
+  {
+   "id": "vir_mult-q011",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel est le rôle de l'intégrase du VIH ?",
+   "o": [
+    "Insérer l'ADN viral dans le chromosome",
+    "Transformer l'ARN viral en ADN",
+    "Découper les protéines virales",
+    "Détacher les nouveaux virus"
+   ],
+   "h": "L'ADN devient alors « proviral ».",
+   "e": "Elle clive l'ADN de la cellule et y intègre l'ADN viral.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 24,
+    "quote": "Grâce à l'intégrase virale"
+   }
+  },
+  {
+   "id": "vir_mult-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Pourquoi les virus à ARN mutent-ils plus que les virus à ADN ?",
+   "o": [
+    "Leur polymérase ne corrige pas ses erreurs",
+    "Leur capside est toujours plus fragile",
+    "Leur génome est toujours plus long",
+    "Leur cellule hôte se divise plus vite"
+   ],
+   "h": "Il manque une activité de relecture.",
+   "e": "Pas de mécanisme correcteur (exonucléase 3'-5').",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 3,
+    "quote": "mécanismes correcteurs"
+   }
+  },
+  {
+   "id": "vir_mult-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'une quasi-espèce ?",
+   "o": [
+    "Un mélange de virus mutants chez un même hôte",
+    "Un nouveau virus venu d'un animal",
+    "Un virus qui a perdu sa capside",
+    "Une famille de virus proches des bactéries"
+   ],
+   "h": "Exemple : le VIH, l'hépatite C.",
+   "e": "Population variée de mutants dans un même hôte ; aide à échapper à l'immunité.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 4,
+    "quote": "on parle de « quasi-espèce »"
+   }
+  },
+  {
+   "id": "vir_mult-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qu'un mutant thermosensible ?",
+   "o": [
+    "Il se réplique à basse température seulement",
+    "Il se réplique mieux pendant la fièvre",
+    "Il survit à la stérilisation",
+    "Il produit de la chaleur"
+   ],
+   "h": "31 °C oui, 39 °C non.",
+   "e": "Actif à 31 °C, inactif à 39 °C.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 10,
+    "quote": "Mutants thermosensibles (ts)"
+   }
+  },
+  {
+   "id": "vir_mult-q015",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "À quoi servent les mutants atténués ?",
+   "o": [
+    "À fabriquer des vaccins",
+    "À traiter les cancers",
+    "À produire des antibiotiques",
+    "À désinfecter les surfaces"
+   ],
+   "h": "Ils donnent peu ou pas de symptômes.",
+   "e": "Plusieurs vaccins sont des virus atténués.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 23,
+    "quote": "Plusieurs vaccins sont des virus atténués"
+   }
+  },
+  {
+   "id": "vir_mult-q016",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quel virus peut faire un réassortiment ?",
+   "o": [
+    "Un virus à génome segmenté",
+    "Un virus sans enveloppe",
+    "Un virus à ADN circulaire",
+    "Un virus sans capside"
+   ],
+   "h": "Il échange des segments entiers.",
+   "e": "Le réassortiment demande un génome segmenté, comme la grippe.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 17,
+    "quote": "limitée à des virus dont le génome est segmenté"
+   }
+  },
+  {
+   "id": "vir_mult-q017",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Combien de segments a le génome de la grippe A ?",
+   "o": [
+    "8",
+    "2",
+    "5",
+    "12"
+   ],
+   "h": "2 puissance ce nombre donne 256.",
+   "e": "8 segments, donc 256 combinaisons possibles.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 16,
+    "quote": "qui sont au nombre de huit"
+   }
+  },
+  {
+   "id": "vir_mult-q018",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Que se passe-t-il lors d'une recombinaison classique ?",
+   "o": [
+    "Une cassure puis une soudure du génome",
+    "Un échange de segments sans cassure",
+    "Un mélange des enveloppes seulement",
+    "Une perte complète du génome"
+   ],
+   "h": "Le réassortiment, lui, ne casse rien.",
+   "e": "« Cassure-soudure », fréquente chez les virus à ADN et les rétrovirus.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 25,
+    "quote": "La recombinaison implique la cassure d'un brin"
+   }
+  },
+  {
+   "id": "vir_mult-q019",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce que le mélange phénotypique ?",
+   "o": [
+    "Un mélange d'enveloppes ou de capsides",
+    "Un échange de gènes entre deux virus",
+    "Une mutation causée par les UV",
+    "Une intégration dans le chromosome"
+   ],
+   "h": "Le génome ne change pas.",
+   "e": "Le matériel génétique n'est pas modifié.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 39,
+    "quote": "C'est ce qu'on appelle le mélange phénotypique"
+   }
+  },
+  {
+   "id": "vir_mult-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelles voies de pénétration existent pour les virus enveloppés ?",
+   "o": [
+    "La fusion des membranes",
+    "L'endocytose suivie de fusion",
+    "La division cellulaire",
+    "La conjugaison"
+   ],
+   "h": "Le VIH utilise la première.",
+   "e": "Fusion directe (VIH) ou endocytose puis fusion (grippe).",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 7,
+    "quote": "par fusion de l'enveloppe virale et de la membrane cytoplasmique"
+   }
+  },
+  {
+   "id": "vir_mult-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quels virus utilisent la transcriptase inverse ?",
+   "o": [
+    "Le VIH",
+    "Le virus de l'hépatite B",
+    "Le poliovirus",
+    "Le virus de la grippe",
+    "Le virus de la rage"
+   ],
+   "h": "Un rétrovirus et un hépadnavirus.",
+   "e": "Retroviridae et Hepadnaviridae.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 21,
+    "quote": "d'un produit de transcription pour les Hepadnaviridae"
+   }
+  },
+  {
+   "id": "vir_mult-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Cite dans l'ordre les 6 étapes de la multiplication virale.",
+   "a": [
+    "Attachement",
+    "Pénétration",
+    "Décapsidation",
+    "Réplication",
+    "Assemblage et maturation",
+    "Libération"
+   ],
+   "h": "De l'extérieur vers l'extérieur.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 2,
+    "quote": "1.L'ATTACHEMENT"
+   }
+  },
+  {
+   "id": "vir_mult-o002",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Compare la réplication des virus à ARN positif et à ARN négatif.",
+   "a": [
+    "Positif : l'ARN est directement traduit en protéines, comme le poliovirus",
+    "Négatif : il faut d'abord fabriquer un ARNm avec une polymérase virale, comme la grippe ou la rage"
+   ],
+   "h": "Lequel est lu directement ?",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v82",
+    "slide": 14,
+    "quote": "il faut passer par un ARN messager de polarité positive"
+   }
+  },
+  {
+   "id": "vir_mult-o003",
+   "type": "open",
+   "c": 4,
+   "t": 1,
+   "q": "Compare mutation, recombinaison et réassortiment.",
+   "a": [
+    "Mutation : erreur de copie, fréquente chez les virus à ARN",
+    "Recombinaison : cassure et soudure entre deux génomes",
+    "Réassortiment : échange de segments entiers, seulement si le génome est segmenté"
+   ],
+   "h": "Erreur, cassure, échange.",
+   "tags": [],
+   "source": {
+    "doc": "vir_mult-v83",
+    "slide": 2,
+    "quote": "Les génomes viraux peuvent être modifiés par la mutation ou par la recombinaison"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Multiplication et variation génétique des virus",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Les 6 étapes",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "De l'entrée à la sortie",
+     "rows": [
+      [
+       "**1. Attachement**",
+       "Capside (virus nu) ou glycoprotéines (enveloppé) sur un **récepteur**"
+      ],
+      [
+       "**2. Pénétration**",
+       "Phagocytose (nu), **fusion** ou endocytose + fusion (enveloppé)"
+      ],
+      [
+       "**3. Décapsidation**",
+       "Le **génome est libéré**"
+      ],
+      [
+       "**4. Réplication**",
+       "La cellule copie le génome et les protéines du virus"
+      ],
+      [
+       "**5. Assemblage**",
+       "Le génome entre dans une nouvelle capside"
+      ],
+      [
+       "**6. Libération**",
+       "**Éclatement** (nu), **bourgeonnement** (enveloppé)"
+      ]
+     ],
+     "head": [
+      "Étape",
+      "Ce qui se passe"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "mnemo",
+     "t": "« **A**vant **P**âques, **D**eux **R**ats **A**iment **L**ire » : Attachement, Pénétration, Décapsidation, Réplication, Assemblage, Libération.",
+     "hc": true
+    },
+    {
+     "id": "b4",
+     "k": "val",
+     "t": "Récepteurs : **CD4** pour le VIH (par la gp120), **acide sialique** pour la grippe."
+    },
+    {
+     "id": "b5",
+     "k": "val",
+     "t": "Une cellule produit 100 à 1000 virus. Cycle : 4 à 8 h (polio), plus de 40 h (herpès)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Réplication selon le génome",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Qui fait quoi ?",
+     "rows": [
+      [
+       "**ADN**",
+       "Dans le **noyau** (sauf **poxvirus** : cytoplasme)",
+       "Herpès"
+      ],
+      [
+       "**ARN +**",
+       "Lu **directement** comme un ARNm",
+       "Polio"
+      ],
+      [
+       "**ARN −**",
+       "Il faut une **polymérase virale** pour faire l'ARNm",
+       "Grippe, rage"
+      ],
+      [
+       "**Transcription inverse**",
+       "**ARN → ADN**",
+       "VIH, hépatite B"
+      ]
+     ],
+     "head": [
+      "Génome",
+      "Comment",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "VIH : transcriptase inverse, puis **intégrase** qui insère l'ADN viral dans le chromosome (ADN **proviral**)."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Herpès : protéines très précoces, précoces, puis tardives."
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "3. Mutations",
+     "sec": 3
+    },
+    {
+     "id": "b11",
+     "k": "meca",
+     "t": "Les virus à **ARN** mutent plus : leur polymérase **ne corrige pas** ses erreurs."
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "**Quasi-espèce** = mélange de mutants chez un même hôte (VIH, hépatite C) : échappe à l'immunité et aux traitements."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Mutants : **thermosensible** (31 °C oui, 39 °C non), **atténué** (vaccins), **résistant** aux antiviraux."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. Échanges entre virus",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "table",
+     "cap": "Deux virus dans la même cellule",
+     "rows": [
+      [
+       "**Recombinaison**",
+       "Cassure et soudure",
+       "Oui"
+      ],
+      [
+       "**Réassortiment**",
+       "Échange de **segments** entiers (grippe)",
+       "Oui"
+      ],
+      [
+       "**Complémentation**",
+       "Chaque virus fournit la fonction qui manque à l'autre",
+       "Non"
+      ],
+      [
+       "**Mélange phénotypique**",
+       "Mélange d'enveloppes ou de capsides",
+       "Non"
+      ]
+     ],
+     "head": [
+      "Mécanisme",
+      "Ce qui se passe",
+      "Génome changé ?"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "clin",
+     "t": "Grippe : **mutations** = glissement (drift), **réassortiment** = nouveau virus, donc **pandémie**."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Multiplication et variation génétique des virus : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Les 6 étapes",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "table",
+     "cap": "De l'entrée à la sortie",
+     "rows": [
+      [
+       "**1. Attachement**",
+       "Capside (virus nu) ou glycoprotéines (enveloppé) sur un **récepteur**"
+      ],
+      [
+       "**2. Pénétration**",
+       "Phagocytose (nu), **fusion** ou endocytose + fusion (enveloppé)"
+      ],
+      [
+       "**3. Décapsidation**",
+       "Le **génome est libéré**"
+      ],
+      [
+       "**4. Réplication**",
+       "La cellule copie le génome et les protéines du virus"
+      ],
+      [
+       "**5. Assemblage**",
+       "Le génome entre dans une nouvelle capside"
+      ],
+      [
+       "**6. Libération**",
+       "**Éclatement** (nu), **bourgeonnement** (enveloppé)"
+      ]
+     ],
+     "head": [
+      "Étape",
+      "Ce qui se passe"
+     ]
+    },
+    {
+     "id": "b3",
+     "k": "mnemo",
+     "t": "« **A**vant **P**âques, **D**eux **R**ats **A**iment **L**ire » : Attachement, Pénétration, Décapsidation, Réplication, Assemblage, Libération.",
+     "hc": true
+    },
+    {
+     "id": "b4",
+     "k": "val",
+     "t": "Récepteurs : **CD4** pour le VIH (par la gp120), **acide sialique** pour la grippe."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Réplication selon le génome",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "table",
+     "cap": "Qui fait quoi ?",
+     "rows": [
+      [
+       "**ADN**",
+       "Dans le **noyau** (sauf **poxvirus** : cytoplasme)",
+       "Herpès"
+      ],
+      [
+       "**ARN +**",
+       "Lu **directement** comme un ARNm",
+       "Polio"
+      ],
+      [
+       "**ARN −**",
+       "Il faut une **polymérase virale** pour faire l'ARNm",
+       "Grippe, rage"
+      ],
+      [
+       "**Transcription inverse**",
+       "**ARN → ADN**",
+       "VIH, hépatite B"
+      ]
+     ],
+     "head": [
+      "Génome",
+      "Comment",
+      "Exemple"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "VIH : transcriptase inverse, puis **intégrase** qui insère l'ADN viral dans le chromosome (ADN **proviral**)."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Mutations",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "meca",
+     "t": "Les virus à **ARN** mutent plus : leur polymérase **ne corrige pas** ses erreurs."
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Quasi-espèce** = mélange de mutants chez un même hôte (VIH, hépatite C) : échappe à l'immunité et aux traitements."
+    },
+    {
+     "id": "b11",
+     "k": "h2",
+     "t": "4. Échanges entre virus",
+     "sec": 4
+    },
+    {
+     "id": "b12",
+     "k": "table",
+     "cap": "Deux virus dans la même cellule",
+     "rows": [
+      [
+       "**Recombinaison**",
+       "Cassure et soudure",
+       "Oui"
+      ],
+      [
+       "**Réassortiment**",
+       "Échange de **segments** entiers (grippe)",
+       "Oui"
+      ],
+      [
+       "**Complémentation**",
+       "Chaque virus fournit la fonction qui manque à l'autre",
+       "Non"
+      ],
+      [
+       "**Mélange phénotypique**",
+       "Mélange d'enveloppes ou de capsides",
+       "Non"
+      ]
+     ],
+     "head": [
+      "Mécanisme",
+      "Ce qui se passe",
+      "Génome changé ?"
+     ]
+    },
+    {
+     "id": "b13",
+     "k": "clin",
+     "t": "Grippe : **mutations** = glissement (drift), **réassortiment** = nouveau virus, donc **pandémie**."
+    }
+   ]
+  }
+ }
+}
