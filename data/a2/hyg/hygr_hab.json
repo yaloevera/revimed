@@ -1,0 +1,654 @@
+{
+ "schema": 1,
+ "id": "hygr_hab",
+ "v": 1,
+ "title": "Habitat",
+ "h1": "Hygiène : habitat",
+ "lead": "Questions 26 à 33, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 26 à 33",
+ "sections": [
+  "1. Le logement sain",
+  "2. Air intérieur",
+  "3. Lumière, bruit, chauffage"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_hab-hrhab",
+   "name": "Réponses d'hygiène, questions 26 à 33",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 26,
+     "title": "Logement : définition, risques et accidents domestiques",
+     "text": "Définition : espace destiné à l'habitation humaine et au bien-être des occupants.\nNotions :\nSalubrité → milieu favorable à la santé.\nInsalubrité → milieu pouvant nuire à la santé.\nConfort → bien-être matériel.\nRisques liés au logement :\nPollution de l'air.\nHumidité et moisissures.\nIntoxication au CO.\nRadon.\nBruit.\nMaladies infectieuses.\nAccidents domestiques :\nChutes.\nBrûlures.\nNoyades.\nIntoxications.\nÉlectrocutions.\nAsphyxies."
+    },
+    {
+     "n": 27,
+     "title": "Recommandations pour un logement sain",
+     "text": "Un logement sain doit assurer :\nBesoins Recommandations\nPhysiologiques Air pur, eau potable, température adaptée\nHygiéniques Nettoyage, ventilation, évacuation des déchets\nSécurité Installation électrique sûre, prévention des chutes\nPsychosociaux Intimité, espace suffisant, confort\nÀ retenir : un logement sain doit être propre, ventilé, éclairé et sécurisé."
+    },
+    {
+     "n": 28,
+     "title": "Ambiance thermique, viciation de l'air et ventilation",
+     "text": "Ambiance thermique :\nElle dépend de :\nTempérature.\nHumidité.\nVitesse de l'air.\nRayonnement.\nViciation de l'air :\nDégradation de la qualité de l'air intérieur.\nCauses → mauvaise ventilation, accumulation de CO₂, odeurs et humidité.\nSignes :\nCéphalées.\nFatigue.\nSomnolence.\nIrritation des muqueuses.\nDifficultés de concentration.\nVentilation :\nRenouvellement de l'air intérieur.\nTypes :\n1. Naturelle → fenêtres et ouvertures.\n2. Mécanique → appareils de ventilation.\n3. VMC → extraction et renouvellement contrôlés.\nRôle → éliminer humidité, odeurs, CO₂ et polluants."
+    },
+    {
+     "n": 29,
+     "title": "Pollution de l'air intérieur : radon, moisissures et humidité",
+     "text": "Radon :\nGaz radioactif naturel.\nProvient du sol.\nPeut s'accumuler dans les bâtiments.\nAugmente le risque de cancer pulmonaire.\nHumidité :\nCauses :\nInfiltrations.\nFuites.\nCondensation.\nRemontées capillaires.\nMoisissures :\nAspergillus.\nPenicillium.\nAlternaria.\nCladosporium.\nEffets :\nAllergies.\nAsthme.\nIrritation respiratoire.\nPrévention :\nVentilation.\nRéparation des fuites.\nRéduction de l'humidité.\nNettoyage des surfaces contaminées."
+    },
+    {
+     "n": 30,
+     "title": "Éclairage naturel et artificiel",
+     "text": "Éclairage naturel :\nProvient du soleil.\nAméliore le confort visuel.\nParticipe à la régulation des rythmes biologiques.\nÉclairage artificiel :\nLampes à incandescence.\nLampes fluorescentes.\nLampes LED.\nConditions d'un bon éclairage :\nIntensité suffisante.\nRépartition uniforme.\nAbsence d'éblouissement.\nAbsence de scintillement gênant."
+    },
+    {
+     "n": 31,
+     "title": "Bruit dans le logement : voies de pénétration et prévention",
+     "text": "Définition : son indésirable qui perturbe le confort et la santé.\nSources extérieures :\nCirculation.\nIndustrie.\nChantiers.\nTransports.\nSources intérieures :\nÉlectroménager.\nAscenseurs.\nConversations.\nInstallations sanitaires.\nVoies de pénétration :\nVoie Passage du bruit\nAérienne Fenêtres, portes et ouvertures\nSolidienne Murs, sols et plafonds\nEffets :\nTroubles du sommeil.\nStress.\nIrritabilité.\nDifficultés de concentration.\nTroubles auditifs après exposition importante.\nPrévention :\nIsolation acoustique.\nFenêtres adaptées.\nÉloignement des sources de bruit.\nRespect des horaires de tranquillité."
+    },
+    {
+     "n": 32,
+     "title": "Chauffage et entretien du logement ; déchets",
+     "text": "Chauffage local :\nAppareils individuels.\nRisque d'incendie.\nRisque d'intoxication au CO.\nChauffage central :\nRépartition uniforme de la chaleur.\nRéglage centralisé.\nMoins de combustion dans les pièces.\nEntretien du logement :\nNettoyage régulier.\nVentilation.\nEntretien des installations.\nLavage de la literie.\nLutte contre les insectes et rongeurs.\nPrévention des maladies :\nHygiène des mains.\nEau potable.\nNettoyage des surfaces.\nÉvacuation des déchets.\nCollecte sélective :\nSéparation des déchets :\nPapier et carton.\nPlastique.\nVerre.\nDéchets dangereux."
+    },
+    {
+     "n": 33,
+     "title": "Syndrome des bâtiments malsains",
+     "text": "Définition : ensemble de symptômes apparaissant chez les personnes qui occupent un\nbâtiment et diminuant généralement après leur départ.\nCauses :\nMauvaise ventilation.\nPolluants chimiques.\nMoisissures.\nAcariens.\nClimatisation mal entretenue.\nSignes :\nCéphalées.\nFatigue.\nIrritation des yeux.\nToux.\nIrritation du nez et de la gorge.\nDifficultés de concentration.\nPrévention :\nBonne ventilation.\nEntretien de la climatisation.\nNettoyage régulier.\nRéduction des polluants."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_hab-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Comment appelle-t-on un milieu qui peut nuire à la santé ?",
+   "o": [
+    "Insalubrité",
+    "Salubrité",
+    "Confort",
+    "Intimité"
+   ],
+   "h": "C'est un contraire.",
+   "e": "Salubrité : milieu favorable à la santé.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 26,
+    "quote": "milieu pouvant nuire à la santé"
+   }
+  },
+  {
+   "id": "hygr_hab-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel système assure une extraction et un renouvellement contrôlés de l'air ?",
+   "o": [
+    "La VMC",
+    "La fenêtre",
+    "La climatisation",
+    "Le chauffage central"
+   ],
+   "h": "Trois lettres.",
+   "e": "Naturelle : fenêtres ; mécanique : appareils ; VMC : contrôlée.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 28,
+    "quote": "extraction et renouvellement contrôlés"
+   }
+  },
+  {
+   "id": "hygr_hab-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel risque augmente avec le radon ?",
+   "o": [
+    "Le cancer pulmonaire",
+    "Le cancer de la peau",
+    "La leucémie aiguë",
+    "Le cancer du foie"
+   ],
+   "h": "C'est un gaz, on le respire.",
+   "e": "Radon : gaz radioactif naturel venu du sol.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 29,
+    "quote": "Augmente le risque de cancer pulmonaire"
+   }
+  },
+  {
+   "id": "hygr_hab-q004",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Qu'est-ce qui caractérise le syndrome des bâtiments malsains ?",
+   "o": [
+    "Les symptômes diminuent après le départ du bâtiment",
+    "Les symptômes apparaissent une semaine après le départ",
+    "Les symptômes ne touchent que les enfants",
+    "Les symptômes sont toujours mortels"
+   ],
+   "h": "Que se passe-t-il quand on sort ?",
+   "e": "Causes : ventilation, polluants, moisissures, acariens, climatisation.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 33,
+    "quote": "diminuant généralement après leur départ"
+   }
+  },
+  {
+   "id": "hygr_hab-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quels besoins sont psychosociaux dans un logement ?",
+   "o": [
+    "Intimité",
+    "Espace suffisant",
+    "Eau potable",
+    "Air pur"
+   ],
+   "h": "Les deux autres sont physiologiques.",
+   "e": "Psychosociaux : intimité, espace suffisant, confort.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 27,
+    "quote": "Intimité, espace suffisant, confort"
+   }
+  },
+  {
+   "id": "hygr_hab-m002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Comment doit être un logement sain ?",
+   "o": [
+    "Propre",
+    "Ventilé",
+    "Éclairé",
+    "Sécurisé",
+    "Isolé de tout air extérieur"
+   ],
+   "h": "Quatre mots à retenir.",
+   "e": "Propre, ventilé, éclairé et sécurisé.",
+   "n": 4,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 27,
+    "quote": "propre, ventilé, éclairé et sécurisé"
+   }
+  },
+  {
+   "id": "hygr_hab-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels signes donne un air intérieur vicié ?",
+   "o": [
+    "Céphalées",
+    "Somnolence",
+    "Muqueuses irritées",
+    "Ictère",
+    "Protéinurie"
+   ],
+   "h": "On respire mal et on fatigue.",
+   "e": "Aussi fatigue et difficultés de concentration.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 28,
+    "quote": "Irritation des muqueuses"
+   }
+  },
+  {
+   "id": "hygr_hab-m004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Lesquelles sont des moisissures du logement ?",
+   "o": [
+    "Aspergillus",
+    "Penicillium",
+    "Cladosporium",
+    "Shigella",
+    "Brucella"
+   ],
+   "h": "Les deux autres sont des bactéries.",
+   "e": "Aussi Alternaria.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 29,
+    "quote": "Aspergillus"
+   }
+  },
+  {
+   "id": "hygr_hab-m005",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelles conditions donnent un bon éclairage ?",
+   "o": [
+    "Répartition uniforme",
+    "Absence d'éblouissement",
+    "Scintillement permanent",
+    "Intensité très faible"
+   ],
+   "h": "Les yeux ne doivent pas fatiguer.",
+   "e": "Intensité suffisante, uniforme, sans éblouissement ni scintillement gênant.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 30,
+    "quote": "Répartition uniforme"
+   }
+  },
+  {
+   "id": "hygr_hab-m006",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Par où passe le bruit par voie solidienne ?",
+   "o": [
+    "Murs",
+    "Sols",
+    "Plafonds",
+    "Fenêtres",
+    "Portes"
+   ],
+   "h": "Solidienne = à travers les solides.",
+   "e": "Voie aérienne : fenêtres, portes et ouvertures.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 31,
+    "quote": "Murs, sols et plafonds"
+   }
+  },
+  {
+   "id": "hygr_hab-m007",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels sont les risques du chauffage local ?",
+   "o": [
+    "Incendie",
+    "Intoxication au CO",
+    "Fluorose",
+    "Accident de décompression"
+   ],
+   "h": "La combustion se fait dans la pièce.",
+   "e": "Chauffage central : chaleur uniforme, moins de combustion.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 32,
+    "quote": "Risque d'incendie"
+   }
+  },
+  {
+   "id": "hygr_hab-o001",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Humidité et moisissures du logement : causes, effets et prévention.",
+   "a": [
+    "Causes : infiltrations, fuites, condensation, remontées capillaires",
+    "Effets : allergies, asthme, irritation respiratoire",
+    "Prévention : ventiler, réparer les fuites, réduire l'humidité, nettoyer"
+   ],
+   "h": "D'où vient l'eau ?",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 29,
+    "quote": "Remontées capillaires"
+   }
+  },
+  {
+   "id": "hygr_hab-o002",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Bruit dans le logement : effets et prévention.",
+   "a": [
+    "Troubles du sommeil, stress, irritabilité, difficultés de concentration, troubles auditifs",
+    "Isolation acoustique, fenêtres adaptées, éloignement des sources, horaires de tranquillité"
+   ],
+   "h": "Pense à la nuit.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hab-hrhab",
+    "slide": 31,
+    "quote": "Isolation acoustique"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : habitat",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Le logement sain",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "26. Logement : définition et risques"
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Espace destiné à l'habitation humaine et au bien-être des occupants"
+    },
+    {
+     "id": "b4",
+     "k": "list",
+     "items": [
+      "**Salubrité :** Favorable à la santé",
+      "**Insalubrité :** Peut nuire à la santé",
+      "**Confort :** Bien-être matériel"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "list",
+     "items": [
+      "**Risques :** pollution de l'air, humidité et moisissures, CO, radon, bruit, maladies infectieuses"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "clin",
+     "t": "**Accidents :** chutes, brûlures, noyades, intoxications, électrocutions, asphyxies"
+    },
+    {
+     "id": "b7",
+     "k": "h3",
+     "t": "27. Logement sain"
+    },
+    {
+     "id": "b8",
+     "k": "note",
+     "t": "**Règle :** **propre, ventilé, éclairé et sécurisé**"
+    },
+    {
+     "id": "b9",
+     "k": "table",
+     "rows": [
+      [
+       "**Physiologiques**",
+       "Air pur, eau potable, température adaptée"
+      ],
+      [
+       "**Hygiéniques**",
+       "Nettoyage, ventilation, évacuation des déchets"
+      ],
+      [
+       "**Sécurité**",
+       "Installation électrique sûre, prévention des chutes"
+      ],
+      [
+       "**Psychosociaux**",
+       "Intimité, espace suffisant, confort"
+      ]
+     ],
+     "head": [
+      "Besoins",
+      "Recommandations"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "2. Air intérieur",
+     "sec": 2
+    },
+    {
+     "id": "b11",
+     "k": "h3",
+     "t": "28. Ambiance thermique, air vicié, ventilation"
+    },
+    {
+     "id": "b12",
+     "k": "list",
+     "items": [
+      "**Ambiance thermique :** dépend de la température, de l'humidité, de la vitesse de l'air, du rayonnement"
+     ]
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Air vicié = qualité de l'air intérieur dégradée"
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "items": [
+      "**Causes :** mauvaise ventilation, CO₂ accumulé, odeurs, humidité"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "clin",
+     "t": "**Signes :** céphalées, fatigue, somnolence, muqueuses irritées, difficultés de concentration"
+    },
+    {
+     "id": "b16",
+     "k": "list",
+     "items": [
+      "**Rôle de la ventilation :** renouveler l'air intérieur pour éliminer humidité, odeurs, CO₂ et polluants"
+     ]
+    },
+    {
+     "id": "b17",
+     "k": "list",
+     "items": [
+      "**Naturelle :** Fenêtres et ouvertures",
+      "**Mécanique :** Appareils de ventilation",
+      "**VMC :** Extraction et renouvellement contrôlés"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "h3",
+     "t": "29. Radon, humidité, moisissures"
+    },
+    {
+     "id": "b19",
+     "k": "table",
+     "rows": [
+      [
+       "**Origine**",
+       "Gaz **radioactif** naturel, vient du **sol**, s'accumule dans les bâtiments",
+       "Infiltrations, fuites, condensation, remontées capillaires",
+       "Aspergillus, Penicillium, Alternaria, Cladosporium"
+      ],
+      [
+       "**Effets**",
+       "**Cancer pulmonaire**",
+       "Favorise les moisissures",
+       "Allergies, asthme, irritation respiratoire"
+      ]
+     ],
+     "head": [
+      "",
+      "Radon",
+      "Humidité",
+      "Moisissures"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "note",
+     "t": "**Prévention :** ventiler, réparer les fuites, réduire l'humidité, nettoyer les surfaces contaminées"
+    },
+    {
+     "id": "b21",
+     "k": "h2",
+     "t": "3. Lumière, bruit, chauffage",
+     "sec": 3
+    },
+    {
+     "id": "b22",
+     "k": "h3",
+     "t": "30. Éclairage"
+    },
+    {
+     "id": "b23",
+     "k": "list",
+     "items": [
+      "**Naturel :** Soleil. Confort visuel, **rythmes biologiques**",
+      "**Artificiel :** Lampes à incandescence, fluorescentes, LED"
+     ]
+    },
+    {
+     "id": "b24",
+     "k": "note",
+     "t": "**Règle :** bon éclairage = **suffisant, uniforme, sans éblouissement, sans scintillement** gênant"
+    },
+    {
+     "id": "b25",
+     "k": "h3",
+     "t": "31. Bruit"
+    },
+    {
+     "id": "b26",
+     "k": "def",
+     "t": "Son **indésirable** qui perturbe le confort et la santé"
+    },
+    {
+     "id": "b27",
+     "k": "list",
+     "items": [
+      "**Sources extérieures :** Circulation, industrie, chantiers, transports",
+      "**Sources intérieures :** Électroménager, ascenseurs, conversations, installations sanitaires"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "list",
+     "items": [
+      "**Voie aérienne :** Fenêtres, portes, ouvertures",
+      "**Voie solidienne :** Murs, sols, plafonds"
+     ]
+    },
+    {
+     "id": "b29",
+     "k": "clin",
+     "t": "**Effets :** troubles du sommeil, stress, irritabilité, difficultés de concentration, troubles auditifs après exposition importante"
+    },
+    {
+     "id": "b30",
+     "k": "note",
+     "t": "**Prévention :** isolation acoustique, fenêtres adaptées, s'éloigner des sources, respecter les horaires de tranquillité"
+    },
+    {
+     "id": "b31",
+     "k": "h3",
+     "t": "32. Chauffage, entretien, déchets"
+    },
+    {
+     "id": "b32",
+     "k": "list",
+     "items": [
+      "**Chauffage local :** Appareils individuels. Risque d'**incendie** et de **CO**",
+      "**Chauffage central :** Chaleur **uniforme**, réglage centralisé, moins de combustion dans les pièces"
+     ]
+    },
+    {
+     "id": "b33",
+     "k": "list",
+     "items": [
+      "**Entretien :** nettoyage régulier, ventilation, entretien des installations, lavage de la literie, lutte contre insectes et rongeurs"
+     ]
+    },
+    {
+     "id": "b34",
+     "k": "note",
+     "t": "**Prévention :** hygiène des mains, eau potable, nettoyage des surfaces, évacuation des déchets"
+    },
+    {
+     "id": "b35",
+     "k": "list",
+     "items": [
+      "**Tri des déchets :** collecte sélective : papier et carton, plastique, verre, déchets dangereux"
+     ]
+    },
+    {
+     "id": "b36",
+     "k": "h3",
+     "t": "33. Syndrome des bâtiments malsains"
+    },
+    {
+     "id": "b37",
+     "k": "def",
+     "t": "Symptômes des occupants d'un bâtiment, qui **diminuent quand ils en sortent**"
+    },
+    {
+     "id": "b38",
+     "k": "list",
+     "items": [
+      "**Causes :** mauvaise ventilation, polluants chimiques, moisissures, acariens, climatisation mal entretenue"
+     ]
+    },
+    {
+     "id": "b39",
+     "k": "clin",
+     "t": "**Signes :** céphalées, fatigue, toux, yeux, nez et gorge irrités, difficultés de concentration"
+    },
+    {
+     "id": "b40",
+     "k": "note",
+     "t": "**Prévention :** bonne ventilation, entretien de la climatisation, nettoyage régulier, moins de polluants"
+    }
+   ]
+  },
+  "short": null
+ }
+}

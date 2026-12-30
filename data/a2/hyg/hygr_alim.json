@@ -1,0 +1,1444 @@
+{
+ "schema": 1,
+ "id": "hygr_alim",
+ "v": 1,
+ "title": "Alimentation",
+ "h1": "Hygiène : alimentation",
+ "lead": "Questions 45 à 63, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 45 à 63",
+ "sections": [
+  "1. Comportement et besoins",
+  "2. Protéines, lipides, glucides",
+  "3. Vitamines et minéraux",
+  "4. Groupes d'aliments"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_alim-hralim",
+   "name": "Réponses d'hygiène, questions 45 à 63",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 45,
+     "title": "Comportement alimentaire : facteurs influençant les choix alimentaires",
+     "text": "Définition : ensemble des comportements liés au choix et à la consommation des aliments.\nFacteurs influençant les choix :\nFacteurs Exemples\nBiologiques Faim, âge, besoins énergétiques\nPsychologiques Stress, émotions, préférences\nSociaux Famille, entourage\nCulturels Traditions, religion\nÉconomiques Prix, revenus\nEnvironnementaux Publicité, disponibilité des aliments\nNotions importantes :\nFaim → besoin physiologique de manger.\nAppétit → envie de manger.\nSatiété → sensation de ne plus avoir faim."
+    },
+    {
+     "n": 46,
+     "title": "Troubles du comportement alimentaire : anorexie, boulimie et peur de",
+     "text": "grossir\n1. Anorexie mentale\nCaractéristiques :\nRestriction alimentaire.\nPeur intense de grossir.\nImage corporelle déformée.\nPoids très faible.\nConséquences :\nAmaigrissement.\nFatigue.\nAménorrhée possible.\nBradycardie.\nCarences nutritionnelles.\n2. Boulimie\nCaractéristiques :\nCrises alimentaires.\nPerte de contrôle.\nIngestion excessive d'aliments.\nComportements compensatoires.\nComportements compensatoires :\nVomissements provoqués.\nLaxatifs.\nJeûne.\nSport excessif.\nConséquences :\nDéshydratation.\nTroubles électrolytiques.\nÉrosion dentaire.\nTroubles digestifs.\n3. Peur excessive de grossir\nRestriction alimentaire.\nÉvitement de certains aliments.\nPréoccupation excessive du poids.\nInsatisfaction corporelle."
+    },
+    {
+     "n": 47,
+     "title": "Besoins énergétiques et métabolisme de base",
+     "text": "Définition : quantité d'énergie nécessaire pour assurer le fonctionnement de l'organisme.\nLes trois composantes :\n1. Métabolisme de base.\n2. Thermogenèse alimentaire.\n3. Activité physique.\nMétabolisme de base :\nÉnergie nécessaire au maintien des fonctions vitales au repos.\nIl assure :\nRespiration.\nCirculation sanguine.\nFonctionnement du cœur.\nActivité du cerveau.\nMaintien de la température.\nFacteurs influençant le métabolisme :\nÂge.\nSexe.\nPoids.\nTaille.\nMasse musculaire.\nHormones.\nGrossesse.\nMaladies."
+    },
+    {
+     "n": 48,
+     "title": "Apport énergétique inadéquat : sous-alimentation, suralimentation et",
+     "text": "obésité\n1. Sous-alimentation\nApport énergétique inférieur aux besoins.\nConséquences :\nAmaigrissement.\nFatigue.\nPerte musculaire.\nCarences.\nDiminution de l'immunité.\n2. Suralimentation\nApport énergétique supérieur aux besoins.\nConséquences :\nAccumulation de graisses.\nPrise de poids.\nSurpoids.\nObésité.\n3. Obésité\nAccumulation excessive de tissu adipeux pouvant nuire à la santé.\nIMC Classification\nInférieur à Insuffisance pondérale\n18,5\n18,5–24,9 Normal\n25–29,9 Surpoids\n30–34,9 Obésité I\n35–39,9 Obésité II\n≥ 40 Obésité III\nFormule : IMC = Poids (kg) / Taille (m)²\nComplications :\nDiabète de type 2.\nHypertension.\nMaladies cardiovasculaires.\nApnée du sommeil."
+    },
+    {
+     "n": 49,
+     "title": "Protéines : acides aminés, qualité, bilan azoté, rôles et sources",
+     "text": "Définition : nutriments constitués d'acides aminés.\nClassification des acides aminés :\nEssentiels → doivent être apportés par l'alimentation.\nNon essentiels → fabriqués par l'organisme.\nConditionnellement essentiels → nécessaires dans certaines situations.\nRôles des protéines :\nConstruction des muscles et tissus.\nRéparation cellulaire.\nFormation des enzymes.\nFormation des anticorps.\nTransport des substances.\nMaintien de l'équilibre hydrique.\nSources :\nAnimales Végétales\nViande Lentilles\nPoisson Pois chiches\nŒufs Haricots\nLait Soja\nBilan azoté :\nPositif → croissance et grossesse.\nNégatif → dénutrition et jeûne.\nÉquilibré → stabilité de la masse protéique.\nBesoin moyen adulte : environ 0,8 g/kg/jour."
+    },
+    {
+     "n": 50,
+     "title": "Lipides : rôles, classification, acides gras essentiels et cholestérol",
+     "text": "Définition : nutriments énergétiques fournissant 9 kcal/g.\nClassification :\nTriglycérides.\nPhospholipides.\nCholestérol.\nAcides gras :\nType Exemples\nSaturés Beurre, certaines graisses animales\nMono-insaturés Huile d'olive\nPolyinsaturés Oméga-3 et oméga-6\nAcides gras essentiels :\nAcide linoléique (oméga-6).\nAcide alpha-linolénique (oméga-3).\nRôles :\nRéserve énergétique.\nProtection des organes.\nIsolation thermique.\nConstitution des membranes.\nAbsorption des vitamines A, D, E et K.\nCholestérol :\nLDL → transporte le cholestérol vers les tissus.\nHDL → participe à son retour vers le foie.\nSources :\nHuiles.\nBeurre.\nViandes.\nPoissons.\nŒufs.\nFruits à coque.\nExcès : dyslipidémie, athérosclérose et risque cardiovasculaire."
+    },
+    {
+     "n": 51,
+     "title": "Glucides : rôles, classification, index glycémique et fibres",
+     "text": "Définition : principale source d'énergie de l'organisme, apportant 4 kcal/g.\nClassification :\nGlucides simples Glucides complexes\nGlucose Amidon\nFructose Glycogène\nSaccharose\nLactose\nRôles :\nFourniture d'énergie.\nMaintien de la glycémie.\nStockage sous forme de glycogène.\nIndex glycémique :\nMesure l'augmentation de la glycémie après consommation d'un aliment.\nIG Valeur\nBas ≤ 55\nMoyen 56–69\nÉlevé ≥ 70\nFibres alimentaires :\nFibres solubles.\nFibres insolubles.\nRôles :\nRégulation du transit.\nSatiété.\nRégulation de la glycémie.\nParticipation à la régulation du cholestérol.\nSources : fruits, légumes, céréales complètes et légumineuses."
+    },
+    {
+     "n": 52,
+     "title": "Vitamines et minéraux : principes généraux, classification et carences",
+     "text": "Vitamines : substances organiques indispensables au fonctionnement de l'organisme.\nClassification :\nLiposolubles Hydrosolubles\nA B1\nD B2\nE B3\nK B6\nB9\nB12\nC\nRôles :\nCroissance.\nMétabolisme.\nImmunité.\nFormation des tissus.\nProtection cellulaire.\nCarence :\nSignes cliniques.\nEnquête alimentaire.\nExamens biologiques.\nExcès : risque de toxicité, particulièrement avec les vitamines A et D.\nMinéraux :\nCalcium.\nPhosphore.\nMagnésium.\nSodium.\nPotassium.\nFer.\nZinc."
+    },
+    {
+     "n": 53,
+     "title": "Vitamines liposolubles A, D, E et K",
+     "text": "Vitamine Rôle Carence Sources\nA Vision, croissance, Cécité nocturne Foie, œufs,\nimmunité carottes\nD Absorption du calcium Rachitisme, ostéomalacie Poissons gras,\nsoleil\nE Antioxydant Troubles neurologiques Huiles, noix\nrares\nK Coagulation Hémorragies Légumes verts\nÀ retenir :\nLes vitamines liposolubles peuvent être stockées dans l'organisme.\nUn excès peut provoquer une toxicité."
+    },
+    {
+     "n": 54,
+     "title": "Vitamines hydrosolubles : groupe B et vitamine C",
+     "text": "Vitamine Rôle Carence\nB1 Métabolisme énergétique Béribéri\nB2 Métabolisme cellulaire Chéilite\nB3 Métabolisme énergétique Pellagre\nB6 Métabolisme des protéines Troubles neurologiques\nB9 Synthèse de l'ADN Anémie mégaloblastique\nB12 Globules rouges et système Anémie mégaloblastique\nnerveux\nC Collagène, antioxydant Scorbut\nSources :\nB1 : céréales et légumineuses.\nB2 : lait et œufs.\nB3 : viande et poisson.\nB6 : viande et banane.\nB9 : légumes verts.\nB12 : aliments animaux.\nC : agrumes, kiwi et poivron."
+    },
+    {
+     "n": 55,
+     "title": "Macroéléments et fer : rôles et sources alimentaires",
+     "text": "Élément Rôle principal Sources\nSodium Équilibre hydrique Sel\nPotassium Fonction cardiaque Banane, légumes\nCalcium Os et dents Lait, fromage\nPhosphore Os et ATP Viande, lait\nMagnésium Muscles et enzymes Noix, légumes verts\nFer Transport de l'O₂ Viande, foie, lentilles\nCarences importantes :\nCalcium → fragilité osseuse.\nPotassium → troubles du rythme.\nMagnésium → crampes et faiblesse.\nFer → anémie ferriprive."
+    },
+    {
+     "n": 56,
+     "title": "Oligoéléments : rôles et sources",
+     "text": "Oligoélément Rôle Sources\nCuivre Métabolisme du fer Foie, fruits de mer\nZinc Immunité, cicatrisation Viande, graines\nSélénium Antioxydant Poisson, œufs\nIode Hormones thyroïdiennes Sel iodé, poisson\nManganèse Activité enzymatique Céréales, noix\nMolybdène Cofacteur enzymatique Légumineuses\nChrome Métabolisme des nutriments Viande, brocoli\nFluor Protection dentaire Eau fluorée, thé"
+    },
+    {
+     "n": 57,
+     "title": "Pyramide alimentaire, groupes d'aliments et composition calorique",
+     "text": "Pyramide alimentaire :\n1. Eau et activité physique.\n2. Céréales et féculents.\n3. Fruits et légumes.\n4. Produits laitiers et aliments protéiques.\n5. Matières grasses.\n6. Produits sucrés à limiter.\nValeur énergétique :\nNutriment Énergie\nGlucides 4 kcal/g\nProtéines 4 kcal/g\nLipides 9 kcal/g\nAlcool 7 kcal/g\nRépartition énergétique indicative :\nGlucides : 45–60 %.\nLipides : 20–35 %.\nProtéines : 10–20 %."
+    },
+    {
+     "n": 58,
+     "title": "Lait et produits laitiers",
+     "text": "Composition :\nEau.\nProtéines.\nLipides.\nLactose.\nCalcium.\nPhosphore.\nVitamines B2 et B12.\nProduits laitiers :\nProduit Caractéristique\nLait Calcium et protéines\nYaourt Fermentation lactique\nFromage Protéines et calcium\nFromage blanc Protéines, calcium\nFermentation du yaourt :\nStreptococcus thermophilus.\nLactobacillus delbrueckii subsp. bulgaricus.\nRecommandations :\nVarier les produits laitiers.\nLimiter les produits très sucrés.\nAdapter la consommation à ses besoins."
+    },
+    {
+     "n": 59,
+     "title": "Viande, poisson et foie",
+     "text": "Aliment Composition principale\nViande Protéines, fer, zinc, vitamine B12\nPoisson Protéines, oméga-3, iode\nFoie Fer, vitamine A, vitamine B12\nRôles :\nConstruction des tissus.\nFormation de l'hémoglobine.\nApport en vitamines et minéraux.\nRecommandations :\nVarier les sources de protéines.\nConsommer du poisson régulièrement.\nLimiter les viandes transformées.\nRespecter les règles de conservation et de cuisson."
+    },
+    {
+     "n": 60,
+     "title": "L'œuf : structure, composition et valeur nutritionnelle",
+     "text": "Structure :\n1. Coquille.\n2. Membranes.\n3. Chambre à air.\n4. Blanc.\n5. Chalazes.\n6. Jaune.\n7. Membrane vitelline.\nComposition :\nBlanc Jaune\nEau Lipides\nProtéines Protéines\nPeu de lipides Cholestérol\nVitamines et minéraux\nValeur nutritionnelle :\nProtéines de haute qualité.\nVitamines.\nFer.\nPhosphore.\nPrécautions :\nBonne conservation.\nÉviter les œufs fissurés.\nCuisson suffisante."
+    },
+    {
+     "n": 61,
+     "title": "Légumes, pommes de terre, fruits et fruits oléagineux",
+     "text": "Aliment Principaux nutriments\nLégumes Fibres, vitamines, minéraux\nPommes de terre Amidon, potassium\nFruits Eau, vitamines, fibres\nFruits oléagineux Lipides insaturés, protéines, magnésium\nAntioxydants :\nVitamine C.\nVitamine E.\nCaroténoïdes.\nPolyphénols.\nRôle : protéger les cellules contre les dommages oxydatifs."
+    },
+    {
+     "n": 62,
+     "title": "Céréales et légumes secs",
+     "text": "Structure du grain :\n1. Enveloppe → fibres et minéraux.\n2. Germe → lipides et vitamines.\n3. Albumen → amidon.\nFarine :\nComplète → conserve les différentes parties du grain.\nRaffinée → contient principalement l'albumen.\nPain :\nFarine.\nEau.\nLevure ou levain.\nSel.\nLégumes secs :\nLentilles.\nPois chiches.\nHaricots.\nPois cassés.\nValeur nutritionnelle :\nGlucides complexes.\nProtéines végétales.\nFibres.\nFer.\nMagnésium."
+    },
+    {
+     "n": 63,
+     "title": "Sucres et matières grasses alimentaires",
+     "text": "Sucres :\nSucre de table.\nMiel.\nConfiseries.\nBoissons sucrées.\nApport énergétique → 4 kcal/g.\nGraisses animales :\nBeurre.\nSaindoux.\nGraisses de viande.\nGraisses végétales :\nHuile d'olive.\nHuile de tournesol.\nHuile de colza.\nMargarine : produit fabriqué à partir de matières grasses.\nAcides gras trans :\nAugmentent le LDL.\nDiminuent le HDL.\nAugmentent le risque cardiovasculaire."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_alim-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce que l'appétit ?",
+   "o": [
+    "L'envie de manger",
+    "Le besoin physiologique de manger",
+    "La sensation de ne plus avoir faim",
+    "La peur de manger"
+   ],
+   "h": "La faim est un besoin.",
+   "e": "Faim = besoin ; appétit = envie ; satiété = plus faim.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 45,
+    "quote": "envie de manger"
+   }
+  },
+  {
+   "id": "hygr_alim-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel signe oriente vers une boulimie ?",
+   "o": [
+    "L'érosion dentaire",
+    "Le poids très faible",
+    "Le goitre",
+    "La cécité nocturne"
+   ],
+   "h": "Pense aux vomissements provoqués.",
+   "e": "Boulimie : crises, comportements compensatoires, érosion dentaire.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 46,
+    "quote": "Érosion dentaire"
+   }
+  },
+  {
+   "id": "hygr_alim-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel IMC correspond au surpoids ?",
+   "o": [
+    "25-29,9",
+    "18,5-24,9",
+    "30-34,9",
+    "35-39,9"
+   ],
+   "h": "L'obésité commence à 30.",
+   "e": "Normal : 18,5-24,9 ; obésité : à partir de 30.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 48,
+    "quote": "Surpoids"
+   }
+  },
+  {
+   "id": "hygr_alim-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Comment calcule-t-on l'IMC ?",
+   "o": [
+    "Poids / taille²",
+    "Taille / poids²",
+    "Poids² / taille",
+    "Poids / taille"
+   ],
+   "h": "Un seul des deux est au carré.",
+   "e": "Poids en kg, taille en m.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 48,
+    "quote": "Poids (kg) / Taille (m)²"
+   }
+  },
+  {
+   "id": "hygr_alim-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel est le besoin moyen en protéines d'un adulte ?",
+   "o": [
+    "0,8 g/kg/jour",
+    "0,2 g/kg/jour",
+    "3 g/kg/jour",
+    "8 g/kg/jour"
+   ],
+   "h": "Un peu moins de 1.",
+   "e": "Environ 0,8 g/kg/jour.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 49,
+    "quote": "environ 0,8 g/kg/jour"
+   }
+  },
+  {
+   "id": "hygr_alim-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quel nutriment apporte 9 kcal/g ?",
+   "o": [
+    "Les lipides",
+    "Les glucides",
+    "Les protéines",
+    "L'alcool"
+   ],
+   "h": "C'est le plus énergétique.",
+   "e": "Glucides et protéines 4, alcool 7, lipides 9.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 57,
+    "quote": "Lipides 9 kcal/g"
+   }
+  },
+  {
+   "id": "hygr_alim-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Que fait le LDL ?",
+   "o": [
+    "Il transporte le cholestérol vers les tissus",
+    "Il ramène le cholestérol vers le foie",
+    "Il transporte le glucose vers le muscle",
+    "Il transporte l'oxygène vers les tissus"
+   ],
+   "h": "Le HDL fait le chemin inverse.",
+   "e": "LDL : vers les tissus ; HDL : vers le foie.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 50,
+    "quote": "transporte le cholestérol vers les tissus"
+   }
+  },
+  {
+   "id": "hygr_alim-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "À partir de quelle valeur un index glycémique est-il élevé ?",
+   "o": [
+    "70",
+    "55",
+    "60",
+    "90"
+   ],
+   "h": "Le bas s'arrête à 55.",
+   "e": "Bas ≤ 55, moyen 56-69, élevé ≥ 70.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 51,
+    "quote": "Élevé ≥ 70"
+   }
+  },
+  {
+   "id": "hygr_alim-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle carence donne une cécité nocturne ?",
+   "o": [
+    "Vitamine A",
+    "Vitamine D",
+    "Vitamine E",
+    "Vitamine K"
+   ],
+   "h": "On la trouve dans les carottes.",
+   "e": "D : rachitisme ; K : hémorragies.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 53,
+    "quote": "Cécité nocturne"
+   }
+  },
+  {
+   "id": "hygr_alim-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle carence donne le béribéri ?",
+   "o": [
+    "B1",
+    "B2",
+    "B3",
+    "C"
+   ],
+   "h": "C'est la première du groupe.",
+   "e": "B1 béribéri, B2 chéilite, B3 pellagre, C scorbut.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 54,
+    "quote": "Béribéri"
+   }
+  },
+  {
+   "id": "hygr_alim-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que provoque un manque de potassium ?",
+   "o": [
+    "Des troubles du rythme",
+    "Une fragilité osseuse",
+    "Une anémie ferriprive",
+    "Un goitre"
+   ],
+   "h": "Il sert au cœur.",
+   "e": "Calcium : os ; magnésium : crampes ; fer : anémie.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 55,
+    "quote": "troubles du rythme"
+   }
+  },
+  {
+   "id": "hygr_alim-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quel oligoélément intervient dans l'immunité et la cicatrisation ?",
+   "o": [
+    "Le zinc",
+    "Le cuivre",
+    "Le chrome",
+    "Le fluor"
+   ],
+   "h": "On le trouve dans la viande et les graines.",
+   "e": "Cuivre : métabolisme du fer ; fluor : dents.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 56,
+    "quote": "Immunité, cicatrisation"
+   }
+  },
+  {
+   "id": "hygr_alim-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quel aliment apporte des oméga-3 et de l'iode ?",
+   "o": [
+    "Le poisson",
+    "La viande",
+    "Le foie",
+    "L'œuf"
+   ],
+   "h": "Il vient de la mer.",
+   "e": "Foie : fer, vitamine A, B12.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 59,
+    "quote": "Protéines, oméga-3, iode"
+   }
+  },
+  {
+   "id": "hygr_alim-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Où se trouve le cholestérol de l'œuf ?",
+   "o": [
+    "Dans le jaune",
+    "Dans le blanc",
+    "Dans la coquille",
+    "Dans les chalazes"
+   ],
+   "h": "C'est la partie riche en lipides.",
+   "e": "Blanc : eau, protéines, peu de lipides.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 60,
+    "quote": "Cholestérol"
+   }
+  },
+  {
+   "id": "hygr_alim-q015",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelle partie du grain contient l'amidon ?",
+   "o": [
+    "L'albumen",
+    "Le germe",
+    "L'enveloppe",
+    "Le levain"
+   ],
+   "h": "La farine raffinée en contient surtout.",
+   "e": "Enveloppe : fibres ; germe : lipides et vitamines.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 62,
+    "quote": "amidon"
+   }
+  },
+  {
+   "id": "hygr_alim-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelles sont les composantes des besoins énergétiques ?",
+   "o": [
+    "Métabolisme de base",
+    "Thermogenèse alimentaire",
+    "Activité physique",
+    "Index glycémique",
+    "Bilan azoté"
+   ],
+   "h": "Il y en a trois.",
+   "e": "Le métabolisme de base couvre les fonctions vitales au repos.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 47,
+    "quote": "Thermogenèse alimentaire"
+   }
+  },
+  {
+   "id": "hygr_alim-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quand le bilan azoté est-il positif ?",
+   "o": [
+    "Croissance",
+    "Grossesse",
+    "Jeûne",
+    "Dénutrition"
+   ],
+   "h": "Le corps construit.",
+   "e": "Négatif : dénutrition et jeûne.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 49,
+    "quote": "croissance et grossesse"
+   }
+  },
+  {
+   "id": "hygr_alim-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Lesquels sont des glucides complexes ?",
+   "o": [
+    "Amidon",
+    "Glycogène",
+    "Lactose",
+    "Fructose",
+    "Glucose"
+   ],
+   "h": "Une réserve végétale et une animale.",
+   "e": "Simples : glucose, fructose, saccharose, lactose.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 51,
+    "quote": "Amidon"
+   }
+  },
+  {
+   "id": "hygr_alim-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelles vitamines sont liposolubles ?",
+   "o": [
+    "A",
+    "D",
+    "K",
+    "C",
+    "B12"
+   ],
+   "h": "Il y en a quatre en tout.",
+   "e": "A, D, E, K : stockées, donc toxiques en excès.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 52,
+    "quote": "Liposolubles"
+   }
+  },
+  {
+   "id": "hygr_alim-m005",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles carences donnent une anémie mégaloblastique ?",
+   "o": [
+    "B9",
+    "B12",
+    "B1",
+    "C"
+   ],
+   "h": "L'une sert à la synthèse de l'ADN.",
+   "e": "B9 : ADN ; B12 : globules rouges et système nerveux.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 54,
+    "quote": "Anémie mégaloblastique"
+   }
+  },
+  {
+   "id": "hygr_alim-m006",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quelles bactéries font la fermentation du yaourt ?",
+   "o": [
+    "Streptococcus thermophilus",
+    "Lactobacillus delbrueckii subsp. bulgaricus",
+    "Staphylococcus aureus",
+    "Clostridium perfringens"
+   ],
+   "h": "Fermentation lactique.",
+   "e": "Les deux autres donnent des TIAC.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 58,
+    "quote": "Streptococcus thermophilus"
+   }
+  },
+  {
+   "id": "hygr_alim-m007",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quels sont les effets des acides gras trans ?",
+   "o": [
+    "LDL augmenté",
+    "HDL diminué",
+    "LDL diminué",
+    "HDL augmenté"
+   ],
+   "h": "Ils sont mauvais pour le cœur.",
+   "e": "Risque cardiovasculaire augmenté.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 63,
+    "quote": "Augmentent le LDL"
+   }
+  },
+  {
+   "id": "hygr_alim-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Compare l'anorexie mentale et la boulimie.",
+   "a": [
+    "Anorexie : restriction, peur intense de grossir, image corporelle déformée, poids très faible",
+    "Conséquences : amaigrissement, fatigue, aménorrhée, bradycardie, carences",
+    "Boulimie : crises, perte de contrôle, comportements compensatoires",
+    "Conséquences : déshydratation, troubles électrolytiques, érosion dentaire, troubles digestifs"
+   ],
+   "h": "Restriction ou crises ?",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 46,
+    "quote": "Image corporelle déformée"
+   }
+  },
+  {
+   "id": "hygr_alim-o002",
+   "type": "open",
+   "c": 2,
+   "t": 1,
+   "q": "Cite les rôles des lipides.",
+   "a": [
+    "Réserve énergétique",
+    "Protection des organes",
+    "Isolation thermique",
+    "Constitution des membranes",
+    "Absorption des vitamines A, D, E et K"
+   ],
+   "h": "Il y en a cinq.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 50,
+    "quote": "Isolation thermique"
+   }
+  },
+  {
+   "id": "hygr_alim-o003",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Donne la maladie de carence des vitamines B1, B2, B3, B9, B12 et C.",
+   "a": [
+    "B1 : béribéri",
+    "B2 : chéilite",
+    "B3 : pellagre",
+    "B9 et B12 : anémie mégaloblastique",
+    "C : scorbut"
+   ],
+   "h": "Deux vitamines donnent la même.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_alim-hralim",
+    "slide": 54,
+    "quote": "Scorbut"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : alimentation",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Comportement et besoins",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "45. Choix alimentaires"
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Comportements liés au **choix** et à la **consommation** des aliments"
+    },
+    {
+     "id": "b4",
+     "k": "list",
+     "items": [
+      "**Faim :** **Besoin** physiologique de manger",
+      "**Appétit :** **Envie** de manger",
+      "**Satiété :** Ne plus avoir faim"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "table",
+     "rows": [
+      [
+       "**Biologiques**",
+       "Faim, âge, besoins énergétiques"
+      ],
+      [
+       "**Psychologiques**",
+       "Stress, émotions, préférences"
+      ],
+      [
+       "**Sociaux**",
+       "Famille, entourage"
+      ],
+      [
+       "**Culturels**",
+       "Traditions, religion"
+      ],
+      [
+       "**Économiques**",
+       "Prix, revenus"
+      ],
+      [
+       "**Environnementaux**",
+       "Publicité, disponibilité des aliments"
+      ]
+     ],
+     "head": [
+      "Facteurs",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "h3",
+     "t": "46. Anorexie, boulimie, peur de grossir"
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "rows": [
+      [
+       "**Caractères**",
+       "Restriction alimentaire, peur intense de grossir, image du corps **déformée**, **poids très faible**",
+       "**Crises**, perte de contrôle, ingestion excessive, comportements compensatoires",
+       "Restriction, évitement de certains aliments, préoccupation excessive du poids, insatisfaction corporelle"
+      ],
+      [
+       "**Conséquences**",
+       "Amaigrissement, fatigue, aménorrhée possible, bradycardie, carences nutritionnelles",
+       "Déshydratation, troubles électrolytiques, **érosion dentaire**, troubles digestifs",
+       "–"
+      ]
+     ],
+     "head": [
+      "",
+      "Anorexie mentale",
+      "Boulimie",
+      "Peur excessive de grossir"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "list",
+     "items": [
+      "**Compensation (boulimie) :** vomissements provoqués, laxatifs, jeûne, sport excessif"
+     ]
+    },
+    {
+     "id": "b9",
+     "k": "h3",
+     "t": "47. Besoins énergétiques"
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "Énergie nécessaire au fonctionnement de l'organisme"
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "items": [
+      "**Trois parties :** **métabolisme de base** + **thermogenèse alimentaire** + **activité physique**",
+      "**Métabolisme de base :** énergie des fonctions vitales **au repos** : respiration, circulation sanguine, cœur, cerveau, température",
+      "**Facteurs :** âge, sexe, poids, taille, masse musculaire, hormones, grossesse, maladies"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h3",
+     "t": "48. Trop peu ou trop manger"
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "rows": [
+      [
+       "**Apport**",
+       "**<** besoins",
+       "**>** besoins"
+      ],
+      [
+       "**Conséquences**",
+       "Amaigrissement, fatigue, perte musculaire, carences, immunité ↓",
+       "Accumulation de graisses, prise de poids, surpoids, obésité"
+      ]
+     ],
+     "head": [
+      "",
+      "Sous-alimentation",
+      "Suralimentation"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "items": [
+      "**Obésité :** trop de tissu adipeux, au point de pouvoir nuire à la santé"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "clin",
+     "t": "**Complications :** **diabète de type 2**, hypertension, maladies cardiovasculaires, apnée du sommeil"
+    },
+    {
+     "id": "b16",
+     "k": "val",
+     "t": "**IMC = poids (kg) / taille² (m²)**"
+    },
+    {
+     "id": "b17",
+     "k": "list",
+     "items": [
+      "**Insuffisance pondérale :** < 18,5",
+      "**Normal :** **18,5-24,9**",
+      "**Surpoids :** 25-29,9",
+      "**Obésité I :** **30**-34,9",
+      "**Obésité II :** 35-39,9",
+      "**Obésité III :** ≥ 40"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "h2",
+     "t": "2. Protéines, lipides, glucides",
+     "sec": 2
+    },
+    {
+     "id": "b19",
+     "k": "h3",
+     "t": "49, 50 et 51. Protéines, lipides, glucides"
+    },
+    {
+     "id": "b20",
+     "k": "table",
+     "rows": [
+      [
+       "**Définition**",
+       "Faites d'**acides aminés**",
+       "Nutriments énergétiques",
+       "**Principale source d'énergie**"
+      ],
+      [
+       "**Énergie**",
+       "4 kcal/g",
+       "**9 kcal/g**",
+       "4 kcal/g"
+      ],
+      [
+       "**Rôles**",
+       "Construire muscles et tissus, réparer les cellules, former enzymes et anticorps, transporter, équilibre hydrique",
+       "Réserve d'énergie, protection des organes, isolation thermique, membranes, absorption des vitamines **A, D, E, K**",
+       "Fournir l'énergie, maintenir la glycémie, stockage en **glycogène**"
+      ],
+      [
+       "**Classes**",
+       "Acides aminés **essentiels** (apportés par l'alimentation), **non essentiels** (fabriqués par l'organisme), **conditionnellement essentiels** (nécessaires dans certaines situations)",
+       "Triglycérides, phospholipides, cholestérol",
+       "**Simples** : glucose, fructose, saccharose, lactose. **Complexes** : amidon, glycogène"
+      ],
+      [
+       "**Sources**",
+       "Animales : viande, poisson, œufs, lait. Végétales : lentilles, pois chiches, haricots, soja",
+       "Huiles, beurre, viandes, poissons, œufs, fruits à coque",
+       "–"
+      ]
+     ],
+     "head": [
+      "",
+      "Protéines (49)",
+      "Lipides (50)",
+      "Glucides (51)"
+     ]
+    },
+    {
+     "id": "b21",
+     "k": "h3",
+     "t": "49. Protéines, en plus"
+    },
+    {
+     "id": "b22",
+     "k": "val",
+     "t": "Adulte **0,8 g/kg/jour** environ"
+    },
+    {
+     "id": "b23",
+     "k": "list",
+     "items": [
+      "**Bilan azoté positif :** Croissance, grossesse",
+      "**Bilan azoté négatif :** Dénutrition, jeûne",
+      "**Bilan azoté équilibré :** Masse protéique stable"
+     ]
+    },
+    {
+     "id": "b24",
+     "k": "h3",
+     "t": "50. Lipides, en plus"
+    },
+    {
+     "id": "b25",
+     "k": "list",
+     "items": [
+      "**Acides gras saturés :** Beurre, certaines graisses animales",
+      "**Mono-insaturés :** Huile d'olive",
+      "**Polyinsaturés :** Oméga-3 et oméga-6"
+     ]
+    },
+    {
+     "id": "b26",
+     "k": "list",
+     "items": [
+      "**Acides gras essentiels : oméga-6 :** Acide **linoléique**",
+      "**Acides gras essentiels : oméga-3 :** Acide **alpha-linolénique**"
+     ]
+    },
+    {
+     "id": "b27",
+     "k": "list",
+     "items": [
+      "**LDL :** Cholestérol **vers les tissus**",
+      "**HDL :** Retour **vers le foie**"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "clin",
+     "t": "**Excès :** dyslipidémie, athérosclérose, risque cardiovasculaire"
+    },
+    {
+     "id": "b29",
+     "k": "h3",
+     "t": "51. Glucides, en plus"
+    },
+    {
+     "id": "b30",
+     "k": "list",
+     "items": [
+      "**Index glycémique :** mesure la hausse de la glycémie après un aliment"
+     ]
+    },
+    {
+     "id": "b31",
+     "k": "list",
+     "items": [
+      "**IG bas :** **≤ 55**",
+      "**IG moyen :** 56-69",
+      "**IG élevé :** **≥ 70**"
+     ]
+    },
+    {
+     "id": "b32",
+     "k": "list",
+     "items": [
+      "**Fibres :** **solubles** et **insolubles**. Transit, satiété, glycémie, cholestérol",
+      "**Sources de fibres :** fruits, légumes, céréales complètes, légumineuses"
+     ]
+    },
+    {
+     "id": "b33",
+     "k": "h2",
+     "t": "3. Vitamines et minéraux",
+     "sec": 3
+    },
+    {
+     "id": "b34",
+     "k": "h3",
+     "t": "52. Principes généraux"
+    },
+    {
+     "id": "b35",
+     "k": "def",
+     "t": "Vitamines = substances **organiques indispensables** au fonctionnement de l'organisme"
+    },
+    {
+     "id": "b36",
+     "k": "list",
+     "items": [
+      "**Liposolubles :** **A, D, E, K** : stockées, excès **toxique**",
+      "**Hydrosolubles :** **B1, B2, B3, B6, B9, B12, C**"
+     ]
+    },
+    {
+     "id": "b37",
+     "k": "list",
+     "items": [
+      "**Rôles :** croissance, métabolisme, immunité, formation des tissus, protection cellulaire",
+      "**Repérer une carence :** signes cliniques, enquête alimentaire, examens biologiques"
+     ]
+    },
+    {
+     "id": "b38",
+     "k": "clin",
+     "t": "**Excès :** toxicité, surtout vitamines **A et D**"
+    },
+    {
+     "id": "b39",
+     "k": "list",
+     "items": [
+      "**Minéraux :** calcium, phosphore, magnésium, sodium, potassium, fer, zinc"
+     ]
+    },
+    {
+     "id": "b40",
+     "k": "h3",
+     "t": "53 et 54. Les vitamines"
+    },
+    {
+     "id": "b41",
+     "k": "table",
+     "rows": [
+      [
+       "**A**",
+       "Vision, croissance, immunité",
+       "**Cécité nocturne**",
+       "Foie, œufs, carottes"
+      ],
+      [
+       "**D**",
+       "Absorption du calcium",
+       "**Rachitisme**, ostéomalacie",
+       "Poissons gras, soleil"
+      ],
+      [
+       "**E**",
+       "Antioxydant",
+       "Troubles neurologiques rares",
+       "Huiles, noix"
+      ],
+      [
+       "**K**",
+       "Coagulation",
+       "**Hémorragies**",
+       "Légumes verts"
+      ],
+      [
+       "**B1**",
+       "Métabolisme énergétique",
+       "**Béribéri**",
+       "Céréales, légumineuses"
+      ],
+      [
+       "**B2**",
+       "Métabolisme cellulaire",
+       "**Chéilite**",
+       "Lait, œufs"
+      ],
+      [
+       "**B3**",
+       "Métabolisme énergétique",
+       "**Pellagre**",
+       "Viande, poisson"
+      ],
+      [
+       "**B6**",
+       "Métabolisme des protéines",
+       "Troubles neurologiques",
+       "Viande, banane"
+      ],
+      [
+       "**B9**",
+       "Synthèse de l'ADN",
+       "**Anémie mégaloblastique**",
+       "Légumes verts"
+      ],
+      [
+       "**B12**",
+       "Globules rouges, système nerveux",
+       "**Anémie mégaloblastique**",
+       "Aliments animaux"
+      ],
+      [
+       "**C**",
+       "Collagène, antioxydant",
+       "**Scorbut**",
+       "Agrumes, kiwi, poivron"
+      ]
+     ],
+     "head": [
+      "Vitamine",
+      "Rôle",
+      "Carence",
+      "Sources"
+     ]
+    },
+    {
+     "id": "b42",
+     "k": "h3",
+     "t": "55. Macroéléments et fer"
+    },
+    {
+     "id": "b43",
+     "k": "table",
+     "rows": [
+      [
+       "**Sodium**",
+       "Équilibre hydrique",
+       "Sel",
+       "–"
+      ],
+      [
+       "**Potassium**",
+       "Fonction cardiaque",
+       "Banane, légumes",
+       "**Troubles du rythme**"
+      ],
+      [
+       "**Calcium**",
+       "Os et dents",
+       "Lait, fromage",
+       "**Fragilité osseuse**"
+      ],
+      [
+       "**Phosphore**",
+       "Os et ATP",
+       "Viande, lait",
+       "–"
+      ],
+      [
+       "**Magnésium**",
+       "Muscles et enzymes",
+       "Noix, légumes verts",
+       "**Crampes**, faiblesse"
+      ],
+      [
+       "**Fer**",
+       "Transport de l'O₂",
+       "Viande, foie, lentilles",
+       "**Anémie ferriprive**"
+      ]
+     ],
+     "head": [
+      "Élément",
+      "Rôle",
+      "Sources",
+      "Carence"
+     ]
+    },
+    {
+     "id": "b44",
+     "k": "h3",
+     "t": "56. Oligoéléments"
+    },
+    {
+     "id": "b45",
+     "k": "table",
+     "rows": [
+      [
+       "**Cuivre**",
+       "Métabolisme du fer",
+       "Foie, fruits de mer"
+      ],
+      [
+       "**Zinc**",
+       "Immunité, cicatrisation",
+       "Viande, graines"
+      ],
+      [
+       "**Sélénium**",
+       "Antioxydant",
+       "Poisson, œufs"
+      ],
+      [
+       "**Iode**",
+       "Hormones thyroïdiennes",
+       "Sel iodé, poisson"
+      ],
+      [
+       "**Manganèse**",
+       "Activité enzymatique",
+       "Céréales, noix"
+      ],
+      [
+       "**Molybdène**",
+       "Cofacteur enzymatique",
+       "Légumineuses"
+      ],
+      [
+       "**Chrome**",
+       "Métabolisme des nutriments",
+       "Viande, brocoli"
+      ],
+      [
+       "**Fluor**",
+       "Protection dentaire",
+       "Eau fluorée, thé"
+      ]
+     ],
+     "head": [
+      "Élément",
+      "Rôle",
+      "Sources"
+     ]
+    },
+    {
+     "id": "b46",
+     "k": "h2",
+     "t": "4. Groupes d'aliments",
+     "sec": 4
+    },
+    {
+     "id": "b47",
+     "k": "h3",
+     "t": "57. Pyramide alimentaire et calories"
+    },
+    {
+     "id": "b48",
+     "k": "meca",
+     "t": "1. Eau et activité physique → 2. Céréales et féculents → 3. Fruits et légumes → 4. Produits laitiers et aliments protéiques → 5. Matières grasses → 6. Produits sucrés, à **limiter**"
+    },
+    {
+     "id": "b49",
+     "k": "table",
+     "rows": [
+      [
+       "**Énergie**",
+       "4 kcal/g",
+       "4 kcal/g",
+       "**9 kcal/g**",
+       "7 kcal/g"
+      ],
+      [
+       "**Part de l'énergie**",
+       "**45-60 %**",
+       "**10-20 %**",
+       "**20-35 %**",
+       "–"
+      ]
+     ],
+     "head": [
+      "",
+      "Glucides",
+      "Protéines",
+      "Lipides",
+      "Alcool"
+     ]
+    },
+    {
+     "id": "b50",
+     "k": "h3",
+     "t": "58. Lait et produits laitiers"
+    },
+    {
+     "id": "b51",
+     "k": "list",
+     "items": [
+      "**Composition :** eau, protéines, lipides, lactose, calcium, phosphore, vitamines B2 et B12"
+     ]
+    },
+    {
+     "id": "b52",
+     "k": "list",
+     "items": [
+      "**Lait :** Calcium et protéines",
+      "**Yaourt :** Fermentation **lactique**",
+      "**Fromage et fromage blanc :** Protéines et calcium"
+     ]
+    },
+    {
+     "id": "b53",
+     "k": "list",
+     "items": [
+      "**Fermentation du yaourt :** **Streptococcus thermophilus** + **Lactobacillus delbrueckii subsp. bulgaricus**"
+     ]
+    },
+    {
+     "id": "b54",
+     "k": "note",
+     "t": "**Conseils :** varier les produits laitiers, limiter les très sucrés, adapter à ses besoins"
+    },
+    {
+     "id": "b55",
+     "k": "h3",
+     "t": "59. Viande, poisson, foie"
+    },
+    {
+     "id": "b56",
+     "k": "list",
+     "items": [
+      "**Viande :** Protéines, fer, zinc, B12",
+      "**Poisson :** Protéines, **oméga-3**, iode",
+      "**Foie :** Fer, vitamine **A**, B12"
+     ]
+    },
+    {
+     "id": "b57",
+     "k": "list",
+     "items": [
+      "**Rôles :** construire les tissus, former l'hémoglobine, apporter vitamines et minéraux"
+     ]
+    },
+    {
+     "id": "b58",
+     "k": "note",
+     "t": "**Conseils :** varier les protéines, poisson régulièrement, limiter les viandes transformées, respecter conservation et cuisson"
+    },
+    {
+     "id": "b59",
+     "k": "h3",
+     "t": "60. L'œuf"
+    },
+    {
+     "id": "b60",
+     "k": "list",
+     "items": [
+      "**Structure :** coquille → membranes → chambre à air → blanc → chalazes → jaune → membrane vitelline"
+     ]
+    },
+    {
+     "id": "b61",
+     "k": "list",
+     "items": [
+      "**Blanc :** Eau, protéines, peu de lipides",
+      "**Jaune :** Lipides, protéines, **cholestérol**, vitamines, minéraux"
+     ]
+    },
+    {
+     "id": "b62",
+     "k": "list",
+     "items": [
+      "**Valeur :** protéines de **haute qualité**, vitamines, fer, phosphore"
+     ]
+    },
+    {
+     "id": "b63",
+     "k": "note",
+     "t": "**Précautions :** bien conserver, éviter les œufs fissurés, cuire suffisamment"
+    },
+    {
+     "id": "b64",
+     "k": "h3",
+     "t": "61. Légumes et fruits"
+    },
+    {
+     "id": "b65",
+     "k": "list",
+     "items": [
+      "**Légumes :** Fibres, vitamines, minéraux",
+      "**Pommes de terre :** **Amidon**, potassium",
+      "**Fruits :** Eau, vitamines, fibres",
+      "**Fruits oléagineux :** Lipides **insaturés**, protéines, magnésium"
+     ]
+    },
+    {
+     "id": "b66",
+     "k": "list",
+     "items": [
+      "**Antioxydants :** vitamines **C** et **E**, caroténoïdes, polyphénols. Ils protègent les cellules des dommages oxydatifs"
+     ]
+    },
+    {
+     "id": "b67",
+     "k": "h3",
+     "t": "62. Céréales et légumes secs"
+    },
+    {
+     "id": "b68",
+     "k": "list",
+     "items": [
+      "**Enveloppe :** Fibres, minéraux",
+      "**Germe :** Lipides, vitamines",
+      "**Albumen :** **Amidon**"
+     ]
+    },
+    {
+     "id": "b69",
+     "k": "list",
+     "items": [
+      "**Farine complète :** Garde les différentes parties du grain",
+      "**Farine raffinée :** Surtout l'**albumen**"
+     ]
+    },
+    {
+     "id": "b70",
+     "k": "list",
+     "items": [
+      "**Pain :** farine, eau, levure ou levain, sel",
+      "**Légumes secs :** lentilles, pois chiches, haricots, pois cassés",
+      "**Valeur :** glucides complexes, protéines végétales, fibres, fer, magnésium"
+     ]
+    },
+    {
+     "id": "b71",
+     "k": "h3",
+     "t": "63. Sucres et matières grasses"
+    },
+    {
+     "id": "b72",
+     "k": "list",
+     "items": [
+      "**Sucres :** sucre de table, miel, confiseries, boissons sucrées. **4 kcal/g**"
+     ]
+    },
+    {
+     "id": "b73",
+     "k": "list",
+     "items": [
+      "**Graisses animales :** Beurre, saindoux, graisses de viande",
+      "**Graisses végétales :** Huiles d'olive, de tournesol, de colza",
+      "**Margarine :** Fabriquée à partir de matières grasses"
+     ]
+    },
+    {
+     "id": "b74",
+     "k": "list",
+     "items": [
+      "**Acides gras trans :** **LDL ↑, HDL ↓**, risque cardiovasculaire ↑"
+     ]
+    }
+   ]
+  },
+  "short": null
+ }
+}

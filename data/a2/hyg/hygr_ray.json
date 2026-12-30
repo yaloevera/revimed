@@ -1,0 +1,552 @@
+{
+ "schema": 1,
+ "id": "hygr_ray",
+ "v": 1,
+ "title": "Rayonnements",
+ "h1": "Hygiène : rayonnements",
+ "lead": "Questions 34 à 38, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 34 à 38",
+ "sections": [
+  "1. Rayonnements non ionisants",
+  "2. Rayonnements ionisants",
+  "3. Effets sur l'organisme"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_ray-hrray",
+   "name": "Réponses d'hygiène, questions 34 à 38",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 34,
+     "title": "Rayonnements : classification, infrarouges et lumière",
+     "text": "Définition : transfert d'énergie dans l'espace ou la matière.\nClassification :\n1. Rayonnements non ionisants.\n2. Rayonnements ionisants.\nRayonnements infrarouges (IR) :\nEffets :\nÉchauffement de la peau.\nBrûlures.\nAtteintes oculaires.\nCataracte.\nRayonnement visible :\nRôle → permet la vision et participe à la régulation des rythmes biologiques.\nEffets d'une exposition excessive :\nFatigue visuelle.\nÉblouissement.\nLésions rétiniennes en cas d'exposition intense.\nPrévention :\nLunettes adaptées.\nÉclairage correct.\nProtection contre les sources intenses."
+    },
+    {
+     "n": 35,
+     "title": "Rayonnements ultraviolets : classification et effets",
+     "text": "Type Longueur d'onde\nUVA 315–400 nm\nUVB 280–315 nm\nUVC 100–280 nm\nEffets bénéfiques :\nSynthèse de vitamine D.\nEffet bactéricide des UVC dans les installations adaptées.\nEffets nocifs :\nÉrythème solaire.\nVieillissement cutané.\nCancer de la peau.\nLésions de l'ADN.\nPhotokératite.\nCataracte.\nPrévention :\nÉviter l'exposition solaire excessive.\nPorter des vêtements protecteurs.\nUtiliser des lunettes anti-UV.\nUtiliser une protection solaire."
+    },
+    {
+     "n": 36,
+     "title": "Rayonnements ionisants : classification et sources",
+     "text": "Définition : rayonnements capables d'arracher des électrons aux atomes et de produire des\nions.\nClassification :\nÉlectromagnétiques Corpusculaires\nRayons X Alpha\nRayons gamma Bêta\nNeutrons\nProtons\nRadioactivité naturelle :\nRayonnement cosmique.\nRayonnement tellurique.\nRadon.\nIsotopes naturels de l'organisme.\nRadioactivité artificielle :\nInstallations nucléaires.\nIndustrie.\nSources médicales.\nRetombées radioactives.\nExposition médicale :\nRadiographie.\nScanner.\nRadiothérapie.\nMédecine nucléaire.\nRadiologie interventionnelle."
+    },
+    {
+     "n": 37,
+     "title": "Mécanisme d'action des rayonnements ionisants, unités et radioprotection",
+     "text": "Mécanisme d'action :\nRayonnements ionisants → ionisation → lésions cellulaires et de l'ADN.\nDeux mécanismes :\nAction directe → atteinte directe de l'ADN.\nAction indirecte → radiolyse de l'eau → formation de radicaux libres.\nConséquences :\nMort cellulaire.\nMutations.\nAnomalies chromosomiques.\nCancers.\nUnités de mesure :\nUnité Signification\nBecquerel (Bq) Activité radioactive\nGray (Gy) Dose absorbée\nSievert (Sv) Dose équivalente ou efficace\nTypes d'exposition :\nIrradiation externe → source située à l'extérieur.\nContamination externe → substance radioactive sur la peau ou les vêtements.\nContamination interne → substance radioactive entrée dans l'organisme.\nRadioprotection :\n1. Temps → réduire la durée d'exposition.\n2. Distance → augmenter la distance.\n3. Écran → utiliser des protections adaptées.\nPrincipe ALARA → maintenir les doses aussi faibles que raisonnablement possible."
+    },
+    {
+     "n": 38,
+     "title": "Effets précoces des rayonnements ionisants ; radiosensibilité et embryon",
+     "text": "Syndrome d'irradiation aiguë :\nTrois phases :\nPhase Manifestations\nProdromique Nausées, vomissements, diarrhée\nLatence Diminution temporaire des symptômes\nÉtat Apparition des atteintes cliniques\nPrincipaux syndromes :\nHématopoïétique → atteinte de la moelle osseuse.\nDigestif → destruction de la muqueuse intestinale.\nNeurovasculaire → atteinte neurologique grave.\nOrganes radiosensibles :\nMoelle osseuse.\nTissu lymphoïde.\nGonades.\nÉpithélium intestinal.\nEffets sur l'embryon :\nMort embryonnaire.\nMalformations.\nRetard de croissance.\nTroubles neurologiques.\nRisque de cancer ultérieur.\nLes effets dépendent de la dose et du stade de grossesse."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_ray-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle atteinte de l'œil peuvent donner les infrarouges ?",
+   "o": [
+    "La cataracte",
+    "La photokératite",
+    "Le glaucome",
+    "La conjonctivite"
+   ],
+   "h": "Les UV peuvent aussi la donner.",
+   "e": "IR : échauffement, brûlures, atteintes oculaires, cataracte.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 34,
+    "quote": "Cataracte"
+   }
+  },
+  {
+   "id": "hygr_ray-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quelle est la longueur d'onde des UVB ?",
+   "o": [
+    "280-315 nm",
+    "315-400 nm",
+    "100-280 nm",
+    "400-700 nm"
+   ],
+   "h": "Ils sont au milieu.",
+   "e": "UVA 315-400, UVB 280-315, UVC 100-280 nm.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 35,
+    "quote": "280–315 nm"
+   }
+  },
+  {
+   "id": "hygr_ray-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quel type d'UV est bactéricide dans les installations adaptées ?",
+   "o": [
+    "Les UVC",
+    "Les UVA",
+    "Les UVB",
+    "Les infrarouges"
+   ],
+   "h": "Ce sont les plus courts.",
+   "e": "Autre effet bénéfique des UV : la vitamine D.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 35,
+    "quote": "Effet bactéricide des UVC"
+   }
+  },
+  {
+   "id": "hygr_ray-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Que mesure le gray ?",
+   "o": [
+    "La dose absorbée",
+    "L'activité radioactive",
+    "La dose efficace",
+    "La distance de la source"
+   ],
+   "h": "Le becquerel mesure l'activité.",
+   "e": "Bq : activité ; Gy : dose absorbée ; Sv : dose équivalente ou efficace.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 37,
+    "quote": "Dose absorbée"
+   }
+  },
+  {
+   "id": "hygr_ray-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quelle est l'action indirecte des rayonnements ionisants ?",
+   "o": [
+    "La radiolyse de l'eau",
+    "La rupture directe de l'ADN",
+    "L'échauffement de la peau",
+    "La synthèse de vitamine D"
+   ],
+   "h": "Elle forme des radicaux libres.",
+   "e": "Radiolyse de l'eau, puis radicaux libres.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 37,
+    "quote": "radiolyse de l'eau"
+   }
+  },
+  {
+   "id": "hygr_ray-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Une substance radioactive est entrée dans l'organisme. C'est une :",
+   "o": [
+    "Contamination interne",
+    "Contamination externe",
+    "Irradiation externe",
+    "Irradiation naturelle"
+   ],
+   "h": "La source est dans le corps.",
+   "e": "Externe : sur la peau ou les vêtements.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 37,
+    "quote": "substance radioactive entrée dans l'organisme"
+   }
+  },
+  {
+   "id": "hygr_ray-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelle phase du syndrome d'irradiation aiguë montre une diminution temporaire des symptômes ?",
+   "o": [
+    "La latence",
+    "La phase prodromique",
+    "La phase d'état",
+    "La convalescence"
+   ],
+   "h": "C'est une fausse accalmie.",
+   "e": "Prodromique, latence, état.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 38,
+    "quote": "Diminution temporaire des symptômes"
+   }
+  },
+  {
+   "id": "hygr_ray-m001",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Lesquels sont des rayonnements ionisants corpusculaires ?",
+   "o": [
+    "Alpha",
+    "Bêta",
+    "Neutrons",
+    "Rayons X",
+    "Rayons gamma"
+   ],
+   "h": "Les deux autres sont électromagnétiques.",
+   "e": "Corpusculaires : alpha, bêta, neutrons, protons.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 36,
+    "quote": "Corpusculaires"
+   }
+  },
+  {
+   "id": "hygr_ray-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Lesquelles sont des sources naturelles de radioactivité ?",
+   "o": [
+    "Radon",
+    "Rayonnement cosmique",
+    "Rayonnement tellurique",
+    "Scanner",
+    "Installations nucléaires"
+   ],
+   "h": "L'homme ne les a pas créées.",
+   "e": "Aussi les isotopes naturels de l'organisme.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 36,
+    "quote": "Rayonnement tellurique"
+   }
+  },
+  {
+   "id": "hygr_ray-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quels sont les trois moyens de radioprotection ?",
+   "o": [
+    "Temps",
+    "Distance",
+    "Écran",
+    "Vaccin",
+    "Hydratation"
+   ],
+   "h": "Moins longtemps, plus loin, mieux caché.",
+   "e": "Et le principe ALARA : doses aussi faibles que raisonnablement possible.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 37,
+    "quote": "Principe ALARA"
+   }
+  },
+  {
+   "id": "hygr_ray-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels organes sont radiosensibles ?",
+   "o": [
+    "Moelle osseuse",
+    "Gonades",
+    "Épithélium intestinal",
+    "Os",
+    "Muscle"
+   ],
+   "h": "Les cellules s'y renouvellent.",
+   "e": "Aussi le tissu lymphoïde.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 38,
+    "quote": "Organes radiosensibles"
+   }
+  },
+  {
+   "id": "hygr_ray-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Effets des rayonnements ionisants sur l'embryon.",
+   "a": [
+    "Mort embryonnaire",
+    "Malformations",
+    "Retard de croissance",
+    "Troubles neurologiques",
+    "Risque de cancer ultérieur",
+    "Dépendent de la dose et du stade de grossesse"
+   ],
+   "h": "Cinq effets et deux facteurs.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 38,
+    "quote": "dose et du stade de grossesse"
+   }
+  },
+  {
+   "id": "hygr_ray-o002",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Rayonnements UV : effets bénéfiques et effets nocifs.",
+   "a": [
+    "Bénéfiques : vitamine D, effet bactéricide des UVC",
+    "Nocifs : érythème solaire, vieillissement cutané, cancer de la peau, lésions de l'ADN, photokératite, cataracte"
+   ],
+   "h": "Peau, ADN, œil.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_ray-hrray",
+    "slide": 35,
+    "quote": "Érythème solaire"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : rayonnements",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Rayonnements non ionisants",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "34. Classification, infrarouges, lumière visible"
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Transfert d'**énergie** dans l'espace ou la matière. Deux classes : **non ionisants** et **ionisants**"
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "rows": [
+      [
+       "**Rôle**",
+       "–",
+       "Vision, rythmes biologiques"
+      ],
+      [
+       "**Effets**",
+       "Échauffement de la peau, brûlures, atteintes oculaires, **cataracte**",
+       "Excès : fatigue visuelle, éblouissement, lésions **rétiniennes** si exposition intense"
+      ]
+     ],
+     "head": [
+      "",
+      "Infrarouges (IR)",
+      "Lumière visible"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "note",
+     "t": "**Prévention :** lunettes adaptées, éclairage correct, protection contre les sources intenses"
+    },
+    {
+     "id": "b6",
+     "k": "h3",
+     "t": "35. Ultraviolets"
+    },
+    {
+     "id": "b7",
+     "k": "list",
+     "items": [
+      "**UVA :** **315-400 nm**",
+      "**UVB :** **280-315 nm**",
+      "**UVC :** **100-280 nm**"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "list",
+     "items": [
+      "**Effets bénéfiques :** Synthèse de **vitamine D** ; UVC **bactéricides** dans les installations adaptées",
+      "**Effets nocifs :** Érythème solaire, vieillissement cutané, cancer de la peau, lésions de l'ADN, photokératite, cataracte"
+     ]
+    },
+    {
+     "id": "b9",
+     "k": "note",
+     "t": "**Prévention :** éviter trop de soleil, vêtements protecteurs, lunettes anti-UV, protection solaire"
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "2. Rayonnements ionisants",
+     "sec": 2
+    },
+    {
+     "id": "b11",
+     "k": "h3",
+     "t": "36. Rayonnements ionisants : types et sources"
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Ils **arrachent des électrons** aux atomes et produisent des ions"
+    },
+    {
+     "id": "b13",
+     "k": "list",
+     "items": [
+      "**Électromagnétiques :** Rayons **X**, rayons **gamma**",
+      "**Corpusculaires :** Alpha, bêta, neutrons, protons"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "items": [
+      "**Radioactivité naturelle :** Rayonnement cosmique, tellurique, **radon**, isotopes naturels de l'organisme",
+      "**Radioactivité artificielle :** Installations nucléaires, industrie, sources médicales, retombées radioactives"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "list",
+     "items": [
+      "**Exposition médicale :** radiographie, scanner, radiothérapie, médecine nucléaire, radiologie interventionnelle"
+     ]
+    },
+    {
+     "id": "b16",
+     "k": "h3",
+     "t": "37. Mécanisme, unités, radioprotection"
+    },
+    {
+     "id": "b17",
+     "k": "meca",
+     "t": "Rayonnement → ionisation → lésions des cellules et de l'ADN → **mort cellulaire, mutations, anomalies chromosomiques, cancers**"
+    },
+    {
+     "id": "b18",
+     "k": "list",
+     "items": [
+      "**Action directe :** Touche l'**ADN** directement",
+      "**Action indirecte :** **Radiolyse de l'eau** → radicaux libres"
+     ]
+    },
+    {
+     "id": "b19",
+     "k": "list",
+     "items": [
+      "**Becquerel (Bq) :** **Activité** radioactive",
+      "**Gray (Gy) :** Dose **absorbée**",
+      "**Sievert (Sv) :** Dose **équivalente** ou efficace"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "list",
+     "items": [
+      "**Irradiation externe :** Source **à l'extérieur** du corps",
+      "**Contamination externe :** Substance sur la **peau** ou les vêtements",
+      "**Contamination interne :** Substance **dans** l'organisme"
+     ]
+    },
+    {
+     "id": "b21",
+     "k": "note",
+     "t": "**Radioprotection :** **Temps** (réduire la durée), **Distance** (l'augmenter), **Écran** (protections adaptées)"
+    },
+    {
+     "id": "b22",
+     "k": "note",
+     "t": "**ALARA :** doses aussi faibles que raisonnablement possible"
+    },
+    {
+     "id": "b23",
+     "k": "h2",
+     "t": "3. Effets sur l'organisme",
+     "sec": 3
+    },
+    {
+     "id": "b24",
+     "k": "h3",
+     "t": "38. Effets précoces, radiosensibilité, embryon"
+    },
+    {
+     "id": "b25",
+     "k": "def",
+     "t": "**syndrome d'irradiation aiguë**, en 3 phases"
+    },
+    {
+     "id": "b26",
+     "k": "list",
+     "items": [
+      "**1. Prodromique :** Nausées, vomissements, diarrhée",
+      "**2. Latence :** Symptômes diminués temporairement",
+      "**3. État :** Atteintes cliniques"
+     ]
+    },
+    {
+     "id": "b27",
+     "k": "list",
+     "items": [
+      "**Hématopoïétique :** **Moelle osseuse**",
+      "**Digestif :** Muqueuse **intestinale** détruite",
+      "**Neurovasculaire :** Atteinte **neurologique** grave"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "list",
+     "items": [
+      "**Organes radiosensibles :** moelle osseuse, tissu lymphoïde, gonades, épithélium intestinal",
+      "**Embryon :** mort embryonnaire, malformations, retard de croissance, troubles neurologiques, risque de cancer ultérieur. Dépend de la **dose** et du **stade** de grossesse"
+     ]
+    }
+   ]
+  },
+  "short": null
+ }
+}

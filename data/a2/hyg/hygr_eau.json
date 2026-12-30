@@ -1,0 +1,781 @@
+{
+ "schema": 1,
+ "id": "hygr_eau",
+ "v": 1,
+ "title": "Eau",
+ "h1": "Hygiène : eau",
+ "lead": "Questions 18 à 25, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 18 à 25",
+ "sections": [
+  "1. Eau et potabilité",
+  "2. Maladies transmises par l'eau",
+  "3. Iode, fluor, nitrates, métaux"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_eau-hreau",
+   "name": "Réponses d'hygiène, questions 18 à 25",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 18,
+     "title": "Rôle de l'eau, besoins quotidiens, cycle et ressources",
+     "text": "Rôles :\nTransport des nutriments.\nÉlimination des déchets.\nRégulation thermique.\nRéactions métaboliques.\nHydratation des cellules.\nBesoin quotidien : environ 2 à 2,5 L chez l'adulte, selon les conditions.\nCycle de l'eau :\nÉvaporation → condensation → précipitations → infiltration et ruissellement → retour aux\nocéans.\nRessources :\nEaux superficielles : rivières, lacs.\nEaux souterraines : nappes, sources.\nEaux météoriques : pluie, neige."
+    },
+    {
+     "n": 19,
+     "title": "Qualités organoleptiques et physiques de l'eau potable",
+     "text": "Qualités organoleptiques :\nGoût.\nOdeur.\nCouleur.\nQualités physiques :\nTempérature.\nTurbidité.\nTransparence.\nAspect.\nPotabilité :\nEau potable → eau consommable sans risque pour la santé.\nElle doit être :\nPhysiquement acceptable.\nChimiquement conforme.\nMicrobiologiquement sûre."
+    },
+    {
+     "n": 20,
+     "title": "Indicateurs chimiques de potabilité",
+     "text": "Catégorie Exemples\nSubstances toxiques Plomb, mercure, cadmium,\narsenic\nSubstances indésirables Nitrates, nitrites, ammonium\nIndicateurs de pollution organique Ammonium, nitrites, nitrates\nSignification :\nAmmonium → peut indiquer une pollution récente.\nNitrites → transformation des composés azotés.\nNitrates → pollution agricole ou contamination plus ancienne."
+    },
+    {
+     "n": 21,
+     "title": "Propriétés bactériologiques de l'eau ; épidémies et endémies hydriques",
+     "text": "Une eau potable doit être exempte de micro-organismes pathogènes.\nIndicateurs :\nEntérocoques intestinaux.\nColiformes selon le contrôle.\nÉpidémie hydrique :\n→ Augmentation inhabituelle des cas d'une maladie liée à une eau contaminée.\nEndémie hydrique :\n→ Présence habituelle d'une maladie dans une région.\nPrévention :\nFiltration.\nDésinfection.\nContrôle microbiologique.\nAssainissement.\nProtection des ressources."
+    },
+    {
+     "n": 22,
+     "title": "Maladies bactériennes à transmission hydrique",
+     "text": "Maladie Agent responsable Signes principaux\nCholéra Vibrio cholerae Diarrhée aqueuse, déshydratation\nFièvre typhoïde Salmonella Typhi Fièvre, troubles digestifs\nShigellose Shigella Diarrhée parfois sanglante\nLeptospirose Leptospira Fièvre, myalgies, atteinte rénale\nBrucellose Brucella Fièvre ondulante\nTularémie Francisella tularensis Fièvre, atteintes ganglionnaires\nTransmission : eau ou aliments contaminés, selon la maladie.\nPrévention : eau potable, hygiène, assainissement et vaccination lorsqu'elle est indiquée."
+    },
+    {
+     "n": 23,
+     "title": "Maladies virales et parasitaires à transmission hydrique",
+     "text": "Maladie Agent Transmission\nHépatite A VHA Voie féco-orale\nHépatite E VHE Eau contaminée\nPoliomyélite Poliovirus Voie féco-orale\nAmibiase Entamoeba histolytica Kystes\nGiardiase Giardia intestinalis Kystes\nCryptosporidiose Cryptosporidium Eau contaminée\nSignes possibles :\nDiarrhée.\nDouleurs abdominales.\nVomissements.\nIctère pour les hépatites.\nTroubles neurologiques pour la poliomyélite.\nPrévention :\nEau potable.\nLavage des mains.\nAssainissement.\nVaccination contre certaines maladies."
+    },
+    {
+     "n": 24,
+     "title": "Pathologies non infectieuses d'origine hydrique : iode, fluor et dureté",
+     "text": "Iode :\nNécessaire à la production des hormones thyroïdiennes.\nCarence → goitre, hypothyroïdie et troubles du développement.\nFluor :\nProtège l'émail des dents.\nCarence → augmentation du risque de caries.\nExcès → fluorose dentaire et osseuse.\nDureté de l'eau :\nDépend du calcium et du magnésium.\nEau dure → riche en calcium et magnésium.\nPeut provoquer des dépôts de tartre."
+    },
+    {
+     "n": 25,
+     "title": "Nitrates et méthémoglobinémie ; mercure et cadmium",
+     "text": "A. Nitrates :\nNitrates → transformation en nitrites → oxydation de l'hémoglobine → méthémoglobine →\ndiminution du transport d'O₂.\nSignes :\nCyanose.\nHypoxie.\nDifficultés respiratoires.\nPopulation particulièrement à risque → nourrissons.\nB. Mercure : maladie de Minamata\nContamination de l'eau par le mercure.\nTransformation en méthylmercure.\nAccumulation dans les poissons.\nEffets :\nTroubles neurologiques.\nTremblements.\nTroubles visuels.\nTroubles de l'équilibre.\nAtteinte rénale.\nC. Cadmium : maladie d'Itai-Itai\nEffets :\nAtteinte rénale.\nProtéinurie.\nOstéomalacie.\nDouleurs osseuses.\nFractures."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_eau-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le besoin quotidien en eau d'un adulte ?",
+   "o": [
+    "2 à 2,5 L",
+    "0,5 à 1 L",
+    "4 à 5 L",
+    "6 à 7 L"
+   ],
+   "h": "Il dépend des conditions.",
+   "e": "Environ 2 à 2,5 L par jour.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 18,
+    "quote": "environ 2 à 2,5 L"
+   }
+  },
+  {
+   "id": "hygr_eau-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Que peut indiquer l'ammonium dans l'eau ?",
+   "o": [
+    "Une pollution récente",
+    "Une pollution ancienne",
+    "Une eau trop dure",
+    "Un manque d'iode"
+   ],
+   "h": "Les nitrates indiquent le contraire.",
+   "e": "Ammonium : récente ; nitrates : plus ancienne.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 20,
+    "quote": "peut indiquer une pollution récente"
+   }
+  },
+  {
+   "id": "hygr_eau-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Qu'est-ce qu'une endémie hydrique ?",
+   "o": [
+    "La présence habituelle d'une maladie dans une région",
+    "L'augmentation inhabituelle des cas d'une maladie",
+    "Une maladie due à un manque d'eau potable",
+    "La contamination d'un seul logement"
+   ],
+   "h": "Le mot clé est « habituelle ».",
+   "e": "Épidémie = inhabituelle ; endémie = habituelle.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 21,
+    "quote": "Présence habituelle d'une maladie dans une région"
+   }
+  },
+  {
+   "id": "hygr_eau-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel agent donne une diarrhée aqueuse avec déshydratation ?",
+   "o": [
+    "Vibrio cholerae",
+    "Shigella",
+    "Brucella",
+    "Leptospira"
+   ],
+   "h": "C'est l'agent du choléra.",
+   "e": "Shigellose : diarrhée parfois sanglante.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 22,
+    "quote": "Diarrhée aqueuse, déshydratation"
+   }
+  },
+  {
+   "id": "hygr_eau-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle maladie hydrique donne une fièvre ondulante ?",
+   "o": [
+    "La brucellose",
+    "La tularémie",
+    "La leptospirose",
+    "La shigellose"
+   ],
+   "h": "Elle est due à Brucella.",
+   "e": "Tularémie : atteintes ganglionnaires ; leptospirose : atteinte rénale.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 22,
+    "quote": "Fièvre ondulante"
+   }
+  },
+  {
+   "id": "hygr_eau-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel signe oriente vers une hépatite d'origine hydrique ?",
+   "o": [
+    "L'ictère",
+    "La cyanose",
+    "Le goitre",
+    "La protéinurie"
+   ],
+   "h": "La peau change de couleur.",
+   "e": "Troubles neurologiques : plutôt la poliomyélite.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 23,
+    "quote": "Ictère pour les hépatites"
+   }
+  },
+  {
+   "id": "hygr_eau-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que provoque une carence en iode ?",
+   "o": [
+    "Un goitre",
+    "Des caries",
+    "Une fluorose",
+    "Une cyanose"
+   ],
+   "h": "L'iode sert à la thyroïde.",
+   "e": "Goitre, hypothyroïdie, troubles du développement.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 24,
+    "quote": "goitre, hypothyroïdie et troubles du développement"
+   }
+  },
+  {
+   "id": "hygr_eau-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que provoque un excès de fluor ?",
+   "o": [
+    "Une fluorose dentaire et osseuse",
+    "Une hypothyroïdie avec goitre",
+    "Une protéinurie et des fractures",
+    "Une cyanose et une hypoxie"
+   ],
+   "h": "Le nom de la maladie contient celui de l'élément.",
+   "e": "Carence : caries ; excès : fluorose.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 24,
+    "quote": "fluorose dentaire et osseuse"
+   }
+  },
+  {
+   "id": "hygr_eau-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle maladie est due au cadmium ?",
+   "o": [
+    "Itai-Itai",
+    "Minamata",
+    "Méthémoglobinémie",
+    "Fluorose"
+   ],
+   "h": "Minamata est due au mercure.",
+   "e": "Cadmium : reins et os.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 25,
+    "quote": "maladie d'Itai-Itai"
+   }
+  },
+  {
+   "id": "hygr_eau-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Qui est particulièrement à risque avec les nitrates ?",
+   "o": [
+    "Les nourrissons",
+    "Les sportifs",
+    "Les plongeurs",
+    "Les adolescents"
+   ],
+   "h": "Ce sont les plus jeunes.",
+   "e": "Nitrates : méthémoglobinémie, cyanose, hypoxie.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 25,
+    "quote": "Population particulièrement à risque → nourrissons"
+   }
+  },
+  {
+   "id": "hygr_eau-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Lesquelles sont des eaux souterraines ?",
+   "o": [
+    "Les nappes",
+    "Les sources",
+    "Les rivières",
+    "Les lacs",
+    "La pluie"
+   ],
+   "h": "Elles sont sous le sol.",
+   "e": "Superficielles : rivières, lacs ; météoriques : pluie, neige.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 18,
+    "quote": "nappes, sources"
+   }
+  },
+  {
+   "id": "hygr_eau-m002",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelles sont les qualités organoleptiques de l'eau ?",
+   "o": [
+    "Goût",
+    "Odeur",
+    "Couleur",
+    "Turbidité",
+    "Température"
+   ],
+   "h": "Pense aux sens.",
+   "e": "Turbidité et température sont des qualités physiques.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 19,
+    "quote": "Qualités organoleptiques"
+   }
+  },
+  {
+   "id": "hygr_eau-m003",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Lesquelles sont des substances toxiques de l'eau ?",
+   "o": [
+    "Plomb",
+    "Mercure",
+    "Arsenic",
+    "Nitrates",
+    "Ammonium"
+   ],
+   "h": "Les deux autres sont dites indésirables.",
+   "e": "Toxiques : plomb, mercure, cadmium, arsenic.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 20,
+    "quote": "Substances toxiques"
+   }
+  },
+  {
+   "id": "hygr_eau-m004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quelles maladies se transmettent par des kystes ?",
+   "o": [
+    "Amibiase",
+    "Giardiase",
+    "Hépatite A",
+    "Poliomyélite"
+   ],
+   "h": "Ce sont deux parasitoses.",
+   "e": "Entamoeba histolytica et Giardia intestinalis.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 23,
+    "quote": "Kystes"
+   }
+  },
+  {
+   "id": "hygr_eau-m005",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Une eau dure est riche en :",
+   "o": [
+    "Calcium",
+    "Magnésium",
+    "Mercure",
+    "Iode"
+   ],
+   "h": "Elle laisse du tartre.",
+   "e": "La dureté dépend du calcium et du magnésium.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 24,
+    "quote": "riche en calcium et magnésium"
+   }
+  },
+  {
+   "id": "hygr_eau-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Compare les nitrates, le mercure et le cadmium dans l'eau : maladie et signes.",
+   "a": [
+    "Nitrates : méthémoglobinémie, cyanose, hypoxie, difficultés respiratoires",
+    "Mercure : Minamata, troubles neurologiques, tremblements, troubles visuels et de l'équilibre, atteinte rénale",
+    "Cadmium : Itai-Itai, atteinte rénale, protéinurie, ostéomalacie, douleurs osseuses, fractures"
+   ],
+   "h": "Sang, nerfs, reins et os.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 25,
+    "quote": "maladie de Minamata"
+   }
+  },
+  {
+   "id": "hygr_eau-o002",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Eau potable : exigence bactériologique, indicateurs et prévention.",
+   "a": [
+    "Aucun micro-organisme pathogène",
+    "E. coli, entérocoques intestinaux, coliformes selon le contrôle",
+    "Filtration, désinfection, contrôle microbiologique, assainissement, protection des ressources"
+   ],
+   "h": "Trois indicateurs, cinq mesures.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 21,
+    "quote": "Entérocoques intestinaux"
+   }
+  },
+  {
+   "id": "hygr_eau-o003",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Cite les étapes du cycle de l'eau.",
+   "a": [
+    "Évaporation",
+    "Condensation",
+    "Précipitations",
+    "Infiltration et ruissellement",
+    "Retour aux océans"
+   ],
+   "h": "Pars de l'océan.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_eau-hreau",
+    "slide": 18,
+    "quote": "infiltration et ruissellement"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : eau",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Eau et potabilité",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "18. Rôles, besoins, cycle, ressources"
+    },
+    {
+     "id": "b3",
+     "k": "list",
+     "items": [
+      "**Rôles :** transporter les nutriments, éliminer les déchets, régulation thermique, réactions métaboliques, hydrater les cellules"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "val",
+     "t": "Adulte **2 à 2,5 L par jour**, selon les conditions"
+    },
+    {
+     "id": "b5",
+     "k": "meca",
+     "t": "Évaporation → condensation → précipitations → infiltration et ruissellement → retour aux océans"
+    },
+    {
+     "id": "b6",
+     "k": "list",
+     "items": [
+      "**Eaux superficielles :** Rivières, lacs",
+      "**Eaux souterraines :** Nappes, sources",
+      "**Eaux météoriques :** Pluie, neige"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "h3",
+     "t": "19. Qualités de l'eau potable"
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Eau consommable **sans risque pour la santé**. Elle est physiquement acceptable, chimiquement conforme, microbiologiquement sûre"
+    },
+    {
+     "id": "b9",
+     "k": "list",
+     "items": [
+      "**Organoleptiques (les sens) :** Goût, odeur, couleur",
+      "**Physiques :** Température, turbidité, transparence, aspect"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "h3",
+     "t": "20. Indicateurs chimiques"
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "items": [
+      "**Toxiques :** Plomb, mercure, cadmium, arsenic",
+      "**Indésirables :** Nitrates, nitrites, ammonium",
+      "**Pollution organique :** Ammonium, nitrites, nitrates"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "list",
+     "items": [
+      "**Ammonium :** Pollution **récente** possible",
+      "**Nitrites :** Composés azotés en **transformation**",
+      "**Nitrates :** Pollution agricole ou contamination plus **ancienne**"
+     ]
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "2. Maladies transmises par l'eau",
+     "sec": 2
+    },
+    {
+     "id": "b14",
+     "k": "h3",
+     "t": "21. Bactériologie de l'eau"
+    },
+    {
+     "id": "b15",
+     "k": "note",
+     "t": "**Règle :** **aucun** micro-organisme pathogène"
+    },
+    {
+     "id": "b16",
+     "k": "list",
+     "items": [
+      "**Indicateurs :** **E. coli**, entérocoques intestinaux, coliformes selon le contrôle"
+     ]
+    },
+    {
+     "id": "b17",
+     "k": "list",
+     "items": [
+      "**Épidémie hydrique :** Augmentation **inhabituelle** des cas, liée à une eau contaminée",
+      "**Endémie hydrique :** Présence **habituelle** d'une maladie dans une région"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "note",
+     "t": "**Prévention :** filtration, désinfection, contrôle microbiologique, assainissement, protection des ressources"
+    },
+    {
+     "id": "b19",
+     "k": "h3",
+     "t": "22 et 23. Maladies transmises par l'eau"
+    },
+    {
+     "id": "b20",
+     "k": "table",
+     "rows": [
+      [
+       "**Choléra**",
+       "Vibrio cholerae",
+       "Diarrhée **aqueuse**, déshydratation"
+      ],
+      [
+       "**Fièvre typhoïde**",
+       "Salmonella Typhi",
+       "Fièvre, troubles digestifs"
+      ],
+      [
+       "**Shigellose**",
+       "Shigella",
+       "Diarrhée parfois **sanglante**"
+      ],
+      [
+       "**Leptospirose**",
+       "Leptospira",
+       "Fièvre, myalgies, atteinte **rénale**"
+      ],
+      [
+       "**Brucellose**",
+       "Brucella",
+       "Fièvre **ondulante**"
+      ],
+      [
+       "**Tularémie**",
+       "Francisella tularensis",
+       "Fièvre, atteintes **ganglionnaires**"
+      ]
+     ],
+     "head": [
+      "Bactéries (22)",
+      "Agent",
+      "Signes"
+     ]
+    },
+    {
+     "id": "b21",
+     "k": "table",
+     "rows": [
+      [
+       "**Hépatite A**",
+       "VHA",
+       "Féco-orale"
+      ],
+      [
+       "**Hépatite E**",
+       "VHE",
+       "Eau contaminée"
+      ],
+      [
+       "**Poliomyélite**",
+       "Poliovirus",
+       "Féco-orale"
+      ],
+      [
+       "**Amibiase**",
+       "Entamoeba histolytica",
+       "**Kystes**"
+      ],
+      [
+       "**Giardiase**",
+       "Giardia intestinalis",
+       "**Kystes**"
+      ],
+      [
+       "**Cryptosporidiose**",
+       "Cryptosporidium",
+       "Eau contaminée"
+      ]
+     ],
+     "head": [
+      "Virus et parasites (23)",
+      "Agent",
+      "Transmission"
+     ]
+    },
+    {
+     "id": "b22",
+     "k": "clin",
+     "t": "**Signes (23) :** diarrhée, douleurs abdominales, vomissements. **Ictère** = hépatites. **Troubles neurologiques** = poliomyélite"
+    },
+    {
+     "id": "b23",
+     "k": "list",
+     "items": [
+      "**Transmission (22) :** eau ou aliments contaminés, selon la maladie"
+     ]
+    },
+    {
+     "id": "b24",
+     "k": "note",
+     "t": "**Prévention :** eau potable, hygiène, lavage des mains, assainissement, vaccination contre certaines maladies"
+    },
+    {
+     "id": "b25",
+     "k": "h2",
+     "t": "3. Iode, fluor, nitrates, métaux",
+     "sec": 3
+    },
+    {
+     "id": "b26",
+     "k": "h3",
+     "t": "24. Iode, fluor, dureté"
+    },
+    {
+     "id": "b27",
+     "k": "table",
+     "rows": [
+      [
+       "**Iode**",
+       "Hormones **thyroïdiennes**",
+       "**Goitre**, hypothyroïdie, troubles du développement",
+       "–"
+      ],
+      [
+       "**Fluor**",
+       "Protège l'**émail**",
+       "**Caries**",
+       "**Fluorose** dentaire et osseuse"
+      ]
+     ],
+     "head": [
+      "",
+      "Rôle",
+      "Carence",
+      "Excès"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "list",
+     "items": [
+      "**Dureté :** eau dure = riche en **calcium et magnésium**. Dépôts de **tartre**"
+     ]
+    },
+    {
+     "id": "b29",
+     "k": "h3",
+     "t": "25. Nitrates, mercure, cadmium"
+    },
+    {
+     "id": "b30",
+     "k": "meca",
+     "t": "Nitrates → nitrites → hémoglobine oxydée → **méthémoglobine** → transport d'O₂ ↓"
+    },
+    {
+     "id": "b31",
+     "k": "meca",
+     "t": "Mercure → **méthylmercure** → s'accumule dans les poissons"
+    },
+    {
+     "id": "b32",
+     "k": "table",
+     "rows": [
+      [
+       "**Maladie**",
+       "**Méthémoglobinémie**",
+       "**Minamata**",
+       "**Itai-Itai**"
+      ],
+      [
+       "**Signes**",
+       "Cyanose, hypoxie, difficultés respiratoires",
+       "Troubles neurologiques, tremblements, troubles visuels et de l'équilibre, atteinte rénale",
+       "Atteinte rénale, protéinurie, ostéomalacie, douleurs osseuses, fractures"
+      ],
+      [
+       "**À retenir**",
+       "Danger pour les **nourrissons**",
+       "**Nerfs**",
+       "**Reins et os**"
+      ]
+     ],
+     "head": [
+      "",
+      "Nitrates",
+      "Mercure",
+      "Cadmium"
+     ]
+    }
+   ]
+  },
+  "short": null
+ }
+}
