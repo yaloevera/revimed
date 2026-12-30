@@ -23,6 +23,83 @@
    "id": "a2",
    "name": "2e année",
    "domain": "med",
+   "folders": [
+    {
+     "id": "ex_anat",
+     "name": "Anatomie : examen du cours",
+     "chapters": [
+      "snc"
+     ]
+    },
+    {
+     "id": "ex_anat_tp",
+     "name": "Anatomie : examen de TP",
+     "chapters": [
+      "reins",
+      "uro",
+      "perinee",
+      "genf",
+      "genm",
+      "sens"
+     ]
+    },
+    {
+     "id": "ex_hyg",
+     "name": "Hygiène : examen",
+     "chapters": [
+      "hygr_air",
+      "hygr_eau",
+      "hygr_hab",
+      "hygr_ray",
+      "hygr_alim",
+      "hygr_tiac",
+      "hygr_hosp"
+     ]
+    },
+    {
+     "id": "ex_micro_t2",
+     "name": "Microbiologie : test 2",
+     "note": "Cours 8.1 à 10.3",
+     "cut": "Test 2 · ",
+     "chapters": [
+      "vir_gen",
+      "vir_mult",
+      "vir_inf",
+      "vir_prev",
+      "vir_fam"
+     ]
+    },
+    {
+     "id": "ex_micro_f",
+     "name": "Microbiologie : examen final",
+     "note": "Cours 1 à 6, plus tout le test 2",
+     "cut": "Examen final · ",
+     "chapters": [
+      "bact",
+      "cocci",
+      "entero",
+      "pseudo",
+      "courbes",
+      "bgpos",
+      "vir_gen",
+      "vir_mult",
+      "vir_inf",
+      "vir_prev",
+      "vir_fam"
+     ]
+    },
+    {
+     "id": "ex_micro_tp",
+     "name": "Microbiologie : examen de TP",
+     "chapters": [
+      "tp_labo",
+      "tp_prel",
+      "tp_ident",
+      "tp_cocci",
+      "tp_bac"
+     ]
+    }
+   ],
    "subjects": [
     {
      "id": "hab",

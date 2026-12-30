@@ -289,6 +289,30 @@
     else download("cartes-signalees.txt", txt, "text/plain");
   }
 
+  const chapBtn = (c, cut) => { const st = PROG.starsOfChap(c.id), mc = maxStars(c), k = c.counts || {};
+              const picked = LIB.pick && LIB.sel.has(c.id);
+              return `<button type="button" class="cat chap${picked ? " on" : ""}" data-chap="${esc(c.id)}"${LIB.pick ? ` aria-pressed="${picked}"` : ""}><span class="n">${LIB.pick ? `<span class="tick" aria-hidden="true">${picked ? "☑" : "☐"}</span> ` : ""}${esc(cut && c.title.startsWith(cut) ? c.title.slice(cut.length) : c.title)}${c.user ? ' <span class="tagu">perso</span>' : c.override ? ' <span class="tagu">modifié</span>' : ""}</span>
+                <span class="s">${k.qcm || 0} QCM${k.cm ? ` (dont ${k.cm} multiples)` : ""} · ${k.open || 0} ouvertes · ${k.fiche ? k.fiche + " fiche" + (k.fiche > 1 ? "s" : "") : "pas de fiche"} · ★ ${st}/${mc}</span>
+                <span class="meter"><i style="width:${pct(st, mc)}%"></i></span></button>`; };
+  const sumStars = (chs) => ({ g: chs.reduce((n, c) => n + PROG.starsOfChap(c.id), 0), m: chs.reduce((n, c) => n + maxStars(c), 0) });
+  const subjHTML = ({ sb, chapters }) => { const { g, m } = sumStars(chapters);
+    return `<div class="subj"><div class="subj-h"><h2>${esc(sb.name)}</h2><span class="mut">★ ${g}/${m}</span></div>
+      <span class="meter" role="img" aria-label="Progression ${esc(sb.name)} : ${Math.round(pct(g, m))} %"><i style="width:${pct(g, m)}%"></i></span>
+      <div class="chaps">${chapters.map((c) => chapBtn(c)).join("")}</div></div>`; };
+  /* Dossiers d'examen (index.json, years[].folders) : un chapitre peut être dans plusieurs dossiers ; le reste va dans « Autres cours » */
+  function foldersHTML(y, subjects) {
+    const fs = y.folders || [];
+    if (!fs.length) return subjects.map(subjHTML).join("");
+    const all = new Map(subjects.flatMap((x) => x.chapters).map((c) => [c.id, c])), used = new Set(fs.flatMap((f) => f.chapters));
+    const box = (id, name, note, chs, body) => { const { g, m } = sumStars(chs), op = LIB.q || (LIB.open && LIB.open.has(id));
+      return `<details class="folder" data-folder="${esc(id)}"${op ? " open" : ""}><summary><span class="f-ic" aria-hidden="true"></span><span class="f-n"><b>${esc(name)}</b>${note ? `<span class="mut">${esc(note)}</span>` : ""}</span><span class="mut f-k">${chs.length} chapitre${chs.length > 1 ? "s" : ""} · ★ ${g}/${m}</span></summary>${body}</details>`; };
+    const ex = fs.map((f) => { const chs = f.chapters.map((id) => all.get(id)).filter(Boolean);
+      return chs.length ? box(f.id, f.name, f.note, chs, `<div class="chaps">${chs.map((c) => chapBtn(c, f.cut)).join("")}</div>`) : ""; }).join("");
+    const rest = subjects.map((x) => ({ sb: x.sb, chapters: x.chapters.filter((c) => !used.has(c.id)) })).filter((x) => x.chapters.length);
+    return `${ex ? `<h2 class="f-t">Examens à venir</h2>${ex}` : ""}${rest.length ? `<h2 class="f-t">Autres cours</h2>${box("autres", rest.map((x) => x.sb.name).join(", "), "", rest.flatMap((x) => x.chapters), rest.map(subjHTML).join(""))}` : ""}`;
+  }
+  document.addEventListener("toggle", (e) => { const d = e.target; if (!d.dataset || !d.dataset.folder || LIB.q) return;
+    LIB.open = LIB.open || new Set(); if (d.open) LIB.open.add(d.dataset.folder); else LIB.open.delete(d.dataset.folder); }, true);
   function treeHTML() {
     const q = SCHEMA.flat(LIB.q);
     const match = (y, sb, c) => !q || SCHEMA.flat([y.name, sb.name, c.title, c.source].join(" ")).includes(q);
@@ -297,14 +321,7 @@
     return years.map(({ y, subjects }) => {
       const ys = subjects.flatMap((x) => x.chapters), got = ys.reduce((n, c) => n + PROG.starsOfChap(c.id), 0), mx = ys.reduce((n, c) => n + maxStars(c), 0);
       return `<details class="year" open><summary><b>${esc(y.name)}</b> <span class="mut">★ ${got}/${mx}</span></summary>
-        ${subjects.map(({ sb, chapters }) => { const g = chapters.reduce((n, c) => n + PROG.starsOfChap(c.id), 0), m = chapters.reduce((n, c) => n + maxStars(c), 0);
-          return `<div class="subj"><div class="subj-h"><h2>${esc(sb.name)}</h2><span class="mut">★ ${g}/${m}</span></div>
-            <span class="meter" role="img" aria-label="Progression ${esc(sb.name)} : ${Math.round(pct(g, m))} %"><i style="width:${pct(g, m)}%"></i></span>
-            <div class="chaps">${chapters.map((c) => { const st = PROG.starsOfChap(c.id), mc = maxStars(c), k = c.counts || {};
-              const picked = LIB.pick && LIB.sel.has(c.id);
-              return `<button type="button" class="cat chap${picked ? " on" : ""}" data-chap="${esc(c.id)}"${LIB.pick ? ` aria-pressed="${picked}"` : ""}><span class="n">${LIB.pick ? `<span class="tick" aria-hidden="true">${picked ? "☑" : "☐"}</span> ` : ""}${esc(c.title)}${c.user ? ' <span class="tagu">perso</span>' : c.override ? ' <span class="tagu">modifié</span>' : ""}</span>
-                <span class="s">${k.qcm || 0} QCM${k.cm ? ` (dont ${k.cm} multiples)` : ""} · ${k.open || 0} ouvertes · ${k.fiche ? k.fiche + " fiche" + (k.fiche > 1 ? "s" : "") : "pas de fiche"} · ★ ${st}/${mc}</span>
-                <span class="meter"><i style="width:${pct(st, mc)}%"></i></span></button>`; }).join("")}</div></div>`; }).join("")}</details>`;
+        ${foldersHTML(y, subjects)}</details>`;
     }).join("");
   }
   /* Recherche plein texte (questions, réponses, fiches) : charge tous les chapitres une fois */

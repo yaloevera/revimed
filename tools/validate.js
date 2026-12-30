@@ -21,7 +21,11 @@ if (index.domains && !index.domains.every((d) => d.id && d.name)) out("E", "inde
 for (const y of index.years || []) {
   if (!y.id || seenY.has(y.id)) out("E", `année « ${y.id} » : id manquant ou en double`); seenY.add(y.id);
   if (y.domain && domIds.size && !domIds.has(y.domain)) out("E", `année « ${y.id} » : domaine « ${y.domain} » absent de la liste domains`);
-  const seenS = new Set();
+  const seenS = new Set(), inYear = new Set((y.subjects || []).flatMap((s) => (s.chapters || []).map((c) => c.id)));
+  for (const f of y.folders || []) {
+    if (!f.id || !f.name || !Array.isArray(f.chapters)) { out("E", `${y.id} : dossier « ${f.id} » incomplet (id, name, chapters)`); continue; }
+    f.chapters.filter((c) => !inYear.has(c)).forEach((c) => out("E", `${y.id} : dossier « ${f.id} » : chapitre « ${c} » inconnu`));
+  }
   for (const s of y.subjects || []) {
     if (!s.id || seenS.has(s.id)) out("E", `${y.id} : matière « ${s.id} » id manquant ou en double`); seenS.add(s.id);
     for (const c of s.chapters || []) {
