@@ -1,0 +1,1659 @@
+{
+ "schema": 1,
+ "id": "hyg_eau",
+ "v": 1,
+ "title": "Hygiène de l'eau",
+ "h1": "Hygiène de l'eau",
+ "lead": "Questions 18 à 25 de ta liste d'examen, sans les détails, uniquement à partir de ton cours.",
+ "source": "Cours 3 « Hygiène de l'eau »",
+ "sections": [
+  "1. Eau et organisme",
+  "2. Potabilité",
+  "3. Maladies hydriques",
+  "4. Iode, fluor, dureté",
+  "5. Nitrates, mercure, cadmium",
+  "6. Traitement"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Effets et prévention",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hyg_eau-eau",
+   "name": "Hygiène de l'eau",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Hygiène de l'eau",
+     "text": "HYGIÈNE · COURS 3\nDe la source au robinet : qualité de l'eau et maladies d'origine hydrique\nMaître de conférences Dr Daniela Cîrnațu"
+    },
+    {
+     "n": 2,
+     "title": "Objectifs du cours",
+     "text": "Nous décrivons\nles besoins en eau et les sources d'eau\nNous présentons\nles propriétés physiques, chimiques et microbiologiques de l'eau potable\nNous mettons en évidence\nles maladies liées à l'eau de boisson et à l'eau de loisirs\nNous indiquons\nles mesures visant à réduire, jusqu'à les éliminer, les risques liés à l'eau\n2"
+    },
+    {
+     "n": 3,
+     "title": "Plan du cours",
+     "text": "1\nL'eau dans la nature et dans l'organisme — cycle, besoins, sources\n2\nPotabilité de l'eau — indicateurs organoleptiques, physiques, chimiques, bactériologiques\n3\nMaladies à transmission hydrique — bactéries, virus, protozoaires, helminthes\n4\nPathologie non infectieuse d'origine hydrique — iode, fluor, nitrates, métaux\n5\nApprovisionnement en eau potable — traitement et plan de gestion de la sécurité sanitaire de l'eau\n3"
+    },
+    {
+     "n": 4,
+     "title": "L'eau dans le monde : le fardeau des maladies liées à l'eau",
+     "text": "1,7 milliard\nde personnes utilisaient en 2022 une source d'eau potable contaminée par des matières fécales\n9,1%\ndes maladies sont attribuées à une eau non sûre\n6%\ndes décès annuels dans le monde\nLes enfants sont les premières victimes : 22 % des maladies chez les moins de 14 ans et un quart des décès d'enfants\nInégalité : moins de 1 % de la morbidité dans les pays développés, ~10 % dans les pays en développement\nEn 2021, plus de 2 milliards de personnes vivaient dans des pays en situation de stress hydrique\n4"
+    },
+    {
+     "n": 5,
+     "title": "L'eau dans la nature et dans l'organisme",
+     "text": "PARTIE 1\nCycle de l'eau, besoins physiologiques et sources d'eau"
+    },
+    {
+     "n": 6,
+     "title": "Le cycle de l'eau dans la nature",
+     "text": "1\nPrécipitations — ruissellement de surface vers les rivières et les lacs\n2\nÉvaporation et transpiration — l'eau retourne dans l'atmosphère\n3\nInfiltration — alimente la nappe phréatique\n4\nAquifères — libres ou captifs (artésiens)\n6"
+    },
+    {
+     "n": 7,
+     "title": "L'eau dans l'organisme",
+     "text": "> 90%\nd'eau chez l'embryon\n60%\nd'eau chez l'adulte\n40% + 20%\nintracellulaire + extracellulaire\nLa quantité d'eau diminue avec l'âge\nLa répartition dépend de l'activité métabolique des organes\nLe tissu adipeux diminue la quantité d'eau de l'organisme\n7"
+    },
+    {
+     "n": 8,
+     "title": "Besoins physiologiques en eau",
+     "text": "2,5 l / 24 h\nbesoin quotidien\n1,5 l\neau en tant que telle (+ celle des aliments)\n300–400 ml\neau métabolique\nL'élimination se fait par voie rénale (1,5 l), par évaporation / perspiration insensible et par voie digestive.\n8"
+    },
+    {
+     "n": 9,
+     "title": "Déséquilibres hydrominéraux",
+     "text": "Bilan hydrique positif\nLes apports dépassent les pertes\nPathologique : états œdémateux\nPhysiologique : grossesse\nBilan hydrique négatif\nPathologique : états de déshydratation (très dangereux chez le nourrisson)\nPhysiologique : effort physique, températures très élevées\n9"
+    },
+    {
+     "n": 10,
+     "title": "Besoin quotidien en eau",
+     "text": "≈ 82 l\neau potable : boisson, cuisine, hygiène, vaisselle, douche\n≈ 77 l\neau de service : toilettes, nettoyage, irrigation\n10"
+    },
+    {
+     "n": 11,
+     "title": "Quantités minimales d'eau nécessaires à la survie",
+     "text": "3 l\npar jour et par personne, en zone tempérée\n6–10 l\npar jour et par personne, en zone tropicale\n20 l\npar jour et par personne, en incluant l'hygiène\nLe besoin quantitatif comprend l'eau de boisson, l'eau pour l'hygiène corporelle et l'eau de cuisson\n11"
+    },
+    {
+     "n": 12,
+     "title": "Sources d'eau",
+     "text": "Eau atmosphérique\nVapeur jusqu'à 15–20 km d'altitude. Non utilisée comme eau potable.\nPrécipitations\nSans charge minérale ; non utilisées à des fins de boisson.\nSources de surface\nSeulement 1 % de l'eau est douce, surtout dans les glaciers ; pratiquement utilisable : 0,03 % seulement. Pollution accrue : ne peut être utilisée telle quelle.\nEaux souterraines\nDe qualité satisfaisante, mais à très faible débit ; nappe phréatique située en profondeur ; minéralisation parfois élevée.\n12"
+    },
+    {
+     "n": 13,
+     "title": "Potabilité de l'eau",
+     "text": "PARTIE 2\nPropriétés organoleptiques et physiques"
+    },
+    {
+     "n": 14,
+     "title": "Eau potable : ce que nous évaluons",
+     "text": "Propriétés physiques\ngoût, odeur, couleur, turbidité, température\nPropriétés chimiques\nsubstances nocives, indésirables, indicatrices de pollution\nPropriétés biologiques\nabsence de germes pathogènes, indicateurs bactériologiques\n14"
+    },
+    {
+     "n": 15,
+     "title": "Goût de l'eau",
+     "text": "O₂ et CO₂ dissous\nGoût de fraîcheur.\nSulfure d'hydrogène\nGoût répugnant, nausées.\nFer, manganèse\nGoût métallique.\nCalcium\nGoût fade.\nMagnésium\nGoût amer.\nChlorures\nGoût salé — comme dans la pollution fécale-domestique (urine) ; les matières fécales donnent un goût douceâtre, désagréable, des nausées.\n15"
+    },
+    {
+     "n": 16,
+     "title": "Température de l'eau",
+     "text": "7–15 °C\nnorme standard\n5–17 °C\nlimites exceptionnelles\n< 5 °C\ndiminue la résistance de la muqueuse buccale et pharyngée : angines, infections respiratoires aiguës\nLa température satisfait la sensation de soif ; les variations par rapport à la source influencent les propriétés physico-chimiques, et son élévation crée des conditions de contamination.\n16"
+    },
+    {
+     "n": 17,
+     "title": "Couleur de l'eau",
+     "text": "Substances dissoutes\nLa couleur résulte des substances dissoutes dans l'eau.\nFer et manganèse\nL'eau souterraine, initialement limpide, devient en quelques minutes rougeâtre (fer) ou noirâtre (manganèse) par oxydation.\nSulfure d'hydrogène\nDans les puits profonds ou les conduites d'eau stagnante ; avec le fer, ils forment des sulfures qui colorent l'eau en noir.\nNorme : Valeur admise pour la couleur : max. 15 degrés.\n17"
+    },
+    {
+     "n": 18,
+     "title": "Paramètres organoleptiques et physiques : valeurs admises",
+     "text": "Paramètre | Valeur admise\nCouleur | ≤ 15 mg/l Pt-Co\nTurbidité | ≤ 4 NTU\nOdeur | Sans changement anormal, acceptable pour les consommateurs\nGoût | Sans changement anormal, acceptable pour les consommateurs\npH | ≥ 6,5 et ≤ 9,5 unités pH\n18"
+    },
+    {
+     "n": 19,
+     "title": "Autres aspects de la qualité physico-chimique",
+     "text": "La turbidité\nProtège les pathogènes : désinfection efficace sous 1 NTU seulement. Hausse après la pluie = eau peut-être non traitée.\nFer et manganèse\nAu-delà de 0,3 et 0,1 mg/l respectivement, ils tachent le linge et les installations.\nLe cuivre\nAu-delà de 1 mg/l, il tache le linge et les appareils sanitaires.\nLa radioactivité\nMoins de 5 % de l'exposition ; plus élevée dans les eaux souterraines.\nÀ retenir ! Une eau douce corrode les canalisations et augmente Cd, Cu, Pb, Zn dans l'eau.\n19"
+    },
+    {
+     "n": 20,
+     "title": "Paramètres chimiques",
+     "text": "PARTIE 3\nSubstances nocives, indésirables et indicatrices de pollution"
+    },
+    {
+     "n": 21,
+     "title": "Paramètres chimiques de l'eau potable",
+     "text": "Substances à action nocive\neffets toxiques spécifiques\nSubstances indésirables\nmodifient les propriétés organoleptiques ou physiques\nIndicateurs de pollution\nsignalent une pollution par d'autres substances et des micro-organismes\n21"
+    },
+    {
+     "n": 22,
+     "title": "Substances à action nocive",
+     "text": "FORMULE DE CALCUL\nConcentration dans l'eau potable < Dose toxique expérimentale × 70 / 3\nLimites exactes\nissues de la toxicité aiguë ou chronique chez l'animal de laboratoire\n3 litres / jour\nconsommation quotidienne moyenne d'eau\n70 kg\npoids moyen d'un adulte\n22"
+    },
+    {
+     "n": 23,
+     "title": "Substances toxiques surveillées",
+     "text": "> 25\nsubstances toxiques surveillées par l'Ordonnance 7/2023\nAcrylamide, antimoine, arsenic, benzène, benzo(a)pyrène, bore, bromate, cadmium, cyanures, chlorure de vinyle, chrome, cuivre, 1,2-dichloroéthane, épichlorhydrine, fluorures, mercure, nickel, plomb, sélénium …\n23"
+    },
+    {
+     "n": 24,
+     "title": "Substances indésirables : deux niveaux de concentration",
+     "text": "Concentration d'admissibilité\nNe provoque aucun inconvénient\nSon dépassement n'entraîne pas d'effets indésirables\nConcentration exceptionnelle\nSon dépassement n'est pas accepté\nÀ retenir ! Elles ne sont pas toxiques, mais peuvent limiter l'usage de l'eau dans les ménages ou l'industrie, ou la rendre impropre à la consommation.\n24"
+    },
+    {
+     "n": 25,
+     "title": "Dureté totale de l'eau (sels de Ca et de Mg)",
+     "text": "Dureté temporaire\nCarbonatée : due aux bicarbonates de calcium et de magnésium\nÀ température élevée, elle précipite sous forme de sels insolubles\nDureté permanente\nNon carbonatée : autres sels de calcium et de magnésium (nitrates, sulfates, chlorures, phosphates)\n25"
+    },
+    {
+     "n": 26,
+     "title": "Excès de sels de calcium et de magnésium",
+     "text": "Goût\ngoût amer-fade, propriétés laxatives\nÉbullition\nélève la température d'ébullition\nLavage\nconsommation accrue de savon et de détergents ; taches sur le linge et la vaisselle\nTissus\ndurabilité réduite ; cheveux d'aspect dégradé\nEntartrage\ndes chaudières (risque d'explosion), des conduites (débit réduit), des ustensiles de cuisine\n26"
+    },
+    {
+     "n": 27,
+     "title": "Substances indicatrices de pollution",
+     "text": "DÉFINITION\nSubstances chimiques qui n'entraînent pas d'effets toxiques et ne limitent pas les usages de l'eau ; leur présence signale une pollution par d'autres substances et surtout par des micro-organismes potentiellement pathogènes.\nSubstances organiques\nAmmoniac\nNitrites (et nitrates)\n27"
+    },
+    {
+     "n": 28,
+     "title": "Les substances organiques",
+     "text": "Indicateur global\nde la pollution de l'eau\nUne augmentation brutale\nde la concentration a valeur d'indicateur sanitaire\nOxydabilité\nquantité d'oxygène utilisée pour leur oxydation par le permanganate ou le dichromate de potassium\n28"
+    },
+    {
+     "n": 29,
+     "title": "Étapes de la décomposition des substances organiques",
+     "text": "1\nAmmoniac\npollution récente ; étape I ; norme 0,5 mg/l\n2\nNitrites\nétape II : pollution plus ancienne ; norme 0,5 mg/l\n3\nNitrates\ndernière étape : pollution ancienne, autoépuration achevée ; max. 50 mg/l\nLes nitrates en excès sont toxiques pour l'organisme.\n29"
+    },
+    {
+     "n": 30,
+     "title": "L'ammoniac",
+     "text": "0,5 mg/l\nconcentration admise\nheures – jours\ndurée de la première étape de décomposition → pollution récente\nProvient de la première étape de décomposition des substances organiques azotées ou du sol. Exceptionnel (sources souterraines > 60 m) : max. 0,5 mg/dm³.\n30"
+    },
+    {
+     "n": 31,
+     "title": "Les nitrites",
+     "text": "0\nconcentration admise\njours – semaines\naprès la pénétration des substances organiques → pollution plus ancienne\nProviennent de l'ammoniac, sous l'action des bactéries nitrifiantes. Exceptionnel (sources souterraines > 60 m) : max. 0,5 mg/dm³.\n31"
+    },
+    {
+     "n": 32,
+     "title": "Indicateurs radioactifs",
+     "text": "0,05 mSv/an\nexposition admise de la population\n2 dm³ / jour\nconsommation moyenne d'eau prise en compte\nL'activité alpha et bêta globale maximale admise est établie à partir de l'apport maximal de radium-226 (alpha) et de strontium-90 (bêta).\n32"
+    },
+    {
+     "n": 33,
+     "title": "Testez-vous : indicateurs chimiques",
+     "text": "Que traduit la présence d'ammoniac, de nitrites et de nitrates dans l'eau ?\nQuels sont les deux types de dureté de l'eau ?\nQuelle formule permet de calculer la concentration maximale admissible d'une substance toxique ?\n33"
+    },
+    {
+     "n": 34,
+     "title": "Paramètres bactériologiques",
+     "text": "PARTIE 4\nIndicateurs de contamination et autoépuration de l'eau"
+    },
+    {
+     "n": 35,
+     "title": "Bactériologie : aucun germe pathogène",
+     "text": "Germes mésophiles — introduits par contamination\nMicroflore cryophile — saprophytes propres au milieu aquatique\nColiformes — issus de déjections humaines ou animales\nEntérocoques — origine intestinale ; rapport de 1:10 par rapport aux coliformes\nClostridies sulfito-réductrices\nBactériophages entériques — anticholériques, antityphiques, antidysentériques, anti-coli\n35"
+    },
+    {
+     "n": 36,
+     "title": "Propriétés bactériologiques",
+     "text": "Flore de l'eau\nOutre la flore naturelle, une flore saprophyte et pathogène apparaît en cas de pollution.\nMaladies à transmission hydrique\nFièvre typhoïde, dysenterie, choléra, etc.\nNormes\nPas de germes pathogènes ; saprophytes dans les limites admises. La contamination est évaluée indirectement : germes d'origine humaine/animale, coliformes, entérocoques, clostridies sulfito-réductrices.\n36"
+    },
+    {
+     "n": 37,
+     "title": "Autoépuration des eaux de surface",
+     "text": "Dilution\ndes toxines et des germes\nSédimentation\nTempérature\nRayonnement UV\naction bactéricide\nOrganismes bactérivores\naquatiques\nBactériophages\n37"
+    },
+    {
+     "n": 38,
+     "title": "Maladies à transmission hydrique",
+     "text": "PARTIE 5\nÉpidémies, endémies et agents pathogènes à transmission hydrique"
+    },
+    {
+     "n": 39,
+     "title": "Comment survient une maladie hydrique",
+     "text": "1\nDanger\nmicrobien ou chimique, dans l'eau\n2\nExposition\nboisson, aérosols, contact cutané\n3\nSensibilité\nde l'individu ou de la population\nLa maladie ne se déclare que si les trois éléments se combinent simultanément.\n39"
+    },
+    {
+     "n": 40,
+     "title": "Voies d'exposition à l'eau contaminée",
+     "text": "L'ingestion\nVoie dominante : eau de boisson et aliments contaminés par l'eau.\nL'inhalation d'aérosols\nDouches, humidificateurs, dispositifs générant des aérosols d'eau.\nPeau et muqueuses\nBains, activités aquatiques, lentilles de contact rincées à l'eau du robinet.\nLa dialyse rénale\nAgents chimiques ou bactériens inoculés par l'eau de dialyse.\nLégionelle : Transmission par aérosols (douche) ; risque chez les personnes âgées, immunodéprimées et les fumeurs.\n40"
+    },
+    {
+     "n": 41,
+     "title": "Classification des maladies liées à l'eau",
+     "text": "Type | Exemples\nÀ transmission hydrique (water-borne) | diarrhée, choléra, dysenterie, fièvre typhoïde, hépatite infectieuse\nLiées à l'hygiène (water-washed) | diarrhée, choléra, dysenterie, trachome, gale, infections cutanées et oculaires, infections respiratoires aiguës\nÀ hôte dans l'eau (water-based) | schistosomiase, dracunculose\nÀ vecteur insecte lié à l'eau | paludisme, onchocercose, dengue, maladie du sommeil\n41"
+    },
+    {
+     "n": 42,
+     "title": "Formes d'expression clinique des maladies hydriques",
+     "text": "Elles surviennent par la consommation d'eau contaminée, la préparation des aliments, la baignade ou la natation, ou par l'absence de conditions minimales d'hygiène.\nÉpidémiques\nEndémiques\nCas isolés\n42"
+    },
+    {
+     "n": 43,
+     "title": "Épidémies hydriques (porte d'entrée digestive)",
+     "text": "Critères obligatoires\nDébut explosif\nCritère topographique\nSaisonnalité\nAbsence d'immunité spécifique\nFin : baisse brutale du nombre de cas après l'interruption de la contamination\nCritères secondaires\nL'augmentation des maladies diarrhéiques aiguës et de la dysenterie montre qu'une épidémie hydrique peut éclater\nL'identification des germes pathogènes dans l'eau n'est pas obligatoire\n43"
+    },
+    {
+     "n": 44,
+     "title": "Endémie hydrique et cas isolés",
+     "text": "Endémie hydrique\nNombre de cas plus faible\nSurviennent en permanence dans une zone géographique\nProblèmes d'approvisionnement en eau\nCas isolés\nFaible degré de contamination : la dose infectante n'est pas atteinte\nTombent malades les personnes à réceptivité accrue : achlorhydrie gastrique, enfants, personnes âgées\n44"
+    },
+    {
+     "n": 45,
+     "title": "Polluants biologiques de l'eau",
+     "text": "Types\nBactéries, virus, protozoaires, helminthes, champignons.\nDilution\nSe transmettent par l'eau surtout les agents à fort pouvoir infectant et à résistance élevée en dehors de l'organisme.\nPersistance\nCertains persistent dans l'eau, mais en général ne s'y multiplient pas.\n45"
+    },
+    {
+     "n": 46,
+     "title": "Pathogènes de l'eau vs polluants chimiques",
+     "text": "Adhèrent aux matières en suspension\nsolides de l'eau\nL'infection dépend\nde l'invasivité et de la virulence du pathogène, ainsi que de l'immunité du consommateur\nDose–réponse\nla relation n'est pas cumulative\nÀ retenir ! La plupart des pathogènes de l'eau proviennent de matières fécales humaines ou animales, rarement de l'urine.\n46"
+    },
+    {
+     "n": 47,
+     "title": "Diarrhée aiguë : agents non invasifs et invasifs",
+     "text": "Non invasifs (diarrhée aqueuse)\nETEC, Vibrio cholerae O1, rotavirus, norovirus, Cryptosporidium\nETEC : cause la plus fréquente dans les pays en développement\nGravité liée à la déshydratation (jeunes enfants, personnes âgées)\nEntéro-invasifs (diarrhée glairo-sanglante)\nShigella, Salmonella, Campylobacter jejuni, Yersinia enterocolitica\nParasites : Entamoeba histolytica, Balantidium coli\nDysenterie : ~10 % des diarrhées aiguës infectieuses\nÀ retenir ! Première cause de mortalité infantile dans les pays en développement ; flambées après les inondations.\n47"
+    },
+    {
+     "n": 48,
+     "title": "Diarrhée du voyageur (turista)",
+     "text": "90%\ndes épisodes sont bénins\n1–3 jours\ndurée, avec le plus souvent guérison spontanée\n~50%\nincidence moyenne chez les voyageurs\nCauses : germes fécaux véhiculés par l'eau, les aliments, les mains sales ou les mouches ; ETEC (non invasifs) dans la moitié des cas\nPrévention : respect strict de l'hygiène de l'eau, des aliments et des mains\n48"
+    },
+    {
+     "n": 49,
+     "title": "Choléra",
+     "text": "1\nL'agent — vibrion cholérique (El Tor) ; dans l'eau, il survit des semaines à des mois, y compris en eau froide non polluée\n2\nChlore — sensible\n3\nDose infectante — 10⁵–10⁶ (plus faible en cas d'hypo-/hyperacidité sous antiacides)\n4\nSource — l'homme uniquement\n49"
+    },
+    {
+     "n": 50,
+     "title": "Fièvre typhoïde et paratyphoïde",
+     "text": "1\nL'agent — Salmonella Typhi, Paratyphi A et B\n2\nRésistance — 21 jours en rivière, 30 en eau profonde, 2–3 mois dans la glace ; sensibles au chlore\n3\nDose infectante — 10³–10⁵\n4\nSource — l'homme malade et le porteur chronique (salmonelles animales : gastro-entérites)\n50"
+    },
+    {
+     "n": 51,
+     "title": "Dysenterie bacillaire",
+     "text": "1\nL'agent — Shigella ; survit 4–5 jours dans l'eau et 2 mois dans la glace\n2\nChlore — plus résistante que les colibacilles\n3\nDose infectante — 10² : fréquence élevée et variabilité microbienne\n4\nTableau clinique — manifestations bénignes\n51"
+    },
+    {
+     "n": 52,
+     "title": "Maladies diarrhéiques aiguës",
+     "text": "21 jours\nrésistance dans l'eau\nsensibles\nau chlore\ndose élevée\ndose infectante\nAgents : E. coli, Campylobacter, Pseudomonas, Yersinia enterocolitica, Aeromonas, vibrions parahémolytiques. Ils provoquent des manifestations chez le nourrisson et le jeune enfant.\n52"
+    },
+    {
+     "n": 53,
+     "title": "Leptospiroses",
+     "text": "1\nL'agent — Leptospira (pomona, canicola, etc.) ; anthropozoonose : rat, chien, chat, porc\n2\nPénétration — transcutanée ; survit 2–3 semaines et résiste au chlore\n3\nSouches saprophytes — dans les eaux de surface : maladies diarrhéiques aiguës\n4\nFréquence — plus élevée chez les marins, les pêcheurs, les pratiquants de sports nautiques\n53"
+    },
+    {
+     "n": 54,
+     "title": "Brucellose",
+     "text": "1\nL'agent — Brucella ; maladie professionnelle\n2\nSource — animaux avortant : ovins, caprins, porcins\n3\nPénétration — voie digestive, respiratoire ou transcutanée\n4\nRésistance — 1–2 mois dans l'eau et résiste au chlore\n54"
+    },
+    {
+     "n": 55,
+     "title": "Tularémie",
+     "text": "Ulcération cutanée dans la tularémie\n1\nL'agent\nFrancisella tularensis\n2\nSource\nsouris, chiens, chats\n3\nRéservoir naturel\ntiques (ixodidés)\n4\nPénétration\npeau, muqueuses, voies digestive et respiratoire\n55"
+    },
+    {
+     "n": 56,
+     "title": "Charbon",
+     "text": "1\nL'agent\nBacillus anthracis, germe sporulé\n2\nRésistance\ndes mois dans l'eau et résiste au chlore\n3\nContamination\ndans l'industrie du cuir\n56"
+    },
+    {
+     "n": 57,
+     "title": "Fièvre Q et tuberculose",
+     "text": "Fièvre Q\nCoxiella burnetii\nSurvit 160 jours dans l'eau\nL'eau de surface est contaminée par les animaux\nTuberculose (bacille de Koch)\nSurvit 100–150 jours dans l'eau et résiste aux doses usuelles de chlore\nRisque le plus élevé : consommation de lait non bouilli provenant d'un animal malade\n57"
+    },
+    {
+     "n": 58,
+     "title": "Hépatites A et E, poliomyélite",
+     "text": "Hépatites A et E\nLes virus VHA et VHE survivent jusqu'à 200 jours et résistent aux doses usuelles de chlore\nSource : l'homme\nÉpidémies et cas isolés\nPoliomyélite\nSource : l'homme uniquement\nLe virus survit 100–150 jours ; sensible au chlore\nVaccin à virus atténué, dont la souche vaccinale est résistante dans le milieu\nCas isolés\n58"
+    },
+    {
+     "n": 59,
+     "title": "Virus des hépatites A et E : deux modèles épidémiologiques",
+     "text": "VHA\nÉliminé durant une courte période, mais en grande quantité\nForte résistance dans l'environnement\nL'hygiène a réduit la circulation du virus, donc l'immunité de la population : le risque d'épidémie augmente\nSeule prophylaxie efficace : la vaccination (p. ex. foyer chez des touristes allemands, Égypte, 2004)\nVHE\nÉliminé en très faible quantité\nExtrêmement fragile in vitro\nÉpidémies uniquement dans les zones à hygiène insuffisante, par contamination massive de l'eau\nLétalité élevée, surtout chez la femme enceinte\n59"
+    },
+    {
+     "n": 60,
+     "title": "Protozoaires à transmission hydrique",
+     "text": "Entamoeba histolytica\nProvient de l'homme malade ou porteur ; survit 100 jours dans l'eau. Dysenterie amibienne.\nGiardia intestinalis\nPar des kystes, qui survivent des mois dans l'eau. Giardiose, manifestation endémique.\nTrichomonas\nSurvit très peu dans l'eau. Trichomonose.\nCryptosporidium parvum\nProvient des animaux, probablement aussi de l'homme. Cryptosporidiose : diarrhée grave chez les patients atteints du SIDA.\n60"
+    },
+    {
+     "n": 61,
+     "title": "Cycle de transmission : Giardia et cestodes",
+     "text": "Giardia intestinalis\nCestodes (cysticercose)\n61"
+    },
+    {
+     "n": 62,
+     "title": "Helminthes à transmission hydrique",
+     "text": "Cestodes\nDiphyllobothrium latum, Hymenolepis nana : 2 hôtes dans l'eau (crustacé, poisson). Téniase.\nTrématodes\nFasciola hepatica et buski ; Schistosoma haematobium, mansoni, japonicum : hôte intermédiaire dans l'eau, pénètrent aussi à travers la peau. Fasciolose, schistosomoses.\nNématodes\nAscaridiose, trichocéphalose, strongyloïdose, ankylostomose : la source est l'homme ; transmission indirecte par l'eau, le sol jouant un rôle d'activation.\n62"
+    },
+    {
+     "n": 63,
+     "title": "Testez-vous : maladies hydriques",
+     "text": "Quels sont les critères obligatoires d'une épidémie hydrique ?\nQuelle maladie présente la dose infectante la plus faible parmi celles étudiées (10²) ?\nQuelles sont les sources d'infection dans le choléra ?\n63"
+    },
+    {
+     "n": 64,
+     "title": "Pathologie non infectieuse d'origine hydrique",
+     "text": "PARTIE 6\nIode, fluor, nitrates, mercure, cadmium et autres oligo-éléments"
+    },
+    {
+     "n": 65,
+     "title": "L'iode et l'eau",
+     "text": "Source\nProvient de l'écorce terrestre. L'eau ne couvre qu'environ 10 % du besoin quotidien, le reste provient des aliments.\nCaptation de l'iode\nL'iode du sang est concentré de 10 à 100 fois dans les follicules thyroïdiens.\nConversion de l'iode\nL'iode inorganique est transformé en iode organique (hormones thyroïdiennes).\nÀ retenir ! L'iode de l'eau reflète l'apport total : s'il est faible, les aliments en contiennent peu. Zones montagneuses de Roumanie : goitre endémique.\n65"
+    },
+    {
+     "n": 66,
+     "title": "Carence en iode",
+     "text": "100–120 µg\nbesoin quotidien en iode\n< 5 µg/l\niode dans l'eau dans les zones goitrigènes\nChou, chou-fleur, navet en excès\nApport élevé de Ca : diminue l'absorption intestinale de l'iode\nApport élevé de F : augmente l'élimination urinaire ; le Mn inhibe l'hormonosynthèse\n66"
+    },
+    {
+     "n": 67,
+     "title": "Effets de la carence en iode",
+     "text": "Le système endocrinien : la glande thyroïde\n67"
+    },
+    {
+     "n": 68,
+     "title": "Le fluor",
+     "text": "2/3\ndu besoin quotidien provient de l'eau\n0,7–1,2 mg/l\napport optimal dans l'eau\nRôle cariostatique : l'hydroxyapatite devient de la fluoroapatite, plus résistante\nRôle bactériostatique et antienzymatique (inhibe les énolases)\n68"
+    },
+    {
+     "n": 69,
+     "title": "Excès de fluor : la fluorose",
+     "text": "> 2 mg/l\nFluorose dentaire : taches blanc nacré puis brunes ; dents friables.\n> 5 mg/l\nOstéofluorose asymptomatique, sans signes radiologiques.\n> 10 mg/l\nOstéofluorose symptomatique : douleurs, fractures, exostoses.\n> 20 mg/l\nOstéosclérose (mise en évidence chez l'animal).\n69"
+    },
+    {
+     "n": 70,
+     "title": "L'eau et les maladies cardiovasculaires",
+     "text": "Oligo-éléments à effet pathogène\nCd : plaques d'athérome, athérosclérose, HTA\nCo : cardiopathie chez les grands buveurs de bière\nCu : effet athérogène\nNa : HTA par rétention hydrique\nFacteurs protecteurs\nZn : effet hypotenseur, opposé à celui du Cd\nCr : prévient l'athérosclérose\nDureté élevée (Ca, Mg) : morbidité et mortalité cardiovasculaires réduites\n70"
+    },
+    {
+     "n": 71,
+     "title": "Nitrates : toxicité endogène chez le nourrisson",
+     "text": "1\nNitrates\nissus des protéines ou des engrais ; non toxiques en eux-mêmes\n2\nNitrites\nformés par réduction bactérienne (dans le biberon ou dans l'intestin)\n3\nMéthémoglobine\nhypoxie de transport : cyanose infantile\nManifestations aiguës uniquement chez le jeune enfant, le nourrisson et le nouveau-né.\n71"
+    },
+    {
+     "n": 72,
+     "title": "Méthémoglobinémie infantile : facteurs de risque",
+     "text": "1\nDéficit enzymatique en méthémoglobine réductase\n2\nPrédominance de l'hémoglobine fœtale (HbF), très sensible\n3\nApport élevé de liquides et d'aliments riches en nitrates\n4\nDysbioses intestinales fréquentes\n5\nInfections amygdaliennes et otiques avec dissémination lymphatique\n72"
+    },
+    {
+     "n": 73,
+     "title": "Nitrates chez le nourrisson : ce que montrent les données",
+     "text": "L'hypothèse classique\nLes nitrates seraient transformés en nitrites par la flore intestinale\nConclusion : limite de 50 mg/l (Europe, 1980)\nCe qui a été démontré ensuite\nLes nitrites se forment avant l'ingestion, dans le biberon, en cas d'hygiène défectueuse\nAvec de l'eau bouillie, pas de méthémoglobinémie même à 2 g/l de nitrates (40 fois la norme)\nNombreux cas : NO endogène lors de diarrhées infectieuses\nÀ retenir ! Avant 4 mois : enzymes réductrices immatures (moitié de l'activité).\n73"
+    },
+    {
+     "n": 74,
+     "title": "Intoxication par le mercure (maladie de Minamata)",
+     "text": "Comment il atteint l'eau\nSels inorganiques issus de la pollution des eaux (pesticides) ; la flore microbienne les transforme en méthyl- et éthylmercure, bien plus toxiques.\nBioconcentration\nIl se concentre des centaines et des milliers de fois dans les organismes aquatiques.\nForme chronique\nEncéphalopathie cérébelleuse : céphalées, tremblements, fatigue, troubles de la mémoire, de la vision et de l'équilibre ; insuffisance rénale ; risque tératogène.\n74"
+    },
+    {
+     "n": 75,
+     "title": "Intoxication par le cadmium (maladie d'Itai-Itai)",
+     "text": "Utilisations\nAnticorrosif pour le fer et l'acier, colorants, matières plastiques, accumulateurs, industrie nucléaire.\nAccumulation\nAbsent à la naissance, il s'accumule au cours de la vie : > 50 % dans le cortex rénal, le foie, les gonades.\nManifestations\nÉmail dentaire jaune, asthénie, anémie hypochrome, bronchite chronique, emphysème, protéinurie, ostéomalacie, fractures spontanées.\n75"
+    },
+    {
+     "n": 76,
+     "title": "Contaminants chimiques : classification OMS par source",
+     "text": "1\nD'origine naturelle\n2\nIndustrie et établissements humains\n3\nAgriculture\n4\nTraitement de l'eau, matériaux au contact\n5\nPesticides (santé publique)\n6\nCyanotoxines\n76"
+    },
+    {
+     "n": 77,
+     "title": "Composés présents naturellement dans l'eau",
+     "text": "Composé | Effet\nArsenic | arsenicisme chronique, cancers de la peau et des organes internes (vessie, poumon, rein)\nBaryum | hypertension\nChrome | cancer du poumon\nFluor | fluorose dentaire et squelettique\nSélénium | atteinte hépatique et rénale, chute des cheveux et des ongles\nUranium | toxicité de métal lourd, le rein étant la cible principale\nBore, manganèse, molybdène | autres éléments naturels figurant sur la même liste\n77"
+    },
+    {
+     "n": 78,
+     "title": "Autres toxiques dans l'eau",
+     "text": "Plomb\nfausses couches, surdité, troubles d'apprentissage ; canalisations, soudures\nArsenic d'origine minière\nanémie, cancer, décès\nCyanures\ntoxicité aiguë ; cibles : thyroïde, système nerveux\nCadmium\ncancérogène par inhalation ; pas de preuve par l'eau\nNote historique : Le mercure a provoqué une maladie cérébrale chez les chapeliers du XIXᵉ siècle (Danbury, États-Unis).\n78"
+    },
+    {
+     "n": 79,
+     "title": "Sous-produits de désinfection, pesticides, cyanotoxines",
+     "text": "Sous-produits de désinfection\nTout désinfectant chimique peut former des sous-produits indésirables (p. ex. trihalométhanes). Le risque de cancer à long terme est négligeable face aux pathogènes d'une eau mal désinfectée.\nPesticides\nUtilisés contre les vecteurs (moustiques), ils peuvent atteindre l'eau ; chlorpyrifos et DDT ne sont pas recommandés pour un ajout direct.\nCyanotoxines\nL'excès de phosphore et d'azote provoque des proliférations d'algues ; les cyanobactéries produisent des toxines aux effets sanitaires. L'ampleur de l'impact reste incertaine.\n79"
+    },
+    {
+     "n": 80,
+     "title": "Polluants organiques persistants (POP)",
+     "text": "Définition\nSubstances chimiques persistant dans l'environnement, se bioaccumulant dans la chaîne alimentaire et pouvant nuire à la santé et à l'environnement. Exemples : dioxines, PCB, DDT.\nLa « sale douzaine »\nPCB, aldrine, chlordane, DDT, dieldrine, endrine, heptachlore, hexachlorobenzène, mirex, dioxines, furanes, toxaphène\n80"
+    },
+    {
+     "n": 81,
+     "title": "Sources de pollution des eaux souterraines",
+     "text": "Déchets industriels dans la zone de recharge\nFuites vers des puits abandonnés — industrie, agriculture, habitations\nCuves de stations-service non étanches\nFosses septiques non étanches\nPuits d'injection\nÀ retenir ! Dans les eaux souterraines, la dégradation des polluants est extrêmement lente.\n81"
+    },
+    {
+     "n": 82,
+     "title": "Approvisionnement en eau potable",
+     "text": "PARTIE 7\nSystèmes publics, traitement de l'eau et plan de gestion de la sécurité sanitaire"
+    },
+    {
+     "n": 83,
+     "title": "Systèmes d'approvisionnement en eau potable",
+     "text": "Systèmes publics\nAssurent la quantité nécessaire et une eau de bonne qualité grâce au traitement.\nSystèmes individuels\nApprovisionnements privés, par exemple les puits.\n83"
+    },
+    {
+     "n": 84,
+     "title": "Le système public : captage et traitement",
+     "text": "1\nCaptage\nprises d'eau (surface) ou forages (profondeur)\n2\nSédimentation\nl'eau circule lentement dans de grands réservoirs\n3\nCoagulation\nsulfate d'aluminium ou de fer : flocons filtrables\n4\nFiltration\nà travers du sable, de bas en haut\n84"
+    },
+    {
+     "n": 85,
+     "title": "Filtres rapides vs filtres lents",
+     "text": "Filtres rapides\nGranulométrie uniforme\n100–200 m³ / m² de filtre / 24 h\nNécessitent une coagulation\nFiltres lents\nGranulométrie variée ; efficacité nettement supérieure\n4–5 m³ / m² de filtre / 24 h\nNe nécessitent pas de coagulation\nUne membrane filtrante (zooglée) se forme : les substances organiques se décomposent, les germes sont détruits\n85"
+    },
+    {
+     "n": 86,
+     "title": "Traitements facultatifs, stockage et distribution",
+     "text": "1\nTraitements facultatifs\nadoucissement (chimique ou sur résines), déferrisation, fluoration\n2\nStockage\nsoutient la consommation maximale d'eau\n3\nDistribution\nle réseau vers les consommateurs\n86"
+    },
+    {
+     "n": 87,
+     "title": "Plan de gestion de la sécurité sanitaire de l'eau (PSE)",
+     "text": "Évaluation du système\nDe la source au robinet : le risque ne commence pas à la station de traitement.\nIdentification des risques\nDangers (E. coli, turbidité) et événements dangereux (inondations, pannes de pompes, canalisations corrodées).\nMaîtrise et surveillance\nPoints critiques de maîtrise et limites opérationnelles (chlore résiduel) : barrières de protection, et non simple contrôle du produit fini.\nGestion et communication\nProcédures de réponse aux incidents et communication transparente avec le public et les autorités (DSP).\n87"
+    },
+    {
+     "n": 88,
+     "title": "Chlore libre dans l'eau de boisson",
+     "text": "quelques mg/l · 30 min\ninactive près de 100 % des entérobactéries et des virus\nExceptions\nCryptosporidium et certaines mycobactéries\nDésinfectant le plus utilisé : efficace, facile à employer et peu coûteux\n88"
+    },
+    {
+     "n": 89,
+     "title": "Rendre l'eau potable à domicile",
+     "text": "L'ébullition\nMéthode la plus efficace, à condition de maintenir l'ébullition au moins 1 minute (pour détruire le virus de l'hépatite A).\nAgents chimiques\nDérivés chlorés. Iode : bactéricide, virucide et efficace sur Giardia, mais avec un risque thyroïdien. Argent : moins efficace, utile pour la conservation.\nFiltres\nCartouche céramique et/ou membrane ; ils ne préviennent pas les contaminations virales. L'eau est ensuite stockée dans des récipients munis d'un robinet.\n89"
+    },
+    {
+     "n": 90,
+     "title": "Prévention des maladies hydriques : éducation sanitaire",
+     "text": "1\nLavage des mains à l'eau et au savon\navant les repas et après passage aux latrines\n2\nUtilisation des latrines et maintien de leur propreté\n3\nDésinfection des excréta\nen l'absence de tout-à-l'égout\n4\nLutte contre les mouches\n5\nRécipients à eau, casseroles et combustible en quantité suffisante\npour protéger l'eau stockée et cuire correctement les aliments\n90"
+    },
+    {
+     "n": 91,
+     "title": "Aide-mémoire : le patient présentant un syndrome diarrhéique",
+     "text": "Anamnèse\nToujours s'enquérir de la source d'eau : robinet, puits privé, eau en bouteille, voyages récents.\nPopulations vulnérables\nNourrissons (nitrates), femmes enceintes (hépatite E), immunodéprimés (Cryptosporidium, Legionella).\nExamens\nCoproculture / examen coproparasitologique ; marqueurs viraux (IgM) pour les hépatites.\n91"
+    },
+    {
+     "n": 92,
+     "title": "Testez-vous : traitement de l'eau",
+     "text": "Quelles sont les principales étapes du traitement de l'eau dans un système public ?\nQuelle différence existe-t-il entre les filtres rapides et les filtres lents ?\nQuelles populations sont vulnérables à la pathologie hydrique ?\n92"
+    },
+    {
+     "n": 93,
+     "title": "L'eau : points essentiels à retenir",
+     "text": "Qualité\nL'eau potable respecte des limites pour les paramètres organoleptiques, physiques, chimiques et bactériologiques.\nMaladies hydriques\nÉpidémies, endémies et cas isolés : les agents diffèrent par leur résistance, leur dose infectante et leur sensibilité au chlore.\nPrévention\nLe traitement de l'eau et le plan de sécurité de la source au robinet réduisent les risques.\nQuestions ?"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hyg_eau-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel pourcentage d'eau contient le corps d'un adulte ?",
+   "o": [
+    "60 %",
+    "20 %",
+    "40 %",
+    "90 %"
+   ],
+   "h": "L'embryon en a bien plus.",
+   "e": "60 % : 40 % intracellulaire + 20 % extracellulaire.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 7,
+    "quote": "d'eau chez l'adulte"
+   }
+  },
+  {
+   "id": "hyg_eau-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel est le besoin quotidien en eau ?",
+   "o": [
+    "2,5 litres",
+    "1 litre",
+    "5 litres",
+    "8 litres"
+   ],
+   "h": "Il comprend l'eau des aliments.",
+   "e": "2,5 l par 24 h, dont 1,5 l bus.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 8,
+    "quote": "besoin quotidien"
+   }
+  },
+  {
+   "id": "hyg_eau-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelle part de l'eau douce est pratiquement utilisable ?",
+   "o": [
+    "0,03 %",
+    "1 %",
+    "10 %",
+    "25 %"
+   ],
+   "h": "Presque toute l'eau douce est dans les glaciers.",
+   "e": "1 % de l'eau est douce, 0,03 % utilisable.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 12,
+    "quote": "pratiquement utilisable : 0,03 % seulement"
+   }
+  },
+  {
+   "id": "hyg_eau-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la température normale de l'eau potable ?",
+   "o": [
+    "7 à 15 °C",
+    "0 à 5 °C",
+    "18 à 22 °C",
+    "25 à 30 °C"
+   ],
+   "h": "Trop froide, elle favorise les angines.",
+   "e": "7-15 °C ; limites exceptionnelles 5-17 °C.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 16,
+    "quote": "7–15 °C"
+   }
+  },
+  {
+   "id": "hyg_eau-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel goût donnent le fer et le manganèse ?",
+   "o": [
+    "Métallique",
+    "Salé",
+    "Amer",
+    "Fade"
+   ],
+   "h": "Pense à leur nature.",
+   "e": "Fer, manganèse : métallique ; calcium : fade ; magnésium : amer ; chlorures : salé.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 15,
+    "quote": "Goût métallique"
+   }
+  },
+  {
+   "id": "hyg_eau-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel élément donne un goût amer à l'eau ?",
+   "o": [
+    "Le magnésium",
+    "Le calcium",
+    "Le chlorure",
+    "Le fer"
+   ],
+   "h": "Le calcium, lui, rend l'eau fade.",
+   "e": "Magnésium = amer.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 15,
+    "quote": "Goût amer"
+   }
+  },
+  {
+   "id": "hyg_eau-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que signifie la présence d'ammoniac dans l'eau ?",
+   "o": [
+    "Une pollution récente",
+    "Une pollution ancienne",
+    "Une eau très minéralisée",
+    "Une eau trop chlorée"
+   ],
+   "h": "C'est la première étape de décomposition.",
+   "e": "Ammoniac = récente ; nitrites = plus ancienne ; nitrates = ancienne.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 29,
+    "quote": "pollution récente"
+   }
+  },
+  {
+   "id": "hyg_eau-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Que signifie la présence de nitrates dans l'eau ?",
+   "o": [
+    "Une pollution ancienne",
+    "Une pollution récente",
+    "Une pollution radioactive",
+    "Une désinfection efficace"
+   ],
+   "h": "C'est la dernière étape de décomposition.",
+   "e": "Nitrates : autoépuration achevée.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 29,
+    "quote": "pollution ancienne, autoépuration achevée"
+   }
+  },
+  {
+   "id": "hyg_eau-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la limite de nitrates dans l'eau ?",
+   "o": [
+    "50 mg/l",
+    "0,5 mg/l",
+    "5 mg/l",
+    "500 mg/l"
+   ],
+   "h": "L'ammoniac a une limite 100 fois plus basse.",
+   "e": "Nitrates max. 50 mg/l ; ammoniac 0,5 mg/l.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 29,
+    "quote": "max. 50 mg/l"
+   }
+  },
+  {
+   "id": "hyg_eau-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel début caractérise une épidémie hydrique ?",
+   "o": [
+    "Un début explosif",
+    "Un début très lent",
+    "Un début cyclique",
+    "Un début invisible"
+   ],
+   "h": "Beaucoup de personnes boivent la même eau.",
+   "e": "Début explosif, critère topographique, saisonnalité, absence d'immunité.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 43,
+    "quote": "Début explosif"
+   }
+  },
+  {
+   "id": "hyg_eau-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Qu'est-ce qui caractérise une endémie hydrique ?",
+   "o": [
+    "Peu de cas, mais en permanence",
+    "Beaucoup de cas en quelques jours",
+    "Un seul cas isolé par an",
+    "Des cas dans le monde entier"
+   ],
+   "h": "L'épidémie, elle, est brutale.",
+   "e": "Cas moins nombreux, permanents dans une zone.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 44,
+    "quote": "Surviennent en permanence dans une zone géographique"
+   }
+  },
+  {
+   "id": "hyg_eau-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelle est la source du choléra ?",
+   "o": [
+    "L'homme uniquement",
+    "Le rat et la souris",
+    "Les tiques",
+    "Les bovins"
+   ],
+   "h": "Il n'y a pas de réservoir animal.",
+   "e": "Source : l'homme ; vibrion sensible au chlore.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 49,
+    "quote": "l'homme uniquement"
+   }
+  },
+  {
+   "id": "hyg_eau-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle maladie a une dose infectante très faible (10²) ?",
+   "o": [
+    "La dysenterie bacillaire",
+    "Le choléra",
+    "La fièvre typhoïde",
+    "La fièvre paratyphoïde"
+   ],
+   "h": "L'agent est Shigella.",
+   "e": "Shigella 10² ; typhoïde 10³-10⁵ ; choléra 10⁵-10⁶.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 51,
+    "quote": "fréquence élevée et variabilité microbienne"
+   }
+  },
+  {
+   "id": "hyg_eau-q014",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Par quelle voie pénètrent les leptospires ?",
+   "o": [
+    "La peau",
+    "L'intestin",
+    "Le poumon",
+    "Le placenta"
+   ],
+   "h": "Les marins et pêcheurs sont exposés.",
+   "e": "Pénétration transcutanée ; résiste au chlore.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 53,
+    "quote": "transcutanée"
+   }
+  },
+  {
+   "id": "hyg_eau-q015",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel est le réservoir naturel de la tularémie ?",
+   "o": [
+    "Les tiques",
+    "Les moustiques",
+    "Les poissons",
+    "Les escargots"
+   ],
+   "h": "Ce sont des ixodidés.",
+   "e": "Réservoir : tiques ; source : souris, chiens, chats.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 55,
+    "quote": "tiques (ixodidés)"
+   }
+  },
+  {
+   "id": "hyg_eau-q016",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel est l'agent du charbon ?",
+   "o": [
+    "Bacillus anthracis",
+    "Brucella",
+    "Francisella tularensis",
+    "Coxiella burnetii"
+   ],
+   "h": "C'est un germe sporulé.",
+   "e": "Bacillus anthracis, industrie du cuir, résiste au chlore.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 56,
+    "quote": "Bacillus anthracis, germe sporulé"
+   }
+  },
+  {
+   "id": "hyg_eau-q017",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Chez qui l'hépatite E est-elle surtout grave ?",
+   "o": [
+    "La femme enceinte",
+    "Le nourrisson",
+    "Le sportif",
+    "L'homme âgé"
+   ],
+   "h": "Le cours parle de létalité élevée.",
+   "e": "VHE : létalité élevée, surtout chez la femme enceinte.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 59,
+    "quote": "surtout chez la femme enceinte"
+   }
+  },
+  {
+   "id": "hyg_eau-q018",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel parasite provoque la dysenterie amibienne ?",
+   "o": [
+    "Entamoeba histolytica",
+    "Giardia intestinalis",
+    "Cryptosporidium parvum",
+    "Fasciola hepatica"
+   ],
+   "h": "Son nom évoque l'amibe.",
+   "e": "Entamoeba histolytica, source : l'homme malade ou porteur.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 60,
+    "quote": "Dysenterie amibienne"
+   }
+  },
+  {
+   "id": "hyg_eau-q019",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quelle maladie est liée au manque d'iode ?",
+   "o": [
+    "Le goitre endémique",
+    "La fluorose",
+    "La maladie de Minamata",
+    "La cyanose infantile"
+   ],
+   "h": "Elle touche la thyroïde.",
+   "e": "Zones montagneuses : goitre endémique.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 65,
+    "quote": "goitre endémique"
+   }
+  },
+  {
+   "id": "hyg_eau-q020",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel est l'apport optimal de fluor dans l'eau ?",
+   "o": [
+    "0,7 à 1,2 mg/l",
+    "2 à 5 mg/l",
+    "0,01 à 0,05 mg/l",
+    "10 à 20 mg/l"
+   ],
+   "h": "Au-delà de 2, les dents se tachent.",
+   "e": "0,7-1,2 mg/l : rôle anticarie ; > 2 mg/l : fluorose dentaire.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 68,
+    "quote": "apport optimal dans l'eau"
+   }
+  },
+  {
+   "id": "hyg_eau-q021",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Que provoque un fluor supérieur à 2 mg/l ?",
+   "o": [
+    "Une fluorose dentaire",
+    "Un goitre endémique",
+    "Une cyanose infantile",
+    "Une anémie grave"
+   ],
+   "h": "On voit des taches sur les dents.",
+   "e": "> 2 : dents ; > 10 : os douloureux et fractures.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 69,
+    "quote": "Fluorose dentaire"
+   }
+  },
+  {
+   "id": "hyg_eau-q022",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quel est l'effet d'une eau dure sur le cœur ?",
+   "o": [
+    "Moins de maladies cardiovasculaires",
+    "Plus de maladies cardiovasculaires",
+    "Plus de malformations cardiaques",
+    "Plus de troubles du rythme"
+   ],
+   "h": "Ca et Mg sont ici des facteurs protecteurs.",
+   "e": "Dureté élevée : morbidité et mortalité cardiovasculaires réduites.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 70,
+    "quote": "morbidité et mortalité cardiovasculaires réduites"
+   }
+  },
+  {
+   "id": "hyg_eau-q023",
+   "type": "qcm",
+   "c": 5,
+   "t": 3,
+   "q": "Quelle maladie les nitrates provoquent-ils chez le nourrisson ?",
+   "o": [
+    "La méthémoglobinémie",
+    "La fluorose",
+    "L'ostéomalacie",
+    "Le goitre"
+   ],
+   "h": "Elle donne une cyanose.",
+   "e": "Nitrates → nitrites → méthémoglobine → hypoxie, cyanose.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 71,
+    "quote": "Méthémoglobine"
+   }
+  },
+  {
+   "id": "hyg_eau-q024",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quel métal provoque la maladie de Minamata ?",
+   "o": [
+    "Le mercure",
+    "Le cadmium",
+    "Le plomb",
+    "L'arsenic"
+   ],
+   "h": "Il se concentre dans les poissons.",
+   "e": "Mercure = Minamata, encéphalopathie.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 74,
+    "quote": "Intoxication par le mercure"
+   }
+  },
+  {
+   "id": "hyg_eau-q025",
+   "type": "qcm",
+   "c": 5,
+   "t": 1,
+   "q": "Quel métal provoque la maladie d'Itai-Itai ?",
+   "o": [
+    "Le cadmium",
+    "Le mercure",
+    "Le cuivre",
+    "Le plomb"
+   ],
+   "h": "Il s'accumule dans le cortex rénal.",
+   "e": "Cadmium = Itai-Itai : os fragiles, fractures, protéinurie.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 75,
+    "quote": "Intoxication par le cadmium"
+   }
+  },
+  {
+   "id": "hyg_eau-q026",
+   "type": "qcm",
+   "c": 6,
+   "t": 4,
+   "q": "Combien de temps faut-il faire bouillir l'eau ?",
+   "o": [
+    "Au moins 1 minute",
+    "Au moins 10 secondes",
+    "Au moins 30 minutes",
+    "Au moins 2 heures"
+   ],
+   "h": "Il faut détruire le virus de l'hépatite A.",
+   "e": "Ébullition maintenue au moins 1 minute.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 89,
+    "quote": "au moins 1 minute"
+   }
+  },
+  {
+   "id": "hyg_eau-m001",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels germes indiquent une contamination de l'eau ?",
+   "o": [
+    "Coliformes",
+    "Entérocoques",
+    "Clostridies sulfito-réductrices",
+    "Vibrion cholérique",
+    "Virus de l'hépatite A"
+   ],
+   "h": "On cherche des témoins, pas les pathogènes eux-mêmes.",
+   "e": "L'évaluation est indirecte : coliformes, entérocoques, clostridies.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 35,
+    "quote": "Clostridies sulfito-réductrices"
+   }
+  },
+  {
+   "id": "hyg_eau-m002",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Quels sels font la dureté de l'eau ?",
+   "o": [
+    "Le calcium",
+    "Le magnésium",
+    "Le sodium",
+    "Le fer"
+   ],
+   "h": "Ce sont eux qui forment le tartre.",
+   "e": "Dureté totale = sels de Ca et de Mg.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 25,
+    "quote": "sels de Ca et de Mg"
+   }
+  },
+  {
+   "id": "hyg_eau-m003",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quelles sont des étapes du traitement de l'eau ?",
+   "o": [
+    "Sédimentation",
+    "Coagulation",
+    "Filtration",
+    "Fermentation",
+    "Évaporation"
+   ],
+   "h": "Elles viennent après le captage.",
+   "e": "Captage, sédimentation, coagulation, filtration, puis désinfection par le chlore.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 84,
+    "quote": "flocons filtrables"
+   }
+  },
+  {
+   "id": "hyg_eau-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Donne le rôle quantitatif de l'eau : teneur, besoins, pertes.",
+   "a": [
+    "60 % du corps adulte (40 % intra, 20 % extracellulaire)",
+    "Besoin : 2,5 l par jour, dont 1,5 l bus",
+    "Pertes : rein (1,5 l), évaporation, voie digestive"
+   ],
+   "h": "Trois chiffres et trois voies.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 8,
+    "quote": "L'élimination se fait par voie rénale"
+   }
+  },
+  {
+   "id": "hyg_eau-o002",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Explique ammoniac, nitrites et nitrates dans l'eau.",
+   "a": [
+    "Ammoniac : pollution récente",
+    "Nitrites : pollution plus ancienne",
+    "Nitrates : pollution ancienne, max. 50 mg/l"
+   ],
+   "h": "Trois étapes de décomposition.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 29,
+    "quote": "pollution plus ancienne"
+   }
+  },
+  {
+   "id": "hyg_eau-o003",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Compare épidémie et endémie hydriques.",
+   "a": [
+    "Épidémie : début explosif, zone et saison précises, fin brutale quand on arrête la contamination",
+    "Endémie : moins de cas, en permanence dans une zone"
+   ],
+   "h": "Rapide ou permanent ?",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 43,
+    "quote": "baisse brutale du nombre de cas"
+   }
+  },
+  {
+   "id": "hyg_eau-o004",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Cite les maladies bactériennes hydriques et leur agent.",
+   "a": [
+    "Choléra : vibrion cholérique",
+    "Typhoïde : Salmonella Typhi",
+    "Dysenterie : Shigella",
+    "Leptospirose : Leptospira",
+    "Brucellose : Brucella",
+    "Tularémie : Francisella tularensis",
+    "Charbon : Bacillus anthracis"
+   ],
+   "h": "Il y en a sept dans ta liste.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 50,
+    "quote": "Salmonella Typhi"
+   }
+  },
+  {
+   "id": "hyg_eau-o005",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Présente le fluor : rôle, dose optimale, excès.",
+   "a": [
+    "Rôle contre les caries",
+    "0,7 à 1,2 mg/l",
+    "Excès : fluorose dentaire puis osseuse"
+   ],
+   "h": "Bon à petite dose.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 68,
+    "quote": "Rôle cariostatique"
+   }
+  },
+  {
+   "id": "hyg_eau-o006",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Explique la cyanose infantile due aux nitrates.",
+   "a": [
+    "Nitrates transformés en nitrites par les bactéries",
+    "Nitrites → méthémoglobine",
+    "Le sang transporte mal l'oxygène : cyanose",
+    "Touche surtout le nourrisson"
+   ],
+   "h": "Trois étapes chimiques.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_eau-eau",
+    "slide": 71,
+    "quote": "cyanose infantile"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène de l'eau",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Eau et organisme",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "val",
+     "t": "**60 %** du corps adulte. Besoin : **2,5 l par jour**, dont 1,5 l bus."
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Sources : atmosphérique, précipitations, surface (polluée), **souterraine** (la meilleure qualité, faible débit)."
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Cycle : précipitations → infiltration et ruissellement → évaporation."
+    },
+    {
+     "id": "b5",
+     "k": "h2",
+     "t": "2. Potabilité",
+     "sec": 2
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Une eau potable est jugée sur ses propriétés **physiques, chimiques et biologiques**."
+    },
+    {
+     "id": "b7",
+     "k": "val",
+     "t": "Température **7-15 °C**. Goûts : fer = métallique, calcium = fade, magnésium = amer, chlorures = salé."
+    },
+    {
+     "id": "b8",
+     "k": "val",
+     "t": "Couleur ≤ 15 ; turbidité ≤ 4 NTU ; pH 6,5 à 9,5."
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Substances chimiques : **nocives** (toxiques), **indésirables** (goût, aspect), **indicatrices de pollution**."
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Indicateurs de pollution organique",
+     "rows": [
+      [
+       "**Ammoniac**",
+       "Pollution récente",
+       "0,5 mg/l"
+      ],
+      [
+       "**Nitrites**",
+       "Pollution plus ancienne",
+       "0 (0,5 dans certains cas)"
+      ],
+      [
+       "**Nitrates**",
+       "Pollution ancienne",
+       "50 mg/l"
+      ]
+     ],
+     "cat": "val",
+     "head": [
+      "Substance",
+      "Signification",
+      "Limite"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "Bactériologie : **aucun germe pathogène**. Témoins : coliformes, entérocoques, clostridies sulfito-réductrices."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "3. Maladies hydriques",
+     "sec": 3
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "**Épidémie** : début explosif, zone et saison précises, fin brutale. **Endémie** : peu de cas, mais en permanence."
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Bactéries",
+     "rows": [
+      [
+       "**Choléra**",
+       "Vibrion cholérique",
+       "Homme",
+       "Sensible"
+      ],
+      [
+       "**Typhoïde**",
+       "Salmonella Typhi",
+       "Homme",
+       "Sensible"
+      ],
+      [
+       "**Dysenterie**",
+       "Shigella (dose 10²)",
+       "–",
+       "Plus résistante que les colibacilles"
+      ],
+      [
+       "**Leptospirose**",
+       "Leptospira",
+       "Rat, chien, porc",
+       "Résiste"
+      ],
+      [
+       "**Brucellose**",
+       "Brucella",
+       "Ovins, caprins, porcins",
+       "Résiste"
+      ],
+      [
+       "**Tularémie**",
+       "Francisella tularensis",
+       "Souris, chiens, chats (tiques)",
+       "–"
+      ],
+      [
+       "**Charbon**",
+       "Bacillus anthracis",
+       "Industrie du cuir",
+       "Résiste"
+      ]
+     ],
+     "head": [
+      "Maladie",
+      "Agent",
+      "Source",
+      "Chlore"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Virus : **hépatites A et E** (résistent au chlore ; E grave chez la **femme enceinte**)."
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Parasites : **Entamoeba histolytica** (amibiase), **Giardia** ; **cestodes** (téniase) ; **nématodes** (ascaridiose)."
+    },
+    {
+     "id": "b17",
+     "k": "h2",
+     "t": "4. Iode, fluor, dureté",
+     "sec": 4
+    },
+    {
+     "id": "b18",
+     "k": "clin",
+     "t": "**Iode** : manque → **goitre endémique** (montagnes). Besoin 100 à 120 µg par jour."
+    },
+    {
+     "id": "b19",
+     "k": "clin",
+     "t": "**Fluor** : optimal **0,7-1,2 mg/l** (anticarie) ; > 2 mg/l → **fluorose dentaire**, > 10 mg/l → atteinte des os."
+    },
+    {
+     "id": "b20",
+     "k": "def",
+     "t": "**Dureté** = sels de **calcium et magnésium**. Temporaire (bicarbonates, part à l'ébullition) ou permanente. Eau dure : moins de maladies cardiovasculaires."
+    },
+    {
+     "id": "b21",
+     "k": "h2",
+     "t": "5. Nitrates, mercure, cadmium",
+     "sec": 5
+    },
+    {
+     "id": "b22",
+     "k": "clin",
+     "t": "**Nitrates** → nitrites → **méthémoglobine** → **cyanose du nourrisson**."
+    },
+    {
+     "id": "b23",
+     "k": "clin",
+     "t": "**Mercure** = **Minamata** : cerveau, tremblements. **Cadmium** = **Itai-Itai** : rein, os fragiles."
+    },
+    {
+     "id": "b24",
+     "k": "piege",
+     "t": "Ton cours précise que les nitrites se forment surtout **dans le biberon**, en cas de mauvaise hygiène."
+    },
+    {
+     "id": "b25",
+     "k": "h2",
+     "t": "6. Traitement (utile, hors liste)",
+     "sec": 6
+    },
+    {
+     "id": "b26",
+     "k": "def",
+     "t": "Captage → **sédimentation → coagulation → filtration** → chlore. À la maison : ébullition **au moins 1 minute**."
+    },
+    {
+     "id": "b27",
+     "k": "note",
+     "t": "Le chlore n'agit pas bien sur **Cryptosporidium** et certaines mycobactéries."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Hygiène de l'eau : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Eau et organisme",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "val",
+     "t": "**60 %** du corps adulte. Besoin : **2,5 l par jour**, dont 1,5 l bus."
+    },
+    {
+     "id": "b3",
+     "k": "h2",
+     "t": "2. Potabilité",
+     "sec": 2
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "Une eau potable est jugée sur ses propriétés **physiques, chimiques et biologiques**."
+    },
+    {
+     "id": "b5",
+     "k": "val",
+     "t": "Température **7-15 °C**. Goûts : fer = métallique, calcium = fade, magnésium = amer, chlorures = salé."
+    },
+    {
+     "id": "b6",
+     "k": "def",
+     "t": "Substances chimiques : **nocives** (toxiques), **indésirables** (goût, aspect), **indicatrices de pollution**."
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Indicateurs de pollution organique",
+     "rows": [
+      [
+       "**Ammoniac**",
+       "Pollution récente",
+       "0,5 mg/l"
+      ],
+      [
+       "**Nitrites**",
+       "Pollution plus ancienne",
+       "0 (0,5 dans certains cas)"
+      ],
+      [
+       "**Nitrates**",
+       "Pollution ancienne",
+       "50 mg/l"
+      ]
+     ],
+     "cat": "val",
+     "head": [
+      "Substance",
+      "Signification",
+      "Limite"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Bactériologie : **aucun germe pathogène**. Témoins : coliformes, entérocoques, clostridies sulfito-réductrices."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "3. Maladies hydriques",
+     "sec": 3
+    },
+    {
+     "id": "b10",
+     "k": "def",
+     "t": "**Épidémie** : début explosif, zone et saison précises, fin brutale. **Endémie** : peu de cas, mais en permanence."
+    },
+    {
+     "id": "b11",
+     "k": "table",
+     "cap": "Bactéries",
+     "rows": [
+      [
+       "**Choléra**",
+       "Vibrion cholérique",
+       "Homme",
+       "Sensible"
+      ],
+      [
+       "**Typhoïde**",
+       "Salmonella Typhi",
+       "Homme",
+       "Sensible"
+      ],
+      [
+       "**Dysenterie**",
+       "Shigella (dose 10²)",
+       "–",
+       "Plus résistante que les colibacilles"
+      ],
+      [
+       "**Leptospirose**",
+       "Leptospira",
+       "Rat, chien, porc",
+       "Résiste"
+      ],
+      [
+       "**Brucellose**",
+       "Brucella",
+       "Ovins, caprins, porcins",
+       "Résiste"
+      ],
+      [
+       "**Tularémie**",
+       "Francisella tularensis",
+       "Souris, chiens, chats (tiques)",
+       "–"
+      ],
+      [
+       "**Charbon**",
+       "Bacillus anthracis",
+       "Industrie du cuir",
+       "Résiste"
+      ]
+     ],
+     "head": [
+      "Maladie",
+      "Agent",
+      "Source",
+      "Chlore"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Virus : **hépatites A et E** (résistent au chlore ; E grave chez la **femme enceinte**)."
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Parasites : **Entamoeba histolytica** (amibiase), **Giardia** ; **cestodes** (téniase) ; **nématodes** (ascaridiose)."
+    },
+    {
+     "id": "b14",
+     "k": "h2",
+     "t": "4. Iode, fluor, dureté",
+     "sec": 4
+    },
+    {
+     "id": "b15",
+     "k": "clin",
+     "t": "**Iode** : manque → **goitre endémique** (montagnes). Besoin 100 à 120 µg par jour."
+    },
+    {
+     "id": "b16",
+     "k": "clin",
+     "t": "**Fluor** : optimal **0,7-1,2 mg/l** (anticarie) ; > 2 mg/l → **fluorose dentaire**, > 10 mg/l → atteinte des os."
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "**Dureté** = sels de **calcium et magnésium**. Temporaire (bicarbonates, part à l'ébullition) ou permanente. Eau dure : moins de maladies cardiovasculaires."
+    },
+    {
+     "id": "b18",
+     "k": "h2",
+     "t": "5. Nitrates, mercure, cadmium",
+     "sec": 5
+    },
+    {
+     "id": "b19",
+     "k": "clin",
+     "t": "**Nitrates** → nitrites → **méthémoglobine** → **cyanose du nourrisson**."
+    },
+    {
+     "id": "b20",
+     "k": "clin",
+     "t": "**Mercure** = **Minamata** : cerveau, tremblements. **Cadmium** = **Itai-Itai** : rein, os fragiles."
+    },
+    {
+     "id": "b21",
+     "k": "h2",
+     "t": "6. Traitement (utile, hors liste)",
+     "sec": 6
+    },
+    {
+     "id": "b22",
+     "k": "def",
+     "t": "Captage → **sédimentation → coagulation → filtration** → chlore. À la maison : ébullition **au moins 1 minute**."
+    }
+   ]
+  }
+ }
+}

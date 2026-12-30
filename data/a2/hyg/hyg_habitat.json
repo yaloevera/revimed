@@ -1,0 +1,1465 @@
+{
+ "schema": 1,
+ "id": "hyg_habitat",
+ "v": 1,
+ "title": "Hygiène de l'habitat",
+ "h1": "Hygiène de l'habitat",
+ "lead": "Questions 26 à 33 de ta liste d'examen, sans les détails, uniquement à partir de ton cours.",
+ "source": "Cours 5 « Hygiène de l'habitat »",
+ "sections": [
+  "1. Logement et risques",
+  "2. Logement sain",
+  "3. Chaleur, air, ventilation",
+  "4. CO, radon, humidité",
+  "5. Lumière et bruit",
+  "6. Entretien et bâtiment malsain"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Effets et prévention",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hyg_habitat-habitat",
+   "name": "Hygiène de l'habitat",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Hygiène de l'habitat",
+     "text": "HYGIÈNE · COURS 5\nConfort, sécurité et qualité de l'air intérieur\nMaître de conférences Dr Daniela Cîrnațu"
+    },
+    {
+     "n": 2,
+     "title": "Objectifs du cours",
+     "text": "Nous définissons\nl'habitat sain et ses exigences hygiéniques et sanitaires\nNous évaluons\nle confort thermique, lumineux et acoustique, et la qualité de l'air\nNous identifions\nles risques : CO, radon, humidité, amiante, COV, allergènes, nuisibles\nNous appliquons\ndes mesures de prévention aux niveaux individuel et collectif\n2"
+    },
+    {
+     "n": 3,
+     "title": "Plan du cours",
+     "text": "1\nL'habitat et la santé — définitions, risques, données européennes\n2\nExigences hygiéniques et sanitaires — implantation, espace, équipements, sécurité\n3\nConfort physique — température, chauffage, lumière, bruit\n4\nAir intérieur — ventilation, CO, radon, humidité, moisissures\n5\nPolluants et biocontaminants — amiante, COV, fumée de tabac, acariens, nuisibles\n3"
+    },
+    {
+     "n": 4,
+     "title": "L'habitat et la santé",
+     "text": "PARTIE 1\nDéfinitions, risques et données européennes"
+    },
+    {
+     "n": 5,
+     "title": "Définition de l'habitat",
+     "text": "L'HABITAT\nMilieu artificiel, comportant des éléments naturels et psychosociaux, dans lequel l'être humain passe une partie de sa vie, se développe comme individu et comme membre d'une famille, et récupère après les sollicitations du lieu de travail.\nNaturel\nair, lumière, sol\nArtificiel\nconstruction, installations\nPsychosocial\nintimité, famille\n5"
+    },
+    {
+     "n": 6,
+     "title": "Salubrité, insalubrité, confort",
+     "text": "La salubrité\nPrincipe de base de l'hygiène publique : état d'un milieu favorable à la santé.\nL'insalubrité\nÉtat d'un milieu malsain, nuisible ou potentiellement préjudiciable à la santé.\nLe confort\nBien-être matériel : commodités qui facilitent la vie quotidienne (WC, eau chaude, ascenseur, vide-ordures).\n6"
+    },
+    {
+     "n": 7,
+     "title": "Risques liés aux habitations et aux établissements recevant du public",
+     "text": "Accidents domestiques\nCause importante de décès : noyades en piscine, ingestion de substances dangereuses.\nMonoxyde de carbone\nIntoxications par combustion incomplète.\nAsthme\nAllergènes et substances chimiques des finitions et du mobilier.\nBruit\nPerturbation du sommeil par la pollution sonore.\nRadon\nCancer du poumon favorisé par une exposition prolongée.\nLégionellose\nBactéries de l'eau des installations, transmises par aérosols (douches).\n7"
+    },
+    {
+     "n": 8,
+     "title": "Accidents : données Eurostat, 2021",
+     "text": "Taux de mortalité standardisés pour 100 000 habitants\n1\nCe qui est comparé\naccidents de transport, chutes, noyades, intoxications et autres accidents, par pays\n2\nPourquoi c'est important\nde nombreux accidents surviennent dans l'habitat ou à ses abords et sont évitables\n8"
+    },
+    {
+     "n": 9,
+     "title": "L'espace de vie en Europe",
+     "text": "Surpeuplement (% de la population)\nSous-occupation (% de la population)\n9"
+    },
+    {
+     "n": 10,
+     "title": "Ménages et climat",
+     "text": "Émissions de gaz à effet de serre, kg par habitant, chauffage et refroidissement\n1\nL'habitat\ncontribue aux émissions par le chauffage et le refroidissement\n2\nLien avec la santé\nl'isolation et un chauffage efficace améliorent le confort comme la santé\n10"
+    },
+    {
+     "n": 11,
+     "title": "Exigences hygiéniques et sanitaires",
+     "text": "PARTIE 2\nImplantation, espace, équipements, sécurité"
+    },
+    {
+     "n": 12,
+     "title": "Recommandations pour un habitat sain",
+     "text": "Besoins physiologiques\nespace, climat, lumière, calme, air pur\nMaladies transmissibles\neau, assainissement, déchets, nuisibles\nAccidents\nmatériaux sûrs, pas de risque de chute ni d'électrocution\nExigences psychosociales\nintimité, aspect agréable, services à proximité\n12"
+    },
+    {
+     "n": 13,
+     "title": "Satisfaire les besoins physiologiques",
+     "text": "Espace suffisant\nAmbiance thermique appropriée\nÉclairage naturel et artificiel, suffisant en quantité et en qualité\nEnsoleillement direct des pièces principales\nProtection contre le bruit et les vibrations\nPrévention de la pollution et de la viciation de l'air\n13"
+    },
+    {
+     "n": 14,
+     "title": "Implantation de l'habitation",
+     "text": "En zones d'habitation\ndans le respect de l'alignement des rues et de l'architecture\nProtection\ncontre les glissements de terrain, les inondations, les émanations toxiques, inflammables, explosives et les sources de pollution\nÉquipements\nalimentation en eau, évacuation des déchets et des eaux usées\nEspaces verts\nde repos et de loisirs ; sol apte à l'autoépuration\n14"
+    },
+    {
+     "n": 15,
+     "title": "Équipements et distances de sécurité",
+     "text": "10 m\nentre les ordures ménagères et les fenêtres des logements\n10 m\nentre les garages / parkings et les fenêtres\nÉquipements collectifs : entreprises, crèches, écoles maternelles, cabinets médicaux, pharmacies\n15"
+    },
+    {
+     "n": 16,
+     "title": "Orientation, matériaux, nombre de pièces",
+     "text": "Orientation\nfavorable en Roumanie : Sud ou Sud-Est ; le Sud-Ouest surchauffe en été\nMatériaux\nbrique cuite et BCA (béton cellulaire autoclavé), dans cet ordre\nNombre de pièces\nau moins égal au nombre de membres de la famille\nHauteur de la pièce\ninférieure aux 2/3 de la longueur et supérieure aux 2/3 de la largeur\n16"
+    },
+    {
+     "n": 17,
+     "title": "Espace intérieur : repères de surface et de hauteur",
+     "text": "Critère | Repère\nSurface (norme du cours) | 8–16 m² / personne\nSurface recommandée (sociologues) | 20–25 m² / personne\nSurpeuplement | moins de 9 m² pour une personne ; moins de 16 m² pour un couple ; + 9 m² par personne supplémentaire\nHauteur | supérieure à 2,20 m ; en général 2,35 m\nComposition minimale | pièce principale, cuisine, salle d'eau / douche, WC\n17"
+    },
+    {
+     "n": 18,
+     "title": "L'intérieur du logement",
+     "text": "Séjour\nla plus grande et la mieux orientée\nChambres\ncalmes, à l'abri du bruit\nSalle de bains\nprès des chambres, matériaux lavables, ventilation, siphon de sol\nCuisine\nprès du coin repas ; ventilation et hotte pour les vapeurs\nAnnexes\ncellier, cave, buanderie et séchage\nCouleurs\nclaires, pastel\n18"
+    },
+    {
+     "n": 19,
+     "title": "L'habitat : une « boîte dynamique »",
+     "text": "1\nEntrées\nair, eau, gaz, lumière, bruit, produits alimentaires, d'entretien et de décoration\n2\nL'habitat\nimplantation, matériaux de construction, occupants, activités\n3\nSorties\nair vicié, fumées, eaux usées, déchets\nLa qualité du logement dépend de son implantation, de ses matériaux et de la façon dont il est habité.\n19"
+    },
+    {
+     "n": 20,
+     "title": "Protection contre les accidents",
+     "text": "Construction\nmatériaux résistants et ininflammables\nIntoxications, brûlures\néliminer le risque d'intoxication, d'asphyxie, de brûlure et d'électrocution\nChutes\néliminer les possibilités de chute et de glissade\nPour l'éducation : Le jeu sérieux « Zéro Accident » invite les enfants à découvrir les dangers de la maison.\n20"
+    },
+    {
+     "n": 21,
+     "title": "Prévention des maladies transmissibles",
+     "text": "Éviter la promiscuité, avec risque direct de contamination\nApprovisionnement en eau potable et installations sanitaires adéquates\nÉquipements pour la consommation alimentaire\nÉvacuation hygiénique des déchets\nEmpêcher l'entrée des rongeurs et des insectes\nÉviter les foyers d'insalubrité dans le logement et à proximité\n21"
+    },
+    {
+     "n": 22,
+     "title": "Exigences psychosociales",
+     "text": "Intimité\nlieu d'isolement pour la vie privée ; aménagements pour les activités domestiques\nAspect agréable\ndu logement et de ses abords\nServices à proximité\ncommerces alimentaires, espaces verts, transports\n22"
+    },
+    {
+     "n": 23,
+     "title": "Confort thermique et chauffage",
+     "text": "PARTIE 3\nL'ambiance thermique et les systèmes de chauffage"
+    },
+    {
+     "n": 24,
+     "title": "L'ambiance thermique dans le logement",
+     "text": "Température de l'air\n18–22 °C ; jusqu'à 26 °C en été\nHumidité\n35–65 %, en moyenne 50 %\nMouvements de l'air\n0,1–0,3 m/s, sans dépasser 0,5 m/s\nRayonnement thermique\nradiateurs, poêles : moins de 80 °C\n24"
+    },
+    {
+     "n": 25,
+     "title": "Chauffage : objectifs",
+     "text": "≤ 15 °C\nécart entre la température du corps et celle du milieu\n17–21 °C\ntempérature effective dans le logement\n1–3 °C\nvariation verticale (1–2 °C à l'horizontale)\nVariation sur 24 heures : 3 °C au plus avec le chauffage central et 6 °C avec le chauffage local.\n25"
+    },
+    {
+     "n": 26,
+     "title": "Chauffage local et chauffage central",
+     "text": "Système local (poêle)\nDistance inégale par rapport à la source\nPlus de 80 °C : rayonnement, combustion\nFaible rendement : 60–70 %\nRisque de pollution, d'encrassement, d'incendie, d'explosion\nSystème central\nTempérature uniforme\nRadiateurs sous les fenêtres\nNi pollution, ni encrassement, ni risque d'incendie\nFacile à régler, économique, sans effort physique\nAttention : L'humidité relative doit rester supérieure à 35 %.\n26"
+    },
+    {
+     "n": 27,
+     "title": "Bordei et appartement moderne",
+     "text": "Bordei : habitation semi-enterrée, à lumière et ventilation limitées\nAppartement : espace, lumière, chauffage contrôlé\n27"
+    },
+    {
+     "n": 28,
+     "title": "Lumière et bruit",
+     "text": "PARTIE 4\nÉclairage naturel et artificiel, pollution sonore"
+    },
+    {
+     "n": 29,
+     "title": "Éclairage : conditions hygiéniques",
+     "text": "Suffisant\npour la vision dans tout le champ visuel, avec un contraste optimal\nUniforme\nrelativement uniforme, sans ombres\nSans éblouissement\néviter la lumière directe ou réfléchie\nSans scintillement\nle scintillement fatigue la vue\n29"
+    },
+    {
+     "n": 30,
+     "title": "Éclairage naturel : repères",
+     "text": "1/6 – 1/8\ncoefficient d'éclairement (surface de la fenêtre / surface du sol)\n≥ 27°\nangle d'incidence\n≥ 1,5 heure\nd'ensoleillement au solstice d'hiver\nFenêtres rectangulaires, à 35–40 cm du plafond et 60–80 cm du sol\nPas d'obstacles devant les fenêtres : distance au moins égale à la hauteur de l'objet\n30"
+    },
+    {
+     "n": 31,
+     "title": "Éclairage artificiel",
+     "text": "À incandescence\nLumière jaune\nPeu économique\nChauffe l'air\nFluorescent\nProche de la lumière naturelle\nÉconomique, ne chauffe pas l'air\nPeut fatiguer par son scintillement\nMise à jour : Aujourd'hui, les sources LED constituent l'alternative économe en énergie, sans scintillement perceptible.\n31"
+    },
+    {
+     "n": 32,
+     "title": "Niveaux d'éclairement recommandés (lux)",
+     "text": "32"
+    },
+    {
+     "n": 33,
+     "title": "Le bruit dans le logement",
+     "text": "Extérieur\ncirculation, transports, industrie, chantiers, activités sportives\nIntérieur\ninstallations sanitaires, ascenseur, appareils électroménagers, conversations, jeux d'enfants, sonnette\nVoie aérienne\nportes, fenêtres, ouvertures d'aération\nVoie solidienne\nmurs, sol, plafond\nÀ retenir : Les bruits intérieurs et extérieurs s'additionnent et créent un inconfort.\n33"
+    },
+    {
+     "n": 34,
+     "title": "Limites de bruit",
+     "text": "50 dB\nzone d'habitation, le jour\n40 dB\nzone d'habitation, la nuit\n35 dB\nà l'intérieur du logement\n34"
+    },
+    {
+     "n": 35,
+     "title": "Mesures contre le bruit",
+     "text": "Collectives\norganisation du réseau routier, plantations, déviation du trafic lourd, parkings et garages\nQuartiers résidentiels\ntraversés uniquement par des allées piétonnes\nVéhicules\nretrait des véhicules usagés et bruyants\nRègles\ninterdiction des avertisseurs sonores et respect des heures de sommeil et de repos\n35"
+    },
+    {
+     "n": 36,
+     "title": "Testez-vous : confort physique",
+     "text": "Quelles sont les valeurs recommandées de température et d'humidité de l'air dans le logement ?\nQuelle est la limite de bruit à l'intérieur du logement ?\nQuel rapport doit avoir la surface de la fenêtre à celle du sol ?\n36"
+    },
+    {
+     "n": 37,
+     "title": "Ventilation et air intérieur",
+     "text": "PARTIE 5\nViciation de l'air, sources de pollution, CO₂"
+    },
+    {
+     "n": 38,
+     "title": "Viciation de l'air dans le logement",
+     "text": "Viciation aiguë\nInconfort thermique, céphalées, vertiges, transpiration\nDyspnée, soif, sécheresse des muqueuses\nBaisse de l'attention\nÉvolution : adynamie, somnolence, syncope, voire décès\nViciation chronique\nBaisse de la résistance, prédisposition aux infections\nAltération du métabolisme\nRetard de développement chez l'enfant\nVirulence accrue des micro-organismes\nMaladies « a frigore »\n38"
+    },
+    {
+     "n": 39,
+     "title": "Ventilation : normes",
+     "text": "30–35 m³\npar personne et par heure, dans les pièces d'habitation\n35–60 m³\npar personne et par heure, dans les cuisines\n≈ 500 l/h\nair inspiré par un adulte (~14 m³/jour)\nLa ventilation est l'échange continu d'air entre l'intérieur et l'extérieur du logement : par infiltration ou par aération, naturelle ou artificielle.\n39"
+    },
+    {
+     "n": 40,
+     "title": "Ventilation naturelle",
+     "text": "Fonctionnement\nL'air froid entre et l'air chaud sort lorsque la température extérieure est plus basse\nLe vent influence le renouvellement de l'air\nLe renouvellement est irrégulier\nModes\nDiscontinue : par l'ouverture des fenêtres\nPermanente : entrées en partie haute et sorties en partie basse\nElle ne peut pas être maîtrisée : elle dépend du vent et de l'écart de température\n40"
+    },
+    {
+     "n": 41,
+     "title": "La solution : aérer le logement",
+     "text": "Générale et permanente\nmême lorsque la température extérieure oblige à garder les fenêtres fermées\nAération naturelle\nouverture des portes et des fenêtres\nVentilation statique\nbouches d'air dans les murs ou les menuiseries\nVentilation mécanique contrôlée (VMC)\nentrée d'air dans les pièces sèches, extraction dans les pièces humides\n41"
+    },
+    {
+     "n": 42,
+     "title": "Air intérieur : d'où vient la pollution",
+     "text": "Sources externes\ntrafic, chauffage, industrie, pollens\nComposés chimiques\nmatériaux, produits d'entretien, fumée de tabac, combustion\nBiocontaminants\nacariens, moisissures, bactéries, virus, allergènes\n42"
+    },
+    {
+     "n": 43,
+     "title": "L'air extérieur pénètre dans le logement",
+     "text": "1\nForte dépendance\nentre les concentrations extérieures et intérieures\n2\nCO et NO₂\npénètrent presque intégralement ; l'ozone le moins (≈ 20 %)\n3\nConclusion\nle logement ne protège pas de la pollution atmosphérique\n43"
+    },
+    {
+     "n": 44,
+     "title": "Les polluants primaires se transforment",
+     "text": "Smog acide\nle SO₂ se transforme en acide sulfurique\nPluies acides\nPollution photo-oxydante\nZones ensoleillées à forte circulation automobile\nOzone formé à partir des oxydes d'azote et des COV sous l'effet du rayonnement solaire\n44"
+    },
+    {
+     "n": 45,
+     "title": "CO₂ en salle de classe : sans ventilation et avec ventilation",
+     "text": "Salle non ventilée\nSalle ventilée\n45"
+    },
+    {
+     "n": 46,
+     "title": "Le dioxyde de carbone : indicateur d'air vicié",
+     "text": "1000 ppm\nlimite utilisée pour calculer les débits d'air neuf\nCéphalées, nausées\nà concentrations élevées\nBon indicateur de la qualité de l'air et de son renouvellement\nS'accumule dans les pièces occupées et non ventilées\n46"
+    },
+    {
+     "n": 47,
+     "title": "Gaz et rayonnements : CO et radon",
+     "text": "PARTIE 6\nDeux polluants invisibles"
+    },
+    {
+     "n": 48,
+     "title": "Le monoxyde de carbone (CO)",
+     "text": "Gaz incolore, inodore\nne peut être détecté par les sens\nDensité voisine de celle de l'air\nse mélange uniformément dans la pièce\nStable\nentre 400 et plus de 1000 °C\nDétruit seulement par combustion\nà partir de 1000 °C\n48"
+    },
+    {
+     "n": 49,
+     "title": "Comment il se forme : la combustion incomplète",
+     "text": "Oxygène suffisant\nCharbon, bois, fioul : C + O₂ → CO₂ + chaleur\nPropane : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O + chaleur\nOxygène insuffisant\nC + ½ O₂ → CO + chaleur\nIl se forme du CO : gaz toxique\nÀ retenir : Causes : conduits obstrués, appareils vieux ou mal réglés, pièces sans aération.\n49"
+    },
+    {
+     "n": 50,
+     "title": "Mode d'action du CO",
+     "text": "240×\naffinité de l'hémoglobine pour le CO par rapport à l'oxygène\nHbCO\ncarboxyhémoglobine : réaction réversible, Hb + CO ⇄ HbCO\nLa compétition entre les molécules est le fondement du traitement : oxygène à forte concentration.\n50"
+    },
+    {
+     "n": 51,
+     "title": "Effets du CO sur la santé",
+     "text": "HbCO 5–15 %\nIntoxication chronique : céphalées frontales, asthénie, vertiges, vision floue. À partir de 20 ppm : nausées, vomissements.\nHbCO 15–30 %\nIntoxication aiguë : céphalées, vertiges, nausées, vomissements, hypoacousie, acouphènes, asthénie, impotence fonctionnelle.\nHbCO > 30 %\nComa calme et profond.\nExemple : Exposition continue à 35 ppm pendant 5 heures : HbCO 5 % chez le non-fumeur et 10 % chez le fumeur.\n51"
+    },
+    {
+     "n": 52,
+     "title": "Principales causes d'intoxication",
+     "text": "1\nChauffe-eau et chaudières — vieux, encrassés, sans aération\n2\nPoêles et chaudières — fissurés, conduit non vérifié, refoulement par le vent\n3\nMoyens de chauffage de fortune — cuisinière porte ouverte, réchauds de camping en lieu clos\n4\nFeux mal éteints — cheminées, barbecues en lieu clos\n52"
+    },
+    {
+     "n": 53,
+     "title": "Comment prévenir les intoxications au CO",
+     "text": "Le logement doit respirer\ndégager les aérations\nConduits de cheminée\nramonés une fois par an\nAppareils\nbien installés, entretenus, contrôlés chaque année par un professionnel\nConsignes du fabricant\npas d'utilisation prolongée des panneaux radiants à gaz ni des poêles à pétrole\n53"
+    },
+    {
+     "n": 54,
+     "title": "Radon",
+     "text": "RADON\nGaz naturel radioactif, inodore et incolore, issu de la désintégration du radium, lui-même issu de l'uranium, présent dans tous les sols et surtout dans les régions granitiques et volcaniques.\nÀ l'air libre\nconcentration très faible : il est dilué par les courants d'air\nDans le logement\npeut dépasser 1000 Bq/m³ dans les espaces clos\n54"
+    },
+    {
+     "n": 55,
+     "title": "Radon : facteurs et voies de pénétration",
+     "text": "5 facteurs déterminant le niveau\nContribution des voies de pénétration\n55"
+    },
+    {
+     "n": 56,
+     "title": "Radon et cancer du poumon",
+     "text": "1\nCancérogène pulmonaire — pour l'homme, selon le CIRC\n2\nParticules alpha — irradient les cellules bronchiques sensibles\n3\nRisque — dès la moindre exposition ; croît avec la dose\n4\nTabac + radon — majorent fortement le risque de cancer\n56"
+    },
+    {
+     "n": 57,
+     "title": "Plan d'action contre le radon dans les bâtiments",
+     "text": "1\nTest initial\ndépistage\n2\nMesures de contrôle\ndiagnostic\n3\nRéduction du niveau\nremédiation\n4\nVérification\nefficacité et suivi périodique\nNiveau de référence : 300 Bq/m³ (directive 2013/59/Euratom).\n57"
+    },
+    {
+     "n": 58,
+     "title": "Remédiation du radon : efficacité des méthodes (max., %)",
+     "text": "58"
+    },
+    {
+     "n": 59,
+     "title": "Testez-vous : CO et radon",
+     "text": "Pourquoi le CO est-il dangereux ?\nQuelles sont les principales causes d'intoxication au CO ?\nComment réduire le radon dans le logement ?\n59"
+    },
+    {
+     "n": 60,
+     "title": "Humidité et moisissures",
+     "text": "PARTIE 7\nCauses, conséquences, solutions"
+    },
+    {
+     "n": 61,
+     "title": "Vapeur d'eau produite dans un logement",
+     "text": "Source | Quantité\nRespiration (repos) | 40 g / heure / personne\nRespiration (activité) | 100 g / heure / personne\nSéchage du linge | 0,5–1 l / heure\nCuisine | 1 l / heure\nBains, douches | 2–3 l / heure\nTotal à évacuer | 10–20 l / jour\n61"
+    },
+    {
+     "n": 62,
+     "title": "Principales causes de l'humidité",
+     "text": "Remontées d'eau du sol\nà la base des murs du rez-de-chaussée\nCondensation\nair chaud et humide sur des surfaces froides\nInfiltrations de pluie\nauréoles localisées sur les murs et plafonds\nOrigine accidentelle\nruptures de conduites, fuites, débordements\n62"
+    },
+    {
+     "n": 63,
+     "title": "Infiltrations d'eau de pluie",
+     "text": "Toiture\nétanchéité de la terrasse, tuiles\nFaçade\nfissures, absence de gouttières\nOuvertures\nmenuiseries en mauvais état\n63"
+    },
+    {
+     "n": 64,
+     "title": "Solutions contre l'humidité",
+     "text": "1\nÉvacuation des eaux pluviales — loin des constructions, avec une pente et un réseau\n2\nDrainage du sol — à distance des fondations\n3\nImperméabilisation des murs — par injection de produits\n4\nArase étanche — barrière horizontale dans la maçonnerie\n5\nÉlectro-osmose — (électrophorèse)\n64"
+    },
+    {
+     "n": 65,
+     "title": "Les moisissures dans le logement",
+     "text": "Colonies de moisissures sur un mur\nCoin humide, sans ventilation\n65"
+    },
+    {
+     "n": 66,
+     "title": "Moisissures : les risques",
+     "text": "Spores fongiques\nAspergillus, Penicillium, Alternaria, Cladosporium\nAllergies respiratoires\net crises d'asthme\nAspergillose bronchopulmonaire\nchez les sujets immunodéprimés\nInfections nosocomiales\nun enjeu à l'hôpital\n66"
+    },
+    {
+     "n": 67,
+     "title": "Polluants chimiques et fibres",
+     "text": "PARTIE 8\nAmiante, fibres minérales, COV, fumée de tabac"
+    },
+    {
+     "n": 68,
+     "title": "L'amiante : une roche fibreuse",
+     "text": "Fibres naturelles\nCalorifugeage à l'amiante\n68"
+    },
+    {
+     "n": 69,
+     "title": "L'amiante : propriétés et usages",
+     "text": "Silicate naturel hydraté\nminéral fibreux\nRésistant au feu\nbon isolant thermique, électrique et phonique\nUtilisé dans la construction\nflocage, calorifugeage, faux plafonds\nAnciennes canalisations\nles anciens isolants peuvent libérer de l'amiante\n69"
+    },
+    {
+     "n": 70,
+     "title": "L'amiante : un matériau à risque",
+     "text": "Libération de fibres — lors du sciage, du perçage, de la dégradation\nInsuffisance respiratoire — difficultés respiratoires\nAsbestose — fibrose pulmonaire\nCancer — du poumon, de la plèvre (mésothéliome) et du péritoine\nLégislation : Interdit dans l'UE depuis 2005 (directive 1999/77/CE).\n70"
+    },
+    {
+     "n": 71,
+     "title": "Gestion du risque amiante",
+     "text": "Diagnostic\navant la rénovation, la vente ou la démolition de bâtiments anciens\nSurveillance\nl'état des matériaux est contrôlé périodiquement\nTravaux\nobligatoires en cas de dégradation, avec mesures de protection\nInformation\ndes acquéreurs et des occupants\n71"
+    },
+    {
+     "n": 72,
+     "title": "Les fibres minérales des isolants",
+     "text": "1\nLaine de verre — à base de sable\n2\nLaine de roche — à base de basalte\n3\nComposition — fibres inorganiques, liant organique, huile limitant les poussières et l'absorption d'eau\n4\nUtilisation — isolation thermique et acoustique et protection contre l'incendie\n72"
+    },
+    {
+     "n": 73,
+     "title": "Fibres minérales : risques et mesures",
+     "text": "< 10 µm — pénètrent dans les voies respiratoires ; < 3,5 µm atteignent le poumon profond\nEffets — irritations cutanées, oculaires et respiratoires ; allergies (eczéma, asthme)\nCancer du poumon — non démontré pour les fibres minérales (hors amiante)\nMesures — respecter les consignes, porter lunettes et gants, éviter les poussières, aspirer soigneusement\n73"
+    },
+    {
+     "n": 74,
+     "title": "Composés organiques volatils (COV)",
+     "text": "1\nFamilles\nhydrocarbures, aldéhydes, cétones, éthers de glycol\n2\nSources\nmousses isolantes, peintures, bois, vernis, produits d'entretien, fumée de tabac\n3\nClassification du CIRC\nbenzène et formaldéhyde : groupe 1 ; certains éthers de glycol sont toxiques pour la reproduction\n74"
+    },
+    {
+     "n": 75,
+     "title": "Formaldéhyde",
+     "text": "Sources\nmobilier, parquet, colles, peintures, produits d'entretien, combustion incomplète, fumée de tabac\nEffets aigus\nirritant pour les yeux, le nez et la gorge ; effets allergiques et respiratoires\nEffets à long terme\ncancérogène pour l'homme (nasopharynx), selon le CIRC\n75"
+    },
+    {
+     "n": 76,
+     "title": "COV : comment prévenir l'exposition",
+     "text": "Choisir des produits à faibles émissions de COV (entretien, peintures, matériaux)\nRespecter les conditions d'utilisation de l'étiquette ou de la fiche de sécurité\nAérer et ventiler le logement\n76"
+    },
+    {
+     "n": 77,
+     "title": "La fumée de tabac environnementale",
+     "text": "> 4000 substances\nCO, benzène, NO, ammoniac, métaux lourds\nTabagisme passif\ncancérogène pour l'homme ; lié aux maladies cardiovasculaires et à l'asthme\nPrévention\ncomportements et réglementation : interdiction de fumer dans les lieux publics clos\n77"
+    },
+    {
+     "n": 78,
+     "title": "Biocontaminants et nuisibles",
+     "text": "PARTIE 9\nMicro-organismes, allergènes, insectes et rongeurs"
+    },
+    {
+     "n": 79,
+     "title": "Biocontaminants de l'air",
+     "text": "Bactéries et virus\nsécrétions nasopharyngées de 2–3 µm, à chute lente (1 mm/min), contaminant longtemps l'air ; peuvent coloniser les systèmes de traitement de l'air\nChampignons\nsous forme de spores : Aspergillus, Penicillium, Alternaria, Cladosporium\nAllergènes d'origine animale\nanimaux domestiques (chat, chien, petits rongeurs) et nuisibles (blattes, rats, araignées, fourmis, guêpes, moustiques, acariens)\n79"
+    },
+    {
+     "n": 80,
+     "title": "Micro-organismes de l'air intérieur",
+     "text": "Klebsiella pneumoniae\nAspergillus\nAlternaria\n80"
+    },
+    {
+     "n": 81,
+     "title": "Les acariens",
+     "text": "1\nArthropodes — 4 paires de pattes, ≈ ¼ mm\n2\nHabitat — poussière, tiédeur, humidité : matelas, moquettes, tentures\n3\nDurée de vie — 50–100 jours ; seulement quelques dizaines de jours si humidité < 50 % et T < 25 °C\n4\nAllergènes — dans les déjections et les débris de carapace\n81"
+    },
+    {
+     "n": 82,
+     "title": "Acariens : effets sur la santé",
+     "text": "Irritations\noculaires, nasales et de la gorge (rhinite, conjonctivite)\nAllergies respiratoires\nasthme ; diagnostic d'allergie aux acariens chez environ 1 % des adultes\nAttention : Ils se nourrissent des squames humaines contenues dans la poussière domestique.\n82"
+    },
+    {
+     "n": 83,
+     "title": "Poussières domestiques et prévention des acariens",
+     "text": "Poussières (10–100 µm)\nfibres textiles, poils, pollens, spores, débris d'insectes, acariens\nÉviter l'humidité\nventilation, lutte contre les remontées d'humidité\nChoisir les matériaux\nsols lavables, sans moquettes ni tentures\nEntretien et housses\naspiration, lavage, housses anti-acariens\n83"
+    },
+    {
+     "n": 84,
+     "title": "Nuisibles dans le logement",
+     "text": "Rat surmulot\nAcarien des oiseaux\nPuce\n84"
+    },
+    {
+     "n": 85,
+     "title": "Les blattes",
+     "text": "1\nNocturnes, omnivores\nse nourrissent de débris, papier, ordures, textiles, bois\n2\nConditions idéales\nhabitat humide, obscur, 20–35 °C\n3\nNiches\nfissures, plinthes, arrière des appareils ménagers, dessous d'évier, gaines d'aération\n85"
+    },
+    {
+     "n": 86,
+     "title": "Lutte contre les blattes",
+     "text": "Prévention\nPas de nourriture ni de déchets fermentescibles\nNettoyage des endroits difficiles d'accès\nBoucher fissures et interstices\nGrillage fin sur les gaines d'aération\nMesures curatives\nInsecticide dans les niches\nÀ renouveler après 3 semaines : les œufs ne sont pas détruits\nEn immeuble collectif : intervention globale et concertée\n86"
+    },
+    {
+     "n": 87,
+     "title": "Prévention et lutte contre les nuisibles",
+     "text": "Hygiène dans toutes les pièces\nDéchets collectés et évacués sans attirer les insectes\nÉcrans de protection aux fenêtres ouvrant sur l'extérieur\nAliments conservés dans des espaces protégés\nFissures entre murs et sol éliminées\nLutte uniquement avec des produits agréés pour les logements\n87"
+    },
+    {
+     "n": 88,
+     "title": "Collecte sélective des déchets",
+     "text": "1\nMoins de déchets\nqui attirent les nuisibles\n2\nRecyclage\npapier, plastique, verre, triés à la source\n3\nDistance\npoubelles à 10 m au moins des fenêtres\n88"
+    },
+    {
+     "n": 89,
+     "title": "Entretien et bâtiment malsain",
+     "text": "PARTIE 10\nHygiène du logement et syndrome du bâtiment malsain"
+    },
+    {
+     "n": 90,
+     "title": "Entretien du logement : risques",
+     "text": "Hygiène précaire\nfavorise l'aéromicroflore pathogène\nProduits d'entretien\npeuvent être irritants, allergisants ou source d'accidents\nMobilier, parquet\némettent du formaldéhyde\nAnciens isolants\npeuvent libérer de l'amiante\n90"
+    },
+    {
+     "n": 91,
+     "title": "Hygiène et entretien du logement",
+     "text": "Nettoyage quotidien\naspiration, lavage ; moquettes, tentures, tissus muraux\nEndroits difficiles d'accès\nessuyage humide des poussières\nLiterie\nlavée régulièrement\nVentilation\ngrilles, bouches d'extraction, filtres changés, caissons nettoyés\n91"
+    },
+    {
+     "n": 92,
+     "title": "Syndrome du bâtiment malsain",
+     "text": "SYNDROME DU BÂTIMENT MALSAIN\nSymptômes apparaissant chez les occupants d'un bâtiment, qui disparaissent ou s'atténuent à sa sortie.\nVentilation réduite\nen air extérieur\nConditionnement de l'air\nsystèmes de climatisation\nMatériaux synthétiques\ndans la construction et le mobilier de bureau\n92"
+    },
+    {
+     "n": 93,
+     "title": "Symptômes associés au bâtiment malsain",
+     "text": "Muqueuses\nirritation des muqueuses\nPeau\nirritation de la peau\nNeurotoxiques\ncéphalées, fatigue, difficultés de concentration\nHyperréactivité\nnon spécifique\nOdorat et goût\ntroubles de l'odorat et du goût\nCaractéristique : Les symptômes disparaissent ou diminuent à la sortie du bâtiment.\n93"
+    },
+    {
+     "n": 94,
+     "title": "Testez-vous : humidité, fibres et biocontaminants",
+     "text": "Quelles sont les 4 principales causes d'humidité dans le logement ?\nPourquoi l'amiante est-il dangereux ?\nQuelles mesures préviennent les acariens ?\n94"
+    },
+    {
+     "n": 95,
+     "title": "L'habitat sain : points essentiels à retenir",
+     "text": "Exigences\nImplantation, espace, lumière, chaleur et calme adaptés aux besoins physiologiques et psychosociaux.\nAir intérieur\nVentilation et maîtrise du CO, du radon, de l'humidité et des sources chimiques et biologiques.\nPrévention\nEntretien, sécurité, matériaux adaptés et éducation sanitaire réduisent les risques.\nQuestions ?"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hyg_habitat-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce que la salubrité ?",
+   "o": [
+    "Un milieu favorable à la santé",
+    "Un milieu riche en confort",
+    "Un milieu sans aucun microbe",
+    "Un milieu proche des services"
+   ],
+   "h": "C'est un principe de base de l'hygiène publique.",
+   "e": "Salubrité = état d'un milieu favorable à la santé ; insalubrité = l'inverse.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 6,
+    "quote": "état d'un milieu favorable à la santé"
+   }
+  },
+  {
+   "id": "hyg_habitat-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle orientation est favorable en Roumanie ?",
+   "o": [
+    "Sud ou Sud-Est",
+    "Nord ou Nord-Ouest",
+    "Sud-Ouest",
+    "Nord-Est"
+   ],
+   "h": "Le Sud-Ouest surchauffe en été.",
+   "e": "Sud ou Sud-Est.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 16,
+    "quote": "Sud ou Sud-Est"
+   }
+  },
+  {
+   "id": "hyg_habitat-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle distance faut-il entre les ordures et les fenêtres ?",
+   "o": [
+    "10 m",
+    "2 m",
+    "50 m",
+    "100 m"
+   ],
+   "h": "La même que pour les garages.",
+   "e": "10 m pour les ordures ménagères et pour les parkings.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 15,
+    "quote": "entre les ordures ménagères et les fenêtres"
+   }
+  },
+  {
+   "id": "hyg_habitat-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle surface par personne donne la norme du cours ?",
+   "o": [
+    "8 à 16 m²",
+    "2 à 4 m²",
+    "20 à 25 m²",
+    "30 à 40 m²"
+   ],
+   "h": "Les sociologues recommandent plus.",
+   "e": "Norme 8-16 m² par personne ; recommandée 20-25 m².",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 17,
+    "quote": "8–16 m² / personne"
+   }
+  },
+  {
+   "id": "hyg_habitat-q005",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la température recommandée dans le logement ?",
+   "o": [
+    "18 à 22 °C",
+    "12 à 16 °C",
+    "24 à 28 °C",
+    "15 à 17 °C"
+   ],
+   "h": "Jusqu'à 26 °C en été.",
+   "e": "18-22 °C, humidité 35-65 %, air 0,1-0,3 m/s.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 24,
+    "quote": "18–22 °C ; jusqu'à 26 °C en été"
+   }
+  },
+  {
+   "id": "hyg_habitat-q006",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Combien d'air neuf faut-il par personne et par heure dans une pièce d'habitation ?",
+   "o": [
+    "30 à 35 m³",
+    "3 à 5 m³",
+    "100 à 150 m³",
+    "300 à 350 m³"
+   ],
+   "h": "La cuisine en demande un peu plus.",
+   "e": "Pièces 30-35 m³ ; cuisines 35-60 m³.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 39,
+    "quote": "par personne et par heure, dans les pièces d'habitation"
+   }
+  },
+  {
+   "id": "hyg_habitat-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Que signifie VMC ?",
+   "o": [
+    "Ventilation mécanique contrôlée",
+    "Volume maximal de chauffage",
+    "Ventilation manuelle continue",
+    "Valeur moyenne de confort"
+   ],
+   "h": "L'air entre dans les pièces sèches et sort par les pièces humides.",
+   "e": "Ventilation mécanique contrôlée.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 41,
+    "quote": "Ventilation mécanique contrôlée (VMC)"
+   }
+  },
+  {
+   "id": "hyg_habitat-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quelle est la limite de CO₂ dans une pièce ?",
+   "o": [
+    "1000 ppm",
+    "10 ppm",
+    "100 ppm",
+    "50 000 ppm"
+   ],
+   "h": "Elle sert à calculer l'air neuf nécessaire.",
+   "e": "1000 ppm : au-delà, l'air est vicié.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 46,
+    "quote": "1000 ppm"
+   }
+  },
+  {
+   "id": "hyg_habitat-q009",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Comment se forme le monoxyde de carbone ?",
+   "o": [
+    "Par combustion incomplète",
+    "Par combustion complète",
+    "Par désintégration du radium",
+    "Par condensation de vapeur"
+   ],
+   "h": "L'oxygène manque.",
+   "e": "Peu d'oxygène → combustion incomplète → CO.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 49,
+    "quote": "la combustion incomplète"
+   }
+  },
+  {
+   "id": "hyg_habitat-q010",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Combien de fois le CO se fixe-t-il mieux que l'O₂ sur l'hémoglobine ?",
+   "o": [
+    "240 fois",
+    "2 fois",
+    "24 fois",
+    "2400 fois"
+   ],
+   "h": "L'affinité est très forte, d'où le traitement par oxygène concentré.",
+   "e": "Affinité 240 fois plus grande.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 50,
+    "quote": "affinité de l'hémoglobine pour le CO"
+   }
+  },
+  {
+   "id": "hyg_habitat-q011",
+   "type": "qcm",
+   "c": 4,
+   "t": 1,
+   "q": "Qu'est-ce que le radon ?",
+   "o": [
+    "Un gaz naturel radioactif",
+    "Une fibre minérale",
+    "Une moisissure toxique",
+    "Un gaz de combustion"
+   ],
+   "h": "Il vient du sol.",
+   "e": "Gaz naturel radioactif issu du radium, lui-même issu de l'uranium.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 54,
+    "quote": "Gaz naturel radioactif"
+   }
+  },
+  {
+   "id": "hyg_habitat-q012",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quel cancer le radon favorise-t-il ?",
+   "o": [
+    "Le cancer du poumon",
+    "Le cancer de la peau",
+    "Le cancer du foie",
+    "Le cancer de la thyroïde"
+   ],
+   "h": "On le respire, et le tabac aggrave le risque.",
+   "e": "Cancer du poumon, risque majoré par le tabac.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 56,
+    "quote": "Cancérogène pulmonaire"
+   }
+  },
+  {
+   "id": "hyg_habitat-q013",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Quel est le principal risque des moisissures ?",
+   "o": [
+    "Les allergies respiratoires",
+    "Les intoxications au CO",
+    "Les brûlures cutanées",
+    "Les troubles de la vue"
+   ],
+   "h": "Elles libèrent des spores.",
+   "e": "Allergies, crises d'asthme ; aspergillose chez l'immunodéprimé.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 66,
+    "quote": "Allergies respiratoires"
+   }
+  },
+  {
+   "id": "hyg_habitat-q014",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quel rapport doit-il y avoir entre la surface des fenêtres et celle du sol ?",
+   "o": [
+    "1/6 à 1/8",
+    "1/2 à 1/3",
+    "1/20 à 1/30",
+    "1/50 à 1/60"
+   ],
+   "h": "C'est le coefficient d'éclairement.",
+   "e": "1/6 à 1/8.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 30,
+    "quote": "1/6 – 1/8"
+   }
+  },
+  {
+   "id": "hyg_habitat-q015",
+   "type": "qcm",
+   "c": 5,
+   "t": 4,
+   "q": "Quelle est la limite de bruit à l'intérieur du logement ?",
+   "o": [
+    "35 dB",
+    "50 dB",
+    "60 dB",
+    "80 dB"
+   ],
+   "h": "C'est la plus basse des trois limites.",
+   "e": "Dehors le jour 50 dB, la nuit 40 dB ; dedans 35 dB.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 34,
+    "quote": "à l'intérieur du logement"
+   }
+  },
+  {
+   "id": "hyg_habitat-q016",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Par où passe le bruit de la voie solidienne ?",
+   "o": [
+    "Les murs, le sol et le plafond",
+    "Les portes et les fenêtres",
+    "Les bouches d'aération",
+    "L'air de la pièce"
+   ],
+   "h": "« Solidienne » vient de solide.",
+   "e": "Aérienne : ouvertures ; solidienne : murs, sol, plafond.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 33,
+    "quote": "murs, sol, plafond"
+   }
+  },
+  {
+   "id": "hyg_habitat-q017",
+   "type": "qcm",
+   "c": 6,
+   "t": 2,
+   "q": "Quel est l'avantage du chauffage central ?",
+   "o": [
+    "Une température uniforme",
+    "Un feu visible dans la pièce",
+    "Un air toujours plus humide",
+    "Une chaleur de plus de 80 °C"
+   ],
+   "h": "Le poêle, lui, chauffe de façon inégale.",
+   "e": "Central : uniforme, économique, sans pollution ; local : risque d'incendie et de pollution.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 26,
+    "quote": "Température uniforme"
+   }
+  },
+  {
+   "id": "hyg_habitat-q018",
+   "type": "qcm",
+   "c": 6,
+   "t": 1,
+   "q": "Qu'est-ce qui caractérise le syndrome du bâtiment malsain ?",
+   "o": [
+    "Les signes diminuent à la sortie",
+    "Les signes durent toute la vie",
+    "Les signes apparaissent la nuit",
+    "Les signes touchent un seul occupant"
+   ],
+   "h": "Il suffit de quitter les lieux.",
+   "e": "Symptômes des occupants qui disparaissent ou s'atténuent à la sortie du bâtiment.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 92,
+    "quote": "disparaissent ou s'atténuent à sa sortie"
+   }
+  },
+  {
+   "id": "hyg_habitat-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quels sont des risques liés à l'habitat ?",
+   "o": [
+    "Le monoxyde de carbone",
+    "Le radon",
+    "La légionellose",
+    "Le choléra",
+    "Le mal d'altitude"
+   ],
+   "h": "Pense aux gaz et aux douches.",
+   "e": "Accidents, CO, asthme, bruit, radon, légionellose.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 7,
+    "quote": "transmises par aérosols (douches)"
+   }
+  },
+  {
+   "id": "hyg_habitat-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quels signes donne une viciation aiguë de l'air ?",
+   "o": [
+    "Céphalées",
+    "Vertiges",
+    "Baisse de l'attention",
+    "Retard de développement",
+    "Fibrose pulmonaire"
+   ],
+   "h": "Ce sont des signes rapides.",
+   "e": "Aiguë : céphalées, vertiges, somnolence ; chronique : baisse de résistance, retard de l'enfant.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 38,
+    "quote": "Inconfort thermique, céphalées, vertiges"
+   }
+  },
+  {
+   "id": "hyg_habitat-m003",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles sont les propriétés du monoxyde de carbone ?",
+   "o": [
+    "Incolore",
+    "Inodore",
+    "Très lourd",
+    "Irritant"
+   ],
+   "h": "On ne peut pas le sentir.",
+   "e": "Incolore, inodore, densité proche de l'air.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 48,
+    "quote": "ne peut être détecté par les sens"
+   }
+  },
+  {
+   "id": "hyg_habitat-m004",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles sont des causes d'humidité dans le logement ?",
+   "o": [
+    "Condensation",
+    "Remontées d'eau du sol",
+    "Infiltrations de pluie",
+    "Rayonnement solaire",
+    "Excès de ventilation"
+   ],
+   "h": "Il y en a quatre avec les accidents (fuites).",
+   "e": "Remontées du sol, condensation, infiltrations, fuites accidentelles.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 62,
+    "quote": "Remontées d'eau du sol"
+   }
+  },
+  {
+   "id": "hyg_habitat-m005",
+   "type": "qcm",
+   "c": 5,
+   "t": 2,
+   "q": "Quelles sont les qualités d'un bon éclairage ?",
+   "o": [
+    "Suffisant",
+    "Uniforme",
+    "Sans éblouissement",
+    "Scintillant",
+    "Très contrasté avec des ombres"
+   ],
+   "h": "Il ne doit pas fatiguer la vue.",
+   "e": "Suffisant, uniforme, sans éblouissement ni scintillement.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 29,
+    "quote": "Sans éblouissement"
+   }
+  },
+  {
+   "id": "hyg_habitat-m006",
+   "type": "qcm",
+   "c": 6,
+   "t": 3,
+   "q": "À quoi sert la collecte sélective des déchets ?",
+   "o": [
+    "À recycler",
+    "À attirer moins de nuisibles",
+    "À chauffer le logement",
+    "À purifier l'eau"
+   ],
+   "h": "Papier, plastique, verre.",
+   "e": "Moins de nuisibles, recyclage, poubelles à 10 m des fenêtres.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 88,
+    "quote": "papier, plastique, verre, triés à la source"
+   }
+  },
+  {
+   "id": "hyg_habitat-o001",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Définis l'habitat et cite ses principaux risques.",
+   "a": [
+    "Milieu artificiel, avec des éléments naturels et psychosociaux, où l'on vit et récupère",
+    "Risques : accidents domestiques, CO, radon, asthme, bruit, légionellose"
+   ],
+   "h": "Définition puis liste.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 5,
+    "quote": "Milieu artificiel, comportant des éléments naturels et psychosociaux"
+   }
+  },
+  {
+   "id": "hyg_habitat-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Donne les recommandations pour un logement sain.",
+   "a": [
+    "Besoins physiologiques : espace, chaleur, lumière, calme, air pur",
+    "Prévenir les maladies transmissibles : eau, assainissement, déchets, nuisibles",
+    "Éviter les accidents",
+    "Besoins psychosociaux : intimité, services proches"
+   ],
+   "h": "Quatre groupes.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 12,
+    "quote": "Exigences psychosociales"
+   }
+  },
+  {
+   "id": "hyg_habitat-o003",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Compare viciation aiguë et viciation chronique de l'air.",
+   "a": [
+    "Aiguë : céphalées, vertiges, somnolence, syncope",
+    "Chronique : moins de résistance, infections, retard de développement chez l'enfant",
+    "Solution : ventiler"
+   ],
+   "h": "Rapide ou lente ?",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 38,
+    "quote": "Viciation chronique"
+   }
+  },
+  {
+   "id": "hyg_habitat-o004",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Comment prévenir l'intoxication au CO ?",
+   "a": [
+    "Ne pas boucher les aérations",
+    "Ramoner les conduits une fois par an",
+    "Faire contrôler les appareils chaque année"
+   ],
+   "h": "Air, conduits, appareils.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 53,
+    "quote": "ramonés une fois par an"
+   }
+  },
+  {
+   "id": "hyg_habitat-o005",
+   "type": "open",
+   "c": 5,
+   "t": 3,
+   "q": "Quelles mesures réduisent le bruit ?",
+   "a": [
+    "Organiser les routes, dévier le trafic lourd, planter des arbres",
+    "Retirer les véhicules bruyants",
+    "Interdire les avertisseurs, respecter le sommeil"
+   ],
+   "h": "Ville, véhicules, règles.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 35,
+    "quote": "déviation du trafic lourd"
+   }
+  },
+  {
+   "id": "hyg_habitat-o006",
+   "type": "open",
+   "c": 6,
+   "t": 1,
+   "q": "Présente le syndrome du bâtiment malsain.",
+   "a": [
+    "Symptômes chez les occupants, qui diminuent à la sortie",
+    "Irritation des muqueuses et de la peau, céphalées, fatigue",
+    "Causes : peu d'air neuf, climatisation, matériaux synthétiques"
+   ],
+   "h": "Définition, signes, causes.",
+   "tags": [],
+   "source": {
+    "doc": "hyg_habitat-habitat",
+    "slide": 92,
+    "quote": "Symptômes apparaissant chez les occupants d'un bâtiment"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène de l'habitat",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Logement et risques",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Milieu **artificiel** avec des éléments naturels et psychosociaux, où l'on vit et récupère. **Salubrité** = milieu favorable à la santé."
+    },
+    {
+     "id": "b3",
+     "k": "clin",
+     "t": "Risques : accidents domestiques, **CO**, **radon**, asthme, bruit, **légionellose**."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Logement sain",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Doit couvrir : besoins **physiologiques**, prévention des **maladies transmissibles** et des **accidents**, besoins **psychosociaux**."
+    },
+    {
+     "id": "b6",
+     "k": "val",
+     "t": "Orientation **Sud ou Sud-Est**. **8-16 m²** par personne. Hauteur > 2,20 m. Ordures et parkings à **10 m** des fenêtres."
+    },
+    {
+     "id": "b7",
+     "k": "def",
+     "t": "Autant de pièces que de personnes au moins. Matériaux : brique, puis BCA."
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Chaleur, air, ventilation",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "val",
+     "t": "**18-22 °C**, humidité **35-65 %**, air **0,1-0,3 m/s**."
+    },
+    {
+     "id": "b10",
+     "k": "clin",
+     "t": "Air vicié. **Aigu** : céphalées, vertiges, somnolence. **Chronique** : infections, retard de l'enfant."
+    },
+    {
+     "id": "b11",
+     "k": "val",
+     "t": "Air neuf : **30-35 m³/h/personne** (cuisine 35-60). CO₂ max. **1000 ppm**."
+    },
+    {
+     "id": "b12",
+     "k": "def",
+     "t": "Ventilation **naturelle** (fenêtres, bouches d'air) ou **mécanique (VMC)**."
+    },
+    {
+     "id": "b13",
+     "k": "h2",
+     "t": "4. CO, radon, humidité",
+     "sec": 4
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "cap": "Deux gaz invisibles",
+     "rows": [
+      [
+       "**CO**",
+       "Combustion incomplète",
+       "Se fixe **240 fois** mieux que l'O₂ sur l'hémoglobine",
+       "Aérer, ramoner, contrôler les appareils"
+      ],
+      [
+       "**Radon**",
+       "Sol (radium, uranium)",
+       "**Cancer du poumon**",
+       "Ventiler, étanchéité ; référence 300 Bq/m³"
+      ]
+     ],
+     "head": [
+      "Gaz",
+      "Origine",
+      "Danger",
+      "Prévention"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "def",
+     "t": "Humidité : remontées du sol, condensation, infiltrations, fuites. Elle donne des **moisissures** : allergies, asthme."
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Solutions : évacuer l'eau de pluie, drainer le sol, imperméabiliser les murs, ventiler."
+    },
+    {
+     "id": "b17",
+     "k": "clin",
+     "t": "**Amiante** : fibres → asbestose, cancers du poumon et de la plèvre."
+    },
+    {
+     "id": "b18",
+     "k": "h2",
+     "t": "5. Lumière et bruit",
+     "sec": 5
+    },
+    {
+     "id": "b19",
+     "k": "def",
+     "t": "Éclairage **suffisant, uniforme, sans éblouissement ni scintillement**."
+    },
+    {
+     "id": "b20",
+     "k": "val",
+     "t": "Fenêtres / sol = **1/6 à 1/8**. Soleil ≥ 1,5 h au solstice d'hiver."
+    },
+    {
+     "id": "b21",
+     "k": "val",
+     "t": "Bruit max. : **50 dB** le jour, **40 dB** la nuit (dehors), **35 dB** dans le logement."
+    },
+    {
+     "id": "b22",
+     "k": "def",
+     "t": "Voie **aérienne** (portes, fenêtres) et voie **solidienne** (murs, sol, plafond)."
+    },
+    {
+     "id": "b23",
+     "k": "h2",
+     "t": "6. Entretien et bâtiment malsain",
+     "sec": 6
+    },
+    {
+     "id": "b24",
+     "k": "def",
+     "t": "Chauffage **central** : uniforme, économique, sûr. **Poêle** : chaleur inégale, pollution, incendie."
+    },
+    {
+     "id": "b25",
+     "k": "def",
+     "t": "Entretien : nettoyer, aérer, contre les **acariens**, moisissures, blattes. Trier les déchets."
+    },
+    {
+     "id": "b26",
+     "k": "clin",
+     "t": "**Bâtiment malsain** : irritations, céphalées, fatigue qui **diminuent à la sortie**. Causes : peu d'air neuf, climatisation, matériaux synthétiques."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Hygiène de l'habitat : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Logement et risques",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "def",
+     "t": "Milieu **artificiel** avec des éléments naturels et psychosociaux, où l'on vit et récupère. **Salubrité** = milieu favorable à la santé."
+    },
+    {
+     "id": "b3",
+     "k": "clin",
+     "t": "Risques : accidents domestiques, **CO**, **radon**, asthme, bruit, **légionellose**."
+    },
+    {
+     "id": "b4",
+     "k": "h2",
+     "t": "2. Logement sain",
+     "sec": 2
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Doit couvrir : besoins **physiologiques**, prévention des **maladies transmissibles** et des **accidents**, besoins **psychosociaux**."
+    },
+    {
+     "id": "b6",
+     "k": "val",
+     "t": "Orientation **Sud ou Sud-Est**. **8-16 m²** par personne. Hauteur > 2,20 m. Ordures et parkings à **10 m** des fenêtres."
+    },
+    {
+     "id": "b7",
+     "k": "h2",
+     "t": "3. Chaleur, air, ventilation",
+     "sec": 3
+    },
+    {
+     "id": "b8",
+     "k": "val",
+     "t": "**18-22 °C**, humidité **35-65 %**, air **0,1-0,3 m/s**."
+    },
+    {
+     "id": "b9",
+     "k": "clin",
+     "t": "Air vicié. **Aigu** : céphalées, vertiges, somnolence. **Chronique** : infections, retard de l'enfant."
+    },
+    {
+     "id": "b10",
+     "k": "val",
+     "t": "Air neuf : **30-35 m³/h/personne** (cuisine 35-60). CO₂ max. **1000 ppm**."
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "Ventilation **naturelle** (fenêtres, bouches d'air) ou **mécanique (VMC)**."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "4. CO, radon, humidité",
+     "sec": 4
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "cap": "Deux gaz invisibles",
+     "rows": [
+      [
+       "**CO**",
+       "Combustion incomplète",
+       "Se fixe **240 fois** mieux que l'O₂ sur l'hémoglobine",
+       "Aérer, ramoner, contrôler les appareils"
+      ],
+      [
+       "**Radon**",
+       "Sol (radium, uranium)",
+       "**Cancer du poumon**",
+       "Ventiler, étanchéité ; référence 300 Bq/m³"
+      ]
+     ],
+     "head": [
+      "Gaz",
+      "Origine",
+      "Danger",
+      "Prévention"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "def",
+     "t": "Humidité : remontées du sol, condensation, infiltrations, fuites. Elle donne des **moisissures** : allergies, asthme."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "5. Lumière et bruit",
+     "sec": 5
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "Éclairage **suffisant, uniforme, sans éblouissement ni scintillement**."
+    },
+    {
+     "id": "b17",
+     "k": "val",
+     "t": "Fenêtres / sol = **1/6 à 1/8**. Soleil ≥ 1,5 h au solstice d'hiver."
+    },
+    {
+     "id": "b18",
+     "k": "val",
+     "t": "Bruit max. : **50 dB** le jour, **40 dB** la nuit (dehors), **35 dB** dans le logement."
+    },
+    {
+     "id": "b19",
+     "k": "def",
+     "t": "Voie **aérienne** (portes, fenêtres) et voie **solidienne** (murs, sol, plafond)."
+    },
+    {
+     "id": "b20",
+     "k": "h2",
+     "t": "6. Entretien et bâtiment malsain",
+     "sec": 6
+    },
+    {
+     "id": "b21",
+     "k": "def",
+     "t": "Chauffage **central** : uniforme, économique, sûr. **Poêle** : chaleur inégale, pollution, incendie."
+    },
+    {
+     "id": "b22",
+     "k": "def",
+     "t": "Entretien : nettoyer, aérer, contre les **acariens**, moisissures, blattes. Trier les déchets."
+    },
+    {
+     "id": "b23",
+     "k": "clin",
+     "t": "**Bâtiment malsain** : irritations, céphalées, fatigue qui **diminuent à la sortie**. Causes : peu d'air neuf, climatisation, matériaux synthétiques."
+    }
+   ]
+  }
+ }
+}

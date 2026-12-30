@@ -1,0 +1,834 @@
+{
+ "schema": 1,
+ "id": "sens",
+ "v": 1,
+ "title": "Organes des sens",
+ "h1": "Les organes des sens",
+ "lead": "L'essentiel sur l'œil, l'oreille, le nez et la langue. Ce chapitre n'est pas dans ta liste de sujets d'examen.",
+ "source": "Cours de TP « Les organes des sens »",
+ "sections": [
+  "1. Œil",
+  "2. Oreille",
+  "3. Nez",
+  "4. Langue"
+ ],
+ "axes": [
+  "Définition",
+  "Description",
+  "Fonction",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "sens-sens",
+   "name": "Les organes des sens",
+   "file": "",
+   "kind": "pdf",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Les organes des sens",
+     "text": ""
+    },
+    {
+     "n": 2,
+     "title": "L’appareil visuel / l’oeil",
+     "text": "L'œil humain est constitué d'un globe oculaire d'environ 2,5 cm de diamètre, logé\ndans l’orbite (cavité osseuse, recouverte d'une membrane fibro-élastique ou périorbite).\nL’orbite le protège.\nC’est une structure creuse de forme globalement sphérique.\nIl se compose de tuniques, d'un cristallin et de liquides et il est pourvu d’annexes\n(appareil lacrymal, paupières, muscles, aponévrose de Ténon, conjonctive...)\nUn de ces liquides est une substance gélatineuse appelée le corps vitré. Le corps vitré est\nprincipalement constitué d'eau et sert à maintenir la forme de l'œil.\nOn dénombre trois tuniques : les tuniques externe, moyenne et interne\n."
+    },
+    {
+     "n": 3,
+     "title": "Innervation motrice : III, IV, VI Innervation sensitive: nerf nasal et nerf frontal (rameaux de l’ophtalmique)",
+     "text": "Vascularisation : artère et veine ophtalmique via des collatérales (lacymale, ciliaire, musculaire,palpébrale, rétine…)"
+    },
+    {
+     "n": 4,
+     "title": "Tunique externe (cornée et sclérotique)",
+     "text": "• La sclérotique est la plus résistante des tuniques de l'œil. Elle protège l'œil des\ndégâts mécaniques et soutient sa structure. Elle devient transparente en avant pour\ndonner la cornée. C’est un tissu conjonctif dense et peu vascularisé. C'est le blanc\nde l'oeil, (jaune chez le vieillard)\n• La cornée est une membrane transparente et bombée qui permet le passage des\nrayons lumineux. Elle est très riche en fibres nociceptives : le contact avec un\nobjet induit le clignement et la sécrétion lacrymale, 2 fonctions de protection.\n• Son rayon de courbure avant est de 7,8 mm.\n• Le rayon de courbure de la face arrière est de 6,8 mm.\n• Elle est plus mince au centre : 0,45 mm.\n• Son indice de réfraction est n=1,377\n• Sa puissance est de 42 dioptries\nElle est composée de 5 couches différentes :\n1. Épithélium cornéen : 32 micromètres d'épaisseur,\n2. Membrane de Bowman : couche de transition de 12 micromètres,\n3. Stroma : très épais (400 microns), 90% de l'épaisseur de la cornée..\n4. Membrane de Descemet : 6 micromètres\n5. Endothélium : de 6 micromètres, membrane interne, fragile et fine. La qualité et la quantité de ces cellules\nvarient avec l'âge et des altérations y surviennent à partir de 65 ans.\nUne muqueuse très fine et transparente (conjonctive) tapit en avant la cornée pour la protéger.\nLe limbe ou limbe scléro-cornéen est la zone de jonction entre cornée et sclérotique. Le limbe\nprésente le canal de Schlemm"
+    },
+    {
+     "n": 6,
+     "title": "Tunique moyenne (choroïde, iris, et corps ciliaire)",
+     "text": "C’est une tunique vasculaire et formée de trois parties :\nla choroïde, le corps ciliaire et l'iris.\n1. La choroïde est une membrane pigmentée en brun / brun foncé par\nla mélanine des mélanocytes afin que les rayons ne pénètrent que\npar la pupille . Elle constitue une chambre noire ; elle est très\nvascularisée et assure la nutrition de la rétine. Elle forme en avant\nl'iris.\n2. L'iris est la partie colorée de l'œil (lui donne sa couleur) ; Il est percé\nen son centre par une ouverture circulaire la pupille, qui se dilate ou\nse contracte selon l'intensité de la lumière, grâce à l'action des\nmuscles lisses de l'iris. Il permet donc de contrôler la quantité\nde lumière: (diaphragme de l'oeil).\n3. Le corps ciliaire sécrète l'humeur aqueuse. Il contient un réseau de\nmuscles qui permettent de modifier la forme et la courbure du\ncristallin afin de rendre la vision nette: l'accomodation."
+    },
+    {
+     "n": 7,
+     "title": "La pupille est un trou circulaire au milieu de l'iris (diaphragme de l'œil).",
+     "text": "Son diamètre en lumière normale se situe aux alentours de 3 et 6 mm.\nIl règle la quantité de lumière entrante et sa taille varie en fonction de la\nlumière. Quand le diamètre est petit, la profondeur du champ augmente, et il y a\nmoins d'imperfection au niveau de l'image perçue.\nLe diamètre de son ouverture s'adapte automatiquement à l'intensité lumineuse\nperçue. L'augmentation du diamètre de la pupille se nomme \"mydriase\", et sa\ndiminution:\" myosis\".\nIl y a une mydriase bilatérale lors d'une excitation d'un nerf sensitif (ouïe, vue, odorat), dans\nl'obscurité, lors de coma ou de mort, chez les diabétiques, les épileptiques et également chez les usagers\nde drogues dérivées des amphétamines.\nUne mydriase unilatérale s'installe à la suite d'un glaucome ou d'un décollement de la rétine.\nUn myosis bilatéral apparaît lors d'une luminosité abondante, d'un clignement de l'oeil, lors du\npassage de la vision de loin à la vision rapprochée et chez les usagers de dérivés morphiniques.\nUn myosis unilatéral se forme quand il y a une présence d'un corps étranger dans l'oeil, lors d'une\nkératite (inflammation de la cornée) ou encore à la suite d'une paralysie des voies optiques.\nChez l'homme la\npupille est circulaire,\nce n'est pas le cas\nchez bien des\nanimaux."
+    },
+    {
+     "n": 8,
+     "title": "Tunique interne ou rétine",
+     "text": "La rétine est la tunique sensible de l'œil.\n• Elle est composée de deux couches:\n1. La couche pigmentaire (externe) empêche la lumière de diffuser dans l'oeil.\n2. La couche interne est une structure nerveuse, composée de nombreux photorécepteurs ou\ncellules sensorielles [cônes (vision diurne) et bâtonnets (vision nocturne)] et de cellules\nnerveuses ou neurones traitant et acheminant l'information visuelle vers le cerveau par le nerf\noptique.\n• Les fibres nerveuses efférentes sortent de l'oeil par le nerf optique. Au niveau de ce point de\nsortie, la rétine s'interrompt: c'est la tache aveugle appelée disque optique ou encore\npapille.\n• A proximité de cette tache aveugle se trouve la macula avec une fossette centrale, la fovéa,\nqui est le point de la rétine avec la meilleure acuité visuelle parce que la densité de\nphotorécepteurs y est la plus importante.\n• Chaque œil comporte environ 7 millions de cônes, et 120 millions de bâtonnets. Les cônes (rouge, vert, bleu) servant à\ndécomposer la lumière en couleurs et les bâtonnets limités à la perception de la lumière sont plus rapides et plus sensibles que\nles cônes.\n• Le dysfonctionnement d'un des trois types de cônes conduit au daltonisme, et le dysfonctionnement des trois types de cônes\nconduit à l'achromatopsie, ou absence totale de vision des couleurs."
+    },
+    {
+     "n": 9,
+     "title": "• La fovéa sorte de tache jaune, assure une",
+     "text": "motilité visuelle maximale, car elle est\nformée de nombreuses cellules visuelles.\n• La macula est une petite zone de la rétine\nsensible aux couleurs et sert pour la\nprécision de la vision.\n• La tache aveugle ou papille est la zone où\nles fibres se réunissent pour former le nerf\noptique, qui ne renferme aucune cellule\nphotosensible.\n• Le nerf optique est formé du regroupement\ndes fibres nerveuses de la rétine et conduit\nl'information visuelle au cerveau.\n• A noter que les nerfs optiques se croisent\nun peu en avant et au-dessus de\nl’hypophyse pour former le chiasma\noptique.\n•\n1. chambre postérieure (remplie d'humeur vitrée), 2. ora serrata, 3. muscle cilliaire, 4. ligament suspenseur, 5. canal de Schlemm, 6.pupille, 7. chambre antérieure (remplie\nd'humeur aqueuse), 8. cornée, 9. iris, 10. cristallin cortical, 11. noyau du cristallin, 12. corps cilliaire, 13. conjonctive, 14. muscle oblique inférieur, 15. muscle droit inférieur, 16.\nmuscle droit médian, 17. veines et artères rétinales, 18. papille optique ou point aveugle, 19. lame criblée, 20. artère rétinale centrale, 21. veine rétinale centrale, 22. nerf\noptique, 23. veine vortiqueuse, 24. conjonctif, 25. macula, 26. fovéa, 27. sclère, 28.choroïde, 29. muscle droit supérieur, 30. rétine."
+    },
+    {
+     "n": 10,
+     "title": "Le cristallin est une capsule mince et élastique, composée de cellules",
+     "text": "anucléés et de fibres spécifiques. Il est entouré par les corps ciliaires auxquels\nil est maintenu par la zonule de Zinn (ligament suspenseur).\nIl joue le rôle d'une lentille biconvexe.\nLe cristallin est comme un petit disque fibreux placé devant le vitré et derrière\nl’iris, transparent et flexible qui permet de focaliser l'image sur la rétine en fonction\nde la distance.\nLe cristallin et son ligament suspenseur divisent le globe oculaire en deux\nchambres : La chambre antérieure remplie par l'humeur aqueuse,\ncontinuellement renouvelée et la chambre postérieure remplie d'une substance\ngélatineuse transparente, le corps vitré, ou humeur vitrée qui contribue à\nmaintenir la pression intra-oculaire, et ainsi la forme de l'oeil.\nAinsi (effet d’accommodation de la lentille), l’œil fonctionne comme\nune chambre noire et donne une image inversée de l'objet sur la surface sensible\nde la rétine, selon les lois de l'optique (convergence).\n."
+    },
+    {
+     "n": 11,
+     "title": "Les liquides internes de l'œil",
+     "text": "L’intérieur de l'oeil est délimité en 2 zones principales par le cristallin :\n1. la chambre antérieure qui se situe entre la cornée, le cristallin et l'iris et qui est\nremplie par l'humeur aqueuse.\n2. la chambre postérieure entre l'iris et le cristallin avec du corps vitré.\n• L'humeur aqueuse est un liquide transparent constamment renouvelé\nresponsable du maintien de la pression intra-oculaire.\nElle est produite par les procès ciliaires et passe de la chambre postérieure vers la chambre antérieure à travers la pupille. Dans\nla chambre antérieure, elle est éliminée au niveau du trabéculum et passe dans le canal de Schlemm. Le trabéculum est\nune sorte de filtre. Si le trabéculum se bouche (débris d'iris, excès de protéines), il y a augmentation de la pression d'où\nl'apparition d'un glaucome. L'humeur aqueuse est composée d'eau, mais aussi de vitamine C, de glucose, d'acide\nlactique et de protéines. Elle se renouvelle constamment toute les 2-3 heures. Son rôle est nourricier,\nréparateur, régulateur de la pression intra-oculaire, et du maintien de la forme de l'oeil.\nLa pression normale de l'oeil pour des sujets de moins de 40 ans est de 13-19 mm. Chez les sujets de plus de 40 ans, elle est de 16-23 mm.\nSi la pression augmente il peut y avoir glaucome et dégénérescence des tissus rétiniens, atrophie du nerf optique…\nLe glaucome est l'une des premières causes de cécité dans le monde, au même titre que le diabète non\ncontrôlé.\nLors de diminution de la pression oculaire (hypotonie), un œdème se forme, d'où diminution de la\nnetteté de la cornée, et soulèvement de la choroïde.\n• A l'arrière de l'œil, la grande chambre est occupée par le corps vitré qui est une masse\ngélatineuse claire capable d'amortir les chocs, de maintenir la rigidité du globe oculaire et de garder\nla rétine en place collée contre le fond du globe. Il représente 90% du volume. C'est un tissu conjonctif\ntransparent, un matériau de remplissage, entouré par une membrane appelée membrane hyaloïdienne."
+    },
+    {
+     "n": 12,
+     "title": "Les annexes de l’œil",
+     "text": "(appareil lacrymal, paupières, muscles, aponévrose de Ténon, conjonctive...)\n• La conjonctive est une muqueuse transparente qui recouvre la face\nprofonde des paupières et se réfléchit sur la face antérieure de l’œil\n(cornée) en formant les cul-de-sacs conjonctivaux ou oculo-palpébraux;\ntout en produisant un mucus lubrifiant.\nElle recouvre la caroncule et le repli semi-lunaire dans l’angle interne\nde l’œil.\n• Aponévrose de Ténon est une membrane aponévrotique qui recouvre\nles muscles de l’orbite (gaines musculaires) et la sclérotique (capsule de\nTénon)\n• Les muscles oculomoteurs, rôle de déplacement. Au nombre de 6 chez l‘homme\n– 4 muscles droits : droit supérieur, droit inférieur, droit interne (ou médial) et droit\nexterne (ou latéral) ;\n– 2 muscles obliques : grand oblique (ou oblique supérieur) et petit oblique (ou oblique\ninférieur)\n• La paupière, membrane permettant une isolation plus ou moins importante du\nrayonnement électromagnétique, l'étalement du film de larmes et la protection de la\ncornée. Elle porte des cils. (voir ci-après)\n• La glande lacrymale : située en haut et en dehors, elle secrète 40 % de nos larmes, le\nreste étant sécrété par des glandes accessoires.(voir ci-après)\n• On peut y ajouter les sourcils qui ont pour rôle de dévier la sueur du front et le muscle\nreleveur de la paupière supérieur"
+    },
+    {
+     "n": 13,
+     "title": "Droit interne",
+     "text": "L'œil est mobile et toute une gamme de muscles entrent en action pour assurer ses déplacements"
+    },
+    {
+     "n": 14,
+     "title": "Les paupières",
+     "text": "• Les paupières sont deux voiles musculo-membraneux mobiles qui recouvrent et\nprotègent la partie antérieure du globe de l'œil. Les paupières sont séparées par\nl'ouverture palpébrale qui mesure 30mm de long sur 10mm de haut en moyenne.\n• Elles sont constituées par plusieurs couches superposées : la peau, un tissu cellulaire\nlache, la couche fibro-élastique (tarses sup et inf ; ligaments larges), la couche\nmusculaire (muscle de Horner et orbiculaire), la couche musculaire à fibres lisses\n(muscles palpébraux sup et inf), la couche muqueuse formée par la conjonctive\n• Près de l'angle interne se trouvent:\n1. l'ouverture des canaux lacrymaux appelé papille lacrymale sépare la partie ciliée et non\nciliée\n2. la caroncule au niveau de la commissure interne de l’œil\n3. le pli semi-lunaire qui recouvre la sclère pli vertical de largeur 2,00mm son mouvement\nest lié à l'orbite de l’œil et non au mouvement des paupières.\n• Sur les bords libres de la paupière s'implantent les cils sur trois ou quatre rangs\n• -Le bord libre supérieur est constitué de 70 à 160 cils et mesure 30mm environ.\n• -le bord libre inférieur est constitué de 70 cils environ mesure 25mm. Ils sont constitués\nd'orifice des glandes de Zeiss(2 par cils) et des glandes de Maull sur sa partie\npostérieure et d'orifices des glandes de Meibomius (glandes agissant dans la\nproduction lipidique du film lacrymal) sur sa partie antérieure.\n• Les paupières sont actionnées par des muscles qui permettent l'ouverture et la fermeture:\n1. Le muscle orbiculaire (fermeture). Il s'insère sur les commissures externes et interne de l’œil.\n2. Le muscle releveur de la paupière supérieure et muscle de Müller (ouverture de la paupière\nsupérieure). C'est un muscle lisse qui est tendu de la surface inférieure du muscle releveur de la\npaupière supérieure au bord supérieur du tarse supérieur."
+    },
+    {
+     "n": 15,
+     "title": "Les paupières jouent plusieurs rôles vis-à-vis des yeux",
+     "text": ":\n- protéger les yeux de certaines agressions comme les\nprojections de poussières (rabattement palpébral) ;\n- bloquer ou limiter la lumière pénétrant dans l'œil (par\nexemple lors du sommeil) ;\n- aider à la réhydratation et au nettoyage de la cornée."
+    },
+    {
+     "n": 16,
+     "title": "L’appareil lacrymal",
+     "text": "• Les glandes lacrymales, logées dans la fossette\nlacrymale du frontal sous la voute de l’orbite, sécrètent\ndes larmes au rythme auquel elles sont évacuées de\nl'œil,\n• par les conduits lacrymaux (points lacrymaux et sac\nlacrymal) puis par les fosses nasales (canal lacrymo-\nnasal), de sorte que les yeux restent toujours humides.\n• Les gouttes d'eau salée appelées larmes nettoient et\nprotègent l'œil, surtout lorsqu'il est sale, par exemple si\nune poussière s'y trouve.\n• Elles peuvent être activées lorsque le système nerveux\nanalyse un danger au niveau de la cornée tel un\ncontact avec l'oxyde de propanethial qui irrite l'œil\nlorsqu'on épluche un oignon. Dans ce cas le\ndéclenchement du larmoiement permet de diluer le\ncomposé et de le chasser de la paroi oculaire.\n• De plus, les larmes excrétées contiennent des\nsubstances bactéricides pour assurer la protection de\nl'œil contre des bactéries.\n• L'homme exprime grâce à lui des sentiments (en\nparticulier la douleur et la tristesse ou bien la joie).\nNB: Les gaz lacrymogènes les plus courants sont les irritants oculaires 2-chlorobenzylidène malonitrile (appelé aussi « CS », des initiales de\nCorson et Stoughton, Chloracétophénone (« CN »), Dibenzoxazépine (« CR ») et l'irritant respiratoire « piment OC » en aérosol"
+    },
+    {
+     "n": 17,
+     "title": "La couleur des yeux est déterminée par un seul pigment appelé la mélanine qui est",
+     "text": "présente dans l'iris de l'oeil. La mélanine est un pigment brun qui se dépose sur la surface frontale\nde l'iris. Si la mélanine est abondante les yeux paraîtront bruns ou même noirs. Si la mélanine est très\npeu présente, l'oeil paraîtra bleu. Les gènes de la couleur des yeux contrôlent la quantité de mélanine\ndans l'iris.\nIl y a au moins 3 paires de gènes contrôlent la couleur de nos yeux : deux sur la paire\nde chromosomes 15 et le troisième sur la paire 19.\nLe gène 2 du C15 présente un allèle qui code pour brun et bleu.\nUn 2ème gène, situé sur le C19 présente un allèle qui code pour bleu et vert.\nUn 3ème gène, situé sur le C15, donne la couleur brune.\nL'allèle brun est toujours dominant vis-à-vis de l'allèle bleu.\nL'allèle vert est dominant vis-à-vis de l'allèle bleu mais récessif vis-à-vis de l'allèle brun du C15.\nCela signifie qu'il existe un ordre de préséance.\nSi une personne présente un allèle brun sur le\nC15 alors que tous les autres allèles codent pour\nbleu ou vert, la personne aura les yeux bruns.\nSi elle présente un allèle vert sur C19 et si tous\nles autres allèles codent bleu ou vert, la personne\naura les yeux verts.\nLes yeux bleus se manifestent uniquement\nlorsque tous les allèles codent pour bleu."
+    },
+    {
+     "n": 18,
+     "title": "Géométrie de l'œil",
+     "text": "• L'œil peut être hypermétrope (image se forme derrière la rétine) , il sera corrigé par\ndes verres convexes.\n• L'œil peut être myope (image se forme en avant de la rétine), il sera corrigé par des\nverres concaves\n• L'œil peut être astigmate (défaut de courbure de la cornée) et sera corrigé par un tore\n• Hétérophorie : strabisme latent. Si les axes oculaires ne sont pas parallèles, il y a\nhétérophorie, la fusion des deux images (perçues par chacun des deux yeux) ne peut être\nobtenue que par une contraction active des muscles, entraînant une fatigue visuelle, voire\ndes signes de décompensation.\n• La presbytie n'est pas un défaut géométrique, elle survient avec l’age (40 F / 45 H)\n• L'acuité visuelle est définie comme la possibilité pour l'oeil de séparer deux points vus\ndistinctement. Elle est maximum pour le minimum de vision distincte. Sa mesure consiste à\nobserver, avec un seul œil, un tableau de lettres de tailles décroissantes et séparées d'un\nintervalle connu, depuis une certaine distance... tout le monde connaît !\n• L'accommodation est réalisée par une déformation spatiale du cristallin : quand un\nobjet est très près de l'observateur le cristallin se bombe pour « mettre au point » selon les\nschémas ci-dessous. C’est la convergence.\n• Le champ de vision est la portion d'espace que nous voyons, il comprend une partie\nde vision monoculaire et une partie de vision binoculaire. Cette vision\nbinoculaire relativement large n'est possible que parce que les yeux sont situés sur le\ndevant de la tête, bien des oiseaux ont une vision binoculaire très petite à cause de la\nposition latérale des yeux sur la tête."
+    },
+    {
+     "n": 19,
+     "title": "myope hypermétrope",
+     "text": "astigmate"
+    },
+    {
+     "n": 20,
+     "title": "Système visuel et voies visuelles",
+     "text": "• La transmission des informations obtenues sur la\nrétine vers le cerveau est opérée par le nerf\noptique.\n• Toutes les fibres optiques issues des cellules visuelles\nconvergent vers un point précis de la rétine : la papille.\nEn ce point débouche aussi le réseau veineux et\nartériel de la rétine.\n• Les fibres optiques se rejoignent toutes là pour former\nun câble : le nerf optique. Il mesure 4 mm de diamètre\net 5 cm de long. Il y a un nerf optique par oeil. Les 2\nnerfs se croisent dans une zone appelée chiasma\noptique.\n• A cet endroit s'entrecroise une partie seulement\ndes fibres selon le dessin ci-contre :\nLes voies visuelles sont schématisées ici dans le\ncerveau vu de dessous. Le signal de la rétine est\ntransporté jusqu'au corps genouillé latéral par\nles axones des cellules ganglionnaires regroupés\ndans les nerfs optiques. La moitié, environ, des\naxones passe de l'autre côté du cerveau de sorte que\nchaque demi-champ visuel se projette dans\nl'hémisphère opposé.\nLes axones arrivent au cortex primaire du lobe occipital\ndu cerveau :\nl'aire visuelle"
+    },
+    {
+     "n": 21,
+     "title": "Le système auditif / l’oreille",
+     "text": "• L'oreille sert à capter le son.\nC'est donc le siège du sens de\nl'ouïe, mais elle joue également un\nrôle important dans l'équilibre.\n• De vue : c'est une lame fixée au\nniveau de la fosse temporale par\nsa partie moyenne. Elle est\npolymorphe et a une armature\ncartilagineuse recouverte de\npeau; le pourtour s'appelle\nl'hélix, c'est une lame concave,\npour orienter les vibrations\nsonores.\n• Elle comprend trois parties:\n1- oreille externe\n2- oreille moyenne\n3- oreille interne"
+    },
+    {
+     "n": 22,
+     "title": "• L'oreille externe comprend 2",
+     "text": "segments: pavillon et conduit auditif externe.\n• Le pavillon est une lame plissée ayant la\nforme d'un pavillon de cornet acoustique, et\nfait de fibro-cartilages élastiques déformables.\nÀ ce niveau il n'existe pas de tissu cellulaire\nsous-cutané. La vascularisation est mauvaise\nsauf pour le lobule non cartilagineux.\nOn y distingue :\n- des saillies(hélix, anthélix, tragus, antitragus);\n- des dépressions(conque, fossette\nnaviculaire...),\n- le lobule…\n- des muscles rudimentaires : les uns\nintrinsèques, les autres extrinséques (muscles\nauriculaires ant, post,sup)\n• Vascularisation: artéres et veines temporale\nsuperficielle et auriculaire post\n• Innervation: nerf auriculo-temporal et plexus cervical\nsuperficiel"
+    },
+    {
+     "n": 23,
+     "title": "Le conduit auditif externe a la forme d'une",
+     "text": "corne acoustique diminuant de diamètre à\nmesure que l'on se rapproche vers le fond\nc'est-à-dire le tympan.\nSes deux-tiers externes ont un squelette\ncartilagineux alors que son tiers interne est\ncreusé dans l'os temporal.\nLe CAE fait environ 2 cm de long et 9-10 mm\nde diamètre\nCette partie interne est revêtue d'une peau\ndotée de nombreux pores et de glandes\nsébacés, ainsi que des glandes sudoripares\napocrines (les glandes cérumineuses) qui\nfabriquent un liquide protéique et glucolipidique,\npigmenté et visqueux, le cérumen.\nVascularisation : artères temporale superficielle,\nauriculaire postérieure et tympanique\nInnervation: nerf auriculo-temporal, plexus cervical,\nun rameau du X"
+    },
+    {
+     "n": 24,
+     "title": "L’oreille moyenne",
+     "text": "• On y trouve :\n1- trompe d’Eustache 2- les cellules mastoïdiennes\n3- la caisse du tympan 4- le tympan\nLes structures principales sont : le tympan, la caisse du tympan avec les osselets et les deux fenêtres.\nLa mastoïde et la trompe d’Eustache sont considérées comme des annexes de l’oreille moyenne.\n• Trompe d’Eustache : canal de 35 mm faisant communiquer l’oreille moyenne et le\nnasopharynx, formé d’une portion osseuse post (par rapport à la caisse) et d’une\nportion fibro-cartilagineuse ant (par rapport au pharynx) recouvertes par une\nmuqueuse qui se continue dans le pharynx et la caisse.\n• Cellules mastoidiennes : cavités pneumatiques creusées dans l’épaisseur\nde la mastoide et du rocher du temporal; en nombre et dimension variable,\nelles se groupent autour de la plus volumineuse cellule (antre mastoidien).\nElles communiquent toutes avec la caisse par l’aditus ad antrum. On y\ntrouve une mince muqueuse en lien avec celle de la caisse tympanique.\n• Caisse du tympan : pésente à étudier des parois osseuses, les osselets avec leurs\nmuscles et articulations, une muqueuse , des vaisseaux et nerfs\n• Tympan : mince membrane transparente de 8-10 mm de diamètre, inclinée en bas et\ndedans et qui sépare la caisse du CAE (l’OM de l’OE).Elle s’attache à l’os tympanal et\nà l’écaille. Vue de l’extérieur, on voit la pars flaccida, le manche du marteau, un\nligament tympanique …\nPuisque l'oreille moyenne est creuse, un environnement de haute pression (comme l'eau)\nposerait le risque de crever le tympan. Pallier ce risque est la fonction des trompes d'Eustache"
+    },
+    {
+     "n": 25,
+     "title": "• La trompe d’Eustache, ou trompe auditive, est un mince conduit de 35 à 40 mm de",
+     "text": "long. Constituée de cartilage, de muscles et d’os, elle relie l’oreille moyenne (par le\nrécessus tympanique du protympanum) au rhinopharynx (par l’ostium pharyngien)\n• L’isthme tubaire constitue la portion la plus étroite de la trompe auditive à l’union de la\npartie osseuse (protympanum) et des structures cartilagineuses donnant la forme d’un\nsablier.\n• Deux muscles principaux, le tenseur du voile du palais et l’élévateur du voile du palais,\nforment une boutonnière fonctionnelle servant à ouvrir et à fermer la trompe auditive. Elle\npermet avant tout d’équilibrer la pression d’air dans l’oreille moyenne, appellée souvent\nfonction tubaire. Elle sert aussi à l’évacuation des sécrétions produites dans l’oreille\nmoyenne et à protéger l’oreille des infections provenant de l’arrière-nez.\n• Le tympan, ou membrane tympanique qui ferme l’oreille externe en dedans, est fixé à\nl’os sur la plus grande partie de sa circonférence par une zone plus épaisse, l’annulus. Il\napparaît comme une fine membrane d’environ 1 cm2 de surface, légèrement creusée en\nentonnoir autour du manche du marteau.\n• Il est habituellement de couleur gris perle et partiellement transparent. Son orientation est\nvariable par rapport à l’axe du conduit auditif externe Sur le plan structurel, le tympan se\ncompose de trois couches : de la peau sur la face regardant l’extérieur, du tissu conjonctif\nau milieu et de la muqueuse sur la face située dans l’oreille moyenne.\n• Le tympan se divise en deux parties principales : la pars tensa, qui occupe plus du 90%\nde la surface et la pars flaccida occupant les 10% restant, appelée aussi membrane de\nShrapnell. Elle constitue la partie supérieure du tympan et est de structure histologique\nplus fine que la pars tensa (absence de tissu conjonctif).\n• Pour mieux localiser des lésions sur le tympan], la pars tensa est arbitrairement divisée en\nquatre cadrans d’importance variable.\n• Il est essentiel de noter que le tympan d’un nouveau-né a quasi la taille adulte car son développement\nest terminé"
+    },
+    {
+     "n": 26,
+     "title": "mastoide",
+     "text": "Trompe Eustache"
+    },
+    {
+     "n": 27,
+     "title": "La caisse du tympan",
+     "text": "• La cavité de l’oreille moyenne ou caisse du tympan est une cavité remplie d’air\nqui a la forme d’un cube irrégulier et déformé, dont le tympan constitue une face.\nChez le nouveau-né elle a atteint sa taille adulte et définitive.\n• Elle renferme, en son centre, trois osselets : le marteau, l’enclume et l’étrier.\n• Elle se divise en trois parties principales : en haut l’attique (appelé aussi\népitympan), au milieu l’atrium (appelé aussi mésotympan), dont une des parois est\nconstituée par le promontoire et en bas l’hypotympan.\n• Trois nerfs traversent la caisse du tympan :\n1. la corde du tympan, une branche du nerf facial qui sert au goût et qui passe entre le manche du\nmarteau et la longue apophyse de l’enclume ;\n2. la deuxième portion du nerf facial, plus en profondeur et située normalement dans un canal osseux\n3. le nerf tympanique de Jacobson, souvent invisible, parcourt le promontoire en surface, avec de\nnombreuses variations individuelles.\n• Les parois de la caisse du tympan possèdent différents orifices qui communiquent avec les structures\navoisinantes : la trompe d’Eustache avec le rhinopharynx, l’aditus ad antrum avec la mastoïde et les\ndeux fenêtres avec l’oreille interne.\n• Les deux fenêtres permettent à la caisse du tympan de communiquer avec l’oreille interne.\n1. La première, la fenêtre ovale ou fenêtre vestibulaire, dans laquelle se loge la platine de l’étrier, fait le lien\nentre la chaîne ossiculaire et la rampe vestibulaire de la cochlée.\n2. La deuxième, la fenêtre ronde ou fenêtre cochléaire, fait le lien entre la rampe tympanique de l’oreille\ninterne et la caisse du tympan."
+    },
+    {
+     "n": 29,
+     "title": "• Les osselets, au nombre de trois, comportent différentes parties",
+     "text": "anatomiques. Ils sont maintenus ensemble par des articulations et des\nligaments .\n• Le premier osselet est le marteau, car il a la forme d’un marteau. Il est\nle plus long et mesure entre 7 et 9 mm. Il est le seul osselet nettement\nvisible en regardant dans l’oreille car il est inclus dans le tympan par sa\nlongue apophyse, appelée plus communément le manche du marteau. Il\ncomporte également une petite apophyse, elle aussi visible en regardant\nle tympan et une tête cachée, car enfouie dans l’attique.\n• La tête du marteau s’articule au niveau du corps du deuxième osselet,\nl’enclume, appelée ainsi en raison de sa forme. L’enclume est un peu\nplus courte et plus lourde que le marteau.\n• Elle possède aussi une longue apophyse en contact avec le troisième\nosselet, l’étrier, appelé ainsi en fonction de sa forme. L’étrier se\ncompose d’une tête en contact avec l’extrémité de la longue apophyse\nde l’enclume (appelée apophyse lenticulaire), de deux branches et d’une\nbase de forme sphérico-ovale, nommée platine.\n• L’ensemble comprenant la tête et les branches de l’étrier est appelé\nsuperstructure de l’étrier. Cette platine se trouve dans une logette, la\nfenêtre ovale, un des orifices entre l’oreille moyenne et l’oreille interne.\nElle est maintenue en place par un ligament dit annulaire. L’étrier\nmesure environ 4 mm de hauteur .\n• La mobilité des osselets est contrôlée par le muscle tenseur du\ntympan s’insérant entre la tête et la longue apophyse du marteau et par\nle muscle de l’étrier s’insérant au niveau de la tête de l’étrier. Le\nmuscle du marteau attire le manche du marteau vers l’intérieur et\naugmente ainsi la tension du tympan tout en poussant l’étrier dans sa\nlogette. Le muscle de l’étrier attire l’étrier en arrière et en dehors,\ndiminuant ainsi sa mobilité."
+    },
+    {
+     "n": 30,
+     "title": "• L'oreille interne (labyrinthe) logée dans le rocher, située en dedans de la",
+     "text": "caisse du tympan, comprend le labyrinthe membraneux et le labyrinthe osseux constitués\nchacun de 3 parties : le vestibule, la cochlée et les canaux semi-circulaires\n• Ces éléments délimitent l’espace périlymphatique séparant les labyrinthes osseux et\nmembraneux et contenant un liquide particulier: la périlymphe.\n• Dans le vestibule flottent deux vésicules : le saccule et l'utricule. L’utricule répond à la\nfenêtre ovale, par où communique vestibule et caisse du tympan.\n• Les canaux semi-circulaires contiennent chacun un canal ou conduit qui est ouvert sur\nl'utricule. Donc, ce sont des tubes qui s’ouvrent sur le vestibule.\n• La cochlée ou limaçon est un conduit en cul-de-sac formé de tubes prismatiques enroulés\nautour d’un axe : la columelle . Cette columelle présente les rampes vestibulaires et\ntympaniques.\nNB:On trouve l’aqueduc du vestibule entre vestibule et rocher, l’aqueduc du limaçon\nentre rampe tympanique et rocher, le conduit auditif interne (CAI) entre\ncolumelle et vestibule; le fond du CAI présente des orifices (filets du nerf auditif)\net l’aqueduc de Fallope (canal du nerf facial) qui va se terminer au trou stylo-\nmastoidien.\n• La cochlée est l'organe de l'ouïe alors que le vestibule et les canaux semi-\ncirculaires sont les organes de l'équilibre, responsable de la perception de la\nposition angulaire de la tête et de son accélération.\n• Les mouvements de l'étrier sont transmis à la cochlée via la fenêtre ovale et le vestibule. Les vibrations\nenregistrées par les cellules de la cochlée sont transformées en messages électriques transmis au nerf\ncochléaire (le nerf de l'audition)."
+    },
+    {
+     "n": 31,
+     "title": "• L’oreille interne contient deux sortes de",
+     "text": "liquides qui se différencient par leur\ncomposition chimique : la périlymphe qui\nschématiquement entoure les enveloppes\ndes structures sensitives dans l’espace\ndit périlymphatique et l’endolymphe\ncontenue autour et à l’intérieur de ces\nstructures dans l’espace dit\nendolymphatique. L’espace\nendolymphatique communique avec la\nbase du crâne par l’aqueduc du vestibule.\nIl contient le canal endolymphatique et se\ntermine au niveau du sac\nendolymphatique. La rampe tympanique\ncommunique aussi avec la base du crâne\npar l’aqueduc cochléaire qui contient lui\nde la périlymphe.\n• Le conduit auditif interne est localisé en\nprofondeur des canaux semi-circulaires et\ncontient le nerf facial[vi] et le nerf\nauditif[vii] séparés en quatre branches : le\npremier segment du nerf facial, le nerf\ncochléaire et les deux nerfs vestibulaires\ninférieur et supérieur. Les trois derniers\nforment le nerf auditif."
+    },
+    {
+     "n": 33,
+     "title": "Physiologie de l’audition et de l’équilibre",
+     "text": "• La cochlée est un organe creux rempli d'un liquide appelé endolymphe. Elle est\ntapissée de cellules ciliées - des cellules sensorielles non renouvelables coiffées de\nstructures filamenteuses, les stéréocils. Ces cellules sont disposées le long d'une\nmembrane (la membrane basilaire) qui vient partitionner la cochlée en deux\nchambres. L'ensemble des cellules ciliées et des membranes qui leur sont adjointes\nconstitue l'organe de Corti.\n• La membrane basilaire et les cellules ciliées qu'elle porte sont mises en mouvement\npar les vibrations transmises au travers de l'oreille moyenne. Le long de la cochlée,\nchaque cellule répond préférentiellement à une certaine fréquence, pour permettre\nau cerveau de différencier la hauteur des sons. Ainsi, les cellules ciliées les plus\nproches de la base de la cochlée (fenêtre ovale, au plus près de l'oreille médiane)\nrépondent préférentiellement aux aigus. Celles situées en son apex (dernier tour de\nla cochlée) répondent au contraire aux basses fréquences.\n• Ce sont les cellules ciliées qui font la transduction mécanoélectrique : elles\ntransforment un mouvement de leur cils en signal nerveux acheminé par le nerf\nauditif, et qui va être interprété par le cerveau comme un son de la hauteur\ntonale correspondant au groupe de cellules excitées.\n• L'appareil vestibulaire postérieur se constitue de trois canaux semicirculaires, disposés\northogonalement dans les trois plans. Ils sont remplis de la même endolymphe que la cochlée.\nLorsque l'oreille est soumise à un mouvement, l'inertie de ce liquide rend ce mouvement\ndétectable par des cellules ciliées, tout à fait similaires à celles de la cochlée. La disposition des\ntrois canaux en trois plans orthogonaux permet de détecter la position angulaire de la tête dans\ntoutes les directions possibles"
+    },
+    {
+     "n": 34,
+     "title": "Il met en oeuvre un système en trois parties:",
+     "text": "Le système auditif\n-oreille externe, elle capte les ondes\n-oreille moyenne, qui transforme les ondes en ondes\nmécaniques\n-oreille interne, elles transforment les ondes\nmécaniques en stimulation mécanique.\nDe l'oreille interne nait le nerf de l'audition qui\nconduit les impulsions électriques\njusqu'au diencéphale, puis il se dirige vers\nl'encéphale et ensuite vers le lobe temporal.\nLa seule partie visible de cet appareil est le pavillon\nauriculaire.\nL'oreille humaine perçoit les sons dont les fréquences\nLe nerf de l'audition à deux parties : sont comprises entre 20 et 20 000 Hz environ.\n-fibres cochléaires A chaque instant, l'oreille reçoit une partie de l'énergie\n-fibres vestibulaires. émise par la source.\nL'intensité du son, mesurée en décibels (dB), correspond à l'amplitude des\nondes : plus le son est intense, plus les crêtes des ondes sont amples."
+    },
+    {
+     "n": 35,
+     "title": "L’appareil olfactif / le nez",
+     "text": "• Le nez (du latin nasus) est la saillie médiane du visage située au-dessus de la\nlèvre supérieure et qui, en le surplombant, recouvre l'orifice des fosses nasales,\nqui constituent le segment supérieur des voies respiratoires et renferment l'organe\nde l'olfaction. Il concourt, en livrant passage à l'air, à l'accomplissement de\nla respiration et de la phonation.\n• Le nez est composé des ailes, de la cloison, de poils, de la racine et des narines.\n• La charpente nasale est faite :\n- des os propres du nez ,\n- des cartilages nasaux ( cartilages latéraux ou triangulaires, cartilages alaires et\ncartilages accessoires réunis les uns aux autres par une membrane fibreuse) et\n- des muscles du nez (muscle procerus ou pyramidal, muscle myrtiforme, muscle\nnasal ayant une partie transverse et une partie alaire ou dilatateur)\nNB :derrière le nez se trouve les fosses nasales (organe de l’olfaction)\nLes fosses nasales sont 2 cavités séparées par une cloison médiane et situées au dessus de la\ncavité buccale, en dessous de l’étage antérieur de la base du crâne, en dedans des orbites\net des sinus maxillaires, en arrière du nez et devant le pharynx"
+    },
+    {
+     "n": 37,
+     "title": "Les fosses nasales",
+     "text": "Elles sont constituées d’une charpente osseuse, recouverte par une muqueuse.\nElles présentent :\n-2 orifices antérieur et postérieur ;\n-4 parois :supérieur, inférieur, interne et externe;\n- des cavités pneumatiques annexées ou sinus (E, M, S)"
+    },
+    {
+     "n": 38,
+     "title": "• Orifice antérieur ou narines : limité par les os nasaux en haut, les maxillaires sup en bas",
+     "text": "et sur les cotés.\n• Orifice postérieur ou choanes : limités par le corps sphénoidal en haut, la lame\nhorizontale du palatin en bas, l’aile interne de l’apophyse ptérygoide en dehors et le\nvomer en dedans\n• Paroi supérieure ou voûte nasale très étroite, formée par les os nasaux, l’épine nasale\ndu frontal, la lame criblée de l’ethmoide et la surface antéro-inférieure du corps du\nsphénoide\n• Paroi inférieure ou plancher nasal plus large, formée par l’apophyse palatine du maxill\nsup devant et la lame horizontale du palatin derrière; on y trouve l’orifice du conduit\npalatin antérieur\n• Paroi interne ou cloison nasale sépare les 2 fosses nasales. Elle est constituée par la\nlame perpendiculaire de l’ethmoide en haut, le vomer en bas et derrière, le cartilage de la\ncloison devant. Ce dernier répond au dos du nez et présente de manière inconstante des\nlamelles cartilagineuses le long de son bord postéro-inf : cartilages de Jacobson ou\nHuschke\n• Paroi externe formée par le maxillaire sup, l’ethmoide, l’unguis, la lame verticale du\npalatin, le cornet inférieur et l’aile interne de l’apophyse ptérygoide\n• Les sinus sphénoidaux en arrière s’ouvrent sur les fosses nasales par un orifice sur la\nface antérieure du corps sphénoidal.\n• Les sinus maxillaires ou antres d’Highmore creusés dans le maxillaire sup s’ouvrent par\nle méat inférieur\n• Le sinus ethmoidal ou cellules ethmoidales (ethmoido-frontales, ethmoido-ungéales,\nethmoido-maxillaires, ethmoido-palatines, ethmoido-sphénoidales) sont creusées en\npartie dans les masses latérales de l’ethmoide. La cellule infundibulaire des cellules\nethmoido-frontales se développent dans le frontal et forme le sinus frontal. Le tout\ns’ouvre par le méat moyen et le méat supérieur"
+    },
+    {
+     "n": 39,
+     "title": "Paroi interne Les sinus",
+     "text": "Paroi externe\n•La muqueuse des fosses nasales ou muqueuse pituitaire recouvre les parois\nosseuses et se prolonge à l’intérieur des sinus. Elle s’introduit dans les différents\ntrous et conduits.\n•Elle présente une tache jaune en regard de la lame criblée de l’ethmoide (zone\nolfactive) ayant des cils olfactifs liés par des neurones au bulbe olfactif puis au nerf\nolfactif (I).\n•Elle fait place en avant des cornets au revêtement cutané portant les vibrisses ou\npoils du du nez.\n•Vascularisation : artères et veines sphéno-palatine et ethmoidales antérieure et postérieure\n•Innervation: nerf olfactif ou I, rameaux nasaux de l’ophtalmique, du palatin et sphéno-palatin"
+    },
+    {
+     "n": 40,
+     "title": "• La muqueuse qui tapisse les fosses",
+     "text": "nasales est riche en vaisseaux sanguins,\nd'où sa couleur rose.\n• Elle renferme de nombreuses glandes à\nmucus qui la maintiennent constamment\nhumide.\n• Cette muqueuse réchauffe, humidifie et\nfiltre partiellement l'air inspiré.\n• À la muqueuse rose s'oppose la muqueuse\njaune, à rôle sensoriel.\n• Celle-ci forme sur le cornet supérieur une\ntache de l'ordre du centimètre carré.\n• Elle est pauvre en vaisseaux et en glandes,\nmais elle contient les terminaisons\nnerveuses du nerf olfactif.\n• Cette zone olfactive est sensible à\ncertaines substances solubles dans\nle mucus nasal.\n• Quand le mucus est rare (par temps sec),\nl'olfaction est moins bonne. Quand, au\ncontraire, le mucus est trop abondant (en\ncas derhume), l'odorat disparaît quasiment."
+    },
+    {
+     "n": 41,
+     "title": "Le système olfactif",
+     "text": ""
+    },
+    {
+     "n": 42,
+     "title": "L’appareil gustatif / la langue",
+     "text": "• La langue est un organe situé dans la\ncavité buccale, qui sert à la mastication, à\nla phonation (mimique) et à la déglutition\n(salive et aliments).\n• C'est aussi l'organe du goût (papilles\ngustatives).\n• C'est un organe très vascularisé. La langue\nmesure en moyenne 10 cm.\n• Elle a une forme ovoïde et présente à\ndécrire : une face sup, une face inf, deux\nbords latéraux, une base et un sommet ou\npointe\n• Les pressions développées par la langue\nsur les dents sont capables de les déplacer."
+    },
+    {
+     "n": 43,
+     "title": "Configuration et charpente de la langue",
+     "text": "• Face supérieure ou dorsum lingual divisée en 2 parties : corps et racine ou base par\nle sillon terminal ou V lingual. Un sillon médian va du V à la pointe. Le sillon terminal est\ncreusé d’une dépression ou foramen caecum.\n• En avant du V lingual, il y a les papilles selon la forme (caliciformes, fongiformes,\nfiliformes); derrière le V, la surface est mamelonnée et remplies de formations\nlymphoides (amygdales linguales)\n• Face inférieure présente un sillon médian et les veines ranines de chaque coté. Le\nsillon se termine en bas par le frein lingual. De chaque coté du frein s’ouvre le canal de\nWharton\n• Les bords s’amincissent de la base vers la pointe\n• La pointe est creusée par un sillon médian qui se continue sur les 2 faces\n• La base de langue est unie à l’os hyoide et à la mandibule par des muscles et lames\nfibreuses, et à l’épiglotte par 3 replis glosso-épiglottiques : (1 médian et 2 latéraux) qui\nlimitent de chaque coté une fossette glosso-épiglottique : ce sont les vallécules.\n• La charpente linguale est faite de 17 muscles , 2 lames fibreuses (septum lingual qui la\nsépare en 2 moitiés et la membrane hyo-glossienne) et une muqueuse ayant des\npapilles gustatives.\n• NB: sous la muqueuse des bords, on trouve des masses glandulaires qui sont d’avant\nen arrière : glandes Nuhn, glandes de Henle et glandes de Weber"
+    },
+    {
+     "n": 44,
+     "title": "Base langue",
+     "text": "vallécules\nvestibule\nSinus piriforme"
+    },
+    {
+     "n": 45,
+     "title": "Anneau de Waldeyer = amygdales pharyngées, palatines et linguales",
+     "text": ""
+    },
+    {
+     "n": 46,
+     "title": "Muscles de la langue (17)",
+     "text": "Muscles Attaches externes, innervation\nGénio-glosse Apophyses géni supérieure vers le milieu et pointe de langue, XII\nHyo-glosse Corps et grande corne os hyoide , fibres latérales vont dans\nl’épaisseur de la langue, XII\nStylo-glosse Apophyse styloide vers la base de langue et le dos de la langue, XII\nLingual inférieur Petites cornes de l’os hyoide vers la pointe de langue, XII\nGlosso-staphylin Aponévrose palatine descend dans le pilier antérieur vers le corps de\nou palato-glosse la langue, (seul muscle innervé par le IX)\nPharyngo-glosse Faisceau du constricteur supérieur se continuant sur les bords de\nlangue, XII\nAmygdalo-glosse Muscle inconstant allant de la coque amygdalienne à la base de\nlangue, XII\nTransverse Fibres allant de la muqueuse des bords au septum lingual, XII\nLingual supérieur Seul muscle impair, va de la petite corne os hyoide et épiglotte vers\nla face dorsale de la langue, XII"
+    },
+    {
+     "n": 47,
+     "title": "Muscles de la langue",
+     "text": ""
+    },
+    {
+     "n": 48,
+     "title": ". Les papilles se classent en quatre sortes :",
+     "text": "1. les papilles circumvallées (ou\ncaliciformes), au nombre de 9, formant le\nV lingual qui délimite les 2/3 antérieur du\n1/3 postérieur de la langue ;\n2. les papilles fongiformes, disséminées sur\nla pointe et les 2/3 antérieur de la langue ;\n3. les papilles filiformes, celles qui sont\nprésentes en plus grand nombre et\ndonnent à la langue sa texture particulière\net situées de par et d'autres du sillon\nmédian\n4. Les papilles foliées (ou coralliformes),\nsituées sur les bords latéraux et\npostérieurs de la langue.\nMotricité : nerf XII et IX\nSensitivité : nerf IX, nerf lingual (V), nerf laryngé sup (X),\ncorde tympan (VII)\nVascularisation: artère et veines linguales"
+    },
+    {
+     "n": 50,
+     "title": "Le système gustatif",
+     "text": ""
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "sens-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelle tunique de l'œil est sensible à la lumière ?",
+   "o": [
+    "La rétine",
+    "La choroïde",
+    "La sclérotique",
+    "La cornée"
+   ],
+   "h": "Elle porte les cônes et les bâtonnets.",
+   "e": "La rétine est la tunique interne, sensible.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 8,
+    "quote": "La rétine est la tunique sensible de l'œil"
+   }
+  },
+  {
+   "id": "sens-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quelles cellules servent à la vision des couleurs ?",
+   "o": [
+    "Les cônes",
+    "Les bâtonnets",
+    "Les mélanocytes",
+    "Les cellules ciliées"
+   ],
+   "h": "Elles servent à la vision diurne.",
+   "e": "Cônes = couleurs, jour ; bâtonnets = nuit.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 8,
+    "quote": "servant à décomposer la lumière en couleurs"
+   }
+  },
+  {
+   "id": "sens-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Quel est le rôle du cristallin ?",
+   "o": [
+    "Focaliser l'image sur la rétine",
+    "Sécréter les larmes",
+    "Protéger l'œil des chocs",
+    "Donner sa couleur à l'œil"
+   ],
+   "h": "C'est une lentille biconvexe.",
+   "e": "Lentille souple qui se déforme : l'accommodation.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 10,
+    "quote": "focaliser l'image sur la rétine"
+   }
+  },
+  {
+   "id": "sens-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Où se forme l'image chez le myope ?",
+   "o": [
+    "En avant de la rétine",
+    "Derrière la rétine",
+    "Sur la papille",
+    "Dans le cristallin"
+   ],
+   "h": "On le corrige par des verres concaves.",
+   "e": "Myope : en avant ; hypermétrope : derrière.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 18,
+    "quote": "image se forme en avant de la rétine"
+   }
+  },
+  {
+   "id": "sens-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quel est l'organe de l'ouïe ?",
+   "o": [
+    "La cochlée",
+    "Le vestibule",
+    "Le canal semi-circulaire",
+    "La trompe d'Eustache"
+   ],
+   "h": "Elle a la forme d'un limaçon.",
+   "e": "Cochlée = audition ; vestibule et canaux semi-circulaires = équilibre.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 30,
+    "quote": "La cochlée est l'organe de l'ouïe"
+   }
+  },
+  {
+   "id": "sens-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "À quoi sert surtout la trompe d'Eustache ?",
+   "o": [
+    "À équilibrer la pression d'air",
+    "À transmettre les sons aigus",
+    "À produire le cérumen",
+    "À détecter les mouvements"
+   ],
+   "h": "Elle relie l'oreille moyenne au pharynx.",
+   "e": "Elle équilibre la pression de l'air dans l'oreille moyenne.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 25,
+    "quote": "équilibrer la pression d'air dans l'oreille moyenne"
+   }
+  },
+  {
+   "id": "sens-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Quel est le rôle de la muqueuse rose des fosses nasales ?",
+   "o": [
+    "Réchauffer et humidifier l'air",
+    "Percevoir les différentes odeurs",
+    "Produire les larmes",
+    "Fermer les choanes"
+   ],
+   "h": "L'autre muqueuse, la jaune, est sensorielle.",
+   "e": "Rose : réchauffe, humidifie, filtre ; jaune : odorat.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 40,
+    "quote": "Cette muqueuse réchauffe, humidifie"
+   }
+  },
+  {
+   "id": "sens-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel nerf conduit l'odorat ?",
+   "o": [
+    "Le nerf I",
+    "Le nerf II",
+    "Le nerf VII",
+    "Le nerf XII"
+   ],
+   "h": "C'est le premier nerf crânien.",
+   "e": "Nerf olfactif (I).",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 39,
+    "quote": "nerf olfactif (I)"
+   }
+  },
+  {
+   "id": "sens-q009",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Combien de muscles forment la charpente de la langue ?",
+   "o": [
+    "17",
+    "6",
+    "9",
+    "25"
+   ],
+   "h": "Un seul est impair.",
+   "e": "17 muscles.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 43,
+    "quote": "17 muscles"
+   }
+  },
+  {
+   "id": "sens-q010",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles papilles forment le V lingual ?",
+   "o": [
+    "Les papilles caliciformes",
+    "Les papilles filiformes",
+    "Les papilles fongiformes",
+    "Les papilles foliées"
+   ],
+   "h": "Elles sont au nombre de 9.",
+   "e": "Papilles circumvallées ou caliciformes.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 48,
+    "quote": "au nombre de 9, formant le V lingual"
+   }
+  },
+  {
+   "id": "sens-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles structures forment la tunique externe de l'œil ?",
+   "o": [
+    "La cornée",
+    "La sclérotique",
+    "La rétine",
+    "L'iris"
+   ],
+   "h": "L'une est transparente, l'autre est le blanc de l'œil.",
+   "e": "Externe : cornée et sclérotique.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 4,
+    "quote": "Tunique externe (cornée et sclérotique)"
+   }
+  },
+  {
+   "id": "sens-m002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles structures forment la tunique moyenne de l'œil ?",
+   "o": [
+    "La choroïde",
+    "L'iris",
+    "Le corps ciliaire",
+    "La cornée",
+    "La rétine"
+   ],
+   "h": "C'est la tunique vasculaire.",
+   "e": "Moyenne : choroïde, iris, corps ciliaire.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 6,
+    "quote": "la choroïde, le corps ciliaire et l'iris"
+   }
+  },
+  {
+   "id": "sens-m003",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quels sont les trois osselets de l'oreille ?",
+   "o": [
+    "Le marteau",
+    "L'enclume",
+    "L'étrier",
+    "La cochlée",
+    "Le tympan"
+   ],
+   "h": "Leurs noms viennent de leurs formes.",
+   "e": "Marteau, enclume, étrier, du dehors au dedans.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 27,
+    "quote": "le marteau, l'enclume et l'étrier"
+   }
+  },
+  {
+   "id": "sens-o001",
+   "type": "open",
+   "c": 1,
+   "t": 2,
+   "q": "Donne les trois tuniques de l'œil et leur contenu.",
+   "a": [
+    "Externe : cornée, sclérotique",
+    "Moyenne : choroïde, iris, corps ciliaire",
+    "Interne : rétine"
+   ],
+   "h": "De dehors en dedans.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 2,
+    "quote": "les tuniques externe, moyenne et interne"
+   }
+  },
+  {
+   "id": "sens-o002",
+   "type": "open",
+   "c": 2,
+   "t": 2,
+   "q": "Donne les trois parties de l'oreille et leur contenu principal.",
+   "a": [
+    "Externe : pavillon, conduit auditif externe",
+    "Moyenne : tympan, osselets, trompe d'Eustache",
+    "Interne : cochlée, vestibule, canaux semi-circulaires"
+   ],
+   "h": "De dehors en dedans.",
+   "tags": [],
+   "source": {
+    "doc": "sens-sens",
+    "slide": 21,
+    "quote": "oreille interne"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Les organes des sens",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "note",
+     "t": "Ce chapitre était dans tes cours de TP, mais **pas dans ta liste de sujets d'examen** : à faire en dernier."
+    },
+    {
+     "id": "b2",
+     "k": "h2",
+     "t": "1. Œil",
+     "sec": 1
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Les trois tuniques",
+     "rows": [
+      [
+       "**Externe**",
+       "Cornée, sclérotique",
+       "Protège, laisse passer la lumière"
+      ],
+      [
+       "**Moyenne**",
+       "Choroïde, iris, corps ciliaire",
+       "Nourrit, règle la lumière, accommodation"
+      ],
+      [
+       "**Interne**",
+       "Rétine",
+       "Capte la lumière"
+      ]
+     ],
+     "head": [
+      "Tunique",
+      "Contenu",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "**Cônes** : couleurs, jour. **Bâtonnets** : nuit. **Fovéa** : meilleure acuité. **Papille** : tache aveugle."
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Le **cristallin** est la lentille qui fait l'image nette (accommodation)."
+    },
+    {
+     "id": "b6",
+     "k": "clin",
+     "t": "Myope : image **en avant** de la rétine (verres concaves). Hypermétrope : image **derrière** (verres convexes)."
+    },
+    {
+     "id": "b7",
+     "k": "clin",
+     "t": "**Glaucome** : pression trop haute quand l'humeur aqueuse s'évacue mal."
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Muscles de l'œil : **6** (4 droits, 2 obliques). Nerfs moteurs : III, IV, VI."
+    },
+    {
+     "id": "b9",
+     "k": "h2",
+     "t": "2. Oreille",
+     "sec": 2
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "cap": "Les trois parties",
+     "rows": [
+      [
+       "**Externe**",
+       "Pavillon, conduit auditif",
+       "Capte le son"
+      ],
+      [
+       "**Moyenne**",
+       "Tympan, marteau, enclume, étrier, trompe d'Eustache",
+       "Transmet, équilibre la pression"
+      ],
+      [
+       "**Interne**",
+       "Cochlée ; vestibule et canaux semi-circulaires",
+       "Audition ; équilibre"
+      ]
+     ],
+     "head": [
+      "Partie",
+      "Contenu",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "val",
+     "t": "L'oreille perçoit de **20 à 20 000 Hz**."
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "3. Nez",
+     "sec": 3
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Muqueuse **rose** : réchauffe, humidifie, filtre l'air. Muqueuse **jaune** : odorat, nerf olfactif (**I**)."
+    },
+    {
+     "id": "b14",
+     "k": "piege",
+     "t": "Ton cours fait ouvrir les sinus **maxillaires** dans le **méat inférieur** : à vérifier avec ton professeur."
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "4. Langue",
+     "sec": 4
+    },
+    {
+     "id": "b16",
+     "k": "def",
+     "t": "**17 muscles**, presque tous innervés par le **XII**. Le **V lingual** est formé par les **9 papilles caliciformes**."
+    },
+    {
+     "id": "b17",
+     "k": "def",
+     "t": "Autres papilles : fongiformes, filiformes, foliées."
+    }
+   ]
+  },
+  "short": {
+   "format": "short",
+   "title": "Les organes des sens : fiche raccourcie",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "note",
+     "t": "Ce chapitre était dans tes cours de TP, mais **pas dans ta liste de sujets d'examen** : à faire en dernier."
+    },
+    {
+     "id": "b2",
+     "k": "h2",
+     "t": "1. Œil",
+     "sec": 1
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "cap": "Les trois tuniques",
+     "rows": [
+      [
+       "**Externe**",
+       "Cornée, sclérotique",
+       "Protège, laisse passer la lumière"
+      ],
+      [
+       "**Moyenne**",
+       "Choroïde, iris, corps ciliaire",
+       "Nourrit, règle la lumière, accommodation"
+      ],
+      [
+       "**Interne**",
+       "Rétine",
+       "Capte la lumière"
+      ]
+     ],
+     "head": [
+      "Tunique",
+      "Contenu",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "def",
+     "t": "**Cônes** : couleurs, jour. **Bâtonnets** : nuit. **Fovéa** : meilleure acuité. **Papille** : tache aveugle."
+    },
+    {
+     "id": "b5",
+     "k": "def",
+     "t": "Le **cristallin** est la lentille qui fait l'image nette (accommodation)."
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Oreille",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "table",
+     "cap": "Les trois parties",
+     "rows": [
+      [
+       "**Externe**",
+       "Pavillon, conduit auditif",
+       "Capte le son"
+      ],
+      [
+       "**Moyenne**",
+       "Tympan, marteau, enclume, étrier, trompe d'Eustache",
+       "Transmet, équilibre la pression"
+      ],
+      [
+       "**Interne**",
+       "Cochlée ; vestibule et canaux semi-circulaires",
+       "Audition ; équilibre"
+      ]
+     ],
+     "head": [
+      "Partie",
+      "Contenu",
+      "Rôle"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "h2",
+     "t": "3. Nez",
+     "sec": 3
+    },
+    {
+     "id": "b9",
+     "k": "def",
+     "t": "Muqueuse **rose** : réchauffe, humidifie, filtre l'air. Muqueuse **jaune** : odorat, nerf olfactif (**I**)."
+    },
+    {
+     "id": "b10",
+     "k": "h2",
+     "t": "4. Langue",
+     "sec": 4
+    },
+    {
+     "id": "b11",
+     "k": "def",
+     "t": "**17 muscles**, presque tous innervés par le **XII**. Le **V lingual** est formé par les **9 papilles caliciformes**."
+    }
+   ]
+  }
+ }
+}
