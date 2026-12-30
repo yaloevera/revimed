@@ -62,7 +62,7 @@ tools/validate.js    vérification des données (Node, sans dépendance)
       "chapters": [ { "id": "reins", "title": "Reins", "file": "a2/anat/reins.json", "v": 2,
                       "source": "Cours « Rétropéritoine / Reins »", "counts": { "qcm": 98, "cm": 4, "open": 21, "fiche": 2 } } ] } ] } ] }
 ```
-Une année peut avoir des dossiers d'examen, affichés en premier : `"folders": [ { "id": "ex_hyg", "name": "Hygiène : examen", "note": "", "cut": "Test 2 · ", "chapters": ["hygr_air"] } ]`. Un chapitre peut être dans plusieurs dossiers, `cut` retire ce début des titres, et les chapitres sans dossier vont dans « Autres cours ».
+Une année peut avoir des dossiers d'examen, affichés en premier : `"folders": [ { "id": "ex_hyg", "name": "Hygiène : examen", "note": "", "cut": "Test 2 · ", "chapters": ["hygr_air"] } ]`. Un chapitre peut être dans plusieurs dossiers, `cut` retire ce début des titres, `"done": true` range le dossier dans « Examens déjà passés », et les chapitres sans dossier vont dans « Autres cours ».
 
 `counts`, `v` et `title` sont recopiés depuis le chapitre par `node tools/validate.js --fix`.
 

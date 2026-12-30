@@ -98,6 +98,22 @@
       "tp_cocci",
       "tp_bac"
      ]
+    },
+    {
+     "id": "ex_histo",
+     "name": "Histologie",
+     "done": true,
+     "chapters": [
+      "histo1"
+     ]
+    },
+    {
+     "id": "ex_hab",
+     "name": "Habiletés pratiques",
+     "done": true,
+     "chapters": [
+      "pv"
+     ]
     }
    ],
    "subjects": [
