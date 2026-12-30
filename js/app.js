@@ -306,10 +306,11 @@
     const all = new Map(subjects.flatMap((x) => x.chapters).map((c) => [c.id, c])), used = new Set(fs.flatMap((f) => f.chapters));
     const box = (id, name, note, chs, body) => { const { g, m } = sumStars(chs), op = LIB.q || (LIB.open && LIB.open.has(id));
       return `<details class="folder" data-folder="${esc(id)}"${op ? " open" : ""}><summary><span class="f-ic" aria-hidden="true"></span><span class="f-n"><b>${esc(name)}</b>${note ? `<span class="mut">${esc(note)}</span>` : ""}</span><span class="mut f-k">${chs.length} chapitre${chs.length > 1 ? "s" : ""} · ★ ${g}/${m}</span></summary>${body}</details>`; };
-    const ex = fs.map((f) => { const chs = f.chapters.map((id) => all.get(id)).filter(Boolean);
+    const part = (done) => fs.filter((f) => !!f.done === done).map((f) => { const chs = f.chapters.map((id) => all.get(id)).filter(Boolean);
       return chs.length ? box(f.id, f.name, f.note, chs, `<div class="chaps">${chs.map((c) => chapBtn(c, f.cut)).join("")}</div>`) : ""; }).join("");
+    const ex = part(false), past = part(true);
     const rest = subjects.map((x) => ({ sb: x.sb, chapters: x.chapters.filter((c) => !used.has(c.id)) })).filter((x) => x.chapters.length);
-    return `${ex ? `<h2 class="f-t">Examens à venir</h2>${ex}` : ""}${rest.length ? `<h2 class="f-t">Autres cours</h2>${box("autres", rest.map((x) => x.sb.name).join(", "), "", rest.flatMap((x) => x.chapters), rest.map(subjHTML).join(""))}` : ""}`;
+    return `${ex ? `<h2 class="f-t">Examens à venir</h2>${ex}` : ""}${past ? `<h2 class="f-t">Examens déjà passés</h2>${past}` : ""}${rest.length ? `<h2 class="f-t">Autres cours</h2>${box("autres", rest.map((x) => x.sb.name).join(", "), "", rest.flatMap((x) => x.chapters), rest.map(subjHTML).join(""))}` : ""}`;
   }
   document.addEventListener("toggle", (e) => { const d = e.target; if (!d.dataset || !d.dataset.folder || LIB.q) return;
     LIB.open = LIB.open || new Set(); if (d.open) LIB.open.add(d.dataset.folder); else LIB.open.delete(d.dataset.folder); }, true);
