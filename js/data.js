@@ -73,6 +73,7 @@ const DATA = (() => {
       if (idx.schema !== SCHEMA.VERSION) throw new Error("schéma " + idx.schema);
       if (Array.isArray(idx.domains) && idx.domains.length) tree.domains = idx.domains;
       (idx.years || []).forEach((y) => (y.subjects || []).forEach((s) => (s.chapters || []).forEach((c) => place(y.id, y.name, s.id, s.name, Object.assign({}, c, { repo: true }), y.domain))));
+      (idx.years || []).forEach((y) => { const t = tree.years.find((x) => x.id === y.id); if (t && Array.isArray(y.folders)) t.folders = y.folders; });
     } catch (e) {
       offline = true;
       why = location.protocol === "file:" ? "file" : String(e.message || e);
