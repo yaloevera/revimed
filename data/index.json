@@ -151,81 +151,94 @@
      "name": "Hygiène",
      "chapters": [
       {
-       "id": "hyg_air",
-       "title": "Hygiène de l'air",
-       "file": "a2/hyg/hyg_air.json",
+       "id": "hygr_air",
+       "title": "Air",
+       "file": "a2/hyg/hygr_air.json",
        "v": 1,
-       "source": "Cours 2 « Hygiène de l'air »",
+       "source": "Tes réponses d'hygiène, questions 1 à 17",
        "counts": {
-        "qcm": 32,
-        "open": 6,
-        "cm": 8,
-        "fiche": 2
-       }
-      },
-      {
-       "id": "hyg_eau",
-       "title": "Hygiène de l'eau",
-       "file": "a2/hyg/hyg_eau.json",
-       "v": 1,
-       "source": "Cours 3 « Hygiène de l'eau »",
-       "counts": {
-        "qcm": 29,
-        "open": 6,
-        "cm": 3,
-        "fiche": 2
-       }
-      },
-      {
-       "id": "hyg_habitat",
-       "title": "Hygiène de l'habitat",
-       "file": "a2/hyg/hyg_habitat.json",
-       "v": 1,
-       "source": "Cours 5 « Hygiène de l'habitat »",
-       "counts": {
-        "qcm": 24,
-        "open": 6,
+        "qcm": 21,
+        "open": 3,
         "cm": 6,
-        "fiche": 2
+        "fiche": 1
        }
       },
       {
-       "id": "hyg_rayons",
-       "title": "Hygiène des rayonnements",
-       "file": "a2/hyg/hyg_rayons.json",
+       "id": "hygr_eau",
+       "title": "Eau",
+       "file": "a2/hyg/hygr_eau.json",
        "v": 1,
-       "source": "Cours « Hygiène des rayonnements »",
+       "source": "Tes réponses d'hygiène, questions 18 à 25",
        "counts": {
-        "qcm": 24,
-        "open": 5,
+        "qcm": 15,
+        "open": 3,
         "cm": 5,
-        "fiche": 2
+        "fiche": 1
        }
       },
       {
-       "id": "hyg_iaas",
-       "title": "Infections associées aux soins",
-       "file": "a2/hyg/hyg_iaas.json",
+       "id": "hygr_hab",
+       "title": "Habitat",
+       "file": "a2/hyg/hygr_hab.json",
        "v": 1,
-       "source": "Cours « Les infections associées aux soins »",
+       "source": "Tes réponses d'hygiène, questions 26 à 33",
        "counts": {
-        "qcm": 25,
-        "open": 5,
-        "cm": 6,
-        "fiche": 2
+        "qcm": 11,
+        "open": 2,
+        "cm": 7,
+        "fiche": 1
        }
       },
       {
-       "id": "hyg_semin",
-       "title": "Séminaires d'hygiène",
-       "file": "a2/hyg/hyg_semin.json",
+       "id": "hygr_ray",
+       "title": "Rayonnements",
+       "file": "a2/hyg/hygr_ray.json",
        "v": 1,
-       "source": "Séminaires « Transmission des maladies infectieuses », « Risques liés à l'air », « Confort du logement » et « Accidents nucléaires »",
+       "source": "Tes réponses d'hygiène, questions 34 à 38",
+       "counts": {
+        "qcm": 11,
+        "open": 2,
+        "cm": 4,
+        "fiche": 1
+       }
+      },
+      {
+       "id": "hygr_alim",
+       "title": "Alimentation",
+       "file": "a2/hyg/hygr_alim.json",
+       "v": 1,
+       "source": "Tes réponses d'hygiène, questions 45 à 63",
+       "counts": {
+        "qcm": 22,
+        "open": 3,
+        "cm": 7,
+        "fiche": 1
+       }
+      },
+      {
+       "id": "hygr_tiac",
+       "title": "Risques alimentaires",
+       "file": "a2/hyg/hygr_tiac.json",
+       "v": 1,
+       "source": "Tes réponses d'hygiène, questions 64 à 69",
+       "counts": {
+        "qcm": 11,
+        "open": 2,
+        "cm": 3,
+        "fiche": 1
+       }
+      },
+      {
+       "id": "hygr_hosp",
+       "title": "Hygiène hospitalière",
+       "file": "a2/hyg/hygr_hosp.json",
+       "v": 1,
+       "source": "Tes réponses d'hygiène, questions 84 à 88",
        "counts": {
         "qcm": 12,
-        "open": 2,
-        "cm": 2,
-        "fiche": 2
+        "open": 3,
+        "cm": 3,
+        "fiche": 1
        }
       }
      ]

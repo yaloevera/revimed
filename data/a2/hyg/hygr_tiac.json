@@ -1,0 +1,647 @@
+{
+ "schema": 1,
+ "id": "hygr_tiac",
+ "v": 1,
+ "title": "Risques alimentaires",
+ "h1": "Hygiène : risques alimentaires",
+ "lead": "Questions 64 à 69, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 64 à 69",
+ "sections": [
+  "1. Mesures du corps",
+  "2. Toxi-infections alimentaires",
+  "3. Parasites, produits chimiques, prévention"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_tiac-hrtiac",
+   "name": "Réponses d'hygiène, questions 64 à 69",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 64,
+     "title": "Évaluation anthropométrique",
+     "text": "Définition : mesures du corps permettant d'évaluer l'état nutritionnel.\nMesures principales :\nMesure Utilité\nPoids Évolution pondérale\nTaille Croissance et corpulence\nIMC Classification du poids\nTour de taille Graisse abdominale\nTour de hanche Répartition des graisses\nPli cutané Estimation de la masse\ngrasse\nComposition corporelle :\nMasse grasse.\nMasse musculaire.\nMasse osseuse.\nEau corporelle.\nMasse maigre.\nMéthodes :\nBalance.\nToise.\nCompas de plis cutanés.\nImpédancemétrie.\nDEXA."
+    },
+    {
+     "n": 65,
+     "title": "Toxi-infections alimentaires : définition, classification et pathogénie",
+     "text": "Définition :\nLes TIAC sont des maladies provoquées par la consommation d'aliments contaminés.\nUne TIAC est suspectée devant au moins deux personnes présentant des symptômes\nsimilaires après avoir consommé un même aliment.\nClassification :\nType Mécanisme\nInfection Ingestion de micro-organismes vivants\nIntoxication Ingestion de toxines déjà présentes\nToxi-infection Micro-organismes produisant des toxines dans l'organisme\nPathogénie :\nAliment contaminé → ingestion → multiplication bactérienne ou action des toxines →\ntroubles digestifs.\nSignes :\nNausées.\nVomissements.\nDiarrhée.\nDouleurs abdominales.\nFièvre possible.\nDéshydratation."
+    },
+    {
+     "n": 66,
+     "title": "Principales TIAC bactériennes : agents et incubation",
+     "text": "Maladie Agent Incubation Symptômes\nhabituelle\nSalmonellose Salmonella 6–72 h Diarrhée, fièvre\nIntoxication S. aureus 30 min–8 h Vomissements\nstaphylococcique\nBacillus cereus, forme B. cereus 1–6 h Vomissements\némétique\nBacillus cereus, forme B. cereus 8–16 h Diarrhée\ndiarrhéique\nInfection à Clostridium C. perfringens 6–24 h Diarrhée, douleurs\nBotulisme C. botulinum Variable Paralysie\nListériose L. Variable Fièvre, septicémie,\nmonocytogenes méningite\nSources alimentaires :\nŒufs.\nViandes.\nVolailles.\nRiz.\nConserves mal préparées.\nProduits laitiers non pasteurisés."
+    },
+    {
+     "n": 67,
+     "title": "Parasitoses alimentaires : trichinellose, ascaridiose et giardiase",
+     "text": "Maladie Agent Transmission Signes\nTrichinellose Trichinella Viande contaminée mal Fièvre, douleurs\ncuite musculaires\nAscaridiose Ascaris Ingestion d'œufs Douleurs abdominales\nlumbricoides\nGiardiase Giardia intestinalis Ingestion de kystes Diarrhée, ballonnements\nPrévention :\nCuisson correcte des viandes.\nLavage des fruits et légumes.\nEau potable.\nHygiène des mains.\nAssainissement."
+    },
+    {
+     "n": 68,
+     "title": "Contamination chimique des aliments",
+     "text": "1. Pesticides\nUtilisés dans l'agriculture.\nPeuvent laisser des résidus sur les aliments.\nRisques : intoxications et atteintes neurologiques ou hépatiques.\n2. Métaux toxiques\nMétal Effets\nPlomb Neurotoxicité\nMercure Neurotoxicité\nCadmium Atteinte rénale\nArsenic Toxicité et risque cancérogène\n3. Mycotoxines\nProduites par certaines moisissures.\nExemples :\nAflatoxines.\nOchratoxine A.\nFumonisines.\nZéaralénone.\nEffets :\nHépatotoxicité.\nNéphrotoxicité.\nEffets cancérogènes pour certaines.\n4. Polluants environnementaux\nDioxines.\nPCB.\nHydrocarbures.\nPrévention :\nContrôle des aliments.\nRespect des normes.\nBon stockage.\nSurveillance sanitaire."
+    },
+    {
+     "n": 69,
+     "title": "Prévention des TIAC : multiplication bactérienne, aliments à risque et",
+     "text": "populations à risque\nConditions de multiplication bactérienne :\nTempérature favorable.\nHumidité.\nNutriments.\nTemps.\npH adapté.\nAliments à haut risque :\nViande.\nPoisson.\nŒufs.\nLait.\nCrèmes.\nPlats préparés.\nPopulations à risque :\nNourrissons.\nEnfants.\nFemmes enceintes.\nPersonnes âgées.\nPersonnes immunodéprimées.\nPrévention :\nLavage des mains.\nCuisson suffisante.\nRespect de la chaîne du froid.\nSéparation des aliments crus et cuits.\nNettoyage et désinfection.\nEau potable.\nRespect des dates de péremption.\nHACCP :\nMéthode de prévention et de maîtrise des dangers alimentaires.\nSes 7 principes :\n1. Identifier les dangers.\n2. Déterminer les points critiques.\n3. Fixer les limites critiques.\n4. Surveiller.\n5. Appliquer les actions correctives.\n6. Vérifier.\n7. Documenter."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_tiac-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Que mesure le pli cutané ?",
+   "o": [
+    "La masse grasse",
+    "La masse osseuse",
+    "L'eau corporelle",
+    "La croissance"
+   ],
+   "h": "On utilise un compas.",
+   "e": "Tour de taille : graisse abdominale ; tour de hanche : répartition.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 64,
+    "quote": "Pli cutané"
+   }
+  },
+  {
+   "id": "hygr_tiac-q002",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "À partir de combien de personnes suspecte-t-on une TIAC ?",
+   "o": [
+    "Deux",
+    "Une",
+    "Cinq",
+    "Dix"
+   ],
+   "h": "Il faut un aliment commun.",
+   "e": "Au moins deux personnes, symptômes similaires, même aliment.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 65,
+    "quote": "au moins deux personnes"
+   }
+  },
+  {
+   "id": "hygr_tiac-q003",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Dans une intoxication alimentaire, qu'est-ce qui est ingéré ?",
+   "o": [
+    "Des toxines déjà présentes",
+    "Des microbes encore vivants",
+    "Des œufs de parasites",
+    "Des kystes de parasites"
+   ],
+   "h": "Le microbe a déjà fait son travail.",
+   "e": "Infection : microbes vivants ; toxi-infection : toxine produite dans l'organisme.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 65,
+    "quote": "Ingestion de toxines déjà présentes"
+   }
+  },
+  {
+   "id": "hygr_tiac-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est l'incubation de l'intoxication staphylococcique ?",
+   "o": [
+    "30 min à 8 h",
+    "8 à 16 h",
+    "12 à 48 h",
+    "6 à 72 h"
+   ],
+   "h": "C'est très court.",
+   "e": "Vomissements rapides. Salmonellose : 6-72 h.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 66,
+    "quote": "30 min–8 h"
+   }
+  },
+  {
+   "id": "hygr_tiac-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quel agent provoque une paralysie ?",
+   "o": [
+    "C. botulinum",
+    "C. perfringens",
+    "S. aureus",
+    "B. cereus"
+   ],
+   "h": "Pense aux conserves mal préparées.",
+   "e": "Botulisme : paralysie, incubation variable.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 66,
+    "quote": "Paralysie"
+   }
+  },
+  {
+   "id": "hygr_tiac-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Quelle TIAC peut donner une septicémie et une méningite ?",
+   "o": [
+    "La listériose",
+    "La salmonellose",
+    "Le botulisme",
+    "La giardiase"
+   ],
+   "h": "Son agent est L. monocytogenes.",
+   "e": "Fièvre, septicémie, méningite.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 66,
+    "quote": "Fièvre, septicémie"
+   }
+  },
+  {
+   "id": "hygr_tiac-q007",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Comment attrape-t-on la trichinellose ?",
+   "o": [
+    "Viande mal cuite",
+    "Eau contaminée",
+    "Légumes mal lavés",
+    "Lait cru"
+   ],
+   "h": "Elle donne des douleurs musculaires.",
+   "e": "Ascaridiose : œufs ; giardiase : kystes.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 67,
+    "quote": "Viande contaminée"
+   }
+  },
+  {
+   "id": "hygr_tiac-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Combien de principes compte la méthode HACCP ?",
+   "o": [
+    "7",
+    "3",
+    "5",
+    "10"
+   ],
+   "h": "Le dernier est « documenter ».",
+   "e": "Dangers, points critiques, limites, surveiller, corriger, vérifier, documenter.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 69,
+    "quote": "Ses 7 principes"
+   }
+  },
+  {
+   "id": "hygr_tiac-m001",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels métaux sont neurotoxiques ?",
+   "o": [
+    "Plomb",
+    "Mercure",
+    "Cadmium",
+    "Fer"
+   ],
+   "h": "Le cadmium attaque un autre organe.",
+   "e": "Cadmium : atteinte rénale ; arsenic : risque cancérogène.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 68,
+    "quote": "Neurotoxicité"
+   }
+  },
+  {
+   "id": "hygr_tiac-m002",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Lesquelles sont des mycotoxines ?",
+   "o": [
+    "Aflatoxines",
+    "Ochratoxine A",
+    "Fumonisines",
+    "Dioxines",
+    "PCB"
+   ],
+   "h": "Elles viennent de moisissures.",
+   "e": "Aussi la zéaralénone. Dioxines et PCB : polluants environnementaux.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 68,
+    "quote": "Aflatoxines"
+   }
+  },
+  {
+   "id": "hygr_tiac-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quelles personnes sont à risque face aux TIAC ?",
+   "o": [
+    "Femmes enceintes",
+    "Nourrissons",
+    "Immunodéprimés",
+    "Adolescents sportifs",
+    "Adultes en bonne santé"
+   ],
+   "h": "Leurs défenses sont plus faibles.",
+   "e": "Aussi les enfants et les personnes âgées.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 69,
+    "quote": "Populations à risque"
+   }
+  },
+  {
+   "id": "hygr_tiac-o001",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Comment prévenir les TIAC ?",
+   "a": [
+    "Lavage des mains",
+    "Cuisson suffisante",
+    "Chaîne du froid",
+    "Séparer le cru et le cuit",
+    "Nettoyage et désinfection",
+    "Eau potable",
+    "Dates de péremption"
+   ],
+   "h": "Suis l'aliment du frigo à l'assiette.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 69,
+    "quote": "Respect de la chaîne du froid"
+   }
+  },
+  {
+   "id": "hygr_tiac-o002",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Cite les 7 principes de la méthode HACCP dans l'ordre.",
+   "a": [
+    "Identifier les dangers",
+    "Déterminer les points critiques",
+    "Fixer les limites critiques",
+    "Surveiller",
+    "Appliquer les actions correctives",
+    "Vérifier",
+    "Documenter"
+   ],
+   "h": "Du danger au document.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_tiac-hrtiac",
+    "slide": 69,
+    "quote": "Déterminer les points critiques"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : risques alimentaires",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Mesures du corps",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "64. Mesures du corps (anthropométrie)"
+    },
+    {
+     "id": "b3",
+     "k": "def",
+     "t": "Mesures du corps pour évaluer l'**état nutritionnel**"
+    },
+    {
+     "id": "b4",
+     "k": "table",
+     "rows": [
+      [
+       "**Poids**",
+       "Évolution pondérale"
+      ],
+      [
+       "**Taille**",
+       "Croissance et corpulence"
+      ],
+      [
+       "**IMC**",
+       "Classification du poids"
+      ],
+      [
+       "**Tour de taille**",
+       "Graisse **abdominale**"
+      ],
+      [
+       "**Tour de hanche**",
+       "**Répartition** des graisses"
+      ],
+      [
+       "**Pli cutané**",
+       "Estimer la **masse grasse**"
+      ]
+     ],
+     "head": [
+      "Mesure",
+      "Utilité"
+     ]
+    },
+    {
+     "id": "b5",
+     "k": "list",
+     "items": [
+      "**Composition du corps :** masse grasse, musculaire, osseuse, maigre, eau corporelle",
+      "**Méthodes :** balance, toise, compas de plis cutanés, impédancemétrie, DEXA"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "h2",
+     "t": "2. Toxi-infections alimentaires",
+     "sec": 2
+    },
+    {
+     "id": "b7",
+     "k": "h3",
+     "t": "65. Toxi-infections alimentaires (TIAC)"
+    },
+    {
+     "id": "b8",
+     "k": "def",
+     "t": "Maladies dues à des **aliments contaminés**. Suspectée si **au moins 2 personnes** ont des symptômes similaires après le même aliment"
+    },
+    {
+     "id": "b9",
+     "k": "list",
+     "items": [
+      "**Infection :** Micro-organismes **vivants** avalés",
+      "**Intoxication :** Toxines **déjà présentes** dans l'aliment",
+      "**Toxi-infection :** Micro-organismes qui produisent la toxine **dans l'organisme**"
+     ]
+    },
+    {
+     "id": "b10",
+     "k": "meca",
+     "t": "Aliment contaminé → ingestion → multiplication ou action des toxines → troubles digestifs"
+    },
+    {
+     "id": "b11",
+     "k": "clin",
+     "t": "**Signes :** nausées, vomissements, diarrhée, douleurs abdominales, fièvre possible, déshydratation"
+    },
+    {
+     "id": "b12",
+     "k": "h3",
+     "t": "66. Les TIAC bactériennes"
+    },
+    {
+     "id": "b13",
+     "k": "table",
+     "rows": [
+      [
+       "**Staphylococcique**",
+       "S. aureus",
+       "**30 min-8 h**",
+       "Vomissements"
+      ],
+      [
+       "**B. cereus, forme émétique**",
+       "B. cereus",
+       "**1-6 h**",
+       "Vomissements"
+      ],
+      [
+       "**B. cereus, forme diarrhéique**",
+       "B. cereus",
+       "**8-16 h**",
+       "Diarrhée"
+      ],
+      [
+       "**Infection à Clostridium**",
+       "C. perfringens",
+       "**6-24 h**",
+       "Diarrhée, douleurs"
+      ],
+      [
+       "**Salmonellose**",
+       "Salmonella",
+       "**6-72 h**",
+       "Diarrhée, fièvre"
+      ],
+      [
+       "**Botulisme**",
+       "C. botulinum",
+       "Variable",
+       "**Paralysie**"
+      ],
+      [
+       "**Listériose**",
+       "L. monocytogenes",
+       "Variable",
+       "Fièvre, septicémie, **méningite**"
+      ]
+     ],
+     "head": [
+      "Maladie",
+      "Agent",
+      "Incubation",
+      "Signes"
+     ]
+    },
+    {
+     "id": "b14",
+     "k": "list",
+     "items": [
+      "**Sources :** œufs, viandes, volailles, riz, conserves mal préparées, produits laitiers non pasteurisés"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "h2",
+     "t": "3. Parasites, produits chimiques, prévention",
+     "sec": 3
+    },
+    {
+     "id": "b16",
+     "k": "h3",
+     "t": "67. Parasitoses alimentaires"
+    },
+    {
+     "id": "b17",
+     "k": "table",
+     "rows": [
+      [
+       "**Agent**",
+       "Trichinella",
+       "Ascaris lumbricoides",
+       "Giardia intestinalis"
+      ],
+      [
+       "**Transmission**",
+       "**Viande** mal cuite",
+       "Ingestion d'**œufs** du parasite",
+       "Ingestion de **kystes**"
+      ],
+      [
+       "**Signes**",
+       "Fièvre, douleurs **musculaires**",
+       "Douleurs abdominales",
+       "Diarrhée, ballonnements"
+      ]
+     ],
+     "head": [
+      "",
+      "Trichinellose",
+      "Ascaridiose",
+      "Giardiase"
+     ]
+    },
+    {
+     "id": "b18",
+     "k": "note",
+     "t": "**Prévention :** bien cuire la viande, laver fruits et légumes, eau potable, hygiène des mains, assainissement"
+    },
+    {
+     "id": "b19",
+     "k": "h3",
+     "t": "68. Contamination chimique"
+    },
+    {
+     "id": "b20",
+     "k": "table",
+     "rows": [
+      [
+       "**Pesticides**",
+       "Agriculture, résidus sur les aliments",
+       "Intoxications, atteintes neurologiques ou hépatiques"
+      ],
+      [
+       "**Métaux**",
+       "Plomb, mercure",
+       "**Neurotoxicité**"
+      ],
+      [
+       "**Métaux**",
+       "Cadmium",
+       "Atteinte **rénale**"
+      ],
+      [
+       "**Métaux**",
+       "Arsenic",
+       "Toxicité, risque **cancérogène**"
+      ],
+      [
+       "**Mycotoxines** (moisissures)",
+       "Aflatoxines, ochratoxine A, fumonisines, zéaralénone",
+       "Hépatotoxicité, néphrotoxicité, certaines cancérogènes"
+      ],
+      [
+       "**Polluants environnementaux**",
+       "Dioxines, PCB, hydrocarbures",
+       "–"
+      ]
+     ],
+     "head": [
+      "Contaminant",
+      "Exemples",
+      "Effets"
+     ]
+    },
+    {
+     "id": "b21",
+     "k": "note",
+     "t": "**Prévention :** contrôle des aliments, respect des normes, bon stockage, surveillance sanitaire"
+    },
+    {
+     "id": "b22",
+     "k": "h3",
+     "t": "69. Prévenir les TIAC"
+    },
+    {
+     "id": "b23",
+     "k": "list",
+     "items": [
+      "**Multiplication bactérienne :** température favorable, humidité, nutriments, temps, pH adapté",
+      "**Aliments à risque :** viande, poisson, œufs, lait, crèmes, plats préparés",
+      "**Personnes à risque :** nourrissons, enfants, femmes enceintes, personnes âgées, immunodéprimés"
+     ]
+    },
+    {
+     "id": "b24",
+     "k": "note",
+     "t": "**Prévention :** lavage des mains, cuisson suffisante, **chaîne du froid**, séparer cru et cuit, nettoyage et désinfection, eau potable, dates de péremption"
+    },
+    {
+     "id": "b25",
+     "k": "def",
+     "t": "**HACCP** = méthode pour prévenir et maîtriser les dangers alimentaires, en 7 principes"
+    },
+    {
+     "id": "b26",
+     "k": "meca",
+     "t": "1. Identifier les dangers → 2. Points critiques → 3. Limites critiques → 4. Surveiller → 5. Actions correctives → 6. Vérifier → 7. Documenter"
+    }
+   ]
+  },
+  "short": null
+ }
+}

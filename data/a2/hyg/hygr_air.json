@@ -1,0 +1,1146 @@
+{
+ "schema": 1,
+ "id": "hygr_air",
+ "v": 1,
+ "title": "Air",
+ "h1": "Hygiène : air",
+ "lead": "Questions 1 à 17, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 1 à 17",
+ "sections": [
+  "1. Gaz, altitude, plongée, ozone",
+  "2. Température, humidité, pression",
+  "3. Les polluants",
+  "4. Prévention, surveillance, microbes"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_air-hrair",
+   "name": "Réponses d'hygiène, questions 1 à 17",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 1,
+     "title": "Composition de l'air atmosphérique ; échanges gazeux ; CO₂",
+     "text": "Composition de l'air :\nGaz Pourcentage\nAzote (N₂) 78 %\nOxygène (O₂) 20,9 %\nAutres gaz 0,93 %\nCO₂ Environ 0,04 %\nÉchanges gazeux :\nO₂ → passe des alvéoles vers le sang.\nCO₂ → passe du sang vers les alvéoles → expiration.\nAugmentation du CO₂ :\nCauses : combustion, mauvaise ventilation, espaces fermés.\nEffets : céphalées, vertiges, confusion, perte de connaissance et asphyxie.\nPrévention :\nVentilation des locaux.\nEntretien des appareils de combustion.\nContrôle de la qualité de l'air."
+    },
+    {
+     "n": 2,
+     "title": "Oxygène : déficit, mal d'altitude, mal de l'air et acclimatation",
+     "text": "Déficit en O₂ :\n- Diminution de la pression partielle d'oxygène → hypoxie.\nMal d'altitude :\nCause → diminution de la pression atmosphérique et de l'O₂.\nSignes :\nCéphalées.\nFatigue.\nNausées.\nVertiges.\nDyspnée.\nTachycardie.\nComplications :\nŒdème pulmonaire.\nŒdème cérébral.\nMal de l'air :\nTrouble lié au déplacement aérien.\nSignes :\nPâleur.\nSueurs froides.\nVertiges.\nNausées et vomissements.\nAcclimatation :\nAugmentation de la ventilation.\nAugmentation des globules rouges.\nAugmentation de l'hémoglobine.\nAmélioration du transport de l'O₂."
+    },
+    {
+     "n": 3,
+     "title": "Azote : plongeurs, travailleurs en caisson et embolie gazeuse",
+     "text": "L'azote représente environ 78 % de l'air.\nC'est un gaz inerte.\nChez les plongeurs :\nAugmentation de la profondeur → augmentation de la pression → dissolution de l'azote dans\nles tissus.\nDécompression rapide :\nFormation de bulles d'azote.\nDouleurs articulaires.\nTroubles neurologiques.\nEmbolie gazeuse.\nPrévention :\nRemontée progressive.\nRespect des paliers de décompression.\nRespect des règles de plongée."
+    },
+    {
+     "n": 4,
+     "title": "Ozone stratosphérique : rôle, destruction et effets",
+     "text": "Rôle :\nLa couche d'ozone protège la Terre.\nElle absorbe une grande partie des rayonnements UV dangereux.\nCauses de sa destruction :\nCFC.\nHalons.\nCertaines substances industrielles.\nConséquences :\nAugmentation des cancers cutanés.\nCataracte.\nLésions de l'ADN.\nDiminution de l'immunité.\nPrévention :\n- Réduire l'utilisation des substances destructrices de l'ozone."
+    },
+    {
+     "n": 5,
+     "title": "Température de l'air et thermorégulation",
+     "text": "Définition : la thermorégulation permet de maintenir une température corporelle stable.\n1. Thermogenèse = production de chaleur\nMétabolisme.\nActivité musculaire.\nFrissons.\nHormones thyroïdiennes.\n2. Thermolyse = perte de chaleur\nMécanisme Explication\nRayonnement Perte de chaleur vers\nl'environnement\nConduction Contact direct\nConvection Déplacement de l'air ou de l'eau\nÉvaporation Évaporation de la sueur\nTempérature de confort : environ 18–22 °C dans les pièces d'habitation."
+    },
+    {
+     "n": 6,
+     "title": "Stress thermique : hyperthermie",
+     "text": "Définition : augmentation excessive de la température corporelle.\nCauses :\nForte chaleur.\nEffort physique intense.\nHumidité élevée.\nSignes :\nTempérature élevée.\nCéphalées.\nNausées.\nDéshydratation.\nConfusion.\nConvulsions.\nComa.\nPrévention :\nBoire suffisamment.\nPorter des vêtements légers.\nÉviter les efforts pendant les fortes chaleurs.\nSe reposer dans un endroit frais."
+    },
+    {
+     "n": 7,
+     "title": "Stress dû au froid : hypothermie et gelures",
+     "text": "Hypothermie : température corporelle centrale inférieure à 35 °C.\nDegré Température\nLégère 32–35 °C\nModérée 28–32 °C\nSévère Inférieure à 28 °C\nSignes :\nFrissons.\nFatigue.\nEngourdissement.\nConfusion.\nBradycardie.\nPerte de connaissance.\nGelures :\nLésions provoquées par le froid.\nTouchent surtout les doigts, orteils, oreilles et nez.\nSignes → pâleur, douleur, engourdissement, parfois nécrose.\nPrévention :\nVêtements chauds.\nProtection des extrémités.\nLimitation de l'exposition au froid."
+    },
+    {
+     "n": 8,
+     "title": "Humidité et mouvement de l'air : importance médicale",
+     "text": "Humidité :\nQuantité de vapeur d'eau dans l'air.\nValeur de confort : environ 40–60 %.\nHumidité faible → dessèchement des muqueuses.\nHumidité élevée → condensation, moisissures et problèmes respiratoires.\nMouvement de l'air :\nFavorise la ventilation.\nFacilite l'évaporation de la sueur.\nDiminue l'accumulation des polluants.\nPeut transporter poussières et micro-organismes."
+    },
+    {
+     "n": 9,
+     "title": "Pression atmosphérique : effets, cyclones et tornades",
+     "text": "- Pression normale : 760 mmHg ou environ 1013 hPa.\nDiminution de la pression :\nDiminution de la pression partielle d'O₂.\nHypoxie en altitude.\nDilatation des gaz.\nAugmentation de la pression :\nAugmentation de la dissolution des gaz dans les tissus.\nRisque d'accident de décompression.\nCyclone : circulation intense de l'air autour d'une zone de basse pression.\nTornade : colonne d'air en rotation violente touchant le sol."
+    },
+    {
+     "n": 10,
+     "title": "Pollution de l'air : sources, facteurs et autoépuration",
+     "text": "Définition : présence de substances polluantes dans l'air pouvant nuire à la santé.\nSources naturelles :\nVolcans.\nIncendies.\nPollen.\nPoussières.\nSources humaines :\nIndustrie.\nTransports.\nChauffage.\nCombustion.\nAgriculture.\nFacteurs influençant la pollution :\nTempérature.\nHumidité.\nVent.\nRelief.\nVégétation.\nUrbanisation.\nAutoépuration de l'air :\nPhénomènes naturels qui diminuent les polluants :\nDispersion.\nPluie.\nSédimentation.\nFixation par la végétation."
+    },
+    {
+     "n": 11,
+     "title": "Classification des polluants ; polluants irritants et effets",
+     "text": "Classification :\nType Effet principal\nIrritants Irritation des voies\nrespiratoires\nAsphyxiants Manque d'oxygène\nToxiques systémiques Atteinte des organes\nAllergisants Réactions allergiques\nFibrosants Fibrose pulmonaire\nCancérogènes Cancer\nMutagènes Modification de l'ADN\nTératogènes Malformations fœtales\nExemples de polluants irritants :\nSO₂.\nNO₂.\nOzone.\nChlore.\nAmmoniac.\nParticules.\nEffets :\nToux.\nIrritation des yeux.\nBronchospasme.\nDyspnée.\nAggravation de l'asthme."
+    },
+    {
+     "n": 12,
+     "title": "Polluants asphyxiants : monoxyde de carbone",
+     "text": "Définition : substances qui perturbent le transport ou l'utilisation de l'oxygène.\nMonoxyde de carbone (CO) :\nGaz incolore.\nInodore.\nNon irritant.\nProduit par combustion incomplète.\nMécanisme :\nCO + hémoglobine → carboxyhémoglobine → diminution du transport d'O₂ → hypoxie.\nEffets aigus :\nCéphalées.\nVertiges.\nNausées.\nConfusion.\nComa.\nDécès.\nEffets prolongés :\nTroubles neurologiques.\nAtteinte cardiovasculaire.\nPrévention :\nVentilation.\nEntretien des appareils.\nDétecteurs de CO."
+    },
+    {
+     "n": 13,
+     "title": "Polluants toxiques systémiques, allergisants et fibrosants",
+     "text": "Type Exemples Effets\nToxiques systémiques Plomb, mercure, cadmium Atteintes neurologiques et rénales\nAllergisants Pollen, acariens, poils Asthme, rhinite, allergies\nFibrosants Silice, amiante Fibrose pulmonaire\nÀ retenir :\nLes toxiques systémiques atteignent différents organes.\nLes allergisants déclenchent des réactions allergiques.\nLes fibrosants provoquent une fibrose des poumons."
+    },
+    {
+     "n": 14,
+     "title": "Polluants cancérogènes, mutagènes et tératogènes",
+     "text": "Définitions :\nCancérogènes → provoquent des cancers.\nMutagènes → modifient le matériel génétique.\nTératogènes → provoquent des malformations chez le fœtus.\nExemples :\nBenzène.\nAmiante.\nArsenic.\nChrome hexavalent.\nHydrocarbures aromatiques polycycliques.\nCertains pesticides.\nEffets :\nCancers.\nMutations génétiques.\nMalformations congénitales.\nTroubles du développement."
+    },
+    {
+     "n": 15,
+     "title": "Prévention de la pollution de l'air : prophylaxie, CMA et surveillance",
+     "text": "Prophylaxie primaire : empêcher la pollution.\nRéduire les émissions.\nContrôler les industries.\nFixer les normes.\nAméliorer les transports.\nÉduquer la population.\nCMA : concentration maximale admissible\n→ Concentration maximale d'un polluant autorisée pour protéger la santé.\nTypes :\nInstantanée.\nMoyenne sur 24 heures.\nMoyenne annuelle.\nProphylaxie secondaire : dépister précocement les effets de la pollution.\nExamens médicaux.\nSurveillance des travailleurs.\nSuivi des populations exposées.\nSurveillance de l'air :\nSO₂.\nNO₂.\nO₃.\nCO.\nPM10.\nPM2,5."
+    },
+    {
+     "n": 16,
+     "title": "Indicateurs de la qualité de l'air",
+     "text": "Polluant Sources principales Effets\nSO₂ Industrie, combustion Irritation respiratoire\nNOx Véhicules, industrie Irritation, smog\nCO Combustion incomplète Hypoxie\nPM10 Poussières, industrie Atteintes respiratoires\nPM2,5 Combustion, trafic Atteintes respiratoires et cardiovasculaires\nDiamètre des particules :\nPM10 ≤ 10 µm.\nPM2,5 ≤ 2,5 µm."
+    },
+    {
+     "n": 17,
+     "title": "Contamination de l'air : aéromicroflore, rôle pathogène, évaluation et",
+     "text": "désinfection\nAéromicroflore : ensemble des micro-organismes présents dans l'air.\nOrigines :\nSol.\nEau.\nVégétation.\nHomme.\nAnimaux.\nModes de transport :\nGouttelettes de Flügge.\nNoyaux de Wells.\nPoussières contaminées.\nMaladies transmises :\nTuberculose.\nGrippe.\nRougeole.\nVaricelle.\nCoqueluche.\nÉvaluation :\nPrélèvement d'air.\nAnalyse microbiologique.\nDénombrement des colonies.\nDésinfection :\nUV germicides.\nFiltration.\nVentilation."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_air-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 4,
+   "q": "Quel pourcentage d'azote contient l'air ?",
+   "o": [
+    "78 %",
+    "20,9 %",
+    "50 %",
+    "0,04 %"
+   ],
+   "h": "C'est le gaz le plus abondant.",
+   "e": "N₂ 78 %, O₂ 20,9 %, CO₂ environ 0,04 %.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 1,
+    "quote": "Azote (N₂) 78 %"
+   }
+  },
+  {
+   "id": "hygr_air-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Un local fermé et mal ventilé : quel gaz augmente et peut mener à l'asphyxie ?",
+   "o": [
+    "Le CO₂",
+    "L'azote",
+    "L'oxygène",
+    "L'ozone"
+   ],
+   "h": "On l'expire.",
+   "e": "CO₂ élevé : céphalées, vertiges, confusion, perte de connaissance, asphyxie.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 1,
+    "quote": "Causes : combustion, mauvaise ventilation, espaces fermés"
+   }
+  },
+  {
+   "id": "hygr_air-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Un plongeur remonte trop vite. Quel gaz forme des bulles ?",
+   "o": [
+    "L'azote",
+    "L'oxygène",
+    "Le CO₂",
+    "L'ozone"
+   ],
+   "h": "C'est un gaz inerte.",
+   "e": "Décompression rapide : bulles d'azote, embolie gazeuse.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 3,
+    "quote": "Formation de bulles d'azote"
+   }
+  },
+  {
+   "id": "hygr_air-q004",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Comment appelle-t-on la production de chaleur par l'organisme ?",
+   "o": [
+    "Thermogenèse",
+    "Thermolyse",
+    "Convection",
+    "Conduction"
+   ],
+   "h": "« Genèse » = création.",
+   "e": "Thermogenèse = produire ; thermolyse = perdre.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 5,
+    "quote": "Thermogenèse = production de chaleur"
+   }
+  },
+  {
+   "id": "hygr_air-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Quel mécanisme fait perdre de la chaleur par contact direct ?",
+   "o": [
+    "La conduction",
+    "La convection",
+    "Le rayonnement",
+    "L'évaporation"
+   ],
+   "h": "La convection passe par l'air ou l'eau.",
+   "e": "Conduction : contact direct.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 5,
+    "quote": "Contact direct"
+   }
+  },
+  {
+   "id": "hygr_air-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "À partir de quelle température centrale parle-t-on d'hypothermie ?",
+   "o": [
+    "Moins de 35 °C",
+    "Moins de 37 °C",
+    "Moins de 32 °C",
+    "Moins de 28 °C"
+   ],
+   "h": "28 °C est le seuil de la forme sévère.",
+   "e": "Légère 32-35, modérée 28-32, sévère sous 28 °C.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 7,
+    "quote": "inférieure à 35 °C"
+   }
+  },
+  {
+   "id": "hygr_air-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 2,
+   "q": "Lequel de ces signes appartient à l'hyperthermie et pas à l'hypothermie ?",
+   "o": [
+    "Convulsions",
+    "Bradycardie",
+    "Frissons",
+    "Engourdissement"
+   ],
+   "h": "Les trois autres sont liés au froid.",
+   "e": "Hyperthermie : déshydratation, confusion, convulsions, coma.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 6,
+    "quote": "Convulsions"
+   }
+  },
+  {
+   "id": "hygr_air-q008",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la valeur de confort de l'humidité de l'air ?",
+   "o": [
+    "40-60 %",
+    "10-20 %",
+    "20-30 %",
+    "80-90 %"
+   ],
+   "h": "Autour de la moitié.",
+   "e": "Trop faible : muqueuses sèches ; trop élevée : moisissures.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 8,
+    "quote": "environ 40–60 %"
+   }
+  },
+  {
+   "id": "hygr_air-q009",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Quelle est la pression atmosphérique normale ?",
+   "o": [
+    "760 mmHg",
+    "560 mmHg",
+    "960 mmHg",
+    "1060 mmHg"
+   ],
+   "h": "Elle vaut environ 1013 hPa.",
+   "e": "760 mmHg = environ 1013 hPa.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 9,
+    "quote": "760 mmHg"
+   }
+  },
+  {
+   "id": "hygr_air-q010",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "À quel type de polluants appartiennent le SO₂ et le chlore ?",
+   "o": [
+    "Irritants",
+    "Fibrosants",
+    "Asphyxiants",
+    "Mutagènes"
+   ],
+   "h": "Ils font tousser.",
+   "e": "Irritants : SO₂, NO₂, ozone, chlore, ammoniac, particules.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 11,
+    "quote": "Exemples de polluants irritants"
+   }
+  },
+  {
+   "id": "hygr_air-q011",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Que forme le CO avec l'hémoglobine ?",
+   "o": [
+    "Carboxyhémoglobine",
+    "Méthémoglobine",
+    "Oxyhémoglobine",
+    "Myoglobine"
+   ],
+   "h": "La méthémoglobine vient des nitrates.",
+   "e": "CO + hémoglobine : carboxyhémoglobine, puis hypoxie.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 12,
+    "quote": "carboxyhémoglobine"
+   }
+  },
+  {
+   "id": "hygr_air-q012",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quel effet ont la silice et l'amiante ?",
+   "o": [
+    "Fibrose pulmonaire",
+    "Rhinite allergique",
+    "Atteinte rénale",
+    "Intoxication au CO"
+   ],
+   "h": "Ce sont des polluants fibrosants.",
+   "e": "Fibrosants : silice, amiante.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 13,
+    "quote": "Fibrose pulmonaire"
+   }
+  },
+  {
+   "id": "hygr_air-q013",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Que provoque un polluant tératogène ?",
+   "o": [
+    "Des malformations du fœtus",
+    "Des cancers du poumon",
+    "Une fibrose des poumons",
+    "Des réactions allergiques"
+   ],
+   "h": "Il agit pendant la grossesse.",
+   "e": "Cancérogène : cancer ; mutagène : ADN ; tératogène : fœtus.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 14,
+    "quote": "provoquent des malformations chez le fœtus"
+   }
+  },
+  {
+   "id": "hygr_air-q014",
+   "type": "qcm",
+   "c": 4,
+   "t": 3,
+   "q": "Laquelle de ces mesures est une prophylaxie secondaire ?",
+   "o": [
+    "Les examens médicaux",
+    "La réduction des émissions",
+    "Le contrôle des industries",
+    "La fixation des normes"
+   ],
+   "h": "Secondaire = dépister tôt.",
+   "e": "Primaire = empêcher ; secondaire = dépister.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 15,
+    "quote": "Examens médicaux"
+   }
+  },
+  {
+   "id": "hygr_air-q015",
+   "type": "qcm",
+   "c": 4,
+   "t": 4,
+   "q": "Quel est le diamètre des particules PM2,5 ?",
+   "o": [
+    "≤ 2,5 µm",
+    "≤ 25 µm",
+    "≤ 10 µm",
+    "≤ 250 µm"
+   ],
+   "h": "Le nom donne la réponse.",
+   "e": "PM10 : ≤ 10 µm. PM2,5 : aussi une atteinte cardiovasculaire.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 16,
+    "quote": "PM2,5 ≤ 2,5 µm"
+   }
+  },
+  {
+   "id": "hygr_air-m001",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles sont les complications du mal d'altitude ?",
+   "o": [
+    "Œdème pulmonaire",
+    "Œdème cérébral",
+    "Nécrose",
+    "Convulsions"
+   ],
+   "h": "Deux œdèmes.",
+   "e": "Œdème pulmonaire et œdème cérébral.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 2,
+    "quote": "Œdème cérébral"
+   }
+  },
+  {
+   "id": "hygr_air-m002",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Que fait l'organisme pour s'acclimater à l'altitude ?",
+   "o": [
+    "Il augmente la ventilation",
+    "Il augmente les globules rouges",
+    "Il augmente l'hémoglobine",
+    "Il diminue la ventilation",
+    "Il diminue l'hémoglobine"
+   ],
+   "h": "Le but est de mieux transporter l'O₂.",
+   "e": "Ventilation, globules rouges et hémoglobine augmentent.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 2,
+    "quote": "Augmentation des globules rouges"
+   }
+  },
+  {
+   "id": "hygr_air-m003",
+   "type": "qcm",
+   "c": 1,
+   "t": 2,
+   "q": "Quelles substances détruisent la couche d'ozone ?",
+   "o": [
+    "Les CFC",
+    "Les halons",
+    "Les nitrates",
+    "Les pollens"
+   ],
+   "h": "Ce sont des substances industrielles.",
+   "e": "CFC, halons et certaines substances industrielles.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 4,
+    "quote": "Causes de sa destruction"
+   }
+  },
+  {
+   "id": "hygr_air-m004",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelles sont des sources naturelles de pollution de l'air ?",
+   "o": [
+    "Volcans",
+    "Incendies",
+    "Pollen",
+    "Transports",
+    "Chauffage"
+   ],
+   "h": "L'homme n'y est pour rien.",
+   "e": "Naturelles : volcans, incendies, pollen, poussières.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 10,
+    "quote": "Sources naturelles"
+   }
+  },
+  {
+   "id": "hygr_air-m005",
+   "type": "qcm",
+   "c": 3,
+   "t": 1,
+   "q": "Quelles sont les caractéristiques du monoxyde de carbone ?",
+   "o": [
+    "Incolore",
+    "Inodore",
+    "Non irritant",
+    "Coloré",
+    "Irritant"
+   ],
+   "h": "On ne le remarque pas.",
+   "e": "C'est pour cela qu'il faut des détecteurs de CO.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 12,
+    "quote": "Gaz incolore"
+   }
+  },
+  {
+   "id": "hygr_air-m006",
+   "type": "qcm",
+   "c": 4,
+   "t": 2,
+   "q": "Quelles maladies se transmettent par l'air ?",
+   "o": [
+    "Tuberculose",
+    "Rougeole",
+    "Coqueluche",
+    "Choléra",
+    "Hépatite A"
+   ],
+   "h": "Les deux autres se transmettent par l'eau.",
+   "e": "Aussi grippe et varicelle.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 17,
+    "quote": "Tuberculose"
+   }
+  },
+  {
+   "id": "hygr_air-o001",
+   "type": "open",
+   "c": 3,
+   "t": 2,
+   "q": "Explique l'intoxication au CO : origine, mécanisme, effets aigus et prévention.",
+   "a": [
+    "Gaz incolore, inodore, non irritant, produit par une combustion incomplète",
+    "CO + hémoglobine = carboxyhémoglobine, donc moins de transport d'O₂ et hypoxie",
+    "Céphalées, vertiges, nausées, confusion, coma, décès",
+    "Ventilation, entretien des appareils, détecteurs de CO"
+   ],
+   "h": "Pars de la combustion.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 12,
+    "quote": "diminution du transport d'O₂"
+   }
+  },
+  {
+   "id": "hygr_air-o002",
+   "type": "open",
+   "c": 3,
+   "t": 1,
+   "q": "Cite les huit types de polluants de l'air et leur effet principal.",
+   "a": [
+    "Irritants : irritation des voies respiratoires",
+    "Asphyxiants : manque d'oxygène",
+    "Toxiques systémiques : atteinte des organes",
+    "Allergisants : réactions allergiques",
+    "Fibrosants : fibrose pulmonaire",
+    "Cancérogènes : cancer",
+    "Mutagènes : modification de l'ADN",
+    "Tératogènes : malformations fœtales"
+   ],
+   "h": "Du nez jusqu'au fœtus.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 11,
+    "quote": "Toxiques systémiques Atteinte des organes"
+   }
+  },
+  {
+   "id": "hygr_air-o003",
+   "type": "open",
+   "c": 4,
+   "t": 3,
+   "q": "Compare la prophylaxie primaire et la prophylaxie secondaire de la pollution de l'air.",
+   "a": [
+    "Primaire : empêcher la pollution (émissions, industries, normes, transports, éducation)",
+    "Secondaire : dépister tôt les effets (examens médicaux, surveillance des travailleurs, suivi des exposés)"
+   ],
+   "h": "Avant ou après l'exposition ?",
+   "tags": [],
+   "source": {
+    "doc": "hygr_air-hrair",
+    "slide": 15,
+    "quote": "dépister précocement les effets de la pollution"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène : air",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Gaz, altitude, plongée, ozone",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "1. Composition de l'air, échanges gazeux, CO₂"
+    },
+    {
+     "id": "b3",
+     "k": "list",
+     "items": [
+      "**Azote (N₂) :** **78 %**",
+      "**Oxygène (O₂) :** **20,9 %**",
+      "**Autres gaz :** 0,93 %",
+      "**CO₂ :** environ **0,04 %**"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "meca",
+     "t": "O₂ : alvéoles → sang. CO₂ : sang → alvéoles → expiration."
+    },
+    {
+     "id": "b5",
+     "k": "list",
+     "items": [
+      "**Causes CO₂ ↑ :** combustion, mauvaise ventilation, espaces fermés"
+     ]
+    },
+    {
+     "id": "b6",
+     "k": "clin",
+     "t": "**Effets CO₂ ↑ :** céphalées, vertiges, confusion, perte de connaissance, **asphyxie**"
+    },
+    {
+     "id": "b7",
+     "k": "note",
+     "t": "**Prévention :** ventiler les locaux, entretenir les appareils de combustion, contrôler la qualité de l'air"
+    },
+    {
+     "id": "b8",
+     "k": "h3",
+     "t": "2. Manque d'O₂, mal d'altitude, mal de l'air"
+    },
+    {
+     "id": "b9",
+     "k": "meca",
+     "t": "Déficit : pression partielle d'O₂ ↓ → **hypoxie**"
+    },
+    {
+     "id": "b10",
+     "k": "table",
+     "rows": [
+      [
+       "**Cause**",
+       "Pression atmosphérique ↓ et O₂ ↓",
+       "Déplacement aérien"
+      ],
+      [
+       "**Signes**",
+       "Céphalées, fatigue, nausées, vertiges, dyspnée, tachycardie",
+       "Pâleur, sueurs froides, vertiges, nausées et vomissements"
+      ],
+      [
+       "**Complications**",
+       "**Œdème pulmonaire, œdème cérébral**",
+       "–"
+      ]
+     ],
+     "head": [
+      "",
+      "Mal d'altitude",
+      "Mal de l'air"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "items": [
+      "**Acclimatation :** ventilation ↑, globules rouges ↑, hémoglobine ↑, meilleur transport de l'O₂"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h3",
+     "t": "3. Azote et embolie gazeuse (plongeurs, travailleurs en caisson)"
+    },
+    {
+     "id": "b13",
+     "k": "def",
+     "t": "Gaz **inerte**, environ 78 % de l'air"
+    },
+    {
+     "id": "b14",
+     "k": "meca",
+     "t": "Profondeur ↑ → pression ↑ → l'azote se dissout dans les tissus → **remontée trop rapide** → bulles d'azote"
+    },
+    {
+     "id": "b15",
+     "k": "clin",
+     "t": "**Effets :** douleurs articulaires, troubles neurologiques, **embolie gazeuse**"
+    },
+    {
+     "id": "b16",
+     "k": "note",
+     "t": "**Prévention :** remontée progressive, **paliers de décompression**, règles de plongée"
+    },
+    {
+     "id": "b17",
+     "k": "h3",
+     "t": "4. Ozone stratosphérique"
+    },
+    {
+     "id": "b18",
+     "k": "list",
+     "items": [
+      "**Rôle :** protège la Terre en absorbant une grande partie des **UV** dangereux",
+      "**Causes de destruction :** **CFC**, halons, certaines substances industrielles"
+     ]
+    },
+    {
+     "id": "b19",
+     "k": "clin",
+     "t": "**Conséquences :** cancers cutanés, cataracte, lésions de l'ADN, immunité ↓"
+    },
+    {
+     "id": "b20",
+     "k": "note",
+     "t": "**Prévention :** utiliser moins de substances destructrices de l'ozone"
+    },
+    {
+     "id": "b21",
+     "k": "h2",
+     "t": "2. Température, humidité, pression",
+     "sec": 2
+    },
+    {
+     "id": "b22",
+     "k": "h3",
+     "t": "5. Température et thermorégulation"
+    },
+    {
+     "id": "b23",
+     "k": "def",
+     "t": "Maintenir une température corporelle **stable**"
+    },
+    {
+     "id": "b24",
+     "k": "table",
+     "rows": [
+      [
+       "**Comment**",
+       "Métabolisme, activité musculaire, frissons, hormones thyroïdiennes",
+       "**Rayonnement** (vers l'environnement), **conduction** (contact direct), **convection** (déplacement de l'air ou de l'eau), **évaporation** (sueur)"
+      ]
+     ],
+     "head": [
+      "",
+      "Thermogenèse = **produire**",
+      "Thermolyse = **perdre**"
+     ]
+    },
+    {
+     "id": "b25",
+     "k": "val",
+     "t": "Confort dans les pièces d'habitation **18-22 °C**"
+    },
+    {
+     "id": "b26",
+     "k": "h3",
+     "t": "6 et 7. Trop chaud ou trop froid"
+    },
+    {
+     "id": "b27",
+     "k": "table",
+     "rows": [
+      [
+       "**Définition**",
+       "Température corporelle trop élevée",
+       "Température centrale **< 35 °C**"
+      ],
+      [
+       "**Causes**",
+       "Forte chaleur, effort intense, humidité élevée",
+       "Exposition au froid"
+      ],
+      [
+       "**Signes**",
+       "Température élevée, céphalées, nausées, déshydratation, confusion, convulsions, coma",
+       "Frissons, fatigue, engourdissement, confusion, **bradycardie**, perte de connaissance"
+      ],
+      [
+       "**Prévention**",
+       "Boire, vêtements légers, pas d'effort pendant les fortes chaleurs, repos au frais",
+       "Vêtements chauds, protéger les extrémités, limiter l'exposition"
+      ]
+     ],
+     "head": [
+      "",
+      "Hyperthermie (6)",
+      "Hypothermie (7)"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "list",
+     "items": [
+      "**Degrés d'hypothermie :** légère **32-35 °C**, modérée **28-32 °C**, sévère **< 28 °C**"
+     ]
+    },
+    {
+     "id": "b29",
+     "k": "clin",
+     "t": "**Gelures :** lésions dues au froid sur les **doigts, orteils, oreilles, nez**. Signes : pâleur, douleur, engourdissement, parfois **nécrose**"
+    },
+    {
+     "id": "b30",
+     "k": "h3",
+     "t": "8. Humidité et mouvement de l'air"
+    },
+    {
+     "id": "b31",
+     "k": "def",
+     "t": "Humidité = quantité de vapeur d'eau dans l'air. Confort : **40-60 %**"
+    },
+    {
+     "id": "b32",
+     "k": "list",
+     "items": [
+      "**Trop faible :** Dessèchement des muqueuses",
+      "**Trop élevée :** Condensation, moisissures, problèmes respiratoires"
+     ]
+    },
+    {
+     "id": "b33",
+     "k": "list",
+     "items": [
+      "**Rôle du mouvement :** favorise la ventilation, aide la sueur à s'évaporer, diminue les polluants. Mais il peut **transporter** poussières et micro-organismes"
+     ]
+    },
+    {
+     "id": "b34",
+     "k": "h3",
+     "t": "9. Pression atmosphérique"
+    },
+    {
+     "id": "b35",
+     "k": "val",
+     "t": "Normale = **760 mmHg** = environ 1013 hPa"
+    },
+    {
+     "id": "b36",
+     "k": "list",
+     "items": [
+      "**Pression ↓ :** Pression partielle d'O₂ ↓, **hypoxie** en altitude, dilatation des gaz",
+      "**Pression ↑ :** Gaz plus dissous dans les tissus, risque d'**accident de décompression**"
+     ]
+    },
+    {
+     "id": "b37",
+     "k": "list",
+     "items": [
+      "**Cyclone :** Air qui tourne autour d'une zone de **basse pression**",
+      "**Tornade :** Colonne d'air en rotation violente qui **touche le sol**"
+     ]
+    },
+    {
+     "id": "b38",
+     "k": "h2",
+     "t": "3. Les polluants",
+     "sec": 3
+    },
+    {
+     "id": "b39",
+     "k": "h3",
+     "t": "10. Pollution de l'air"
+    },
+    {
+     "id": "b40",
+     "k": "def",
+     "t": "Substances polluantes dans l'air qui peuvent nuire à la santé"
+    },
+    {
+     "id": "b41",
+     "k": "list",
+     "items": [
+      "**Sources naturelles :** Volcans, incendies, pollen, poussières",
+      "**Sources humaines :** Industrie, transports, chauffage, combustion, agriculture"
+     ]
+    },
+    {
+     "id": "b42",
+     "k": "list",
+     "items": [
+      "**Facteurs :** température, humidité, vent, relief, végétation, urbanisation",
+      "**Autoépuration :** la nature diminue les polluants par **dispersion, pluie, sédimentation, fixation par la végétation**"
+     ]
+    },
+    {
+     "id": "b43",
+     "k": "h3",
+     "t": "11 à 14. Les polluants : un seul tableau"
+    },
+    {
+     "id": "b44",
+     "k": "table",
+     "rows": [
+      [
+       "**Irritants** (11)",
+       "SO₂, NO₂, ozone, chlore, ammoniac, particules",
+       "Irritation des voies respiratoires et des yeux, toux, bronchospasme, dyspnée, asthme aggravé"
+      ],
+      [
+       "**Asphyxiants** (12)",
+       "**CO**",
+       "Manque d'oxygène : gênent son transport ou son utilisation"
+      ],
+      [
+       "**Toxiques systémiques** (13)",
+       "Plomb, mercure, cadmium",
+       "Atteinte de différents organes : **nerfs, reins**"
+      ],
+      [
+       "**Allergisants** (13)",
+       "Pollen, acariens, poils",
+       "Réactions allergiques : asthme, rhinite"
+      ],
+      [
+       "**Fibrosants** (13)",
+       "Silice, amiante",
+       "**Fibrose** pulmonaire"
+      ],
+      [
+       "**Cancérogènes** (14)",
+       "Benzène, amiante, arsenic, chrome hexavalent, hydrocarbures aromatiques polycycliques, certains pesticides (exemples communs aux trois types)",
+       "**Cancers**"
+      ],
+      [
+       "**Mutagènes** (14)",
+       "Voir la ligne « cancérogènes »",
+       "Modifient l'**ADN** : mutations génétiques"
+      ],
+      [
+       "**Tératogènes** (14)",
+       "Voir la ligne « cancérogènes »",
+       "**Malformations** du fœtus, congénitales ; troubles du développement"
+      ]
+     ],
+     "head": [
+      "Type",
+      "Exemples",
+      "Effet"
+     ]
+    },
+    {
+     "id": "b45",
+     "k": "h3",
+     "t": "12. Le monoxyde de carbone (CO)"
+    },
+    {
+     "id": "b46",
+     "k": "def",
+     "t": "Gaz **incolore, inodore, non irritant**, produit par une combustion **incomplète**"
+    },
+    {
+     "id": "b47",
+     "k": "meca",
+     "t": "CO + hémoglobine → **carboxyhémoglobine** → transport d'O₂ ↓ → hypoxie"
+    },
+    {
+     "id": "b48",
+     "k": "clin",
+     "t": "**Effets aigus :** céphalées, vertiges, nausées, confusion, coma, décès"
+    },
+    {
+     "id": "b49",
+     "k": "clin",
+     "t": "**Effets prolongés :** troubles neurologiques, atteinte cardiovasculaire"
+    },
+    {
+     "id": "b50",
+     "k": "note",
+     "t": "**Prévention :** ventilation, entretien des appareils, **détecteurs de CO**"
+    },
+    {
+     "id": "b51",
+     "k": "h2",
+     "t": "4. Prévention, surveillance, microbes",
+     "sec": 4
+    },
+    {
+     "id": "b52",
+     "k": "h3",
+     "t": "15. Prévenir la pollution de l'air"
+    },
+    {
+     "id": "b53",
+     "k": "list",
+     "items": [
+      "**Prophylaxie primaire = empêcher la pollution :** Réduire les émissions, contrôler les industries, fixer des normes, améliorer les transports, éduquer la population",
+      "**Prophylaxie secondaire = dépister tôt les effets :** Examens médicaux, surveillance des travailleurs, suivi des populations exposées"
+     ]
+    },
+    {
+     "id": "b54",
+     "k": "list",
+     "items": [
+      "**CMA :** **concentration maximale admissible** = maximum autorisé pour protéger la santé. Trois types : instantanée, moyenne sur 24 heures, moyenne annuelle",
+      "**À surveiller :** SO₂, NO₂, O₃, CO, PM10, PM2,5"
+     ]
+    },
+    {
+     "id": "b55",
+     "k": "h3",
+     "t": "16. Indicateurs de la qualité de l'air"
+    },
+    {
+     "id": "b56",
+     "k": "table",
+     "rows": [
+      [
+       "**SO₂**",
+       "Industrie, combustion",
+       "Irritation respiratoire"
+      ],
+      [
+       "**NOx**",
+       "Véhicules, industrie",
+       "Irritation, smog"
+      ],
+      [
+       "**CO**",
+       "Combustion incomplète",
+       "Hypoxie"
+      ],
+      [
+       "**PM10** (≤ 10 µm)",
+       "Poussières, industrie",
+       "Atteintes respiratoires"
+      ],
+      [
+       "**PM2,5** (≤ 2,5 µm)",
+       "Combustion, trafic",
+       "Atteintes respiratoires **et cardiovasculaires**"
+      ]
+     ],
+     "head": [
+      "Polluant",
+      "Sources",
+      "Effets"
+     ]
+    },
+    {
+     "id": "b57",
+     "k": "h3",
+     "t": "17. Microbes de l'air"
+    },
+    {
+     "id": "b58",
+     "k": "def",
+     "t": "**aéromicroflore** = tous les micro-organismes présents dans l'air"
+    },
+    {
+     "id": "b59",
+     "k": "list",
+     "items": [
+      "**Origines :** sol, eau, végétation, homme, animaux",
+      "**Transport :** gouttelettes de **Flügge**, noyaux de **Wells**, poussières contaminées"
+     ]
+    },
+    {
+     "id": "b60",
+     "k": "clin",
+     "t": "**Maladies :** tuberculose, grippe, rougeole, varicelle, coqueluche"
+    },
+    {
+     "id": "b61",
+     "k": "list",
+     "items": [
+      "**Évaluation :** prélèvement d'air → analyse microbiologique → dénombrement des colonies"
+     ]
+    },
+    {
+     "id": "b62",
+     "k": "note",
+     "t": "**Désinfection :** UV germicides, filtration, ventilation"
+    }
+   ]
+  },
+  "short": null
+ }
+}

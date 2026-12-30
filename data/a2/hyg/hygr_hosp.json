@@ -1,0 +1,620 @@
+{
+ "schema": 1,
+ "id": "hygr_hosp",
+ "v": 1,
+ "title": "Hygiène hospitalière",
+ "h1": "Hygiène hospitalière",
+ "lead": "Questions 84 à 88, uniquement à partir de tes réponses.",
+ "source": "Tes réponses d'hygiène, questions 84 à 88",
+ "sections": [
+  "1. Désinfection et stérilisation",
+  "2. Déchets et précautions standard",
+  "3. Accident d'exposition au sang"
+ ],
+ "axes": [
+  "Définition et description",
+  "Causes et effets",
+  "Prévention et conduite",
+  "Chiffres"
+ ],
+ "axT": "Type de question",
+ "docs": [
+  {
+   "id": "hygr_hosp-hrhosp",
+   "name": "Réponses d'hygiène, questions 84 à 88",
+   "file": "",
+   "kind": "pptx",
+   "sec": null,
+   "slides": [
+    {
+     "n": 84,
+     "title": "Désinfection : méthodes physiques et chimiques, désinfection de haut",
+     "text": "niveau\nDéfinition : opération qui réduit ou élimine les micro-organismes sur les surfaces et le\nmatériel.\nMéthodes physiques :\nChaleur.\nVapeur.\nRayons UV dans des installations adaptées.\nMéthodes chimiques :\nAlcool.\nChlore.\nAldéhydes.\nPeroxyde d'hydrogène.\nAcide peracétique.\nNiveaux :\nNiveau Action\nBas Élimine de nombreux micro-organismes\nIntermédiaire Élimine notamment les mycobactéries\nHaut Élimine presque tous les micro-organismes, sauf certaines spores\nCritères de choix :\nType de matériel.\nSpectre d'action.\nConcentration.\nTemps de contact.\nToxicité.\nCompatibilité du produit.\nImportant : nettoyage → désinfection."
+    },
+    {
+     "n": 85,
+     "title": "Stérilisation : étapes, transport et contrôle",
+     "text": "Définition : procédé qui détruit toutes les formes de micro-organismes viables, y compris les\nspores.\nÉtapes :\nMatériel utilisé → prétraitement → nettoyage → rinçage → séchage → inspection →\nconditionnement → stérilisation → contrôle → stockage.\nMéthodes :\nAutoclave : vapeur sous pression.\nChaleur sèche.\nOxyde d'éthylène.\nPeroxyde d'hydrogène vaporisé.\nIndicateurs de contrôle :\nType Contrôle\nPhysique Température, pression, durée\nChimique Indicateurs de changement de couleur\nBiologique Spores de Geobacillus stearothermophilus pour la vapeur\nTransport :\nRécipients fermés.\nSéparation du matériel propre et sale.\nProtection contre la contamination.\nRegistre :\nDate.\nNuméro du cycle.\nParamètres.\nRésultats.\nNom de l'opérateur."
+    },
+    {
+     "n": 86,
+     "title": "Déchets médicaux : catégories et collecte",
+     "text": "Catégories :\nCatégorie Exemples\nDéchets ordinaires Papier, emballages non contaminés\nInfectieux Compresses et pansements souillés\nPiquants et tranchants Aiguilles, lames\nAnatomiques Tissus, organes\nChimiques et pharmaceutiques Médicaments, réactifs\nRadioactifs Déchets contenant des substances radioactives\nCollecte :\nProduction → tri → conditionnement → fermeture → stockage temporaire → transport →\nélimination.\nRègles :\nTri à la source.\nUtilisation de conteneurs adaptés.\nNe pas recapuchonner les aiguilles.\nNe pas mélanger les déchets dangereux et ordinaires.\nRespecter la traçabilité."
+    },
+    {
+     "n": 87,
+     "title": "Précautions standard : hygiène des mains, protection et matériel souillé",
+     "text": "Définition : mesures appliquées à tous les patients pour prévenir les infections associées aux\nsoins.\n1. Hygiène des mains\nFriction hydroalcoolique : 20–30 secondes.\nLavage eau et savon : 40–60 secondes.\nLes 5 indications :\n1. Avant de toucher le patient.\n2. Avant un geste propre ou aseptique.\n3. Après un risque d'exposition à un liquide biologique.\n4. Après avoir touché le patient.\n5. Après avoir touché son environnement.\n2. Équipements de protection :\nGants.\nMasque.\nBlouse.\nLunettes.\nVisière.\n3. Gestion du matériel souillé :\nManipulation avec précaution.\nNettoyage.\nDésinfection.\nStérilisation si nécessaire.\nÉlimination correcte du matériel à usage unique.\n4. Gestion des surfaces souillées :\nPorter des gants.\nNettoyer.\nDésinfecter.\nRespecter le temps de contact.\n5. Transport :\nContenants fermés.\nSéparation propre/sale.\nRespect des règles d'hygiène."
+    },
+    {
+     "n": 88,
+     "title": "Accident d'exposition au sang (AES) : conduite à tenir",
+     "text": "Définition : exposition accidentelle au sang ou à un liquide biologique potentiellement\ncontaminant.\nModes d'exposition :\nPiqûre.\nCoupure.\nProjection sur une muqueuse.\nContact avec une peau lésée.\nPrincipaux risques :\nVIH.\nVHB.\nVHC.\nConduite immédiate :\nEn cas de piqûre ou coupure\n1. Arrêter le geste.\n2. Ne pas faire saigner.\n3. Laver immédiatement avec eau et savon.\n4. Rincer abondamment.\n5. Appliquer un antiseptique adapté selon le protocole.\nEn cas de projection oculaire\n6. Rincer immédiatement et abondamment avec eau ou sérum physiologique.\n7. Ne pas utiliser de produit irritant sur la muqueuse.\nAprès l'accident :\nPrévenir le responsable.\nConsulter immédiatement un médecin.\nÉvaluer le risque infectieux.\nRéaliser les examens nécessaires.\nÉvaluer la prophylaxie VIH, si indiquée, le plus rapidement possible et au plus tard\ndans les 72 heures.\nVérifier la vaccination contre l'hépatite B.\nOrganiser le suivi biologique.\nDéclarer l'accident du travail.\nPrévention :\nPort de gants.\nPrécautions standard.\nCollecteurs adaptés.\nNe jamais recapuchonner les aiguilles.\nVaccination contre l'hépatite B."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "hygr_hosp-q001",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quelle désinfection élimine presque tous les micro-organismes, sauf certaines spores ?",
+   "o": [
+    "Le haut niveau",
+    "Le bas niveau",
+    "Le niveau intermédiaire",
+    "Le nettoyage simple"
+   ],
+   "h": "C'est le niveau maximal.",
+   "e": "Intermédiaire : élimine notamment les mycobactéries.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 84,
+    "quote": "sauf certaines spores"
+   }
+  },
+  {
+   "id": "hygr_hosp-q002",
+   "type": "qcm",
+   "c": 1,
+   "t": 3,
+   "q": "Que faut-il toujours faire avant de désinfecter ?",
+   "o": [
+    "Nettoyer",
+    "Stériliser",
+    "Emballer",
+    "Stocker"
+   ],
+   "h": "C'est la première étape.",
+   "e": "Nettoyage, puis désinfection.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 84,
+    "quote": "nettoyage → désinfection"
+   }
+  },
+  {
+   "id": "hygr_hosp-q003",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Qu'est-ce que la stérilisation détruit en plus ?",
+   "o": [
+    "Les spores",
+    "Les poussières",
+    "Les toxines",
+    "Les odeurs"
+   ],
+   "h": "Certaines résistent à la désinfection.",
+   "e": "Elle détruit toutes les formes viables, spores comprises.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 85,
+    "quote": "toutes les formes de micro-organismes viables"
+   }
+  },
+  {
+   "id": "hygr_hosp-q004",
+   "type": "qcm",
+   "c": 1,
+   "t": 1,
+   "q": "Quel germe sert au contrôle biologique de la stérilisation à la vapeur ?",
+   "o": [
+    "Geobacillus stearothermophilus",
+    "Staphylococcus aureus",
+    "Clostridium botulinum",
+    "Mycobacterium tuberculosis"
+   ],
+   "h": "On utilise ses spores.",
+   "e": "Physique : température, pression, durée ; chimique : couleur.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 85,
+    "quote": "Geobacillus stearothermophilus"
+   }
+  },
+  {
+   "id": "hygr_hosp-q005",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "Dans quelle catégorie de déchets vont les compresses souillées ?",
+   "o": [
+    "Infectieux",
+    "Ordinaires",
+    "Anatomiques",
+    "Chimiques"
+   ],
+   "h": "Elles portent des microbes.",
+   "e": "Anatomiques : tissus, organes.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 86,
+    "quote": "Compresses et pansements souillés"
+   }
+  },
+  {
+   "id": "hygr_hosp-q006",
+   "type": "qcm",
+   "c": 2,
+   "t": 4,
+   "q": "Combien de temps dure la friction hydroalcoolique ?",
+   "o": [
+    "20-30 secondes",
+    "5-10 secondes",
+    "40-60 secondes",
+    "2-3 minutes"
+   ],
+   "h": "Elle est plus courte que le lavage.",
+   "e": "Lavage à l'eau et au savon : 40-60 secondes.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 87,
+    "quote": "20–30 secondes"
+   }
+  },
+  {
+   "id": "hygr_hosp-q007",
+   "type": "qcm",
+   "c": 2,
+   "t": 1,
+   "q": "À quels patients s'appliquent les précautions standard ?",
+   "o": [
+    "À tous les patients",
+    "Aux patients infectés",
+    "Aux patients opérés",
+    "Aux patients immunodéprimés"
+   ],
+   "h": "On ne sait pas toujours qui est infecté.",
+   "e": "Mesures appliquées à tous les patients.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 87,
+    "quote": "appliquées à tous les patients"
+   }
+  },
+  {
+   "id": "hygr_hosp-q008",
+   "type": "qcm",
+   "c": 3,
+   "t": 3,
+   "q": "Après une piqûre accidentelle, que ne faut-il pas faire ?",
+   "o": [
+    "Faire saigner",
+    "Laver à l'eau et au savon",
+    "Rincer abondamment",
+    "Arrêter le geste"
+   ],
+   "h": "C'est pourtant un réflexe fréquent.",
+   "e": "Arrêter, ne pas faire saigner, laver, rincer, antiseptique.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 88,
+    "quote": "Ne pas faire saigner"
+   }
+  },
+  {
+   "id": "hygr_hosp-q009",
+   "type": "qcm",
+   "c": 3,
+   "t": 4,
+   "q": "Quel est le délai maximal pour la prophylaxie VIH après un AES ?",
+   "o": [
+    "72 heures",
+    "24 heures",
+    "7 jours",
+    "14 jours"
+   ],
+   "h": "Trois jours.",
+   "e": "Le plus vite possible, au plus tard dans les 72 heures.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 88,
+    "quote": "dans les 72 heures"
+   }
+  },
+  {
+   "id": "hygr_hosp-m001",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quelles règles s'appliquent aux déchets médicaux ?",
+   "o": [
+    "Trier à la source",
+    "Utiliser des conteneurs adaptés",
+    "Recapuchonner les aiguilles",
+    "Mélanger les déchets"
+   ],
+   "h": "Une des erreurs provoque des piqûres.",
+   "e": "Ne pas recapuchonner, ne pas mélanger, respecter la traçabilité.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 86,
+    "quote": "Tri à la source"
+   }
+  },
+  {
+   "id": "hygr_hosp-m002",
+   "type": "qcm",
+   "c": 2,
+   "t": 3,
+   "q": "Quand faire l'hygiène des mains AVANT ?",
+   "o": [
+    "Avant de toucher le patient",
+    "Avant un geste aseptique",
+    "Avant de quitter l'hôpital",
+    "Avant de jeter les déchets"
+   ],
+   "h": "Cinq indications : deux avant, trois après.",
+   "e": "Après : liquide biologique, patient, environnement du patient.",
+   "n": 2,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 87,
+    "quote": "Avant un geste propre ou aseptique"
+   }
+  },
+  {
+   "id": "hygr_hosp-m003",
+   "type": "qcm",
+   "c": 3,
+   "t": 2,
+   "q": "Quels virus sont les principaux risques d'un AES ?",
+   "o": [
+    "VIH",
+    "VHB",
+    "VHC",
+    "VHA",
+    "VHE"
+   ],
+   "h": "Les deux autres se transmettent par voie digestive.",
+   "e": "VIH, hépatite B et hépatite C.",
+   "n": 3,
+   "tags": [
+    "complément multiple"
+   ],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 88,
+    "quote": "Principaux risques"
+   }
+  },
+  {
+   "id": "hygr_hosp-o001",
+   "type": "open",
+   "c": 3,
+   "t": 3,
+   "q": "Accident d'exposition au sang par piqûre : conduite immédiate, puis après l'accident.",
+   "a": [
+    "Arrêter le geste, ne pas faire saigner",
+    "Laver à l'eau et au savon, rincer abondamment, antiseptique adapté",
+    "Prévenir le responsable et consulter un médecin immédiatement",
+    "Évaluer le risque, faire les examens",
+    "Prophylaxie VIH si indiquée, au plus tard dans les 72 heures",
+    "Vérifier le vaccin hépatite B, suivi biologique, déclarer l'accident du travail"
+   ],
+   "h": "La plaie, le médecin, les papiers.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 88,
+    "quote": "Déclarer l'accident du travail"
+   }
+  },
+  {
+   "id": "hygr_hosp-o002",
+   "type": "open",
+   "c": 1,
+   "t": 1,
+   "q": "Cite les étapes de la stérilisation dans l'ordre.",
+   "a": [
+    "Prétraitement",
+    "Nettoyage",
+    "Rinçage",
+    "Séchage",
+    "Inspection",
+    "Conditionnement",
+    "Stérilisation",
+    "Contrôle",
+    "Stockage"
+   ],
+   "h": "On nettoie bien avant de stériliser.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 85,
+    "quote": "prétraitement → nettoyage → rinçage → séchage → inspection"
+   }
+  },
+  {
+   "id": "hygr_hosp-o003",
+   "type": "open",
+   "c": 2,
+   "t": 3,
+   "q": "Cite les 5 indications de l'hygiène des mains.",
+   "a": [
+    "Avant de toucher le patient",
+    "Avant un geste propre ou aseptique",
+    "Après un risque d'exposition à un liquide biologique",
+    "Après avoir touché le patient",
+    "Après avoir touché son environnement"
+   ],
+   "h": "Deux avant, trois après.",
+   "tags": [],
+   "source": {
+    "doc": "hygr_hosp-hrhosp",
+    "slide": 87,
+    "quote": "Après avoir touché son environnement"
+   }
+  }
+ ],
+ "fiches": {
+  "long": {
+   "format": "long",
+   "title": "Hygiène hospitalière",
+   "date": "2026-12-30",
+   "blocks": [
+    {
+     "id": "b1",
+     "k": "h2",
+     "t": "1. Désinfection et stérilisation",
+     "sec": 1
+    },
+    {
+     "id": "b2",
+     "k": "h3",
+     "t": "84 et 85. Désinfection ou stérilisation ?"
+    },
+    {
+     "id": "b3",
+     "k": "table",
+     "rows": [
+      [
+       "**Définition**",
+       "**Réduit ou élimine** les micro-organismes des surfaces et du matériel",
+       "Détruit **toutes** les formes viables, **spores comprises**"
+      ],
+      [
+       "**Méthodes**",
+       "Physiques : chaleur, vapeur, rayons UV dans des installations adaptées. Chimiques : alcool, chlore, aldéhydes, peroxyde d'hydrogène, acide peracétique",
+       "**Autoclave** (vapeur sous pression), chaleur sèche, oxyde d'éthylène, peroxyde d'hydrogène vaporisé"
+      ]
+     ],
+     "head": [
+      "",
+      "Désinfection (84)",
+      "Stérilisation (85)"
+     ]
+    },
+    {
+     "id": "b4",
+     "k": "note",
+     "t": "**Règle :** toujours **nettoyer avant de désinfecter**"
+    },
+    {
+     "id": "b5",
+     "k": "h3",
+     "t": "84. Désinfection, en plus"
+    },
+    {
+     "id": "b6",
+     "k": "list",
+     "items": [
+      "**Niveau bas :** Élimine de nombreux micro-organismes",
+      "**Niveau intermédiaire :** Élimine notamment les **mycobactéries**",
+      "**Haut niveau :** Élimine presque tout, **sauf certaines spores**"
+     ]
+    },
+    {
+     "id": "b7",
+     "k": "list",
+     "items": [
+      "**Choisir selon :** type de matériel, spectre d'action, concentration, temps de contact, toxicité, compatibilité du produit"
+     ]
+    },
+    {
+     "id": "b8",
+     "k": "h3",
+     "t": "85. Stérilisation, en plus"
+    },
+    {
+     "id": "b9",
+     "k": "meca",
+     "t": "Matériel utilisé → prétraitement → nettoyage → rinçage → séchage → inspection → conditionnement → **stérilisation** → contrôle → stockage"
+    },
+    {
+     "id": "b10",
+     "k": "list",
+     "items": [
+      "**Contrôle physique :** Température, pression, durée",
+      "**Contrôle chimique :** Indicateurs qui changent de **couleur**",
+      "**Contrôle biologique :** Spores de **Geobacillus stearothermophilus** (vapeur)"
+     ]
+    },
+    {
+     "id": "b11",
+     "k": "list",
+     "items": [
+      "**Transport :** récipients fermés, propre et sale séparés, protection contre la contamination",
+      "**Registre :** date, numéro du cycle, paramètres, résultats, nom de l'opérateur"
+     ]
+    },
+    {
+     "id": "b12",
+     "k": "h2",
+     "t": "2. Déchets et précautions standard",
+     "sec": 2
+    },
+    {
+     "id": "b13",
+     "k": "h3",
+     "t": "86. Déchets médicaux"
+    },
+    {
+     "id": "b14",
+     "k": "table",
+     "rows": [
+      [
+       "**Ordinaires**",
+       "Papier, emballages non contaminés"
+      ],
+      [
+       "**Infectieux**",
+       "Compresses et pansements souillés"
+      ],
+      [
+       "**Piquants et tranchants**",
+       "Aiguilles, lames"
+      ],
+      [
+       "**Anatomiques**",
+       "Tissus, organes"
+      ],
+      [
+       "**Chimiques et pharmaceutiques**",
+       "Médicaments, réactifs"
+      ],
+      [
+       "**Radioactifs**",
+       "Déchets avec des substances radioactives"
+      ]
+     ],
+     "head": [
+      "Catégorie",
+      "Exemples"
+     ]
+    },
+    {
+     "id": "b15",
+     "k": "meca",
+     "t": "Production → **tri** → conditionnement → fermeture → stockage temporaire → transport → élimination"
+    },
+    {
+     "id": "b16",
+     "k": "note",
+     "t": "**Règles :** tri **à la source**, conteneurs adaptés, **ne pas recapuchonner** les aiguilles, ne pas mélanger dangereux et ordinaires, traçabilité"
+    },
+    {
+     "id": "b17",
+     "k": "h3",
+     "t": "87. Précautions standard"
+    },
+    {
+     "id": "b18",
+     "k": "def",
+     "t": "Mesures appliquées à **tous les patients** contre les infections associées aux soins"
+    },
+    {
+     "id": "b19",
+     "k": "list",
+     "items": [
+      "**Hygiène des mains :** friction hydroalcoolique **20-30 s**, lavage eau et savon **40-60 s**"
+     ]
+    },
+    {
+     "id": "b20",
+     "k": "list",
+     "items": [
+      "**Avant (2) :** Toucher le patient ; geste propre ou aseptique",
+      "**Après (3) :** Risque de contact avec un liquide biologique ; avoir touché le patient ; avoir touché son environnement"
+     ]
+    },
+    {
+     "id": "b21",
+     "k": "note",
+     "t": "**Protection :** gants, masque, blouse, lunettes, visière"
+    },
+    {
+     "id": "b22",
+     "k": "list",
+     "items": [
+      "**Matériel souillé :** manipuler avec précaution → nettoyer → désinfecter → stériliser si nécessaire. Usage unique : éliminer correctement",
+      "**Surfaces souillées :** gants → nettoyer → désinfecter → respecter le temps de contact",
+      "**Transport :** contenants fermés, propre et sale séparés, règles d'hygiène"
+     ]
+    },
+    {
+     "id": "b23",
+     "k": "h2",
+     "t": "3. Accident d'exposition au sang",
+     "sec": 3
+    },
+    {
+     "id": "b24",
+     "k": "h3",
+     "t": "88. Accident d'exposition au sang (AES)"
+    },
+    {
+     "id": "b25",
+     "k": "def",
+     "t": "Exposition accidentelle au **sang** ou à un liquide biologique potentiellement contaminant"
+    },
+    {
+     "id": "b26",
+     "k": "list",
+     "items": [
+      "**Modes :** piqûre, coupure, projection sur une muqueuse, contact avec une peau lésée",
+      "**Risques :** **VIH, VHB, VHC**"
+     ]
+    },
+    {
+     "id": "b27",
+     "k": "list",
+     "items": [
+      "**Piqûre ou coupure :** 1. Arrêter le geste. 2. **Ne pas faire saigner**. 3. Laver tout de suite à l'eau et au savon. 4. Rincer abondamment. 5. Antiseptique adapté selon le protocole",
+      "**Projection dans l'œil :** 1. Rincer tout de suite et abondamment à l'eau ou au sérum physiologique. 2. Pas de produit irritant sur la muqueuse"
+     ]
+    },
+    {
+     "id": "b28",
+     "k": "meca",
+     "t": "Prévenir le responsable → voir un **médecin immédiatement** → évaluer le risque infectieux → examens nécessaires → prophylaxie **VIH** si indiquée, le plus vite possible et **au plus tard dans les 72 h** → vérifier le vaccin hépatite B → suivi biologique → **déclarer l'accident du travail**"
+    },
+    {
+     "id": "b29",
+     "k": "note",
+     "t": "**Prévention :** gants, précautions standard, collecteurs adaptés, ne jamais recapuchonner, vaccin hépatite B"
+    }
+   ]
+  },
+  "short": null
+ }
+}
